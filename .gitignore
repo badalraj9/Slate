@@ -1,0 +1,17 @@
+node_modules/
+dist-ui/
+
+# Derived revert state and transient board lock/sync files
+.agent-board/.history/*
+!.agent-board/.history/.gitkeep
+.agent-board/boards/**/*.tmp-*
+.agent-board/boards/**/*.pointer
+.agent-board/boards/**/.waiting-*
+
+# Local scratch backup
+planning-preview-backup/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log

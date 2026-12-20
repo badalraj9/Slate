@@ -1,0 +1,5 @@
+[mcp_servers.agent-board]
+command = 'C:\nvm4w\nodejs\node.exe'
+args = ["--import", "tsx", "src/server/mcp.ts", "--lean"]
+cwd = 'D:\PROJECTS\board'
+tool_timeout_sec = 60
