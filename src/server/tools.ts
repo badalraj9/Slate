@@ -1,3 +1,6 @@
+import {projectRoot} from './projects';
+import {editPlan} from './editPlan';
+import {computeScope,assertPatchAllowed} from './store';
 import {validateBoard} from '../shared/validate';
 import { shapes,routes } from '../shared/shapes';
 import { duplicate } from '../shared/creative';
@@ -30,7 +33,8 @@ import {
 } from './store';
 
 const lean = process.argv.includes('--lean');
-const root = getRoot();
+const project=process.env.BOARD_PROJECT??'default';
+const root=projectRoot(getRoot(),project);
 const board = getBoardName();
 export const server = new McpServer({ name: 'agent-board', version: '0.1.0' });
 
@@ -50,6 +54,21 @@ async function handle(fn: () => Promise<unknown> | unknown) {
   }
 }
 
+server.registerTool('edit_plan',{
+  description:'Stage one review-only edit, even in Apply mode. Get revision via validate_board. One command per line, node ID or @namespace.name. move ID dx dy (includes contents), resize ID w h, rename ID text, paint ID #rrggbb, fill ID on|off, remove ID [cascade], connect from to [label], unlink edgeID, rewire edgeID from to, label edgeID text, route edgeID auto|curve|straight|elbow. dryRun for validation only.',
+  inputSchema:{revision:z.number().int(),plan:z.string().trim().min(1).max(16000),rationale:z.string().trim().min(1),dryRun:z.boolean().optional()}
+},async({revision,plan,rationale,dryRun})=>handle(async()=>{
+  const state=await readBoard(root,board);
+  if(revision!==state.revision)throw Error('Stale revision. Refresh first.');
+  const patch=editPlan(state.graph,plan);
+  assertPatchAllowed(state.graph,patch);
+  const {after,nodeIds,edgeIds}=computeScope(state.graph,patch);
+  if(!nodeIds.length&&!edgeIds.length)throw Error('No changes');
+  if(state.changes.some(c=>c.status==='pending'&&(c.affectedNodes.some(id=>nodeIds.includes(id))||c.affectedEdges.some(id=>edgeIds.includes(id)))))throw Error('Resolve overlapping proposals first');
+  const report=validateBoard({...state,graph:after},0);
+  const result=dryRun?undefined:await createChange(root,board,{author:'agent',rationale,kind:'apply',mode:'review',explicitKind:'ghost',stageEdit:true,expectedRevision:revision,patch});
+  return {project,board,revision:result?.state.revision??revision,proposal:result?.result.changeId,affected:[nodeIds.length,edgeIds.length],preview:report};
+}));
 server.registerTool(
   'validate_board',
   {
@@ -58,7 +77,8 @@ server.registerTool(
   },
   async ({limit})=>handle(async()=>{
     const start=performance.now();
-    const report=validateBoard(await readBoard(root,board),limit??2);
+    const state=await readBoard(root,board);
+    const report={project,board,mode:state.mode,versions:state.versions?.length??0,...validateBoard(state,limit??2)};
     return {...report,serverMs:Math.round(performance.now()-start)};
   }),
 );
@@ -85,7 +105,8 @@ server.registerTool(
         await rename(tmp,path);
         return {point};
       }
-      return listen(root, board, since, wait ?? 0, offset ?? 0, extra.signal);
+      const update=await listen(root, board, since, wait ?? 0, offset ?? 0, extra.signal);
+      return since===undefined?{project,board,...update}:update;
     }),
 );
 

@@ -149,6 +149,8 @@ export const changeRecordSchema = z.object({
 export const boardStateSchema = z.object({
   schemaVersion: z.literal(1),
   boardId: z.string(),
+  versions:z.array(z.object({id:z.string().uuid(),message:z.string(),date:z.string(),hash:z.string(),revision:z.number()})).optional(),
+  baseVersion:z.string().optional(),
   name: z.string(),
   revision: z.number(),
   mode: modeSchema,

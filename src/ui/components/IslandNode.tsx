@@ -1,3 +1,4 @@
+import {scope} from '../api';
 import {ShapeArt} from './ShapeArt';
 import {useReactFlow} from '@xyflow/react';
 import { useState } from 'react';
@@ -80,7 +81,7 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
               <img
                 draggable={false}
                 alt={data.title}
-                src={'/api/image?slot=' + encodeURIComponent(data.assetSlot) + '&v=' + data.imageHash}
+                src={'/api/image?'+scope+(data.version?'&version='+data.version:'')+'&slot=' + encodeURIComponent(data.assetSlot) + '&v=' + data.imageHash}
               />
             )}
             {data.portal?<button className="portal-link nodrag" disabled={!target} onClick={()=>{

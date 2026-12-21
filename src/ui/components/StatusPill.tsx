@@ -1,11 +1,11 @@
 export function StatusPill({
-  name,
+  open,tag,name,
   revision,
   live,
   waiting,
   notice,
 }: {
-  name: string;
+  open:()=>void; tag:string; name: string;
   revision: number;
   live: boolean;
   waiting: boolean;
@@ -13,7 +13,7 @@ export function StatusPill({
 }) {
   return (
     <>
-      <div className="identity" title={(live ? 'Connected' : 'Updates paused') + ' · revision ' + revision}>
+      <button onClick={open} className="identity" aria-label="Projects, versions and shortcuts" title={(live ? 'Connected' : 'Updates paused') + ' · revision ' + revision}>
         <svg
           aria-hidden="true"
           viewBox="0 0 30 30"
@@ -29,8 +29,9 @@ export function StatusPill({
         </svg>
         <strong>{name}</strong>
         <i className={live ? 'online' : ''} />
-        <span>{waiting ? 'Agent listening' : 'r' + revision}</span>
-      </div>
+        <span>{waiting ? 'Agent listening' : tag}</span>
+        <b>⌄</b>
+      </button>
       {notice && (
         <div role="status" className="toast">
           {notice}

@@ -47,7 +47,9 @@ export function inbox(state: BoardState, since?: number, offset = 0) {
         (last?.kind === 'question' && last.text.length > 240) || undefined,
     };
   });
-  return { revision, reset: reset || undefined, focus: focus?.length || !initial ? focus : undefined,
+  return { revision, ...(initial?{mode:state.mode,versions:state.versions?.length??0,
+    base:state.baseVersion?(state.versions?.findIndex(v=>v.id===state.baseVersion)??-1)+1:undefined,
+    pending:state.changes.filter(c=>c.status==='pending').length}:{}),reset: reset || undefined, focus: focus?.length || !initial ? focus : undefined,
     items, next: offset + 8 < ids.size ? offset + 8 : undefined };
 }
 

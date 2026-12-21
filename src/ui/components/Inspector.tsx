@@ -1,9 +1,11 @@
+import {scope} from '../api';
 import { ObjectTools, EdgeTools } from './ObjectTools';
 import { useBoardActions } from '../context';
 import { Feedback } from './Feedback';
 import type { BoardState, Status } from '../../shared/types';
 
 interface InspectorProps {
+  preview:(id:string)=>void;
   board: BoardState;
   nodeId: string | null;
   edgeId: string | null;
@@ -12,7 +14,7 @@ interface InspectorProps {
   unread: Set<string>;
 }
 
-export function Inspector({ board, nodeId, edgeId, onClose, openThread, unread }: InspectorProps) {
+export function Inspector({ preview,board, nodeId, edgeId, onClose, openThread, unread }: InspectorProps) {
   const { commit } = useBoardActions();
   const node = board.graph.nodes.find((n) => n.id === nodeId);
   const edge = board.graph.edges.find((e) => e.id === edgeId);
@@ -260,12 +262,15 @@ export function Inspector({ board, nodeId, edgeId, onClose, openThread, unread }
               <section key={change.changeId} className="inspect-section change-card">
                 <span className="field-label">Proposal from {change.author}</span>
                 <p>{change.rationale}</p>
+                {change.staged&&!change.affectedAssetSlots.length&&<button className="patch-link" onClick={()=>preview(change.changeId)}>
+                  Preview · {change.affectedNodes.length} objects · {change.affectedEdges.length} links
+                </button>}
                 {change.affectedAssetSlots.map((slot) => (
                   <img
                     key={slot}
                     alt="Proposed reference"
                     src={
-                      '/api/image?slot=' +
+                      '/api/image?'+scope+'&slot=' +
                       encodeURIComponent(slot) +
                       '&change=' +
                       encodeURIComponent(change.changeId)

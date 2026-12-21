@@ -45,20 +45,20 @@ export function CanvasViews({board,previous,paths,selected,open,spotlight,focus,
     {diff&&previous&&<Delta before={previous.graph} after={board.graph}/>}
   </>;
 }
-function Delta({before,after}:{before:Graph;after:Graph}) {
+export function Delta({before,after}:{before:Graph;after:Graph}) {
   const old=new Map(before.nodes.map(n=>[n.id,n]));
   const current=new Map(after.nodes.map(n=>[n.id,n]));
   return <ViewportPortal>
     {before.nodes.map(n=>{
       const now=current.get(n.id);
       if(now&&now.position.x===n.position.x&&now.position.y===n.position.y)return null;
-      return <div key={'old'+n.id} className="delta old" style={{left:n.position.x,top:n.position.y,...size(n)}}>
+      return <div key={'old'+n.id} className={now?"delta old":"delta old deleted"} style={{left:n.position.x,top:n.position.y,...size(n)}}>
         {now?'Moved':'Removed'} · {n.title}</div>
     })}
     {after.nodes.map(n=>{
       const prev=old.get(n.id);
       if(JSON.stringify(prev)===JSON.stringify(n))return null;
-      return <div key={'new'+n.id} className="delta" style={{left:n.position.x,top:n.position.y,...size(n)}}>
+      return <div key={'new'+n.id} className={prev?"delta modified":"delta"} style={{left:n.position.x,top:n.position.y,...size(n)}}>
         <span>{prev?'Updated':'Added'}</span></div>
     })}
   </ViewportPortal>;

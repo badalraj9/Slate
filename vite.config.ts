@@ -1,3 +1,5 @@
+import {projectRoot,slug} from './src/server/projects';
+import {snapshot,version} from './src/server/versions';
 import { watch, watchFile, unwatchFile } from 'node:fs';
 import { mkdir, readFile, writeFile, readdir, stat } from 'node:fs/promises';
 import { createHash, randomUUID } from 'node:crypto';
@@ -74,13 +76,38 @@ function boardStorePlugin(): Plugin {
   return {
     name: 'agent-board-store',
     async configureServer(server) {
-      const root = getRoot();
+      const base=getRoot();
+      const project=process.env.BOARD_PROJECT??'default';
+      const root=projectRoot(base,project);
+      function scope(req:IncomingMessage){
+        const query=new URL(req.url??'/', 'http://localhost').searchParams;
+        return {root:projectRoot(base,query.get('project')??project),board:query.has('sheet')?slug.parse(query.get('sheet')):getBoardName(),query};
+      }
+      server.middlewares.use('/api/workspace',async(req,res)=>{
+        try{
+          const {root,board,query}=scope(req);
+          if(req.method==='POST'){
+            const {revision,action}=z.object({revision:z.number().int(),action:z.union([
+              z.object({message:z.string()}),z.object({restore:z.string().uuid()})
+            ])}).parse(JSON.parse(await readBody(req)));
+            return sendJson(res,200,(await version(root,board,revision,action)).state);
+          }
+          if(query.has('version'))return sendJson(res,200,await snapshot(root,await readBoard(root,board),query.get('version')!));
+          const dirs=async(path:string)=>(await readdir(path,{withFileTypes:true}).catch(()=>[]))
+            .filter(d=>d.isDirectory()&&slug.safeParse(d.name).success).map(d=>d.name);
+          const projects=['default',...await dirs(resolve(base,'projects'))];
+          sendJson(res,200,{project:query.get('project')??project,board,projects:await Promise.all(projects.map(async id=>({
+            id,boards:await dirs(resolve(projectRoot(base,id),'boards'))
+          })))});
+        }catch(e){sendError(res,e)}
+      });
       const board = getBoardName();
 
       server.middlewares.use('/api/image', async (req, res) => {
         try {
-          const query = new URL(req.url ?? '/', 'http://localhost').searchParams;
-          const state = await readBoard(root, board);
+          const {root,board,query}=scope(req);
+          const live=await readBoard(root,board);
+          const state=query.has('version')?await snapshot(root,live,query.get('version')!):live;
           const slot = query.get('slot') ?? '';
           const change = state.changes.find((c) => c.changeId === query.get('change'));
           const meta = (change ? change.after : state.graph).assets[slot];
@@ -102,7 +129,7 @@ function boardStorePlugin(): Plugin {
       });
       server.middlewares.use('/api/board', async (req, res, next) => {
         try {
-          const target = board;
+          const {root,board:target}=scope(req);
           if (req.method === 'GET') {
             sendJson(res, 200, await readBoard(root, target));
             return;
@@ -202,6 +229,23 @@ function boardStorePlugin(): Plugin {
       presence.unref();
       server.httpServer?.once('close', () => clearInterval(presence));
       server.middlewares.use('/api/events', (req, res) => {
+        let file:string;
+        try{const target=scope(req);file=boardFile(target.root,target.board)}catch(e){return sendError(res,e)}
+        if(file!==watched){
+          res.writeHead(200,{'Content-Type':'text/event-stream','Cache-Control':'no-cache'});
+          const update=()=>res.write('data: updated\n\n');
+          watchFile(file,{interval:250,persistent:false},update);
+          let last='',present=false;
+          const poll=setInterval(async()=>{
+            const entries:string[]=await readdir(dirname(file)).catch(()=>[]);
+            const next=entries.some(n=>n.startsWith('.waiting-')&&Number(n.split('-')[1])>Date.now());
+            if(present!==next){present=next;res.write('event: presence\ndata: '+next+'\n\n')}
+            const raw=await readFile(file+'.pointer','utf8').catch(()=>'');
+            if(raw&&raw!==last){last=raw;try{const {id,expires}=JSON.parse(raw);if(expires>Date.now())res.write('event: pointer\ndata: '+JSON.stringify({id,expires})+'\n\n')}catch{}}
+          },400);
+          res.once('close',()=>{clearInterval(poll);unwatchFile(file,update)});
+          update();return;
+        }
         res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-cache' });
         clients.add(res);
         res.write('data: connected\n\n');

@@ -34,6 +34,13 @@ it('persists image references, streams external edits and rejects stale browser 
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ op, expectedRevision }),
       });
+    const scope='?project=studio&sheet=flow';
+    expect((await (await fetch(url+'board'+scope)).json()).boardId).toBe('flow');
+    const saved=await (await fetch(url+'workspace'+scope,{method:'POST',body:JSON.stringify({revision:1,action:{message:'Initial'}})})).json();
+    expect(saved.versions).toHaveLength(1);
+    const snap=await fetch(url+'workspace'+scope+'&version='+saved.baseVersion);
+    expect((await snap.json()).boardId).toBe('flow');
+    expect((await fetch(url+'workspace?version='+saved.baseVersion)).ok).toBe(false);
     const png =
       'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=';
     const upload = await post(

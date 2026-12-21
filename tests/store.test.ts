@@ -1,3 +1,6 @@
+import {version,snapshot} from '../src/server/versions';
+import {editPlan} from '../src/server/editPlan';
+import {projectRoot} from '../src/server/projects';
 import { mkdtemp, mkdir, writeFile, readFile, readdir, stat, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
@@ -323,4 +326,40 @@ describe('board store', () => {
     expect(meta).toMatchObject({ slot: imported.assetSlot, width: 64, height: 64 });
     await expect(stat(join(root, meta.path))).resolves.toBeDefined();
   });
+});
+
+it('isolates projects and restores immutable versions without losing uncommitted work',async()=>{
+  const root=await tempRoot();
+  await seed(root,[node('a','First')]);
+  expect(()=>projectRoot(root,'../escape')).toThrow();
+  expect((await current(projectRoot(root,'other'))).graph.nodes).toHaveLength(0);
+  const first=(await version(root,BOARD,1,{message:'Start'})).state;
+  const restore=first.baseVersion!;
+  await mutateBoard(root,BOARD,2,d=>{d.graph.nodes[0].title='Second'});
+  await expect(version(root,BOARD,3,{restore})).rejects.toThrow(/Commit/);
+  await expect(version(root,BOARD,2,{message:'Late'})).rejects.toThrow(RevisionMismatch);
+  const second=(await version(root,BOARD,3,{message:'Next'})).state;
+  expect((await snapshot(root,second,restore)).graph.nodes[0].title).toBe('First');
+  const restored=(await version(root,BOARD,4,{restore})).state;
+  expect(restored.revision).toBe(5);
+  expect(restored.graph.nodes[0].title).toBe('First');
+  expect(restored.versions).toHaveLength(2);
+  await expect(version(root,BOARD,5,{message:'Duplicate'})).rejects.toThrow(/No changes/);
+});
+it('stages a frame deletion, detects dependencies and allows safe rejection',async()=>{
+  const root=await tempRoot();
+  await seed(root,[{...node('a','Frame'),type:'frame',width:600,height:500},
+    {...node('b','Inside'),position:{x:100,y:90}},{...node('c','Outside'),position:{x:900,y:0}}]);
+  const propose=()=>createChange(root,BOARD,{kind:'apply',mode:'review',author:'agent',rationale:'Clean',
+    explicitKind:'ghost',stageEdit:true,prepare:d=>editPlan(d.graph,'remove a cascade')});
+  const {result,state}=await propose();
+  expect(state.graph.nodes).toHaveLength(3);
+  expect(result.affectedNodes).toEqual(['a','b']);
+  await mutateBoard(root,BOARD,2,d=>{d.graph.edges.push(edge('e','b','c','new'))});
+  await expect(acceptChange(root,BOARD,result.changeId)).rejects.toThrow(ChangeConflictError);
+  await revertChange(root,BOARD,result.changeId);
+  const next=await propose();
+  const final=await acceptChange(root,BOARD,next.result.changeId);
+  expect(final.state.graph.nodes.map(n=>n.id)).toEqual(['c']);
+  expect(final.state.graph.edges).toHaveLength(0);
 });

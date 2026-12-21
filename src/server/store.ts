@@ -77,7 +77,13 @@ async function withLock<T>(root: string, fn: () => Promise<T>): Promise<T> {
       }
       acquired = true;
     } catch (error) {
-      if ((error as NodeJS.ErrnoException).code !== 'EEXIST') throw error;
+      const code=(error as NodeJS.ErrnoException).code;
+      // Windows can report a sharing violation while the previous owner unlinks the file.
+      if(process.platform==='win32' && (code==='EPERM'||code==='EBUSY') && Date.now()<deadline){
+        await new Promise(done=>setTimeout(done,20));
+        continue;
+      }
+      if(code!=='EEXIST') throw error;
       let stale = false;
       try {
         const data = JSON.parse(await readFile(lockPath, 'utf8'));
@@ -112,7 +118,7 @@ async function withLock<T>(root: string, fn: () => Promise<T>): Promise<T> {
   }
 }
 
-async function writeAtomic(path: string, data: unknown): Promise<void> {
+export async function writeAtomic(path: string, data: unknown): Promise<void> {
   await mkdir(dirname(path), { recursive: true });
   const tmp = `${path}.tmp-${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
   await writeFile(tmp, JSON.stringify(data, null, 2));
@@ -432,11 +438,13 @@ export interface CreateChangeOptions {
   mode: Mode;
   patch?: BoardPatch;
   prepare?: (draft: BoardState) => BoardPatch | Promise<BoardPatch>;
+  stageEdit?: boolean;
+  expectedRevision?:number;
   explicitKind?: 'ghost' | 'apply';
 }
 
 export async function createChange(root: string, board: string, options: CreateChangeOptions) {
-  return mutateBoard(root, board, undefined, async (draft) => {
+  return mutateBoard(root, board, options.expectedRevision, async (draft) => {
     const patch = options.prepare ? await options.prepare(draft) : (options.patch ?? {});
     const beforeGraph = clone(draft.graph);
     assertPatchAllowed(beforeGraph, patch);
@@ -452,7 +460,7 @@ export async function createChange(root: string, board: string, options: CreateC
         throw new LockedEntityError('Locked position');
     }
     const ghost = draft.mode === 'review' || options.explicitKind === 'ghost';
-    if (ghost) {
+    if (ghost && !options.stageEdit) {
       if (Object.keys(patch.setPositions ?? {}).length)
         throw new ValidationError('Review cannot move existing items');
       if (patch.removeNodeIds?.length || patch.removeEdgeIds?.length) {
@@ -499,7 +507,7 @@ export async function createChange(root: string, board: string, options: CreateC
       revision: draft.revision,
       status: 'pending',
       applied: !ghost,
-      staged: ghost && options.kind === 'asset_replacement',
+      staged: ghost && (!!options.stageEdit || options.kind === 'asset_replacement'),
       rationale: options.rationale,
       before: scope,
       after: afterScope,
@@ -510,7 +518,7 @@ export async function createChange(root: string, board: string, options: CreateC
 
     draft.changes.push(change);
     draft.graph = after;
-    if (ghost && options.kind === 'asset_replacement') draft.graph = beforeGraph;
+    if (change.staged) draft.graph = beforeGraph;
     await writeHistory(root, change);
     return change;
   });
@@ -525,6 +533,17 @@ export async function acceptChange(root: string, board: string, changeId: string
     // Visible proposals already exist on the canvas. Approval keeps any subsequent human edits.
     if (change.staged) {
       assertScopeUnchanged(draft.graph, change.before);
+      if(change.before.nodes.length || change.before.edges.length){
+        const deleted = new Set(change.before.nodes.filter(n=>!change.after.nodes.some(a=>a.id===n.id)).map(n=>n.id));
+        const fresh = change.after.nodes.filter(n=>!change.before.nodes.some(a=>a.id===n.id));
+        if(draft.graph.edges.some(e=>!change.affectedEdges.includes(e.id)&&(deleted.has(e.source)||deleted.has(e.target))) ||
+          fresh.some(n=>draft.graph.nodes.some(a=>a.id===n.id)))
+          throw new ChangeConflictError('Dependencies changed. Reject and propose again.');
+      }
+      const available=new Set([...draft.graph.nodes,...change.after.nodes].map(n=>n.id));
+      if (change.after.edges.some(e=>!available.has(e.source)||!available.has(e.target)||
+          (!change.before.edges.some(a=>a.id===e.id)&&draft.graph.edges.some(a=>a.id===e.id))))
+        throw new ChangeConflictError('Connection changed. Reject and propose again.');
       applyScope(draft.graph, change.before, change.after, 'forward');
     }
     clearMarkers(draft.graph, change);
@@ -541,7 +560,7 @@ export async function revertChange(root: string, board: string, changeId: string
     if (!change) throw new ValidationError(`Unknown changeId ${changeId}`);
     if (change.status !== 'pending') throw new ValidationError(`Change ${changeId} is not pending`);
 
-    assertScopeUnchanged(draft.graph, change.staged ? change.before : change.after);
+    if(!change.staged) assertScopeUnchanged(draft.graph, change.after);
     const removed = new Set(
       change.after.nodes.filter((n) => !change.before.nodes.some((old) => old.id === n.id)).map((n) => n.id),
     );
@@ -551,8 +570,10 @@ export async function revertChange(root: string, board: string, changeId: string
       )
     )
       throw new ChangeConflictError('Remove new dependent connections before reverting');
-    if (!change.staged) applyScope(draft.graph, change.before, change.after, 'backward');
-    clearMarkers(draft.graph, change);
+    if (!change.staged) {
+      applyScope(draft.graph, change.before, change.after, 'backward');
+      clearMarkers(draft.graph, change);
+    }
     change.status = 'reverted';
     change.applied = false;
     change.rejectionReason = reason;

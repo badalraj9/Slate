@@ -1,4 +1,24 @@
-# agent-board
+# Slate
+
+## Projects and versions
+
+Click the board name or use Ctrl+S to open version history. Press ? for shortcuts. Ctrl+Shift+P opens projects. Each project has separate boards, assets, history and agent signals. This is local organization, not an authentication boundary.
+
+The default project retains the existing board directory. Other projects live under BOARD_ROOT/projects/<project>. Web links use ?project=studio&sheet=flow. MCP stays pinned to its launch environment when the browser switches boards. For Codex, merge the following into the agent-board server configuration and reconnect.
+
+    env = { BOARD_PROJECT = "studio", BOARD_NAME = "flow" }
+
+Use slate_sync to confirm the target. Versions capture the whole graph including notes, messages and asset references. Resolve pending proposals first. Drafts autosave independently. Browse a version read-only, press V for node differences and Escape to return. Restore requires a clean draft and preserves the review log and all versions. Back up both the board directory and its project's assets.
+
+For existing objects, edit_plan takes revision, rationale and a multiline plan. Use validate_board for the revision. Set dryRun to true for a preview without a proposal. Otherwise the batch always awaits approval, even in Apply mode. The review panel opens a visual preview. Use node IDs or persistent aliases and edge IDs.
+
+    move @pay.checkout 40 0
+    rename @pay.checkout Review order
+    connect @pay.checkout @pay.authorize Confirm
+    remove @old.master cascade
+
+Movement offsets are relative. A frame move includes its contents. Cascade uses the current geometric hierarchy, and deletion includes incident links. Inspect the preview before accepting.
+
 
 A local-first visual storyboard shared between you and AI agents over MCP. One JSON graph is the source of truth; the browser draws it, agents read and propose against it, and nothing runs as a separate backend service.
 

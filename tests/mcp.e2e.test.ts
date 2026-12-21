@@ -1,3 +1,4 @@
+import {acceptChange,readBoard} from '../src/server/store';
 import { mkdtemp, mkdir, writeFile, readFile, readdir, stat, rm } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
@@ -552,4 +553,17 @@ it('links persisted names across transactions and rejects duplicate names atomic
   const report=await call(client,'validate_board',{limit:0});
   expect(report.data).toMatchObject({revision:3,nodes:5,edges:3,broken:0});
   expect(report.data.serverMs).toBeGreaterThanOrEqual(0);
+},15000);
+
+it('previews, stages and approves one lean edit in Apply mode',async()=>{
+  const root=await seedRoot('apply'), client=await connect(root,true);
+  const args={revision:1,rationale:'Revise',plan:'rename free Revised\nmove free 100 30\nroute edge-1 auto'};
+  expect((await call(client,'edit_plan',{...args,dryRun:true})).isError).toBe(false);
+  expect((await call(client,'edit_plan',{...args,plan:'remove locked'})).isError).toBe(true);
+  const result=await call(client,'edit_plan',args);
+  expect(result.data.proposal).toBeTruthy();
+  expect((await readBoard(root,BOARD)).graph.nodes.find(n=>n.id==='free')?.title).toBe('Free');
+  const approved=await acceptChange(root,BOARD,result.data.proposal);
+  expect(approved.state.graph.nodes.find(n=>n.id==='free')).toMatchObject({title:'Revised',position:{x:100,y:30}});
+  expect(approved.state.graph.edges[0].route).toBe('auto');
 },15000);

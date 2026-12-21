@@ -6,6 +6,7 @@ import './planning.css';
 import './workspace.css';
 import './studio.css';
 import './creative.css';
+import './desk.css';
 
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

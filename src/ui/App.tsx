@@ -31,7 +31,9 @@ import { WorkspaceTools } from './components/WorkspaceTools';
 import { size } from '../shared/spatial';
 import { Palette } from './components/Palette';
 import { Toolbar } from './components/Toolbar';
-import { StatusPill } from './components/StatusPill';
+import {Desk,type Preview} from './components/Desk';
+import {Delta} from './components/CanvasViews';
+import {workspace} from './api';
 import { Inspector } from './components/Inspector';
 import type { BoardFlowEdge, BoardFlowNode, BoardActions, IslandData } from './types';
 import type { BoardState, UiOp } from '../shared/types';
@@ -64,7 +66,19 @@ function BoardApp() {
   const cloneDrag=useRef(false);
   const selectCopy=useRef<string>();
   const repeat=useRef<{id:string;origin:{x:number;y:number};offset:{x:number;y:number}}>();
-  const [board, setBoard] = useState<BoardState | null>(null);
+  const [draft, setBoard] = useState<BoardState | null>(null);
+  const [preview,view]=useState<Preview|null>(null);
+  const [compare,diff]=useState(false);
+  const viewport=useRef<ReturnType<typeof flow.getViewport>>();
+  const board=preview?.state??draft;
+  function show(p:Preview|null){
+    if(p&&!preview)viewport.current=flow.getViewport();
+    focus(null);setPanel(null);setMenu(null);view(p);diff(!!p&&!p.id);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      if(p?.id)void flow.fitView({padding:.16,maxZoom:1.2});
+      else if(!p&&viewport.current)void flow.setViewport(viewport.current);
+    }));
+  }
   const drawings=useMemo(()=>{
     if(!board || board.graph.edges.length>250 || board.graph.nodes.length>1500)return new Map();
     return routeGraph(board.graph);
@@ -159,7 +173,7 @@ function BoardApp() {
     (action: UiOp | 'undo' | 'redo') =>
       (queue.current = queue.current.then(async () => {
         const current = boardRef.current;
-        if (!current) return;
+        if (!current||preview) return;
         try {
           const history = stacks.current;
           const direction = typeof action === 'string' ? action : null;
@@ -218,7 +232,7 @@ function BoardApp() {
           }
         }
       })),
-    [applyBoard, refresh, flow],
+    [applyBoard, refresh, flow,preview],
   );
 
   useEffect(() => {
@@ -261,6 +275,7 @@ function BoardApp() {
               : 0,
         data: {
           ...item,
+          version:preview?.id,
           childCount:children.get(item.id)?.length,
           portalTarget:item.portal?byNode.get(item.portal):undefined,
           portalSummary:item.portal?(children.get(item.portal)??[]).slice(0,4).map(id=>byNode.get(id)?.title).join(' · '):undefined,
@@ -300,7 +315,7 @@ function BoardApp() {
         className: item.ghost ? 'ghost-edge' : undefined,
       }));
     });
-  }, [board, setNodes, setEdges,paths,spotlight,pointer,drawings]);
+  }, [board, setNodes, setEdges,paths,spotlight,pointer,drawings,preview]);
 
   const onSelectionChange = useCallback<OnSelectionChangeFunc<BoardFlowNode, BoardFlowEdge>>(
     ({ nodes: selectedNodes, edges: selectedEdges }) => {
@@ -377,7 +392,7 @@ function BoardApp() {
     [commit],
   );
 
-  if (!board) {
+  if (!board||!draft) {
     return (
       <div className="boot">
         {notice ?? 'Opening the board…'} {notice && <button onClick={() => void refresh()}>Retry</button>}
@@ -430,8 +445,10 @@ function BoardApp() {
 
   return (
     <BoardActionsContext.Provider value={actions}>
-      <div className="app-shell">
+      <div className={preview?"app-shell proofing":"app-shell"}>
         <ReactFlow
+          nodesDraggable={!preview} nodesConnectable={!preview} elementsSelectable={!preview}
+          nodesFocusable={!preview} edgesFocusable={!preview}
           nodes={nodes}
           edges={edges}
           nodeTypes={nodeTypes}
@@ -483,8 +500,8 @@ function BoardApp() {
           deleteKeyCode={null}
           proOptions={{ hideAttribution: false }}
         >
-          <CanvasViews board={board} previous={previous.current} paths={paths} selected={selectedNodeId}
-            open={setMenu} spotlight={spotlight} focus={focus} menu={!!menu}/>
+          {preview?(compare&&<Delta before={draft.graph} after={board.graph}/>):<CanvasViews board={board} previous={previous.current} paths={paths} selected={selectedNodeId}
+            open={setMenu} spotlight={spotlight} focus={focus} menu={!!menu}/>}
           <Background variant={BackgroundVariant.Dots} gap={24} size={1.05} color="#464644" />
           <Controls position="bottom-left" showInteractive={false} />
           {nodes.length > 6 && !inspectorOpen && (
@@ -508,7 +525,14 @@ function BoardApp() {
           )}
         </ReactFlow>
 
-        <StatusPill name={board.name} revision={board.revision} live={live} waiting={live && waiting} notice={notice} />
+        <Desk draft={draft} preview={preview} compare={compare} toggle={()=>diff(!compare)} show={show}
+          live={live} waiting={live&&waiting} notice={notice} save={async action=>{
+            await queue.current;
+            const next=await workspace<BoardState>({action,revision:boardRef.current!.revision});
+            if('restore' in action)stacks.current={undo:[],redo:[]};
+            applyBoard(next);setNotice('restore' in action?'Draft restored':'Version committed');
+          }}/>
+        {!preview&&<>
         <WorkspaceTools
           board={board}
           selection={selection} count={selection.size}
@@ -552,7 +576,13 @@ function BoardApp() {
         </Float>}
         {panel && panel !== 'thread' && (
           <Float details review={panel === 'review'}>
-            <Inspector
+            <Inspector preview={id=>{
+              const c=board.changes.find(c=>c.changeId===id)!;
+              const graph={...board.graph,
+                nodes:[...board.graph.nodes.filter(n=>!c.affectedNodes.includes(n.id)),...c.after.nodes.map(({ghost,pendingChangeId,...n})=>n)],
+                edges:[...board.graph.edges.filter(e=>!c.affectedEdges.includes(e.id)),...c.after.edges.map(({ghost,pendingChangeId,...e})=>e)]};
+              show({label:c.rationale,state:{...board,graph}});
+            }}
               key={panel}
               openThread={openThread}
               unread={unread}
@@ -563,6 +593,7 @@ function BoardApp() {
             />
           </Float>
         )}
+        </>}
       </div>
     </BoardActionsContext.Provider>
   );
