@@ -24,8 +24,7 @@ export function StatusPill({
           strokeWidth="2.2"
           strokeLinejoin="round"
         >
-          <path d="m3 10 12-6 12 6-12 6z" fill="currentColor" />
-          <path d="m3 15 12 6 12-6m-24 5 12 6 12-6" />
+          <path d="M3 21 12 4h7l-9 17zM12 26 23 5h4L16 26z" fill="currentColor" stroke="none"/>
         </svg>
         <strong>{name}</strong>
         <i className={live ? 'online' : ''} />

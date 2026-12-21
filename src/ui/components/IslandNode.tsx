@@ -1,3 +1,5 @@
+import {displayLabel} from '../../shared/labels';
+import {metrics} from '../../shared/fit';
 import {scope} from '../api';
 import {ShapeArt} from './ShapeArt';
 import {useReactFlow} from '@xyflow/react';
@@ -20,11 +22,13 @@ const STATUS_LABEL: Record<string, string> = {
 export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
   const flow=useReactFlow();
   const { commit, getChange } = useBoardActions();
-  const title = (
+  const linked=data.linkedBoard;
+  const title = (<>
+    {linked&&<a className="board-link nodrag" href={'?'+new URLSearchParams({...Object.fromEntries(new URLSearchParams(scope)),sheet:linked})}>↗ {linked}</a>}
     <EditableLabel
       value={data.title}
       onSave={(value) => void commit({ type: 'renameNode', nodeId: data.id, title: value })}
-    />
+    /></>
   );
   const [showNote, setShowNote] = useState(false);
   const latest = data.agentNotes.at(-1);
@@ -87,11 +91,14 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
             {data.portal?<button className="portal-link nodrag" disabled={!target} onClick={()=>{
               if(target)void flow.fitView({nodes:[{id:target.id}],duration:300,maxZoom:1.2,padding:.35});
             }}><small>↗ Portal · {target?.type}</small>{target?.title??'Target removed'}<em>{target?.humanNotes||String(data.portalSummary||target?.status||'')}</em></button>:
-            <strong>{title}</strong>}
+            <strong style={{fontSize:metrics(data).font,textAlign:data.typography?.align,fontWeight:data.typography?(data.typography.bold?700:400):undefined,fontStyle:data.typography?.italic?'italic':undefined}}>{title}</strong>}
+            {data.matrix&&<table className="matrix"><tbody>{data.matrix.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}>
+              <EditableLabel value={cell} onSave={value=>{const matrix=structuredClone(data.matrix!);matrix[i][j]=value;void commit({type:'style',id:data.id,fields:{matrix}})}}/>
+            </td>)}</tr>)}</tbody></table>}
             {data.type==='frame'&&<button className="fold-toggle nodrag" aria-label={data.folded?'Expand frame':'Collapse frame'}
               onClick={e=>{e.stopPropagation();void commit({type:'style',id:data.id,fields:{folded:!data.folded}})}}>
               {data.folded?'＋':'−'} {Number(data.childCount??0)} items</button>}
-            {data.type === 'sticky' && <span>{data.humanNotes}</span>}
+            {data.type === 'sticky' && <span>{displayLabel(data.humanNotes)}</span>}
           </>
         )}
         {(data.pendingChangeId || data.locked || latest) && (
@@ -140,7 +147,7 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
       {badge}
       <div className="island-body">
         <div className="island-head">
-          <span className="island-title">{title}</span>
+          <span className="island-title" style={data.typography?{fontWeight:data.typography.bold?700:400,fontStyle:data.typography.italic?'italic':undefined,fontSize:data.typography.size,textAlign:data.typography.align}:undefined}>{title}</span>
           {data.locked && (
             <span
               className="lock-mark"

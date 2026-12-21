@@ -1,3 +1,4 @@
+import {size} from '../shared/spatial';
 import {randomUUID,createHash} from 'node:crypto';
 import {readFile} from 'node:fs/promises';
 import {dirname,join} from 'node:path';
@@ -33,7 +34,8 @@ export function version(root:string,board:string,revision:number,action:{message
       if(base?.hash===hash)throw new ValidationError('No changes since this version');
       const id=randomUUID();
       await writeAtomic(file(root,board,id),{...draft,changes:[],versions:undefined,journal:undefined,baseVersion:undefined});
-      versions.push({id,message,date:new Date().toISOString(),hash,revision:draft.revision});
+      const thumb=draft.graph.nodes.slice(0,80).map(n=>[n.position.x,n.position.y,size(n).width,size(n).height,n.type==='frame'?1:0].map(Math.round));
+      versions.push({id,message,thumb,date:new Date().toISOString(),hash,revision:draft.revision});
       draft.baseVersion=id;
     }
   });

@@ -41,7 +41,7 @@ export function CapsuleEdge({
       <EdgeLabelRenderer>
         <div
           className={`capsule nodrag nopan${data?.ghost ? ' capsule--ghost' : ''}${data?.locked ? ' capsule--locked' : ''}`}
-          style={{ transform: `translate(-50%, -50%) translate(${labelX}px, ${labelY}px)` }}
+          style={{ transform: `translate(-50%, -50%) translate(${plan?.label.x??labelX}px, ${plan?.label.y??labelY}px)` }}
         >
           {data?.locked && (
             <span className="capsule-lock" title="Locked constraint">

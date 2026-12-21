@@ -1,3 +1,4 @@
+import {fitLabel} from '../shared/fit';
 import {randomUUID} from 'node:crypto';
 import {ancestors} from '../shared/creative';
 import {patchSchema} from '../shared/schema';
@@ -46,12 +47,14 @@ export function editPlan(graph:Graph,plan:string){
       }
     }else if(op==='resize'&&args.length===2){n.width=Number(a);n.height=Number(b)}
     else if(op==='rename'&&a)n.title=args.join(' ');
+    else if(op==='board'&&args.length===1)n.linkedBoard=a;
     else if(op==='paint'&&args.length===1)n.color=a;
     else if(op==='fill'&&args.length===1&&['on','off'].includes(a))n.outline=a==='off';
     else fail('Invalid edit '+line);
     touched.add(n.id);
   }
   for(const e of edges)if(links.has(e.id)&&!cut.has(e.id)&&(removed.has(e.source)||removed.has(e.target)))fail('Edited link would be deleted');
+  for(const n of nodes)if(touched.has(n.id)&&!removed.has(n.id))fitLabel(n);
   return patchSchema.parse({upsertNodes:nodes.filter(n=>touched.has(n.id)&&!removed.has(n.id)),
     upsertEdges:edges.filter(e=>links.has(e.id)&&!cut.has(e.id)),removeNodeIds:[...removed],removeEdgeIds:[...cut]});
 }

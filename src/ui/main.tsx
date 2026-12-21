@@ -7,6 +7,7 @@ import './workspace.css';
 import './studio.css';
 import './creative.css';
 import './desk.css';
+import './grade.css';
 
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>

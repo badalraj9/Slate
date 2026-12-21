@@ -41,6 +41,9 @@ it('persists image references, streams external edits and rejects stale browser 
     const snap=await fetch(url+'workspace'+scope+'&version='+saved.baseVersion);
     expect((await snap.json()).boardId).toBe('flow');
     expect((await fetch(url+'workspace?version='+saved.baseVersion)).ok).toBe(false);
+    const library=await (await fetch(url+'workspace'+scope+'&library=1')).json();
+    expect(library.boards.map((b:{id:string})=>b.id)).toEqual(['flow']);
+    expect(await (await fetch(url+'workspace'+scope+'&presence=1')).json()).toEqual([]);
     const png =
       'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAQAAAC1HAwCAAAAC0lEQVR42mP8/x8AAwMCAO+jRZkAAAAASUVORK5CYII=';
     const upload = await post(

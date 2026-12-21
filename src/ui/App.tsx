@@ -1,3 +1,6 @@
+import {Commands} from './components/Commands';
+import {Pulse} from './components/Pulse';
+import {fitLabel} from '../shared/fit';
 import {routeGraph} from '../shared/routes';
 import { ShapePicker, type Picker } from './components/ShapePicker';
 import { CanvasViews } from './components/CanvasViews';
@@ -60,6 +63,17 @@ function BoardApp() {
     window.addEventListener('resize', retainCenter);
     return () => window.removeEventListener('resize', retainCenter);
   }, [flow]);
+  const [present,setPresent]=useState(false);
+  const [theme,themeState]=useState(()=>localStorage.getItem('slate.theme')||'midnight');
+  const [bypass,bypassSnap]=useState(false);
+  useEffect(()=>{
+    const down=(e:KeyboardEvent)=>{if(e.key==='Control'||e.key==='Meta')bypassSnap(true)};
+    const reset=()=>bypassSnap(false);
+    window.addEventListener('keydown',down);window.addEventListener('keyup',reset);window.addEventListener('blur',reset);
+    return ()=>{window.removeEventListener('keydown',down);window.removeEventListener('keyup',reset);window.removeEventListener('blur',reset)};
+  },[]);
+  const [snap,setSnap]=useState(()=>localStorage.getItem('slate.snap')==='yes');
+  const [guides,guide]=useState<{x?:number;y?:number;distance?:string}>({});
   const [menu,setMenu]=useState<Picker|null>(null);
   const [spotlight,focus]=useState<string|null>(null);
   const previous=useRef<BoardState|null>(null);
@@ -70,10 +84,13 @@ function BoardApp() {
   const [preview,view]=useState<Preview|null>(null);
   const [compare,diff]=useState(false);
   const viewport=useRef<ReturnType<typeof flow.getViewport>>();
-  const board=preview?.state??draft;
+  const source=preview?.state??draft;
+  const board=useMemo(()=>source&&({...source,graph:{...source.graph,nodes:source.graph.nodes.map(n=>{
+    const copy={...n};return fitLabel(copy)?copy:n;
+  })}}),[source]);
   function show(p:Preview|null){
     if(p&&!preview)viewport.current=flow.getViewport();
-    focus(null);setPanel(null);setMenu(null);view(p);diff(!!p&&!p.id);
+    focus(null);setPanel(null);setMenu(null);view(p);diff(!!p&&!p.id&&!p.play);
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
       if(p?.id)void flow.fitView({padding:.16,maxZoom:1.2});
       else if(!p&&viewport.current)void flow.setViewport(viewport.current);
@@ -173,7 +190,7 @@ function BoardApp() {
     (action: UiOp | 'undo' | 'redo') =>
       (queue.current = queue.current.then(async () => {
         const current = boardRef.current;
-        if (!current||preview) return;
+        if (!current||preview||present) return;
         try {
           const history = stacks.current;
           const direction = typeof action === 'string' ? action : null;
@@ -232,7 +249,7 @@ function BoardApp() {
           }
         }
       })),
-    [applyBoard, refresh, flow,preview],
+    [applyBoard, refresh, flow,preview,present],
   );
 
   useEffect(() => {
@@ -303,7 +320,7 @@ function BoardApp() {
         markerEnd: item.direction==='none'?undefined:{ type: MarkerType.ArrowClosed, width: 22, height: 22, color: '#91bce4' },
         data: {
           label: item.label,route:item.route,dashed:item.dashed,
-          drawing:drawings.get(item.id)?.svg ? drawings.get(item.id):undefined,
+          drawing:drawings.get(item.id),
           obstacles:item.route==='auto'?obstacles.filter(n=>n.id!==item.source&&n.id!==item.target):undefined,
           protocol: item.protocol,
           note: item.note,
@@ -445,9 +462,10 @@ function BoardApp() {
 
   return (
     <BoardActionsContext.Provider value={actions}>
-      <div className={preview?"app-shell proofing":"app-shell"}>
+      <div data-theme={theme} className={preview||present?"app-shell proofing":"app-shell"}>
         <ReactFlow
-          nodesDraggable={!preview} nodesConnectable={!preview} elementsSelectable={!preview}
+          snapToGrid={snap&&!bypass} snapGrid={[12,12]}
+          nodesDraggable={!preview&&!present} nodesConnectable={!preview} elementsSelectable={!preview}
           nodesFocusable={!preview} edgesFocusable={!preview}
           nodes={nodes}
           edges={edges}
@@ -465,8 +483,24 @@ function BoardApp() {
           }}
           onNodeDragStart={(e)=>{cloneDrag.current=e.altKey}}
           panActivationKeyCode={null}
-          onNodeDrag={(_, n, dragged) => dragPreview(dragged.length ? dragged : [n])}
-          onNodeDragStop={onNodeDragStop}
+          onNodeDrag={(e,n,dragged)=>{
+            dragPreview(dragged.length?dragged:[n]);
+            if(e.altKey||dragged.length>1){guide({});return}
+            const p=flow.flowToScreenPosition(n.position);
+            let x:number|undefined,y:number|undefined,distance=Infinity;
+            for(const t of nodes){
+              if(t.id===n.id||t.hidden||t.selected)continue;
+              const q=flow.flowToScreenPosition(t.position);
+              if(Math.abs(p.x-q.x)<5)x=q.x;
+              if(Math.abs(p.y-q.y)<5){
+                y=q.y;
+                const gap=n.position.x>t.position.x?n.position.x-t.position.x-size(t.data).width:t.position.x-n.position.x-size(n.data).width;
+                if(gap>=0)distance=Math.min(distance,gap);
+              }
+            }
+            guide({x,y,distance:isFinite(distance)?Math.round(distance)+' px':undefined})
+          }}
+          onNodeDragStop={(e,n,d)=>{guide({});onNodeDragStop(e,n,d)}}
           onSelectionDrag={(_, dragged) => dragPreview(dragged)}
           onSelectionDragStop={(_, dragged) => {
             if (dragged.length)
@@ -500,8 +534,8 @@ function BoardApp() {
           deleteKeyCode={null}
           proOptions={{ hideAttribution: false }}
         >
-          {preview?(compare&&<Delta before={draft.graph} after={board.graph}/>):<CanvasViews board={board} previous={previous.current} paths={paths} selected={selectedNodeId}
-            open={setMenu} spotlight={spotlight} focus={focus} menu={!!menu}/>}
+          {!present&&(preview?(compare&&<Delta before={draft.graph} after={board.graph}/>):<CanvasViews board={board} previous={previous.current} paths={paths} selected={selectedNodeId}
+            open={setMenu} spotlight={spotlight} focus={focus} menu={!!menu}/>)}
           <Background variant={BackgroundVariant.Dots} gap={24} size={1.05} color="#464644" />
           <Controls position="bottom-left" showInteractive={false} />
           {nodes.length > 6 && !inspectorOpen && (
@@ -525,14 +559,20 @@ function BoardApp() {
           )}
         </ReactFlow>
 
-        <Desk draft={draft} preview={preview} compare={compare} toggle={()=>diff(!compare)} show={show}
+        {guides.x!==undefined&&<i className="guide-x" style={{left:guides.x}}/>}
+        {guides.y!==undefined&&<i className="guide-y" style={{top:guides.y}}>{guides.distance}</i>}
+        <Pulse draft={draft} preview={preview} waiting={waiting} pointer={pointer} show={show}/>
+        {!preview&&<Commands board={draft} selection={selection} snap={snap} present={present} setPresent={setPresent} theme={theme}
+          setTheme={t=>{themeState(t);localStorage.setItem('slate.theme',t)}}
+          toggle={()=>{localStorage.setItem('slate.snap',snap?'no':'yes');setSnap(!snap);setNotice(snap?'Free movement':'Snap · 12 px')}}/>}
+        <Desk selection={selection} draft={draft} preview={preview} compare={compare} toggle={()=>diff(!compare)} show={show}
           live={live} waiting={live&&waiting} notice={notice} save={async action=>{
             await queue.current;
             const next=await workspace<BoardState>({action,revision:boardRef.current!.revision});
             if('restore' in action)stacks.current={undo:[],redo:[]};
             applyBoard(next);setNotice('restore' in action?'Draft restored':'Version committed');
           }}/>
-        {!preview&&<>
+        {!preview&&!present&&<>
         <WorkspaceTools
           board={board}
           selection={selection} count={selection.size}
@@ -551,9 +591,10 @@ function BoardApp() {
         <Palette library={()=>setMenu({point:{x:innerWidth/2,y:innerHeight/2},centered:true})} remove={() => void deleteSelected()} />
         {!nodes.length && (
           <div className="welcome">
-            <strong>Start with an idea</strong>Drop an image or press S for a sticky note.
+            <span className="eyebrow">SLATE &nbsp; / &nbsp; OPEN CANVAS</span>
+            <strong>Room to think.</strong>Drop a reference, or press S to start a note.
             <br />
-            Drag between dots to connect ideas. Press 0 to fit.
+            Press / for shapes or Ctrl J for commands.
           </div>
         )}
         <Toolbar

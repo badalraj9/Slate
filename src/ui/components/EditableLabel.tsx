@@ -1,3 +1,4 @@
+import {displayLabel} from '../../shared/labels';
 import { useEffect, useRef, useState } from 'react';
 
 export function EditableLabel({
@@ -27,7 +28,8 @@ export function EditableLabel({
           setDraft(value);
         }}
       >
-        {value || 'Label'}
+        {value?displayLabel(value).split(/(\*\*[^*\n]+\*\*|__[^_\n]+__|~~[^~\n]+~~)/g).map((v,i)=>i%2===0?v:
+          v.startsWith('**')?<b key={i}>{v.slice(2,-2)}</b>:v.startsWith('__')?<em key={i}>{v.slice(2,-2)}</em>:<s key={i}>{v.slice(2,-2)}</s>):'Label'}
       </span>
     );
   return (
@@ -42,6 +44,13 @@ export function EditableLabel({
       onDoubleClick={(e) => e.stopPropagation()}
       onKeyDown={(e) => {
         e.stopPropagation();
+        if((e.ctrlKey||e.metaKey)&&['b','i'].includes(e.key.toLowerCase())){
+          e.preventDefault();
+          const el=e.currentTarget,a=el.selectionStart,b=el.selectionEnd;
+          const token=e.key.toLowerCase()==='b'?'**':'__';
+          setDraft(draft.slice(0,a)+token+draft.slice(a,b)+token+draft.slice(b));
+          requestAnimationFrame(()=>el.setSelectionRange(a+2,b+2));
+        }
         if (e.key === 'Escape') {
           cancelled.current = true;
           setDraft(null);

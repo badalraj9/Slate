@@ -38,3 +38,9 @@ it('reports intersecting straight lines',()=>{
   b.graph.edges.push({id:'f',source:'c',target:'d',label:'Other',route:'straight',locked:false});
   expect(validateBoard(b,0)).toMatchObject({crossings:1,isolated:0});
 });
+
+it('slides manual connector labels clear of intervening cards',()=>{
+  const b=graph();
+  b.graph.edges[0].route='straight';
+  expect(validateBoard(b,0)).toMatchObject({estimatedLabelOverlaps:0,obstructed:1});
+});

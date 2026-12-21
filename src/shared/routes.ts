@@ -1,3 +1,4 @@
+import {labelSize} from './fit';
 import {getBezierPath,getSmoothStepPath,Position} from '@xyflow/react';
 import type {BoardNode,BoardEdge,Graph,Point} from './types';
 import {size} from './spatial';
@@ -90,7 +91,7 @@ function choose(e:BoardEdge,a:Box,b:Box,boxes:Box[],used:Segment[],labels:Box[])
   for(const r of nearby){xs.add(r.x-22);xs.add(r.r+22);ys.add(r.y-22);ys.add(r.b+22);}
   const lanes=(set:Set<number>,mid:number)=>[...set].sort((u,v)=>Math.abs(u-mid)-Math.abs(v-mid)).slice(0,28);
   const xx=lanes(xs,(a.x+b.r)/2),yy=lanes(ys,(a.y+b.b)/2);
-  const half=Math.min(110,e.label.length*3.6+12);
+  const {half,h}=labelSize(e);
   function consider(raw:Point[]) {
     const pts=clean(raw);
     if(pts.length<2)return;
@@ -113,9 +114,9 @@ function choose(e:BoardEdge,a:Box,b:Box,boxes:Box[],used:Segment[],labels:Box[])
     let penalty=Infinity,label=pts[0];
     for(const [u,v] of lines){
       const span=length(u,v);
-      for(const t of [.5,.35,.65]){
+      for(const t of [.5,.35,.65,.2,.8]){
         const p=point(u,v,t);
-        const rect={id:e.id,x:p.x-half,r:p.x+half,y:p.y-13,b:p.y+13};
+        const rect={id:e.id,x:p.x-half,r:p.x+half,y:p.y-h,b:p.y+h};
         let n=(span<(u.x===v.x?42:half*2+8)?75:0)+Math.abs(.5-t)*15-Math.min(span,500)*.01;
         for(const r of nearby)if(rect.x<r.r&&rect.r>r.x&&rect.y<r.b&&rect.b>r.y)n+=750;
         for(const r of labels)if(rect.x<r.r&&rect.r>r.x&&rect.y<r.b&&rect.b>r.y)n+=600;
@@ -154,8 +155,16 @@ export function routeGraph(graph:Graph,legacy=false) {
       choose(e,a,b,boxes,used,labels):fixed(e,a,b);
     result.set(e.id,d);
     used.push(...d.segments);
-    const {x,y}=d.label,half=Math.min(110,e.label.length*3.6+12);
-    labels.push({id:e.id,x:x-half,r:x+half,y:y-13,b:y+13});
+    const {half,h}=labelSize(e);
+    const clear=(p:Point)=>![...boxes,...labels].some(r=>p.x-half<r.r+3&&p.x+half>r.x-3&&p.y-h<r.b+3&&p.y+h>r.y-3);
+    if(!legacy&&d.segments.length&&!clear(d.label)){
+      const candidates=d.segments.flatMap(([a,b])=>[.5,.25,.75,.12,.88].map(t=>point(a,b,t)))
+        .sort((a,b)=>length(a,d.label)-length(b,d.label));
+      const better=candidates.find(clear);
+      if(better)d.label=better;
+    }
+    const {x,y}=d.label;
+    labels.push({id:e.id,x:x-half,r:x+half,y:y-h,b:y+h});
   }
   return result;
 }

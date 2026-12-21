@@ -28,7 +28,7 @@ export function describe(n: BoardNode, nodes: BoardNode[]) {
   return {
     id: n.id,
     type: n.type,
-    alias:n.alias, outline:n.outline||undefined, shape: n.shape, portal:n.portal, folded:n.folded, assembly:n.assembly,
+    linkedBoard:n.linkedBoard,alias:n.alias, outline:n.outline||undefined, shape: n.shape, portal:n.portal, folded:n.folded, assembly:n.assembly,
     title: n.title,
     at: [Math.round(n.position.x), Math.round(n.position.y)],
     ...size(n),

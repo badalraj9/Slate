@@ -15,3 +15,8 @@ planning-preview-backup/
 .DS_Store
 Thumbs.db
 *.log
+
+.agent-board/**/.active-*
+.agent-board/projects/*/.history/
+.agent-board/projects/*/boards/**/*.pointer
+.agent-board/projects/*/boards/**/.waiting-*

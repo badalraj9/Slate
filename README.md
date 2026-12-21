@@ -1,10 +1,39 @@
 # Slate
 
+## GRADE workspace
+
+Use Library to make a project or a board. Board IDs are stable lowercase slugs. Rename changes the display name. Open another board before archiving the current one. New tab opens a browser tab. Select objects before opening Library to copy, move or link them across boards in the same project. Transfers copy descendants and internal edges, assign new IDs and clear aliases. Moves block on external connections and unresolved proposals. The destination is saved first so a race can leave a copy in both places.
+
+| Action | Shortcut |
+| --- | --- |
+| Commands, themes, layout audit and exports | Ctrl J |
+| Board search | Ctrl K |
+| Library | Ctrl Shift P |
+| Commit and browse | Ctrl S |
+| Toggle 12 px snap / temporarily bypass | Shift G / hold Ctrl |
+| Start presenting frames | Shift Enter |
+| Change slide / exit | Left or right / Escape |
+| Bold or italic selection while editing | Ctrl B / Ctrl I |
+
+Use Command on macOS. Commands can insert a table or three swimlanes. Double-click cells to edit. Select a frame to save a reusable template, then find its name in the shape library. Exports use a simplified diagram rendering and include descendants of selected frames. SVG keeps vector shapes. PNG and single-page PDF are rasterized up to 8192 pixels on the longest side and 24 megapixels total.
+
+Text is wrapped and fitted for display without saving changes to older drafts. Check layout reports visible overflow and estimated graph issues. Spacing repair and automatic routing show before and after counts before applying. Undo works on each batch. Crossing counts are estimates. Geometry is skipped above 1500 nodes, 400 cards or 250 edges.
+
+### Agent navigation
+
+Restart the MCP connection after upgrading. Set BOARD_AGENT to label the agent. Recent activity is indicated for up to 45 seconds after a successful call. Listening indicates a waiting sync call. Follow tracks proposals and pointers. Replay reconstructs recorded proposals, excluding reverted items and manual drawing history.
+
+- list_boards returns the active board and project board IDs, names, counts and revisions.
+- open_board takes id. create_board takes an unused id, creates a review board and switches to it.
+- board_context accepts optional id, frame and offset. Inspect a linked board without switching. Results are paged in groups of 16.
+- edit_plan supports board NODE_ID BOARD_ID to propose a board link. Use validate_board first for the current revision.
+- sketch_plan returns compact geometry checks on new diagrams. Text measurements in MCP are estimates. The browser uses canvas font metrics.
+
 ## Projects and versions
 
 Click the board name or use Ctrl+S to open version history. Press ? for shortcuts. Ctrl+Shift+P opens projects. Each project has separate boards, assets, history and agent signals. This is local organization, not an authentication boundary.
 
-The default project retains the existing board directory. Other projects live under BOARD_ROOT/projects/<project>. Web links use ?project=studio&sheet=flow. MCP stays pinned to its launch environment when the browser switches boards. For Codex, merge the following into the agent-board server configuration and reconnect.
+The default project retains the existing board directory. Other projects live under BOARD_ROOT/projects/<project>. Web links use ?project=studio&sheet=flow. MCP starts on BOARD_NAME and stays within BOARD_PROJECT. Each stdio connection can open another board independently. For Codex, merge the following into the agent-board server configuration and reconnect.
 
     env = { BOARD_PROJECT = "studio", BOARD_NAME = "flow" }
 

@@ -1,3 +1,6 @@
+import {refine} from '../shared/fit';
+import {catalog,existing,createBoard} from './catalog';
+import {slug} from './projects';
 import {projectRoot} from './projects';
 import {editPlan} from './editPlan';
 import {computeScope,assertPatchAllowed} from './store';
@@ -5,10 +8,10 @@ import {validateBoard} from '../shared/validate';
 import { shapes,routes } from '../shared/shapes';
 import { duplicate } from '../shared/creative';
 import { boardFile } from '../shared/paths';
-import { writeFile,rename } from 'node:fs/promises';
+import { writeFile,rename,mkdir,unlink } from 'node:fs/promises';
 import { randomUUID } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
-import { resolve } from 'node:path';
+import { resolve,dirname } from 'node:path';
 import { markBounds } from '../shared/marks';
 import { compileBrief } from '../shared/brief';
 import { listen } from './inbox';
@@ -35,16 +38,33 @@ import {
 const lean = process.argv.includes('--lean');
 const project=process.env.BOARD_PROJECT??'default';
 const root=projectRoot(getRoot(),project);
-const board = getBoardName();
+let activeBoard = getBoardName();
+const agent=process.env.BOARD_AGENT?.trim().slice(0,48)||'agent';
+const presenceID=randomUUID();
+let lastPresence='';
+let lastSignal=0;
+async function touchBoard(id:string){
+  const dir=dirname(boardFile(root,id));
+  const next=resolve(dir,'.active-'+presenceID);
+  if(next===lastPresence&&Date.now()-lastSignal<5000)return;
+  lastSignal=Date.now();
+  if(lastPresence&&next!==lastPresence)await unlink(lastPresence).catch(()=>{});
+  lastPresence=next;
+  await mkdir(dir,{recursive:true});
+  await writeFile(next,JSON.stringify({name:agent,until:Date.now()+45000}));
+}
 export const server = new McpServer({ name: 'agent-board', version: '0.1.0' });
 
 function text(data: unknown) {
   return { content: [{ type: 'text' as const, text: JSON.stringify(data) }] };
 }
 
-async function handle(fn: () => Promise<unknown> | unknown) {
+async function handle(fn: (board:string) => Promise<unknown> | unknown) {
   try {
-    return text(await fn());
+    const start=activeBoard;
+    const data=await fn(start);
+    await touchBoard(activeBoard).catch(()=>{});
+    return text(data);
   } catch (error) {
     const payload =
       error instanceof BoardError
@@ -54,19 +74,43 @@ async function handle(fn: () => Promise<unknown> | unknown) {
   }
 }
 
+server.registerTool('list_boards',{description:'List accessible boards in this project. Selection is local to this MCP connection.',inputSchema:{}},
+  async()=>handle(async board=>({project,board,boards:(await catalog(root)).filter(b=>!b.archived).map(b=>[b.id,b.name,b.count,b.revision])})));
+server.registerTool('open_board',{description:'Switch this connection only to a board ID in this project.',inputSchema:{id:slug}},
+  async({id})=>handle(async()=>{
+    const b=await existing(root,id);
+    if(b.archived)throw Error('Archived board');
+    activeBoard=id;
+    return {project,board:id,revision:b.revision,mode:b.mode};
+  }));
+server.registerTool('create_board',{description:'Create a blank review board and switch this connection to it. Lowercase ID.',inputSchema:{id:slug}},
+  async({id})=>handle(async()=>{
+    await createBoard(root,id);activeBoard=id;return {project,board:id,revision:1,mode:'review'};
+  }));
+server.registerTool('board_context',{description:'Read compact board or linked board summary without switching. Optional frame ID limits results to its direct children.',inputSchema:{id:slug.optional(),frame:z.string().optional(),offset:z.number().int().nonnegative().optional()}},
+  async({id,frame,offset=0})=>handle(async board=>{
+    const b=id?await existing(root,id):await readBoard(root,board);
+    if(b.archived)throw Error('Archived board');
+    const parents=membership(b.graph.nodes);
+    const list=b.graph.nodes.filter(n=>parents.get(n.id)===frame);
+    return {project,active:board,board:b.boardId,revision:b.revision,mode:b.mode,version:b.versions?.length??0,
+      pending:b.changes.filter(c=>c.status==='pending').length,focus:b.focus,total:b.graph.nodes.length,
+      items:list.slice(offset,offset+16).map(n=>[n.id,n.title.slice(0,68),n.linkedBoard??n.type]),next:list.length>offset+16?offset+16:undefined};
+  }));
 server.registerTool('edit_plan',{
-  description:'Stage one review-only edit, even in Apply mode. Get revision via validate_board. One command per line, node ID or @namespace.name. move ID dx dy (includes contents), resize ID w h, rename ID text, paint ID #rrggbb, fill ID on|off, remove ID [cascade], connect from to [label], unlink edgeID, rewire edgeID from to, label edgeID text, route edgeID auto|curve|straight|elbow. dryRun for validation only.',
+  description:'Stage one review-only edit, even in Apply mode. Get revision via validate_board. One command per line, node ID or @namespace.name. move ID dx dy (includes contents), resize ID w h, rename ID text, paint ID #rrggbb, fill ID on|off, board ID board-slug, remove ID [cascade], connect from to [label], unlink edgeID, rewire edgeID from to, label edgeID text, route edgeID auto|curve|straight|elbow. dryRun for validation only.',
   inputSchema:{revision:z.number().int(),plan:z.string().trim().min(1).max(16000),rationale:z.string().trim().min(1),dryRun:z.boolean().optional()}
-},async({revision,plan,rationale,dryRun})=>handle(async()=>{
+},async({revision,plan,rationale,dryRun})=>handle(async(board)=>{
   const state=await readBoard(root,board);
   if(revision!==state.revision)throw Error('Stale revision. Refresh first.');
   const patch=editPlan(state.graph,plan);
+  for(const id of new Set(patch.upsertNodes?.map(n=>n.linkedBoard)))if(id&&(await existing(root,id)).archived)throw Error('Archived board');
   assertPatchAllowed(state.graph,patch);
   const {after,nodeIds,edgeIds}=computeScope(state.graph,patch);
   if(!nodeIds.length&&!edgeIds.length)throw Error('No changes');
   if(state.changes.some(c=>c.status==='pending'&&(c.affectedNodes.some(id=>nodeIds.includes(id))||c.affectedEdges.some(id=>edgeIds.includes(id)))))throw Error('Resolve overlapping proposals first');
   const report=validateBoard({...state,graph:after},0);
-  const result=dryRun?undefined:await createChange(root,board,{author:'agent',rationale,kind:'apply',mode:'review',explicitKind:'ghost',stageEdit:true,expectedRevision:revision,patch});
+  const result=dryRun?undefined:await createChange(root,board,{author:agent,rationale,kind:'apply',mode:'review',explicitKind:'ghost',stageEdit:true,expectedRevision:revision,patch});
   return {project,board,revision:result?.state.revision??revision,proposal:result?.result.changeId,affected:[nodeIds.length,edgeIds.length],preview:report};
 }));
 server.registerTool(
@@ -75,7 +119,7 @@ server.registerTool(
     description:'Check graph integrity, sibling overlaps, frame bounds, isolated cards and estimated routing issues in one call. No pixels. Limit examples per issue.',
     inputSchema:{limit:z.number().int().min(0).max(10).optional()},
   },
-  async ({limit})=>handle(async()=>{
+  async ({limit})=>handle(async(board)=>{
     const start=performance.now();
     const state=await readBoard(root,board);
     const report={project,board,mode:state.mode,versions:state.versions?.length??0,...validateBoard(state,limit??2)};
@@ -95,7 +139,7 @@ server.registerTool(
     },
   },
   async ({since, wait, offset, point}, extra) =>
-    handle(async () => {
+    handle(async (board)=> {
       if(point){
         const state=await readBoard(root,board);
         if(!state.graph.nodes.some(n=>n.id===point))throw Error('Unknown item');
@@ -122,7 +166,7 @@ if (!lean) server.registerTool(
       limit: z.number().int().min(1).max(50).optional(),
     },
   },
-  async options => handle(async () => compileBrief(await readBoard(root, board), options)),
+  async options => handle(async (board)=> compileBrief(await readBoard(root, board), options)),
 );
 
 if (!lean) server.registerTool(
@@ -133,7 +177,7 @@ if (!lean) server.registerTool(
     inputSchema: {},
   },
   async () =>
-    handle(async () => {
+    handle(async (board)=> {
       const state = await readBoard(root, board);
       const parents = membership(state.graph.nodes);
       return {
@@ -186,7 +230,7 @@ server.registerTool(
     inputSchema: { nodeId: z.string().describe('Node id from get_board_overview') },
   },
   async ({ nodeId }) =>
-    handle(async () => {
+    handle(async (board)=> {
       const state = await readBoard(root, board);
       const node = state.graph.nodes.find((n) => n.id === nodeId);
       if (!node) return { error: `Unknown node ${nodeId}` };
@@ -215,7 +259,7 @@ if (!lean) server.registerTool(
     description: 'Directed shortest path between two node ids, including the labelled edges along the way.',
     inputSchema: { from: z.string(), to: z.string() },
   },
-  async ({ from, to }) => handle(() => getPathContext(root, board, from, to)),
+  async ({ from, to }) => handle((board)=> getPathContext(root, board, from, to)),
 );
 
 server.registerTool(
@@ -233,8 +277,8 @@ server.registerTool(
     },
   },
   async ({ compact, author, ...note }) =>
-    handle(async () => {
-      const {state, result} = await addAgentNote(root, board, {...note, author: author ?? 'agent'});
+    handle(async (board)=> {
+      const {state, result} = await addAgentNote(root, board, {...note, author: author ?? agent});
       return compact ? {revision: state.revision} : result;
     }),
 );
@@ -252,11 +296,11 @@ if (!lean) server.registerTool(
     },
   },
   async ({ rationale, patch, kind, author }) =>
-    handle(async () => {
+    handle(async (board)=> {
       const mode = (await readBoard(root, board)).mode;
       return (
         await createChange(root, board, {
-          author: author ?? 'agent',
+          author: author ?? agent,
           rationale,
           patch,
           kind: kind ?? 'apply',
@@ -287,7 +331,7 @@ if (!lean) server.registerTool(
   },
   async ({ slot, sourcePath, rationale, mime, width, height, kind, author }) =>
     handle(
-      async () =>
+      async (board)=>
         (
           await proposeAssetReplacement(root, board, {
             slot,
@@ -296,7 +340,7 @@ if (!lean) server.registerTool(
             mime,
             width,
             height,
-            author: author ?? 'agent',
+            author: author ?? agent,
             explicitKind: kind,
           })
         ).result,
@@ -325,7 +369,7 @@ if (!lean) server.registerTool(
   },
   async ({ sourcePath, rationale, title, humanNotes, position, mime, width, height, kind, author }) =>
     handle(
-      async () =>
+      async (board)=>
         (
           await importAsset(root, board, {
             sourcePath,
@@ -336,7 +380,7 @@ if (!lean) server.registerTool(
             mime,
             width,
             height,
-            author: author ?? 'agent',
+            author: author ?? agent,
             explicitKind: kind,
           })
         ).result,
@@ -350,7 +394,7 @@ if (!lean) server.registerTool(
     inputSchema: { status: changeStatusSchema.optional() },
   },
   async ({ status }) =>
-    handle(async () => {
+    handle(async (board)=> {
       const state = await readBoard(root, board);
       return {
         revision: state.revision,
@@ -380,7 +424,7 @@ server.registerTool(
     inputSchema: { nodeId: z.string() },
   },
   async ({ nodeId }) => {
-    const { graph } = await readBoard(root, board);
+    const { graph } = await readBoard(root, activeBoard);
     const slot = graph.nodes.find((n) => n.id === nodeId)?.assetSlot;
     const meta = slot && graph.assets[slot];
     if (
@@ -436,13 +480,13 @@ server.registerTool(
     },
   },
   async ({ rationale, plan, target, reuse, outline, namespace, color, ...arrays }) =>
-    handle(async () => {
+    handle(async (board)=> {
       const started=performance.now();
       if(namespace && !plan?.startsWith('layout'))throw Error('Namespace requires layout');
       if(color && (reuse || arrays.marks))throw Error('Color applies to shapes');
       if(reuse){
         if(plan || target || outline!==undefined || arrays.items || arrays.links || arrays.marks)throw Error('Use reuse alone');
-        const {state,result}=await createChange(root,board,{author:'agent',rationale,kind:'apply',mode:'review',
+        const {state,result}=await createChange(root,board,{author:agent,rationale,kind:'apply',mode:'review',
           prepare:draft=>{
             const master=draft.graph.nodes.find(n=>n.id===reuse && n.type==='frame' && n.assembly);
             if(!master)throw Error('Unknown assembly');
@@ -459,8 +503,10 @@ server.registerTool(
       if (marks && outline!==undefined) throw Error('Outline applies to shapes, not marks');
       if (marks ? parsed.items || parsed.links : (!parsed.items && !layout) || target)
         throw Error('Choose marks with optional target, or items with optional links');
+      let autoFixed=0;
+      let checks:Record<string,number|string>|undefined;
       const { state, result } = await createChange(root, board, {
-        author: 'agent',
+        author:agent,
         rationale,
         kind: 'apply',
         mode: 'review',
@@ -470,7 +516,7 @@ server.registerTool(
           if (!items) throw Error('Missing items');
           if (items.some((i) => draft.graph.nodes.some((n) => n.id === i.id)))
             throw new Error('Choose new item IDs');
-          return {
+          const patch={
             upsertNodes: items.map(({ x, y, ...item }) => ({
               ...(color?{color}:{}),
               ...item,
@@ -488,9 +534,14 @@ server.registerTool(
               locked: false,
             })),
           };
+          autoFixed=refine([...draft.graph.nodes,...patch.upsertNodes],new Set(patch.upsertNodes.map(n=>n.id))).size;
+          const projected=computeScope(draft.graph,patch).after;
+          const audit=validateBoard({...draft,graph:projected},0);
+          checks='geometry' in audit?{geometry:audit.geometry}:{overlaps:audit.overlaps,containment:audit.containment,textRisks:audit.textFitRisks,obstructed:audit.obstructed,crossings:audit.crossings,labels:audit.estimatedLabelOverlaps};
+          return patch;
         },
       });
-      return {revision:state.revision,changeId:result.changeId,nodes:result.affectedNodes.length,
+      return {autoFixed,checks,revision:state.revision,changeId:result.changeId,nodes:result.affectedNodes.length,
         edges:result.affectedEdges.length,namespace,serverMs:Math.round(performance.now()-started)};
     }),
 );
@@ -507,7 +558,7 @@ if (!lean) server.registerTool(
     },
   },
   async ({ revision, offset, limit }) =>
-    handle(async () => delta(await readBoard(root, board), revision, offset, limit)),
+    handle(async (board)=> delta(await readBoard(root, board), revision, offset, limit)),
 );
 
 server.registerTool(
@@ -523,7 +574,7 @@ server.registerTool(
     },
   },
   async ({ query, frame, offset, limit }) =>
-    handle(async () => {
+    handle(async (board)=> {
       const {
         graph: { nodes, edges },
         revision,
@@ -584,7 +635,7 @@ server.registerTool(
     },
   },
   async ({ id, nearby, offset, limit }) =>
-    handle(async () => {
+    handle(async (board)=> {
       const { graph, revision } = await readBoard(root, board);
       const { nodes, edges } = graph;
       const focus = nodes.find((n) => n.id === id);

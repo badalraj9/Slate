@@ -1,7 +1,7 @@
 import type {Shape} from '../../shared/shapes';
 
 // A common viewBox keeps the picker glyph and the canvas silhouette identical.
-const contours:Record<Shape,[string,string?]> = {
+export const contours:Record<Shape,[string,string?]> = {
   box:['M13 3H87Q97 3 97 13V87Q97 97 87 97H13Q3 97 3 87V13Q3 3 13 3Z'],
   circle:['M50 3A47 47 0 1 0 50 97A47 47 0 1 0 50 3Z'],
   triangle:['M50 3L98 96H2Z'],
