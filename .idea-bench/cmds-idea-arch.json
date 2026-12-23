@@ -1,0 +1,116 @@
+[
+  [
+    "sketch_plan",
+    {
+      "rationale": "Build Lane B (02 · System Architecture & AI Pipeline) for KINETIC: 6-node serpentine pipeline from WebRTC Audio & Ink capture through streaming ASR/Vision, Graph Delta Agent, Auto-Layout & Fit, Atomic Store + SSE, and Spec/Issue Export.",
+      "items": [
+        {
+          "id": "arch-frame",
+          "type": "frame",
+          "outline": true,
+          "color": "#1a1d24",
+          "x": 840,
+          "y": 608,
+          "width": 760,
+          "height": 408,
+          "title": "02 · System Architecture & AI Pipeline"
+        },
+        {
+          "id": "arch-01",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#1a1d24",
+          "x": 872,
+          "y": 682,
+          "width": 208,
+          "height": 108,
+          "title": "WebRTC Audio\n& Ink"
+        },
+        {
+          "id": "arch-02",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#25528a",
+          "x": 1116,
+          "y": 682,
+          "width": 208,
+          "height": 108,
+          "title": "Streaming ASR\n+ Vision"
+        },
+        {
+          "id": "arch-03",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#b86b43",
+          "x": 1360,
+          "y": 682,
+          "width": 208,
+          "height": 108,
+          "title": "Graph Delta\nAgent"
+        },
+        {
+          "id": "arch-04",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#3b6e61",
+          "x": 1360,
+          "y": 858,
+          "width": 208,
+          "height": 108,
+          "title": "Auto-Layout\n& Fit"
+        },
+        {
+          "id": "arch-05",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#25528a",
+          "x": 1116,
+          "y": 858,
+          "width": 208,
+          "height": 108,
+          "title": "Atomic Store\n+ SSE"
+        },
+        {
+          "id": "arch-06",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#f4f1ea",
+          "x": 872,
+          "y": 858,
+          "width": 208,
+          "height": 108,
+          "title": "Spec / Issue\nExport"
+        }
+      ],
+      "links": [
+        { "source": "arch-01", "target": "arch-02", "label": "rtc", "route": "auto", "direction": "forward" },
+        { "source": "arch-02", "target": "arch-03", "label": "tok", "route": "auto", "direction": "forward" },
+        { "source": "arch-03", "target": "arch-04", "label": "ops", "route": "auto", "direction": "forward" },
+        { "source": "arch-04", "target": "arch-05", "label": "fit", "route": "auto", "direction": "forward" },
+        { "source": "arch-05", "target": "arch-06", "label": "sse", "route": "auto", "direction": "forward" }
+      ]
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "arch-02",
+      "kind": "finding",
+      "compact": true,
+      "text": "Streaming latency target: <180ms P95 (VAD frame chunk 40ms + partial ASR/keyframe diff 110ms + intent debounce 30ms). Emits incremental tokens without stalling 60fps ink."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "arch-05",
+      "kind": "finding",
+      "compact": true,
+      "text": "Atomic store uses revision-checked CAS + expiring writer lease (staleMs cleanup before lock timeout). Committed revisions push ordered SSE deltas; reconnects replay from lastEventId."
+    }
+  ],
+  [
+    "validate_board",
+    { "limit": 10 }
+  ]
+]

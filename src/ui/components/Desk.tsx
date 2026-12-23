@@ -25,6 +25,26 @@ export function Desk({selection,draft,preview,show,compare,toggle,save,notice,li
   const [busy,lock]=useState(false);
   const [confirm,ask]=useState(false);
   const versions=draft.versions??[];
+  const [cursor,scrub]=useState<number>();
+  const request=useRef(0);
+  const cache=useRef(new Map<string,BoardState>());
+  useEffect(()=>{
+    if(cursor===undefined||!preview?.id)return;
+    const ticket=++request.current;
+    const v=versions[cursor];
+    if(!v||v.id===preview.id){scrub(undefined);return}
+    const timer=setTimeout(async()=>{
+      try{
+        const state=cache.current.get(v.id)??await workspace<BoardState>(undefined,v.id);
+        if(ticket!==request.current)return;
+        cache.current.set(v.id,state);
+        if(cache.current.size>4)cache.current.delete(cache.current.keys().next().value!);
+        ask(false);warn('');show({id:v.id,label:v.message,state});scrub(undefined);
+      }catch(e){if(ticket===request.current){warn((e as Error).message);scrub(undefined)}}
+    },90);
+    return ()=>{request.current++;clearTimeout(timer)};
+  },[cursor,preview?.id]);
+  useEffect(()=>{if(!preview?.id){scrub(undefined);ask(false)}},[preview?.id]);
   const base=versions.findIndex(v=>v.id===draft.baseVersion);
   async function run(task:()=>Promise<void>){
     if(busy)return;
@@ -77,18 +97,21 @@ export function Desk({selection,draft,preview,show,compare,toggle,save,notice,li
     return ()=>window.removeEventListener('desk',handler);
   });
   return <>
-    <StatusPill name={title} revision={draft.revision} live={live} waiting={waiting} notice={notice}
+    <StatusPill name={draft.name} current={catalog?.board} project={project} manage={()=>open('Projects')} revision={draft.revision} live={live} waiting={waiting} notice={notice}
       open={()=>open('Versions')} tag={preview?'Preview':base<0?'Draft':'v'+(base+1)+' · Draft'}/>
     {preview&&<div className="proof">
-      <small>Read only</small><strong>{preview.label}</strong>
+      {preview.id&&versions.length>1&&<label className="timeline">v{(cursor??versions.findIndex(v=>v.id===preview.id))+1}
+        <input type="range" aria-label="Browse versions" min={0} max={versions.length-1} value={cursor??versions.findIndex(v=>v.id===preview.id)} onChange={e=>{ask(false);scrub(e.target.valueAsNumber)}}/>
+      </label>}
+      <small>Read only</small><strong>{cursor===undefined?preview.label:'Loading…'}</strong>
       <button aria-pressed={compare} onClick={toggle}>Compare · V</button>
-      {preview.id&&preview.id!==draft.baseVersion&&<button disabled={busy} onClick={()=>confirm?
+      {preview.id&&preview.id!==draft.baseVersion&&<button disabled={busy||cursor!==undefined} onClick={()=>confirm?
         void run(async()=>{await save({restore:preview.id});show(null)}):ask(true)}>{confirm?'Confirm restore':'Restore'}</button>}
       <button onClick={()=>{show(null);ask(false);warn('')}}>Back to draft ↩</button>
       {links&&<small className="link-diff">{links}</small>}
       {error&&<em>{error}</em>}
     </div>}
-    <dialog ref={dialog} className={tab==="Projects"?"desk collection":"desk"} aria-label="Slate workspace" onClick={e=>{if(e.target===dialog.current)dialog.current?.close()}}>
+    <dialog onClose={()=>set('Versions')} ref={dialog} className={tab==="Projects"?"desk collection":"desk"} aria-label="Slate workspace" onClick={e=>{if(e.target===dialog.current)dialog.current?.close()}}>
       <div>
         {tab==='Projects'?<Suspense fallback={<p>Opening library…</p>}><Library draft={draft} selection={preview?new Set():selection} close={()=>dialog.current?.close()}/></Suspense>:<>
         <header><small>SLATE &nbsp; / &nbsp; {project}</small><button aria-label="Close" onClick={()=>dialog.current?.close()}>Esc</button></header>
@@ -106,7 +129,7 @@ export function Desk({selection,draft,preview,show,compare,toggle,save,notice,li
             {v.thumb&&<Mini items={v.thumb}/>}<b>v{versions.length-i}</b><strong>{v.message}</strong>
             <small>{v.id===draft.baseVersion?'Base · ':''}{new Date(v.date).toLocaleDateString()}</small>
           </button>)}
-        </>: [['Commands','Ctrl J'],['Present frames','Shift Enter'],['Toggle grid snap','Shift G'],['Temporarily bypass snap','Hold Ctrl'],['Bold / italic while editing','Ctrl B · Ctrl I'],['Commit / history','Ctrl S'],['Projects','Ctrl Shift P'],['Search','Ctrl K'],['Shape library','/'],['Quick menu','Q'],['Frame / note / text','F · S · T'],['Box / oval / island','R · O · N'],['Duplicate / frame selection','Ctrl D · Ctrl G'],['Spotlight selection','Space'],['Compare','V'],['Undo / redo','Ctrl Z · Ctrl Shift Z'],['Shortcuts','?']].map(([name,key])=><div className="entry" key={name}><strong>{name}</strong><kbd>{key.replaceAll('Ctrl',navigator.platform.includes('Mac')?'⌘':'Ctrl')}</kbd></div>)}
+        </>: [['Hide / restore controls','\\'],['Pan / select','H · Esc'],['Draw / erase','P · E'],['Commands','Ctrl J'],['Present frames','Shift Enter'],['Toggle grid snap','Shift G'],['Temporarily bypass snap','Hold Ctrl'],['Bold / italic while editing','Ctrl B · Ctrl I'],['Commit / history','Ctrl S'],['Projects','Ctrl Shift P'],['Search','Ctrl K'],['Shape library','/'],['Quick menu','Q'],['Frame / note / text','F · S · T'],['Box / oval / island','R · O · N'],['Duplicate / frame selection','Ctrl D · Ctrl G'],['Spotlight selection','Space'],['Compare','V'],['Undo / redo','Ctrl Z · Ctrl Shift Z'],['Shortcuts','?']].map(([name,key])=><div className="entry" key={name}><strong>{name}</strong><kbd>{key.replaceAll('Ctrl',navigator.platform.includes('Mac')?'⌘':'Ctrl')}</kbd></div>)}
         </>}
         {error&&<p role="alert">{error}</p>}
       </div>

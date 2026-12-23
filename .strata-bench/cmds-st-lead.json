@@ -1,0 +1,15 @@
+[
+  [
+    "edit_plan",
+    {
+      "revision": 4,
+      "dryRun": true,
+      "rationale": "Test edit_plan dryRun:true behavior on st-hub while pending ghost proposal exists in review mode.",
+      "plan": "rename sh-lbl-portals WORKSPACE PORTALS · 06 LIVE BOARDS\nmove sh-lbl-pillars 0 -4"
+    }
+  ],
+  [
+    "validate_board",
+    { "limit": 10 }
+  ]
+]

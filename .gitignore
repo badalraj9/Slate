@@ -17,6 +17,7 @@ Thumbs.db
 *.log
 
 .agent-board/**/.active-*
+.agent-board/**/.participant-*
 .agent-board/projects/*/.history/
 .agent-board/projects/*/boards/**/*.pointer
 .agent-board/projects/*/boards/**/.waiting-*

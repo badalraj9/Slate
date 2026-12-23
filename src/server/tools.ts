@@ -9,7 +9,7 @@ import { shapes,routes } from '../shared/shapes';
 import { duplicate } from '../shared/creative';
 import { boardFile } from '../shared/paths';
 import { writeFile,rename,mkdir,unlink } from 'node:fs/promises';
-import { randomUUID } from 'node:crypto';
+import { createHash, randomUUID } from 'node:crypto';
 import { readFile } from 'node:fs/promises';
 import { resolve,dirname } from 'node:path';
 import { markBounds } from '../shared/marks';
@@ -39,7 +39,7 @@ const lean = process.argv.includes('--lean');
 const project=process.env.BOARD_PROJECT??'default';
 const root=projectRoot(getRoot(),project);
 let activeBoard = getBoardName();
-const agent=process.env.BOARD_AGENT?.trim().slice(0,48)||'agent';
+const agentName=()=>process.env.BOARD_AGENT?.trim().slice(0,48)||server.server.getClientVersion()?.name.trim().slice(0,48)||'agent';
 const presenceID=randomUUID();
 let lastPresence='';
 let lastSignal=0;
@@ -49,9 +49,15 @@ async function touchBoard(id:string){
   if(next===lastPresence&&Date.now()-lastSignal<5000)return;
   lastSignal=Date.now();
   if(lastPresence&&next!==lastPresence)await unlink(lastPresence).catch(()=>{});
+  const firstVisit=lastPresence!==next;
   lastPresence=next;
   await mkdir(dir,{recursive:true});
-  await writeFile(next,JSON.stringify({name:agent,until:Date.now()+45000}));
+  const name=agentName();
+  await writeFile(next,JSON.stringify({name,until:Date.now()+45000}));
+  if(firstVisit&&name!=='agent'){
+    const key=createHash('sha256').update(name).digest('hex').slice(0,24);
+    await writeFile(resolve(dir,'.participant-'+key),JSON.stringify({name}));
+  }
 }
 export const server = new McpServer({ name: 'agent-board', version: '0.1.0' });
 
@@ -110,7 +116,7 @@ server.registerTool('edit_plan',{
   if(!nodeIds.length&&!edgeIds.length)throw Error('No changes');
   if(state.changes.some(c=>c.status==='pending'&&(c.affectedNodes.some(id=>nodeIds.includes(id))||c.affectedEdges.some(id=>edgeIds.includes(id)))))throw Error('Resolve overlapping proposals first');
   const report=validateBoard({...state,graph:after},0);
-  const result=dryRun?undefined:await createChange(root,board,{author:agent,rationale,kind:'apply',mode:'review',explicitKind:'ghost',stageEdit:true,expectedRevision:revision,patch});
+  const result=dryRun?undefined:await createChange(root,board,{author:agentName(),rationale,kind:'apply',mode:'review',explicitKind:'ghost',stageEdit:true,expectedRevision:revision,patch});
   return {project,board,revision:result?.state.revision??revision,proposal:result?.result.changeId,affected:[nodeIds.length,edgeIds.length],preview:report};
 }));
 server.registerTool(
@@ -278,7 +284,7 @@ server.registerTool(
   },
   async ({ compact, author, ...note }) =>
     handle(async (board)=> {
-      const {state, result} = await addAgentNote(root, board, {...note, author: author ?? agent});
+      const {state, result} = await addAgentNote(root, board, {...note, author: author ?? agentName()});
       return compact ? {revision: state.revision} : result;
     }),
 );
@@ -300,7 +306,7 @@ if (!lean) server.registerTool(
       const mode = (await readBoard(root, board)).mode;
       return (
         await createChange(root, board, {
-          author: author ?? agent,
+          author: author ?? agentName(),
           rationale,
           patch,
           kind: kind ?? 'apply',
@@ -340,7 +346,7 @@ if (!lean) server.registerTool(
             mime,
             width,
             height,
-            author: author ?? agent,
+            author: author ?? agentName(),
             explicitKind: kind,
           })
         ).result,
@@ -380,7 +386,7 @@ if (!lean) server.registerTool(
             mime,
             width,
             height,
-            author: author ?? agent,
+            author: author ?? agentName(),
             explicitKind: kind,
           })
         ).result,
@@ -486,7 +492,7 @@ server.registerTool(
       if(color && (reuse || arrays.marks))throw Error('Color applies to shapes');
       if(reuse){
         if(plan || target || outline!==undefined || arrays.items || arrays.links || arrays.marks)throw Error('Use reuse alone');
-        const {state,result}=await createChange(root,board,{author:agent,rationale,kind:'apply',mode:'review',
+        const {state,result}=await createChange(root,board,{author:agentName(),rationale,kind:'apply',mode:'review',
           prepare:draft=>{
             const master=draft.graph.nodes.find(n=>n.id===reuse && n.type==='frame' && n.assembly);
             if(!master)throw Error('Unknown assembly');
@@ -506,7 +512,7 @@ server.registerTool(
       let autoFixed=0;
       let checks:Record<string,number|string>|undefined;
       const { state, result } = await createChange(root, board, {
-        author:agent,
+        author:agentName(),
         rationale,
         kind: 'apply',
         mode: 'review',

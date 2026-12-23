@@ -1,0 +1,2406 @@
+{
+  "schemaVersion": 1,
+  "boardId": "cloud-infra",
+  "name": "cloud-infra",
+  "revision": 6,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "ci-frame-root",
+        "title": "Maison Calder — Cloud Infrastructure & Security (CH / JP)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2800,
+        "height": 1760,
+        "color": "#1b222c",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-masthead",
+        "title": "Maison Calder — Cloud Architecture, Zero-Trust Security & CH/JP DR   |   Vault SLA 99.99% · RPO 5m / RTO 30m · ~$21k–$38k/mo",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 38
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 86,
+        "color": "#1a2432",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-f-edge",
+        "title": "1 · Edge & Experience Layer (Global Anycast CDN · 3D Asset Edge)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 150
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 368,
+        "color": "#1d2734",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-edge-web",
+        "title": "Next.js Storefront\nSSR / ISR · App Router",
+        "type": "rectangle",
+        "shape": "browser",
+        "status": "todo",
+        "position": {
+          "x": 110,
+          "y": 200
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 140,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-edge-pwa",
+        "title": "Collector App / PWA\nVault & Push Alerts",
+        "type": "rectangle",
+        "shape": "phone",
+        "status": "todo",
+        "position": {
+          "x": 680,
+          "y": 200
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 140,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-edge-ipad",
+        "title": "Salon iPad Dossier\nGeneva / Kyoto",
+        "type": "rectangle",
+        "shape": "browser",
+        "status": "todo",
+        "position": {
+          "x": 1250,
+          "y": 200
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 140,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-edge-waf",
+        "title": "Cloudflare WAF / CDN\nBot Shield + DDoS",
+        "type": "rectangle",
+        "shape": "cloud",
+        "status": "todo",
+        "position": {
+          "x": 680,
+          "y": 364
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjkvr-9l9i",
+            "author": "agent",
+            "createdAt": "2026-12-21T17:20:37.239Z",
+            "kind": "finding",
+            "text": "SLA & Edge Targets: Public storefront 99.95% uptime, LCP < 1.6s (ISR + Anycast CDN). Bot Shield enforces Turnstile + strict per-ASN rate limits during numbered-edition allocation drops; WebGL/USDZ 3D assets served via immutable content-hashed URLs with signed TTLs.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 136,
+        "color": "#3f3126",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-edge-3d",
+        "title": "WebGL / USDZ Cache\n3D Watch & Macro Tiles",
+        "type": "rectangle",
+        "shape": "storage",
+        "status": "todo",
+        "position": {
+          "x": 2040,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 144,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-f-core",
+        "title": "2 · Core Backend Services (Private VPC · gRPC / REST · Stateless Pods)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 550
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1760,
+        "height": 486,
+        "color": "#1d2734",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-gw",
+        "title": "API Gateway / BFF\nAuth · Federation · Rate Limit",
+        "type": "rectangle",
+        "shape": "server",
+        "status": "todo",
+        "position": {
+          "x": 660,
+          "y": 596
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 138,
+        "color": "#3f3126",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-inv",
+        "title": "Caliber & Serial\nInventory Service",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 78,
+          "y": 772
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 388,
+        "height": 102,
+        "color": "#1f324a",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-cfg",
+        "title": "Configurator &\nAllocation Engine",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 506,
+          "y": 772
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 388,
+        "height": 102,
+        "color": "#1f324a",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-prov",
+        "title": "Provenance & Digital\nPassport Service",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 934,
+          "y": 772
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 388,
+        "height": 102,
+        "color": "#3b2f24",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-vault",
+        "title": "Collector Vault\n& KYC Service",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1362,
+          "y": 772
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 388,
+        "height": 102,
+        "color": "#1f324a",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-mes",
+        "title": "Watchmaker Bench MES\nBuild & QC Stations",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 160,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 410,
+        "height": 102,
+        "color": "#2b3e32",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-salon",
+        "title": "Salon Scheduler\nGeneva & Kyoto",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 706,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 410,
+        "height": 102,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-core-msg",
+        "title": "Concierge Messaging\nEmail / WhatsApp / SMS",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1252,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 410,
+        "height": 102,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-f-ext",
+        "title": "3 · External Integrations (Signed Webhooks · mTLS / API Keys)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1840,
+          "y": 550
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 920,
+        "height": 486,
+        "color": "#232028",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-ext-pay",
+        "title": "Adyen / Stripe\nWire · Escrow · SCA",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1878,
+          "y": 616
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjky7-0ll3",
+            "author": "agent",
+            "createdAt": "2026-12-21T17:20:37.327Z",
+            "kind": "finding",
+            "text": "Failure-Mode Handling: Idempotent webhook ingestion with outbox pattern + Temporal retries guarantees zero double-charges or dropped escrow releases (40% deposit / 60% balance wire + 3DS/SCA). If COSC feed, Onfido, or armored courier APIs degrade, workflows park cleanly in manual-review queues with PagerDuty SLO alerts — never blocking watchmaker bench progress.",
+            "revision": 5
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 400,
+        "height": 106,
+        "color": "#3b2f24",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-ext-log",
+        "title": "Ferrari / Brink's\nArmored Logistics API",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2322,
+          "y": 616
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 400,
+        "height": 106,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-ext-cosc",
+        "title": "Swiss COSC Lab\nCertificate Feed",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1878,
+          "y": 764
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 400,
+        "height": 106,
+        "color": "#2b3e32",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-ext-kyc",
+        "title": "Onfido / Persona\nKYC / AML Verification",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2322,
+          "y": 764
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 400,
+        "height": 106,
+        "color": "#3c2a2c",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-ext-msg",
+        "title": "Resend / Twilio\nWhatsApp Business",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1878,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 400,
+        "height": 102,
+        "color": "#1f324a",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-ext-obs",
+        "title": "Sentry + OpenTelemetry\nTraces & SLO Alerts",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2322,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 400,
+        "height": 102,
+        "color": "#2c333e",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-f-data",
+        "title": "4 · Data, Storage & Event Backbone (Encrypted at Rest · Automated Backups)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1070
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 300,
+        "color": "#1d2734",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-data-pg",
+        "title": "PostgreSQL Multi-AZ\nPrimary + Replica",
+        "type": "rectangle",
+        "shape": "database",
+        "status": "todo",
+        "position": {
+          "x": 110,
+          "y": 1140
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 174,
+        "color": "#1f324a",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-data-redis",
+        "title": "Redis Cluster\nQueue Locks & Cache",
+        "type": "rectangle",
+        "shape": "database",
+        "status": "todo",
+        "position": {
+          "x": 548,
+          "y": 1140
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 174,
+        "color": "#3c2a2c",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-data-r2",
+        "title": "Encrypted R2 / S3\nCAD · QC · COSC PDFs",
+        "type": "rectangle",
+        "shape": "storage",
+        "status": "todo",
+        "position": {
+          "x": 986,
+          "y": 1140
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 174,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-data-ledger",
+        "title": "Provenance Ledger\nMerkle Event Chain",
+        "type": "rectangle",
+        "shape": "database",
+        "status": "todo",
+        "position": {
+          "x": 1424,
+          "y": 1140
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 174,
+        "color": "#3b2f24",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-data-search",
+        "title": "Search Index\nCalibers & Serials",
+        "type": "rectangle",
+        "shape": "server",
+        "status": "todo",
+        "position": {
+          "x": 1862,
+          "y": 1140
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 174,
+        "color": "#1f324a",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-data-bus",
+        "title": "Async Job Bus\nTemporal / SQS",
+        "type": "rectangle",
+        "shape": "queue",
+        "status": "todo",
+        "position": {
+          "x": 2300,
+          "y": 1140
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 174,
+        "color": "#2b3e32",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-f-sec",
+        "title": "5 · Security, Compliance, CI/CD & Multi-Region CH/JP DR",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1404
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 316,
+        "color": "#222026",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-sec-kms",
+        "title": "HSM / KMS Envelope\nPII & Vault Keys",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 110,
+          "y": 1490
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjkx6-csnx",
+            "author": "agent",
+            "createdAt": "2026-12-21T17:20:37.290Z",
+            "kind": "warning",
+            "text": "High-Value Security Controls: Envelope encryption (FIPS 140-3 HSM/KMS) with per-collector DEKs isolates KYC/AML passports and vault PII; key rotation 90d. RBAC enforces MFA + hardware passkeys for Salon Advisors & Master Watchmakers; WORM audit logs + Ed25519-signed NFC caseback attestations prevent counterfeit or silent provenance edits.",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 142,
+        "color": "#3c2a2c",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-sec-rbac",
+        "title": "RBAC Policy Engine\nCollector · Advisor\nWatchmaker · Auditor",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 548,
+          "y": 1490
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 142,
+        "color": "#1f324a",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-sec-audit",
+        "title": "Tamper-Evident Audit\nWORM Event Archive",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 986,
+          "y": 1490
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 142,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-sec-nfc",
+        "title": "Signed QR / NFC Verify\nCaseback Attestation",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1424,
+          "y": 1490
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 142,
+        "color": "#3b2f24",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-sec-cicd",
+        "title": "GitHub Actions CI/CD\nBlue/Green + Previews",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1862,
+          "y": 1490
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 142,
+        "color": "#2b3e32",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "ci-sec-dr",
+        "title": "CH / JP DR + Cost Tiers\nRPO 5m · RTO 30m\n~$21k–$38k/mo",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2300,
+          "y": 1490
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjkwe-m16w",
+            "author": "agent",
+            "createdAt": "2026-12-21T17:20:37.262Z",
+            "kind": "finding",
+            "text": "DR & Infra Sizing (Cost Tiers): Active-Passive CH (Zurich primary) -> JP (Tokyo warm standby), streaming WAL + cross-region R2 replication for RPO <= 5m / RTO <= 30m. Monthly ballpark: Launch $8k-$12k (single region + managed DB), Scale $21k-$38k (Multi-AZ CH + JP warm DR + HSM), Sovereign $48k-$72k (dedicated HSM cluster + active-active read replicas + 24/7 SOC).",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 390,
+        "height": 142,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-8e62645a-1964-4eba-a838-6913fc291e59",
+        "source": "ci-masthead",
+        "route": "elbow",
+        "target": "ci-edge-3d",
+        "label": "edge SLA",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-b4543921-fb55-4bc8-a300-653ece22585e",
+        "source": "ci-edge-web",
+        "route": "elbow",
+        "target": "ci-edge-waf",
+        "label": "TLS 1.3",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-422c2ae4-8e48-4c61-9889-d34509167b6a",
+        "source": "ci-edge-pwa",
+        "route": "straight",
+        "target": "ci-edge-waf",
+        "label": "JWT API",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-3-fe22c293-f39b-45b3-b652-f05e4595a893",
+        "source": "ci-edge-ipad",
+        "route": "elbow",
+        "target": "ci-edge-waf",
+        "label": "mTLS salon",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-4-85606cb2-1478-452b-9791-8adeddcd2f70",
+        "source": "ci-edge-waf",
+        "route": "straight",
+        "target": "ci-edge-3d",
+        "label": "signed tiles",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-5-d9185353-cd54-40ae-b8ce-ce1369ca0af0",
+        "source": "ci-edge-waf",
+        "route": "straight",
+        "target": "ci-core-gw",
+        "label": "mTLS ingress",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-6-8d942406-7095-4081-92fe-574665f318f4",
+        "source": "ci-core-gw",
+        "route": "elbow",
+        "target": "ci-core-inv",
+        "label": "catalog",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-7-0cddf89a-3742-4b45-afb6-83cb732efb27",
+        "source": "ci-core-gw",
+        "route": "elbow",
+        "target": "ci-core-cfg",
+        "label": "configure",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-8-a2553d53-c854-4257-9ab8-46875fdeaf58",
+        "source": "ci-core-gw",
+        "route": "elbow",
+        "target": "ci-core-prov",
+        "label": "passport",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-9-b6c7e84a-8ec0-4249-b941-752f3ad86e78",
+        "source": "ci-core-gw",
+        "route": "elbow",
+        "target": "ci-core-vault",
+        "label": "vault auth",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-10-8306264c-f40b-441f-8409-657bb2382248",
+        "source": "ci-core-inv",
+        "route": "straight",
+        "target": "ci-core-mes",
+        "label": "build order",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-11-eeb3dcb5-4216-4ca1-91a5-ebf22f8295df",
+        "source": "ci-core-cfg",
+        "route": "straight",
+        "target": "ci-core-salon",
+        "label": "interview",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-12-27262e68-b07e-467a-a51d-3127b2e5d14a",
+        "source": "ci-core-vault",
+        "route": "straight",
+        "target": "ci-core-msg",
+        "label": "alerts",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-13-a5c004b9-4eb1-4f94-bef7-b453ed7263bb",
+        "source": "ci-core-gw",
+        "route": "straight",
+        "target": "ci-ext-pay",
+        "label": "wire / escrow",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-14-ec85affc-9eaf-43fd-be51-e4315da01131",
+        "source": "ci-core-vault",
+        "route": "straight",
+        "target": "ci-ext-cosc",
+        "label": "cert sync",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-15-d85586cf-366f-450e-971f-11fe073b7694",
+        "source": "ci-core-msg",
+        "route": "straight",
+        "target": "ci-ext-msg",
+        "label": "dispatch",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-16-ebfd6953-49d2-420c-b14b-aa2cea4b875d",
+        "source": "ci-ext-pay",
+        "route": "straight",
+        "target": "ci-ext-log",
+        "label": "release ship",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-17-09df5f91-dc4a-4c45-89e2-f92f3ea952d2",
+        "source": "ci-ext-cosc",
+        "route": "straight",
+        "target": "ci-ext-kyc",
+        "label": "AML verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-18-a5fc7e48-c3c9-47c8-bc8e-0fd3cb6f0a92",
+        "source": "ci-ext-msg",
+        "route": "straight",
+        "target": "ci-ext-obs",
+        "label": "telemetry",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-19-2482d5ba-1245-464a-bd19-ab78ae4a2142",
+        "source": "ci-core-mes",
+        "route": "straight",
+        "target": "ci-data-pg",
+        "label": "SQL writes",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-20-dd475d22-63e6-4ab8-b591-a4bd676fe97a",
+        "source": "ci-core-salon",
+        "route": "straight",
+        "target": "ci-data-redis",
+        "label": "slot locks",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-21-29d295a7-eb1b-4d25-8cea-4433bb655087",
+        "source": "ci-core-prov",
+        "route": "elbow",
+        "target": "ci-data-r2",
+        "label": "QC plates",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-22-90b54227-0e09-4dc6-ab02-8d60f4b1b380",
+        "source": "ci-core-msg",
+        "route": "straight",
+        "target": "ci-data-ledger",
+        "label": "append event",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-23-d164ca77-09d7-42e0-98ca-0250fe63fabb",
+        "source": "ci-ext-msg",
+        "route": "straight",
+        "target": "ci-data-search",
+        "label": "index sync",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-24-ab1db6ba-72f1-4433-9b3e-d701212e5aff",
+        "source": "ci-ext-obs",
+        "route": "straight",
+        "target": "ci-data-bus",
+        "label": "async jobs",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-25-79c83cd8-9be7-42d0-a560-f5ca6920e347",
+        "source": "ci-data-pg",
+        "route": "straight",
+        "target": "ci-sec-kms",
+        "label": "KMS encrypt",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-26-ebac2bb7-3c53-4837-84ad-36adb15dfc48",
+        "source": "ci-data-redis",
+        "route": "straight",
+        "target": "ci-sec-rbac",
+        "label": "scoped tokens",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-27-73b6745a-1a1e-4001-80c2-46b39ae8cc14",
+        "source": "ci-data-r2",
+        "route": "straight",
+        "target": "ci-sec-audit",
+        "label": "WORM lock",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-28-0525bc1b-4527-4aac-9429-d3d6ad792a41",
+        "source": "ci-data-ledger",
+        "route": "straight",
+        "target": "ci-sec-nfc",
+        "label": "Merkle sign",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-29-7eb7ad54-4a6c-4ff4-8e72-9e1fe5dc5742",
+        "source": "ci-data-search",
+        "route": "straight",
+        "target": "ci-sec-cicd",
+        "label": "schema gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      },
+      {
+        "id": "link-1-30-87cb26c7-25a8-435c-83e6-3acadf30d75b",
+        "source": "ci-data-bus",
+        "route": "straight",
+        "target": "ci-sec-dr",
+        "label": "CH->JP repl",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjic04-lf1gd",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxxjic04-lf1gd",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:19:39.076Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Lay out complete Maison Calder cloud-infra architecture across 5 clean layers inside ci-frame-root (2800x1760) with zero overlaps and zero textFitRisks.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "ci-frame-root",
+            "title": "Maison Calder — Cloud Infrastructure & Security (CH / JP)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2800,
+            "height": 1760,
+            "color": "#1b222c",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-masthead",
+            "title": "Maison Calder — Cloud Architecture, Zero-Trust Security & CH/JP DR   |   Vault SLA 99.99% · RPO 5m / RTO 30m · ~$21k–$38k/mo",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 38
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 86,
+            "color": "#1a2432",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-f-edge",
+            "title": "1 · Edge & Experience Layer (Global Anycast CDN · 3D Asset Edge)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 150
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 368,
+            "color": "#1d2734",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-edge-web",
+            "title": "Next.js Storefront\nSSR / ISR · App Router",
+            "type": "rectangle",
+            "shape": "browser",
+            "status": "todo",
+            "position": {
+              "x": 110,
+              "y": 200
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 140,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-edge-pwa",
+            "title": "Collector App / PWA\nVault & Push Alerts",
+            "type": "rectangle",
+            "shape": "phone",
+            "status": "todo",
+            "position": {
+              "x": 680,
+              "y": 200
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 140,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-edge-ipad",
+            "title": "Salon iPad Dossier\nGeneva / Kyoto",
+            "type": "rectangle",
+            "shape": "browser",
+            "status": "todo",
+            "position": {
+              "x": 1250,
+              "y": 200
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 140,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-edge-waf",
+            "title": "Cloudflare WAF / CDN\nBot Shield + DDoS",
+            "type": "rectangle",
+            "shape": "cloud",
+            "status": "todo",
+            "position": {
+              "x": 680,
+              "y": 364
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 136,
+            "color": "#3f3126",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-edge-3d",
+            "title": "WebGL / USDZ Cache\n3D Watch & Macro Tiles",
+            "type": "rectangle",
+            "shape": "storage",
+            "status": "todo",
+            "position": {
+              "x": 2040,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 144,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-f-core",
+            "title": "2 · Core Backend Services (Private VPC · gRPC / REST · Stateless Pods)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 550
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1760,
+            "height": 486,
+            "color": "#1d2734",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-gw",
+            "title": "API Gateway / BFF\nAuth · Federation · Rate Limit",
+            "type": "rectangle",
+            "shape": "server",
+            "status": "todo",
+            "position": {
+              "x": 660,
+              "y": 596
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 138,
+            "color": "#3f3126",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-inv",
+            "title": "Caliber & Serial\nInventory Service",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 78,
+              "y": 772
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 388,
+            "height": 102,
+            "color": "#1f324a",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-cfg",
+            "title": "Configurator &\nAllocation Engine",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 506,
+              "y": 772
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 388,
+            "height": 102,
+            "color": "#1f324a",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-prov",
+            "title": "Provenance & Digital\nPassport Service",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 934,
+              "y": 772
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 388,
+            "height": 102,
+            "color": "#3b2f24",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-vault",
+            "title": "Collector Vault\n& KYC Service",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1362,
+              "y": 772
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 388,
+            "height": 102,
+            "color": "#1f324a",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-mes",
+            "title": "Watchmaker Bench MES\nBuild & QC Stations",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 160,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 410,
+            "height": 102,
+            "color": "#2b3e32",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-salon",
+            "title": "Salon Scheduler\nGeneva & Kyoto",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 706,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 410,
+            "height": 102,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-core-msg",
+            "title": "Concierge Messaging\nEmail / WhatsApp / SMS",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1252,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 410,
+            "height": 102,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-f-ext",
+            "title": "3 · External Integrations (Signed Webhooks · mTLS / API Keys)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1840,
+              "y": 550
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 920,
+            "height": 486,
+            "color": "#232028",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-ext-pay",
+            "title": "Adyen / Stripe\nWire · Escrow · SCA",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1878,
+              "y": 616
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 400,
+            "height": 106,
+            "color": "#3b2f24",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-ext-log",
+            "title": "Ferrari / Brink's\nArmored Logistics API",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2322,
+              "y": 616
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 400,
+            "height": 106,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-ext-cosc",
+            "title": "Swiss COSC Lab\nCertificate Feed",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1878,
+              "y": 764
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 400,
+            "height": 106,
+            "color": "#2b3e32",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-ext-kyc",
+            "title": "Onfido / Persona\nKYC / AML Verification",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2322,
+              "y": 764
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 400,
+            "height": 106,
+            "color": "#3c2a2c",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-ext-msg",
+            "title": "Resend / Twilio\nWhatsApp Business",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1878,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 400,
+            "height": 102,
+            "color": "#1f324a",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-ext-obs",
+            "title": "Sentry + OpenTelemetry\nTraces & SLO Alerts",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2322,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 400,
+            "height": 102,
+            "color": "#2c333e",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-f-data",
+            "title": "4 · Data, Storage & Event Backbone (Encrypted at Rest · Automated Backups)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1070
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 300,
+            "color": "#1d2734",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-data-pg",
+            "title": "PostgreSQL Multi-AZ\nPrimary + Replica",
+            "type": "rectangle",
+            "shape": "database",
+            "status": "todo",
+            "position": {
+              "x": 110,
+              "y": 1140
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 174,
+            "color": "#1f324a",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-data-redis",
+            "title": "Redis Cluster\nQueue Locks & Cache",
+            "type": "rectangle",
+            "shape": "database",
+            "status": "todo",
+            "position": {
+              "x": 548,
+              "y": 1140
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 174,
+            "color": "#3c2a2c",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-data-r2",
+            "title": "Encrypted R2 / S3\nCAD · QC · COSC PDFs",
+            "type": "rectangle",
+            "shape": "storage",
+            "status": "todo",
+            "position": {
+              "x": 986,
+              "y": 1140
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 174,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-data-ledger",
+            "title": "Provenance Ledger\nMerkle Event Chain",
+            "type": "rectangle",
+            "shape": "database",
+            "status": "todo",
+            "position": {
+              "x": 1424,
+              "y": 1140
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 174,
+            "color": "#3b2f24",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-data-search",
+            "title": "Search Index\nCalibers & Serials",
+            "type": "rectangle",
+            "shape": "server",
+            "status": "todo",
+            "position": {
+              "x": 1862,
+              "y": 1140
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 174,
+            "color": "#1f324a",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-data-bus",
+            "title": "Async Job Bus\nTemporal / SQS",
+            "type": "rectangle",
+            "shape": "queue",
+            "status": "todo",
+            "position": {
+              "x": 2300,
+              "y": 1140
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 174,
+            "color": "#2b3e32",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-f-sec",
+            "title": "5 · Security, Compliance, CI/CD & Multi-Region CH/JP DR",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1404
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 316,
+            "color": "#222026",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-sec-kms",
+            "title": "HSM / KMS Envelope\nPII & Vault Keys",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 110,
+              "y": 1490
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 142,
+            "color": "#3c2a2c",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-sec-rbac",
+            "title": "RBAC Policy Engine\nCollector · Advisor\nWatchmaker · Auditor",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 548,
+              "y": 1490
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 142,
+            "color": "#1f324a",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-sec-audit",
+            "title": "Tamper-Evident Audit\nWORM Event Archive",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 986,
+              "y": 1490
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 142,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-sec-nfc",
+            "title": "Signed QR / NFC Verify\nCaseback Attestation",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1424,
+              "y": 1490
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 142,
+            "color": "#3b2f24",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-sec-cicd",
+            "title": "GitHub Actions CI/CD\nBlue/Green + Previews",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1862,
+              "y": 1490
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 142,
+            "color": "#2b3e32",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "ci-sec-dr",
+            "title": "CH / JP DR + Cost Tiers\nRPO 5m · RTO 30m\n~$21k–$38k/mo",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2300,
+              "y": 1490
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 390,
+            "height": 142,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-8e62645a-1964-4eba-a838-6913fc291e59",
+            "source": "ci-masthead",
+            "route": "elbow",
+            "target": "ci-edge-3d",
+            "label": "edge SLA",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-b4543921-fb55-4bc8-a300-653ece22585e",
+            "source": "ci-edge-web",
+            "route": "elbow",
+            "target": "ci-edge-waf",
+            "label": "TLS 1.3",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-422c2ae4-8e48-4c61-9889-d34509167b6a",
+            "source": "ci-edge-pwa",
+            "route": "straight",
+            "target": "ci-edge-waf",
+            "label": "JWT API",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-3-fe22c293-f39b-45b3-b652-f05e4595a893",
+            "source": "ci-edge-ipad",
+            "route": "elbow",
+            "target": "ci-edge-waf",
+            "label": "mTLS salon",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-4-85606cb2-1478-452b-9791-8adeddcd2f70",
+            "source": "ci-edge-waf",
+            "route": "straight",
+            "target": "ci-edge-3d",
+            "label": "signed tiles",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-5-d9185353-cd54-40ae-b8ce-ce1369ca0af0",
+            "source": "ci-edge-waf",
+            "route": "straight",
+            "target": "ci-core-gw",
+            "label": "mTLS ingress",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-6-8d942406-7095-4081-92fe-574665f318f4",
+            "source": "ci-core-gw",
+            "route": "elbow",
+            "target": "ci-core-inv",
+            "label": "catalog",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-7-0cddf89a-3742-4b45-afb6-83cb732efb27",
+            "source": "ci-core-gw",
+            "route": "elbow",
+            "target": "ci-core-cfg",
+            "label": "configure",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-8-a2553d53-c854-4257-9ab8-46875fdeaf58",
+            "source": "ci-core-gw",
+            "route": "elbow",
+            "target": "ci-core-prov",
+            "label": "passport",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-9-b6c7e84a-8ec0-4249-b941-752f3ad86e78",
+            "source": "ci-core-gw",
+            "route": "elbow",
+            "target": "ci-core-vault",
+            "label": "vault auth",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-10-8306264c-f40b-441f-8409-657bb2382248",
+            "source": "ci-core-inv",
+            "route": "straight",
+            "target": "ci-core-mes",
+            "label": "build order",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-11-eeb3dcb5-4216-4ca1-91a5-ebf22f8295df",
+            "source": "ci-core-cfg",
+            "route": "straight",
+            "target": "ci-core-salon",
+            "label": "interview",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-12-27262e68-b07e-467a-a51d-3127b2e5d14a",
+            "source": "ci-core-vault",
+            "route": "straight",
+            "target": "ci-core-msg",
+            "label": "alerts",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-13-a5c004b9-4eb1-4f94-bef7-b453ed7263bb",
+            "source": "ci-core-gw",
+            "route": "straight",
+            "target": "ci-ext-pay",
+            "label": "wire / escrow",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-14-ec85affc-9eaf-43fd-be51-e4315da01131",
+            "source": "ci-core-vault",
+            "route": "straight",
+            "target": "ci-ext-cosc",
+            "label": "cert sync",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-15-d85586cf-366f-450e-971f-11fe073b7694",
+            "source": "ci-core-msg",
+            "route": "straight",
+            "target": "ci-ext-msg",
+            "label": "dispatch",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-16-ebfd6953-49d2-420c-b14b-aa2cea4b875d",
+            "source": "ci-ext-pay",
+            "route": "straight",
+            "target": "ci-ext-log",
+            "label": "release ship",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-17-09df5f91-dc4a-4c45-89e2-f92f3ea952d2",
+            "source": "ci-ext-cosc",
+            "route": "straight",
+            "target": "ci-ext-kyc",
+            "label": "AML verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-18-a5fc7e48-c3c9-47c8-bc8e-0fd3cb6f0a92",
+            "source": "ci-ext-msg",
+            "route": "straight",
+            "target": "ci-ext-obs",
+            "label": "telemetry",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-19-2482d5ba-1245-464a-bd19-ab78ae4a2142",
+            "source": "ci-core-mes",
+            "route": "straight",
+            "target": "ci-data-pg",
+            "label": "SQL writes",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-20-dd475d22-63e6-4ab8-b591-a4bd676fe97a",
+            "source": "ci-core-salon",
+            "route": "straight",
+            "target": "ci-data-redis",
+            "label": "slot locks",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-21-29d295a7-eb1b-4d25-8cea-4433bb655087",
+            "source": "ci-core-prov",
+            "route": "elbow",
+            "target": "ci-data-r2",
+            "label": "QC plates",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-22-90b54227-0e09-4dc6-ab02-8d60f4b1b380",
+            "source": "ci-core-msg",
+            "route": "straight",
+            "target": "ci-data-ledger",
+            "label": "append event",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-23-d164ca77-09d7-42e0-98ca-0250fe63fabb",
+            "source": "ci-ext-msg",
+            "route": "straight",
+            "target": "ci-data-search",
+            "label": "index sync",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-24-ab1db6ba-72f1-4433-9b3e-d701212e5aff",
+            "source": "ci-ext-obs",
+            "route": "straight",
+            "target": "ci-data-bus",
+            "label": "async jobs",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-25-79c83cd8-9be7-42d0-a560-f5ca6920e347",
+            "source": "ci-data-pg",
+            "route": "straight",
+            "target": "ci-sec-kms",
+            "label": "KMS encrypt",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-26-ebac2bb7-3c53-4837-84ad-36adb15dfc48",
+            "source": "ci-data-redis",
+            "route": "straight",
+            "target": "ci-sec-rbac",
+            "label": "scoped tokens",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-27-73b6745a-1a1e-4001-80c2-46b39ae8cc14",
+            "source": "ci-data-r2",
+            "route": "straight",
+            "target": "ci-sec-audit",
+            "label": "WORM lock",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-28-0525bc1b-4527-4aac-9429-d3d6ad792a41",
+            "source": "ci-data-ledger",
+            "route": "straight",
+            "target": "ci-sec-nfc",
+            "label": "Merkle sign",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-29-7eb7ad54-4a6c-4ff4-8e72-9e1fe5dc5742",
+            "source": "ci-data-search",
+            "route": "straight",
+            "target": "ci-sec-cicd",
+            "label": "schema gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          },
+          {
+            "id": "link-1-30-87cb26c7-25a8-435c-83e6-3acadf30d75b",
+            "source": "ci-data-bus",
+            "route": "straight",
+            "target": "ci-sec-dr",
+            "label": "CH->JP repl",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjic04-lf1gd",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "ci-frame-root",
+        "ci-masthead",
+        "ci-f-edge",
+        "ci-edge-web",
+        "ci-edge-pwa",
+        "ci-edge-ipad",
+        "ci-edge-waf",
+        "ci-edge-3d",
+        "ci-f-core",
+        "ci-core-gw",
+        "ci-core-inv",
+        "ci-core-cfg",
+        "ci-core-prov",
+        "ci-core-vault",
+        "ci-core-mes",
+        "ci-core-salon",
+        "ci-core-msg",
+        "ci-f-ext",
+        "ci-ext-pay",
+        "ci-ext-log",
+        "ci-ext-cosc",
+        "ci-ext-kyc",
+        "ci-ext-msg",
+        "ci-ext-obs",
+        "ci-f-data",
+        "ci-data-pg",
+        "ci-data-redis",
+        "ci-data-r2",
+        "ci-data-ledger",
+        "ci-data-search",
+        "ci-data-bus",
+        "ci-f-sec",
+        "ci-sec-kms",
+        "ci-sec-rbac",
+        "ci-sec-audit",
+        "ci-sec-nfc",
+        "ci-sec-cicd",
+        "ci-sec-dr"
+      ],
+      "affectedEdges": [
+        "link-1-0-8e62645a-1964-4eba-a838-6913fc291e59",
+        "link-1-1-b4543921-fb55-4bc8-a300-653ece22585e",
+        "link-1-2-422c2ae4-8e48-4c61-9889-d34509167b6a",
+        "link-1-3-fe22c293-f39b-45b3-b652-f05e4595a893",
+        "link-1-4-85606cb2-1478-452b-9791-8adeddcd2f70",
+        "link-1-5-d9185353-cd54-40ae-b8ce-ce1369ca0af0",
+        "link-1-6-8d942406-7095-4081-92fe-574665f318f4",
+        "link-1-7-0cddf89a-3742-4b45-afb6-83cb732efb27",
+        "link-1-8-a2553d53-c854-4257-9ab8-46875fdeaf58",
+        "link-1-9-b6c7e84a-8ec0-4249-b941-752f3ad86e78",
+        "link-1-10-8306264c-f40b-441f-8409-657bb2382248",
+        "link-1-11-eeb3dcb5-4216-4ca1-91a5-ebf22f8295df",
+        "link-1-12-27262e68-b07e-467a-a51d-3127b2e5d14a",
+        "link-1-13-a5c004b9-4eb1-4f94-bef7-b453ed7263bb",
+        "link-1-14-ec85affc-9eaf-43fd-be51-e4315da01131",
+        "link-1-15-d85586cf-366f-450e-971f-11fe073b7694",
+        "link-1-16-ebfd6953-49d2-420c-b14b-aa2cea4b875d",
+        "link-1-17-09df5f91-dc4a-4c45-89e2-f92f3ea952d2",
+        "link-1-18-a5fc7e48-c3c9-47c8-bc8e-0fd3cb6f0a92",
+        "link-1-19-2482d5ba-1245-464a-bd19-ab78ae4a2142",
+        "link-1-20-dd475d22-63e6-4ab8-b591-a4bd676fe97a",
+        "link-1-21-29d295a7-eb1b-4d25-8cea-4433bb655087",
+        "link-1-22-90b54227-0e09-4dc6-ab02-8d60f4b1b380",
+        "link-1-23-d164ca77-09d7-42e0-98ca-0250fe63fabb",
+        "link-1-24-ab1db6ba-72f1-4433-9b3e-d701212e5aff",
+        "link-1-25-79c83cd8-9be7-42d0-a560-f5ca6920e347",
+        "link-1-26-ebac2bb7-3c53-4837-84ad-36adb15dfc48",
+        "link-1-27-73b6745a-1a1e-4001-80c2-46b39ae8cc14",
+        "link-1-28-0525bc1b-4527-4aac-9429-d3d6ad792a41",
+        "link-1-29-7eb7ad54-4a6c-4ff4-8e72-9e1fe5dc5742",
+        "link-1-30-87cb26c7-25a8-435c-83e6-3acadf30d75b"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "ci-frame-root",
+        "ci-masthead",
+        "ci-f-edge",
+        "ci-edge-web",
+        "ci-edge-pwa",
+        "ci-edge-ipad",
+        "ci-edge-waf",
+        "ci-edge-3d",
+        "ci-f-core",
+        "ci-core-gw",
+        "ci-core-inv",
+        "ci-core-cfg",
+        "ci-core-prov",
+        "ci-core-vault",
+        "ci-core-mes",
+        "ci-core-salon",
+        "ci-core-msg",
+        "ci-f-ext",
+        "ci-ext-pay",
+        "ci-ext-log",
+        "ci-ext-cosc",
+        "ci-ext-kyc",
+        "ci-ext-msg",
+        "ci-ext-obs",
+        "ci-f-data",
+        "ci-data-pg",
+        "ci-data-redis",
+        "ci-data-r2",
+        "ci-data-ledger",
+        "ci-data-search",
+        "ci-data-bus",
+        "ci-f-sec",
+        "ci-sec-kms",
+        "ci-sec-rbac",
+        "ci-sec-audit",
+        "ci-sec-nfc",
+        "ci-sec-cicd",
+        "ci-sec-dr"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-8e62645a-1964-4eba-a838-6913fc291e59",
+        "link-1-1-b4543921-fb55-4bc8-a300-653ece22585e",
+        "link-1-2-422c2ae4-8e48-4c61-9889-d34509167b6a",
+        "link-1-3-fe22c293-f39b-45b3-b652-f05e4595a893",
+        "link-1-4-85606cb2-1478-452b-9791-8adeddcd2f70",
+        "link-1-5-d9185353-cd54-40ae-b8ce-ce1369ca0af0",
+        "link-1-6-8d942406-7095-4081-92fe-574665f318f4",
+        "link-1-7-0cddf89a-3742-4b45-afb6-83cb732efb27",
+        "link-1-8-a2553d53-c854-4257-9ab8-46875fdeaf58",
+        "link-1-9-b6c7e84a-8ec0-4249-b941-752f3ad86e78",
+        "link-1-10-8306264c-f40b-441f-8409-657bb2382248",
+        "link-1-11-eeb3dcb5-4216-4ca1-91a5-ebf22f8295df",
+        "link-1-12-27262e68-b07e-467a-a51d-3127b2e5d14a",
+        "link-1-13-a5c004b9-4eb1-4f94-bef7-b453ed7263bb",
+        "link-1-14-ec85affc-9eaf-43fd-be51-e4315da01131",
+        "link-1-15-d85586cf-366f-450e-971f-11fe073b7694",
+        "link-1-16-ebfd6953-49d2-420c-b14b-aa2cea4b875d",
+        "link-1-17-09df5f91-dc4a-4c45-89e2-f92f3ea952d2",
+        "link-1-18-a5fc7e48-c3c9-47c8-bc8e-0fd3cb6f0a92",
+        "link-1-19-2482d5ba-1245-464a-bd19-ab78ae4a2142",
+        "link-1-20-dd475d22-63e6-4ab8-b591-a4bd676fe97a",
+        "link-1-21-29d295a7-eb1b-4d25-8cea-4433bb655087",
+        "link-1-22-90b54227-0e09-4dc6-ab02-8d60f4b1b380",
+        "link-1-23-d164ca77-09d7-42e0-98ca-0250fe63fabb",
+        "link-1-24-ab1db6ba-72f1-4433-9b3e-d701212e5aff",
+        "link-1-25-79c83cd8-9be7-42d0-a560-f5ca6920e347",
+        "link-1-26-ebac2bb7-3c53-4837-84ad-36adb15dfc48",
+        "link-1-27-73b6745a-1a1e-4001-80c2-46b39ae8cc14",
+        "link-1-28-0525bc1b-4527-4aac-9429-d3d6ad792a41",
+        "link-1-29-7eb7ad54-4a6c-4ff4-8e72-9e1fe5dc5742",
+        "link-1-30-87cb26c7-25a8-435c-83e6-3acadf30d75b"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxxjic04-lf1gd"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "ci-edge-waf"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "ci-sec-dr"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "ci-sec-kms"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 6,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "ci-ext-pay"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-21T17:20:37.328Z"
+}

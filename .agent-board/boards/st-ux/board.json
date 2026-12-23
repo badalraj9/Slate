@@ -1,0 +1,3284 @@
+{
+  "schemaVersion": 1,
+  "boardId": "st-ux",
+  "name": "st-ux",
+  "revision": 13,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "sx-frame-root",
+        "title": "STRATA — 03 · Plan-Making UX & Collaboration Flows",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2560,
+        "height": 1680,
+        "color": "#d9d4c9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-masthead",
+        "title": "STRATA  ·  03 Plan-Making UX & Collaboration Flows\nSingle-dropdown IA  ·  12-step serpentine loop  ·  Governance & swarm trees  ·  4 wireframe stacks",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 44
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1700,
+        "height": 88,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-legend",
+        "title": "Color Key:  Cobalt #2f5a8c = IA / Swarm  ·  Verdigris #2e6f65 = Accept / Lock\nAmber #c47f2b = Draft / Decision  ·  Terracotta #a84c3d = Risk / Drift / Guard",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1840,
+          "y": 44
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 680,
+        "height": 88,
+        "color": "#e9e5dc",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-frame-ia",
+        "title": "01 · App Navigation & Single Switcher Dropdown IA (Replaces Heavy Sidebar Libraries)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 160
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2480,
+        "height": 272,
+        "color": "#b8c8d8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-topbar",
+        "title": "Top Bar · Single Switcher\nNo permanent sidebar",
+        "type": "rectangle",
+        "shape": "capsule",
+        "status": "todo",
+        "position": {
+          "x": 76,
+          "y": 216
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 280,
+        "height": 133,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-project",
+        "title": "1 · Project Switcher\nSTRATA / Repos · Pin · + New",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 466,
+          "y": 212
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4zys-6g5k",
+            "author": "st-ux-w",
+            "createdAt": "2026-12-22T11:49:01.588Z",
+            "kind": "finding",
+            "text": "Single dropdown replaces multi-pane sidebars, preserving ~96% canvas width for dense architectural plans.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 90,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-boards",
+        "title": "2 · Boards Menu\nst-hub · st-ux · st-data · Live dots",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 916,
+          "y": 212
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 350,
+        "height": 90,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-frames",
+        "title": "3 · Frames & Components\nOutline jump · Filter · Solo frame",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1376,
+          "y": 212
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 370,
+        "height": 90,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-search",
+        "title": "4 · Quick Search (Cmd+K)\nNodes · Decisions · Cross-board",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1856,
+          "y": 212
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 90,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-zero",
+        "title": "Full Canvas\n96% viewport",
+        "type": "rectangle",
+        "shape": "capsule",
+        "status": "todo",
+        "position": {
+          "x": 2296,
+          "y": 216
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 194,
+        "height": 101,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-drop",
+        "title": "Replaces 3-pane tree\nSaves 260–340px width",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 466,
+          "y": 348
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 70,
+        "color": "#e9e5dc",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-ctx",
+        "title": "Board Context Pill\nReview · Apply · Pending count",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 916,
+          "y": 348
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 350,
+        "height": 70,
+        "color": "#e9e5dc",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-portal",
+        "title": "Live Cross-Board Portals\nClick card to jump boards",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1376,
+          "y": 348
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 370,
+        "height": 70,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-ia-hot",
+        "title": "Keyboard First\nCmd+K · 0 Fit · F Focus",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1856,
+          "y": 348
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 70,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-frame-loop",
+        "title": "02 · End-to-End Plan-Making Loop (12-Step Serpentine Flow)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 456
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2480,
+        "height": 334,
+        "color": "#b9c7c4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-01",
+        "title": "01 · Capture Raw Prompt\nVoice, paste or repo issue",
+        "type": "rectangle",
+        "shape": "capsule",
+        "status": "todo",
+        "position": {
+          "x": 76,
+          "y": 514
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 133,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-02",
+        "title": "02 · Outline Brief\nGoals, constraints & scope",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 486,
+          "y": 514
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-03",
+        "title": "03 · Spawn Plan Graph\nAuto-layout frames & nodes",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 896,
+          "y": 514
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-04",
+        "title": "04 · Branch Alternatives\nGhost options A vs B",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1306,
+          "y": 514
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-05",
+        "title": "05 · Tag Risks & Open Qs\nUnknowns & blockers",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1716,
+          "y": 514
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#f4e4e1",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-06",
+        "title": "06 · Human Focus Pin\nMark priority zone (F)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2126,
+          "y": 514
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-07",
+        "title": "07 · Parallel Agent Critique\nIsolated swarm lenses",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2126,
+          "y": 668
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-08",
+        "title": "08 · Review Diffs\nGhost overlay queue",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1716,
+          "y": 668
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4zzh-jgxn",
+            "author": "st-ux-w",
+            "createdAt": "2026-12-22T11:49:01.613Z",
+            "kind": "finding",
+            "text": "Batching agent proposals into one grouped diff queue lowers review fatigue and maps directly to A/R shortcuts.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-09",
+        "title": "09 · Accept / Edit / Reject\nKey: A accept · R revert",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1306,
+          "y": 668
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-10",
+        "title": "10 · Lock Decisions\nImmutable ADR & rationale",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 896,
+          "y": 668
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-11",
+        "title": "11 · Export Spec / Tickets\nMarkdown · Linear · GitHub",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 486,
+          "y": 668
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 92,
+        "color": "#e9e5dc",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-lp-12",
+        "title": "12 · Track Live Drift\nFile-anchor SHA vs code",
+        "type": "rectangle",
+        "shape": "capsule",
+        "status": "todo",
+        "position": {
+          "x": 76,
+          "y": 668
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 310,
+        "height": 101,
+        "color": "#f4e4e1",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-frame-gov",
+        "title": "03A · Decision Tree — Draft Governance (Pending vs Accepted)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 816
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1220,
+        "height": 400,
+        "color": "#d8c5aa",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-dg-start",
+        "title": "Agent Edit\nTouch node or edge",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 68,
+          "y": 992
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 190,
+        "height": 88,
+        "color": "#e9e5dc",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-dg-d1",
+        "title": "Accepted\nDecision?",
+        "type": "rectangle",
+        "shape": "diamond",
+        "status": "todo",
+        "position": {
+          "x": 336,
+          "y": 944
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn500d-ikkm",
+            "author": "st-ux-w",
+            "createdAt": "2026-12-22T11:49:01.645Z",
+            "kind": "warning",
+            "text": "Lean MCP lacks amend/withdraw for own pending drafts and lacks propose_change linkedBoard creation; recommend exposing amend_draft + optional linkedBoard in sketch_plan.",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 184,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-dg-own",
+        "title": "Own\nDraft?",
+        "type": "rectangle",
+        "shape": "diamond",
+        "status": "todo",
+        "position": {
+          "x": 692,
+          "y": 862
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 228,
+        "height": 152,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-dg-amend",
+        "title": "Amend / Withdraw\nEdit freely (no dup)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1004,
+          "y": 864
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 76,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-dg-wait",
+        "title": "Leave Note Only\nWait for review",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1004,
+          "y": 956
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 72,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-dg-prop",
+        "title": "Propose Ghost Diff\nNever mutate in place",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 692,
+          "y": 1076
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 228,
+        "height": 88,
+        "color": "#f4e4e1",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-dg-lock",
+        "title": "Lock Guard Check\nHuman unlocks to edit",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1004,
+          "y": 1076
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 88,
+        "color": "#f4e4e1",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-frame-mode",
+        "title": "03B · Decision Tree — Planning Mode (Solo vs Multi-Agent Swarm)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1300,
+          "y": 816
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1220,
+        "height": 417,
+        "color": "#b8c8d8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-pm-start",
+        "title": "New Plan\nScope & risk triage",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1328,
+          "y": 992
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 190,
+        "height": 88,
+        "color": "#e9e5dc",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-pm-d1",
+        "title": "Multi-Domain\n& >15 Nodes?",
+        "type": "rectangle",
+        "shape": "diamond",
+        "status": "todo",
+        "position": {
+          "x": 1596,
+          "y": 944
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 184,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-pm-solo",
+        "title": "Solo Fast Outline\n1 agent · 1 board · Low tok",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1952,
+          "y": 872
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 84,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-pm-ship",
+        "title": "Direct Review\nvalidate_board -> Ship",
+        "type": "rectangle",
+        "shape": "capsule",
+        "status": "todo",
+        "position": {
+          "x": 2264,
+          "y": 876
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 133,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-pm-swarm",
+        "title": "Board Split or\nZone Lease?",
+        "type": "rectangle",
+        "shape": "diamond",
+        "status": "todo",
+        "position": {
+          "x": 1952,
+          "y": 1018
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 152,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-pm-iso",
+        "title": "Board Isolation\n1 worker / st-* board",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2264,
+          "y": 1033
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 82,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-pm-lease",
+        "title": "claim_zone + Verifier\nScoped lease · QA pass",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2264,
+          "y": 1139
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 232,
+        "height": 82,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-frame-wire",
+        "title": "04 · Page Wireframe Stacks (4 Core Views)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1244
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2480,
+        "height": 396,
+        "color": "#d4b8b2",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-1",
+        "title": "Spatial Canvas View\n[Dropdown] · Cursors · 0 Fit\n24px grid · Frames · Ghosts",
+        "type": "rectangle",
+        "shape": "browser",
+        "status": "todo",
+        "position": {
+          "x": 76,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 200,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-1s",
+        "title": "Primary workspace · 96% canvas · R-Tree 60fps @ 2K nodes",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 76,
+          "y": 1544
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 72,
+        "color": "#e2ebf4",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-2",
+        "title": "Split Prose-to-Canvas\nOutline | Live Plan Graph\nSync highlight · 2-way links",
+        "type": "rectangle",
+        "shape": "browser",
+        "status": "todo",
+        "position": {
+          "x": 686,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 200,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-2s",
+        "title": "Dual pane · Yjs CRDT prose <-> auto-laid spatial cards",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 686,
+          "y": 1544
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 72,
+        "color": "#dfece9",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-3",
+        "title": "Diff Review Queue View\nGhost Batch | Before / After\nA Accept · R Revert · Note",
+        "type": "rectangle",
+        "shape": "browser",
+        "status": "todo",
+        "position": {
+          "x": 1296,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 200,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-3s",
+        "title": "Human review gate · Grouped changeId · Snapshot rollback",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1296,
+          "y": 1544
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 72,
+        "color": "#f7ebd8",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-4",
+        "title": "Mobile Brief\nFocus pin\nOpen diffs\nApprove\nVoice note",
+        "type": "rectangle",
+        "shape": "phone",
+        "status": "todo",
+        "position": {
+          "x": 1926,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 244,
+        "height": 316,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "sx-wf-4s",
+        "title": "Mobile PWA\nQuick triage on go\nPush drift alerts\nRead-first brief",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2240,
+          "y": 1378
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 248,
+        "height": 160,
+        "color": "#f4e4e1",
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-ed6df151-c9ed-45e9-8419-f4a81197e4ea",
+        "source": "sx-masthead",
+        "route": "straight",
+        "target": "sx-legend",
+        "label": "Key",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-cb81b015-9074-4ba6-a944-01279c2ae3d4",
+        "source": "sx-ia-topbar",
+        "route": "straight",
+        "target": "sx-ia-project",
+        "label": "Open",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-a9699d1f-bc88-4ea9-a62b-c68092bf9079",
+        "source": "sx-ia-project",
+        "route": "straight",
+        "target": "sx-ia-boards",
+        "label": "Select",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-3-242512df-0b88-4af9-b6f8-e429c9a97c94",
+        "source": "sx-ia-boards",
+        "route": "straight",
+        "target": "sx-ia-frames",
+        "label": "Drill",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-4-e6eaf14c-f31d-47dc-957e-f98953887f03",
+        "source": "sx-ia-frames",
+        "route": "straight",
+        "target": "sx-ia-search",
+        "label": "Jump",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-5-bcd6b8b1-2280-4125-b15a-84f68eea3421",
+        "source": "sx-ia-search",
+        "route": "straight",
+        "target": "sx-ia-zero",
+        "label": "Focus",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-6-d4e47864-6c5b-4c0a-9280-6778390052d1",
+        "source": "sx-ia-project",
+        "route": "straight",
+        "target": "sx-ia-drop",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-7-546f4bf9-56be-41a4-bdc0-40b787d8434e",
+        "source": "sx-ia-boards",
+        "route": "straight",
+        "target": "sx-ia-ctx",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-8-10ffecb4-a8d0-47ae-ab30-54085264f708",
+        "source": "sx-ia-frames",
+        "route": "straight",
+        "target": "sx-ia-portal",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-9-3f0ab65f-9b64-49ea-852e-80e1d5d01f1d",
+        "source": "sx-ia-search",
+        "route": "straight",
+        "target": "sx-ia-hot",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-10-f204005b-b559-4359-989b-9c8c3bbffbde",
+        "source": "sx-lp-01",
+        "route": "straight",
+        "target": "sx-lp-02",
+        "label": "Draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-11-c9439bd4-1bae-42eb-a259-e122e70f9ec4",
+        "source": "sx-lp-02",
+        "route": "straight",
+        "target": "sx-lp-03",
+        "label": "Parse",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-12-c08597fb-ea09-4dc0-be8d-1fb65b57598d",
+        "source": "sx-lp-03",
+        "route": "straight",
+        "target": "sx-lp-04",
+        "label": "Fork",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-13-0f7e576e-fa2f-4c0b-b95d-79b2f6133c2c",
+        "source": "sx-lp-04",
+        "route": "straight",
+        "target": "sx-lp-05",
+        "label": "Audit",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-14-2c2f3f6e-ab76-4014-ace4-d2a62e9f6eab",
+        "source": "sx-lp-05",
+        "route": "straight",
+        "target": "sx-lp-06",
+        "label": "Pin",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-15-28afb2de-bfa1-4e6a-a464-0218134f33b6",
+        "source": "sx-lp-06",
+        "route": "straight",
+        "target": "sx-lp-07",
+        "label": "Run",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-16-b6324250-3aff-44f9-a69c-4b78492f5218",
+        "source": "sx-lp-07",
+        "route": "straight",
+        "target": "sx-lp-08",
+        "label": "Stage",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-17-bee38b52-efbe-4ff3-9e12-e627e97e39fc",
+        "source": "sx-lp-08",
+        "route": "straight",
+        "target": "sx-lp-09",
+        "label": "Decide",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-18-93100643-6193-4a22-9b56-d95b84425a9e",
+        "source": "sx-lp-09",
+        "route": "straight",
+        "target": "sx-lp-10",
+        "label": "Seal",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-19-0d0358b0-96d1-4d50-a1b2-1fee06135e54",
+        "source": "sx-lp-10",
+        "route": "straight",
+        "target": "sx-lp-11",
+        "label": "Emit",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-20-85c6efeb-ac56-473d-b905-02f4a0b508f3",
+        "source": "sx-lp-11",
+        "route": "straight",
+        "target": "sx-lp-12",
+        "label": "Watch",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-21-0128b2d6-24cc-492c-9e4c-e37edcb978de",
+        "source": "sx-lp-12",
+        "route": "straight",
+        "dashed": true,
+        "target": "sx-lp-01",
+        "label": "Drift",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-22-761e8b1b-eba5-469b-b7ab-01bec2d2efc3",
+        "source": "sx-dg-start",
+        "route": "straight",
+        "target": "sx-dg-d1",
+        "label": "Check",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-23-8c1f56fc-ae3a-4777-8375-5728ab2ad3f1",
+        "source": "sx-dg-d1",
+        "route": "straight",
+        "target": "sx-dg-own",
+        "label": "No",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-24-34b7fd38-5510-4c15-8ffd-4f1f23957ff1",
+        "source": "sx-dg-own",
+        "route": "straight",
+        "target": "sx-dg-amend",
+        "label": "Yes",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-25-71d21a56-8d9c-4ae8-b8ee-521a18333b9f",
+        "source": "sx-dg-own",
+        "route": "straight",
+        "target": "sx-dg-wait",
+        "label": "No",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-26-7cf9bc05-d95f-4461-875f-94fd8a76ef86",
+        "source": "sx-dg-d1",
+        "route": "straight",
+        "target": "sx-dg-prop",
+        "label": "Yes",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-27-061d93b7-ad77-465d-b274-1414aabe28f9",
+        "source": "sx-dg-prop",
+        "route": "straight",
+        "target": "sx-dg-lock",
+        "label": "Guard",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-28-9bfceae6-ede1-48e8-915b-12d7247d2b15",
+        "source": "sx-pm-start",
+        "route": "straight",
+        "target": "sx-pm-d1",
+        "label": "Size",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-29-6223d7d1-baf6-4549-bace-9fee53b5ce45",
+        "source": "sx-pm-d1",
+        "route": "straight",
+        "target": "sx-pm-solo",
+        "label": "No",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-30-f65a2f1c-54b7-4666-b625-dac2097faf92",
+        "source": "sx-pm-solo",
+        "route": "straight",
+        "target": "sx-pm-ship",
+        "label": "Fast",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-31-162e5fed-1eba-4ea2-92e8-c2e38f6deca7",
+        "source": "sx-pm-d1",
+        "route": "straight",
+        "target": "sx-pm-swarm",
+        "label": "Yes",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-32-c476ab05-c46e-47ff-b309-88ac7399621a",
+        "source": "sx-pm-swarm",
+        "route": "straight",
+        "target": "sx-pm-iso",
+        "label": "Split",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-33-7d7e361b-aad7-499c-a0cc-39cfb5b48fa3",
+        "source": "sx-pm-swarm",
+        "route": "straight",
+        "target": "sx-pm-lease",
+        "label": "Lease",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-34-bf6e9557-54b2-48d9-ad27-896b21e575fd",
+        "source": "sx-wf-1",
+        "route": "straight",
+        "target": "sx-wf-2",
+        "label": "Split",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-35-f41ea48e-2113-4d79-961a-1b8246d98517",
+        "source": "sx-wf-2",
+        "route": "straight",
+        "target": "sx-wf-3",
+        "label": "Review",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-36-b79bb6e4-c3bf-4186-b126-bc57ecbb778c",
+        "source": "sx-wf-3",
+        "route": "straight",
+        "target": "sx-wf-4",
+        "label": "Sync",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-37-472cc249-a8be-415b-9490-560c569771e6",
+        "source": "sx-wf-1",
+        "route": "straight",
+        "target": "sx-wf-1s",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-38-8e45ebe8-bb89-4d05-b9f3-e3abf04da44e",
+        "source": "sx-wf-2",
+        "route": "straight",
+        "target": "sx-wf-2s",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-39-19eecf8c-b8fd-44bd-9c28-eed97acc398a",
+        "source": "sx-wf-3",
+        "route": "straight",
+        "target": "sx-wf-3s",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      },
+      {
+        "id": "link-1-40-9b87a284-bb72-4107-8a7f-e66e360d3e83",
+        "source": "sx-wf-4",
+        "route": "straight",
+        "target": "sx-wf-4s",
+        "label": "",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxyn4zxj-t5fhk",
+      "kind": "ghost",
+      "author": "st-ux-w",
+      "createdAt": "2026-12-22T11:49:01.544Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build STRATA st-ux board: single-dropdown IA, 12-step serpentine plan-making loop, 2 diamond decision trees (Draft Governance & Planning Mode), and 4 page wireframe stacks inside sx-frame-root (2560x1680).",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "sx-frame-root",
+            "title": "STRATA — 03 · Plan-Making UX & Collaboration Flows",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2560,
+            "height": 1680,
+            "color": "#d9d4c9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-masthead",
+            "title": "STRATA  ·  03 Plan-Making UX & Collaboration Flows\nSingle-dropdown IA  ·  12-step serpentine loop  ·  Governance & swarm trees  ·  4 wireframe stacks",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 44
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1700,
+            "height": 88,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-legend",
+            "title": "Color Key:  Cobalt #2f5a8c = IA / Swarm  ·  Verdigris #2e6f65 = Accept / Lock\nAmber #c47f2b = Draft / Decision  ·  Terracotta #a84c3d = Risk / Drift / Guard",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1840,
+              "y": 44
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 680,
+            "height": 88,
+            "color": "#e9e5dc",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-frame-ia",
+            "title": "01 · App Navigation & Single Switcher Dropdown IA (Replaces Heavy Sidebar Libraries)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 160
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2480,
+            "height": 272,
+            "color": "#b8c8d8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-topbar",
+            "title": "Top Bar · Single Switcher\nNo permanent sidebar",
+            "type": "rectangle",
+            "shape": "capsule",
+            "status": "todo",
+            "position": {
+              "x": 76,
+              "y": 216
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 280,
+            "height": 133,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-project",
+            "title": "1 · Project Switcher\nSTRATA / Repos · Pin · + New",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 466,
+              "y": 212
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 90,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-boards",
+            "title": "2 · Boards Menu\nst-hub · st-ux · st-data · Live dots",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 916,
+              "y": 212
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 350,
+            "height": 90,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-frames",
+            "title": "3 · Frames & Components\nOutline jump · Filter · Solo frame",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1376,
+              "y": 212
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 370,
+            "height": 90,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-search",
+            "title": "4 · Quick Search (Cmd+K)\nNodes · Decisions · Cross-board",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1856,
+              "y": 212
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 90,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-zero",
+            "title": "Full Canvas\n96% viewport",
+            "type": "rectangle",
+            "shape": "capsule",
+            "status": "todo",
+            "position": {
+              "x": 2296,
+              "y": 216
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 194,
+            "height": 101,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-drop",
+            "title": "Replaces 3-pane tree\nSaves 260–340px width",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 466,
+              "y": 348
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 70,
+            "color": "#e9e5dc",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-ctx",
+            "title": "Board Context Pill\nReview · Apply · Pending count",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 916,
+              "y": 348
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 350,
+            "height": 70,
+            "color": "#e9e5dc",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-portal",
+            "title": "Live Cross-Board Portals\nClick card to jump boards",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1376,
+              "y": 348
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 370,
+            "height": 70,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-ia-hot",
+            "title": "Keyboard First\nCmd+K · 0 Fit · F Focus",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1856,
+              "y": 348
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 70,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-frame-loop",
+            "title": "02 · End-to-End Plan-Making Loop (12-Step Serpentine Flow)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 456
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2480,
+            "height": 334,
+            "color": "#b9c7c4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-01",
+            "title": "01 · Capture Raw Prompt\nVoice, paste or repo issue",
+            "type": "rectangle",
+            "shape": "capsule",
+            "status": "todo",
+            "position": {
+              "x": 76,
+              "y": 514
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 133,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-02",
+            "title": "02 · Outline Brief\nGoals, constraints & scope",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 486,
+              "y": 514
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-03",
+            "title": "03 · Spawn Plan Graph\nAuto-layout frames & nodes",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 896,
+              "y": 514
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-04",
+            "title": "04 · Branch Alternatives\nGhost options A vs B",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1306,
+              "y": 514
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-05",
+            "title": "05 · Tag Risks & Open Qs\nUnknowns & blockers",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1716,
+              "y": 514
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#f4e4e1",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-06",
+            "title": "06 · Human Focus Pin\nMark priority zone (F)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2126,
+              "y": 514
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-07",
+            "title": "07 · Parallel Agent Critique\nIsolated swarm lenses",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2126,
+              "y": 668
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-08",
+            "title": "08 · Review Diffs\nGhost overlay queue",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1716,
+              "y": 668
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-09",
+            "title": "09 · Accept / Edit / Reject\nKey: A accept · R revert",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1306,
+              "y": 668
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-10",
+            "title": "10 · Lock Decisions\nImmutable ADR & rationale",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 896,
+              "y": 668
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-11",
+            "title": "11 · Export Spec / Tickets\nMarkdown · Linear · GitHub",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 486,
+              "y": 668
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 92,
+            "color": "#e9e5dc",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-lp-12",
+            "title": "12 · Track Live Drift\nFile-anchor SHA vs code",
+            "type": "rectangle",
+            "shape": "capsule",
+            "status": "todo",
+            "position": {
+              "x": 76,
+              "y": 668
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 310,
+            "height": 101,
+            "color": "#f4e4e1",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-frame-gov",
+            "title": "03A · Decision Tree — Draft Governance (Pending vs Accepted)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 816
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1220,
+            "height": 400,
+            "color": "#d8c5aa",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-dg-start",
+            "title": "Agent Edit\nTouch node or edge",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 68,
+              "y": 992
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 190,
+            "height": 88,
+            "color": "#e9e5dc",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-dg-d1",
+            "title": "Accepted\nDecision?",
+            "type": "rectangle",
+            "shape": "diamond",
+            "status": "todo",
+            "position": {
+              "x": 336,
+              "y": 944
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 184,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-dg-own",
+            "title": "Own\nDraft?",
+            "type": "rectangle",
+            "shape": "diamond",
+            "status": "todo",
+            "position": {
+              "x": 692,
+              "y": 862
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 228,
+            "height": 152,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-dg-amend",
+            "title": "Amend / Withdraw\nEdit freely (no dup)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1004,
+              "y": 864
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 76,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-dg-wait",
+            "title": "Leave Note Only\nWait for review",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1004,
+              "y": 956
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 72,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-dg-prop",
+            "title": "Propose Ghost Diff\nNever mutate in place",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 692,
+              "y": 1076
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 228,
+            "height": 88,
+            "color": "#f4e4e1",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-dg-lock",
+            "title": "Lock Guard Check\nHuman unlocks to edit",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1004,
+              "y": 1076
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 88,
+            "color": "#f4e4e1",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-frame-mode",
+            "title": "03B · Decision Tree — Planning Mode (Solo vs Multi-Agent Swarm)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1300,
+              "y": 816
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1220,
+            "height": 417,
+            "color": "#b8c8d8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-pm-start",
+            "title": "New Plan\nScope & risk triage",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1328,
+              "y": 992
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 190,
+            "height": 88,
+            "color": "#e9e5dc",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-pm-d1",
+            "title": "Multi-Domain\n& >15 Nodes?",
+            "type": "rectangle",
+            "shape": "diamond",
+            "status": "todo",
+            "position": {
+              "x": 1596,
+              "y": 944
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 184,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-pm-solo",
+            "title": "Solo Fast Outline\n1 agent · 1 board · Low tok",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1952,
+              "y": 872
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 84,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-pm-ship",
+            "title": "Direct Review\nvalidate_board -> Ship",
+            "type": "rectangle",
+            "shape": "capsule",
+            "status": "todo",
+            "position": {
+              "x": 2264,
+              "y": 876
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 133,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-pm-swarm",
+            "title": "Board Split or\nZone Lease?",
+            "type": "rectangle",
+            "shape": "diamond",
+            "status": "todo",
+            "position": {
+              "x": 1952,
+              "y": 1018
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 152,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-pm-iso",
+            "title": "Board Isolation\n1 worker / st-* board",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2264,
+              "y": 1033
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 82,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-pm-lease",
+            "title": "claim_zone + Verifier\nScoped lease · QA pass",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2264,
+              "y": 1139
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 232,
+            "height": 82,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-frame-wire",
+            "title": "04 · Page Wireframe Stacks (4 Core Views)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1244
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2480,
+            "height": 396,
+            "color": "#d4b8b2",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-1",
+            "title": "Spatial Canvas View\n[Dropdown] · Cursors · 0 Fit\n24px grid · Frames · Ghosts",
+            "type": "rectangle",
+            "shape": "browser",
+            "status": "todo",
+            "position": {
+              "x": 76,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 200,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-1s",
+            "title": "Primary workspace · 96% canvas · R-Tree 60fps @ 2K nodes",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 76,
+              "y": 1544
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 72,
+            "color": "#e2ebf4",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-2",
+            "title": "Split Prose-to-Canvas\nOutline | Live Plan Graph\nSync highlight · 2-way links",
+            "type": "rectangle",
+            "shape": "browser",
+            "status": "todo",
+            "position": {
+              "x": 686,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 200,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-2s",
+            "title": "Dual pane · Yjs CRDT prose <-> auto-laid spatial cards",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 686,
+              "y": 1544
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 72,
+            "color": "#dfece9",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-3",
+            "title": "Diff Review Queue View\nGhost Batch | Before / After\nA Accept · R Revert · Note",
+            "type": "rectangle",
+            "shape": "browser",
+            "status": "todo",
+            "position": {
+              "x": 1296,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 200,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-3s",
+            "title": "Human review gate · Grouped changeId · Snapshot rollback",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1296,
+              "y": 1544
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 72,
+            "color": "#f7ebd8",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-4",
+            "title": "Mobile Brief\nFocus pin\nOpen diffs\nApprove\nVoice note",
+            "type": "rectangle",
+            "shape": "phone",
+            "status": "todo",
+            "position": {
+              "x": 1926,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 244,
+            "height": 316,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "sx-wf-4s",
+            "title": "Mobile PWA\nQuick triage on go\nPush drift alerts\nRead-first brief",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2240,
+              "y": 1378
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 248,
+            "height": 160,
+            "color": "#f4e4e1",
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-ed6df151-c9ed-45e9-8419-f4a81197e4ea",
+            "source": "sx-masthead",
+            "route": "straight",
+            "target": "sx-legend",
+            "label": "Key",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-cb81b015-9074-4ba6-a944-01279c2ae3d4",
+            "source": "sx-ia-topbar",
+            "route": "straight",
+            "target": "sx-ia-project",
+            "label": "Open",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-a9699d1f-bc88-4ea9-a62b-c68092bf9079",
+            "source": "sx-ia-project",
+            "route": "straight",
+            "target": "sx-ia-boards",
+            "label": "Select",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-3-242512df-0b88-4af9-b6f8-e429c9a97c94",
+            "source": "sx-ia-boards",
+            "route": "straight",
+            "target": "sx-ia-frames",
+            "label": "Drill",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-4-e6eaf14c-f31d-47dc-957e-f98953887f03",
+            "source": "sx-ia-frames",
+            "route": "straight",
+            "target": "sx-ia-search",
+            "label": "Jump",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-5-bcd6b8b1-2280-4125-b15a-84f68eea3421",
+            "source": "sx-ia-search",
+            "route": "straight",
+            "target": "sx-ia-zero",
+            "label": "Focus",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-6-d4e47864-6c5b-4c0a-9280-6778390052d1",
+            "source": "sx-ia-project",
+            "route": "straight",
+            "target": "sx-ia-drop",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-7-546f4bf9-56be-41a4-bdc0-40b787d8434e",
+            "source": "sx-ia-boards",
+            "route": "straight",
+            "target": "sx-ia-ctx",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-8-10ffecb4-a8d0-47ae-ab30-54085264f708",
+            "source": "sx-ia-frames",
+            "route": "straight",
+            "target": "sx-ia-portal",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-9-3f0ab65f-9b64-49ea-852e-80e1d5d01f1d",
+            "source": "sx-ia-search",
+            "route": "straight",
+            "target": "sx-ia-hot",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-10-f204005b-b559-4359-989b-9c8c3bbffbde",
+            "source": "sx-lp-01",
+            "route": "straight",
+            "target": "sx-lp-02",
+            "label": "Draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-11-c9439bd4-1bae-42eb-a259-e122e70f9ec4",
+            "source": "sx-lp-02",
+            "route": "straight",
+            "target": "sx-lp-03",
+            "label": "Parse",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-12-c08597fb-ea09-4dc0-be8d-1fb65b57598d",
+            "source": "sx-lp-03",
+            "route": "straight",
+            "target": "sx-lp-04",
+            "label": "Fork",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-13-0f7e576e-fa2f-4c0b-b95d-79b2f6133c2c",
+            "source": "sx-lp-04",
+            "route": "straight",
+            "target": "sx-lp-05",
+            "label": "Audit",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-14-2c2f3f6e-ab76-4014-ace4-d2a62e9f6eab",
+            "source": "sx-lp-05",
+            "route": "straight",
+            "target": "sx-lp-06",
+            "label": "Pin",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-15-28afb2de-bfa1-4e6a-a464-0218134f33b6",
+            "source": "sx-lp-06",
+            "route": "straight",
+            "target": "sx-lp-07",
+            "label": "Run",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-16-b6324250-3aff-44f9-a69c-4b78492f5218",
+            "source": "sx-lp-07",
+            "route": "straight",
+            "target": "sx-lp-08",
+            "label": "Stage",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-17-bee38b52-efbe-4ff3-9e12-e627e97e39fc",
+            "source": "sx-lp-08",
+            "route": "straight",
+            "target": "sx-lp-09",
+            "label": "Decide",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-18-93100643-6193-4a22-9b56-d95b84425a9e",
+            "source": "sx-lp-09",
+            "route": "straight",
+            "target": "sx-lp-10",
+            "label": "Seal",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-19-0d0358b0-96d1-4d50-a1b2-1fee06135e54",
+            "source": "sx-lp-10",
+            "route": "straight",
+            "target": "sx-lp-11",
+            "label": "Emit",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-20-85c6efeb-ac56-473d-b905-02f4a0b508f3",
+            "source": "sx-lp-11",
+            "route": "straight",
+            "target": "sx-lp-12",
+            "label": "Watch",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-21-0128b2d6-24cc-492c-9e4c-e37edcb978de",
+            "source": "sx-lp-12",
+            "route": "straight",
+            "dashed": true,
+            "target": "sx-lp-01",
+            "label": "Drift",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-22-761e8b1b-eba5-469b-b7ab-01bec2d2efc3",
+            "source": "sx-dg-start",
+            "route": "straight",
+            "target": "sx-dg-d1",
+            "label": "Check",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-23-8c1f56fc-ae3a-4777-8375-5728ab2ad3f1",
+            "source": "sx-dg-d1",
+            "route": "straight",
+            "target": "sx-dg-own",
+            "label": "No",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-24-34b7fd38-5510-4c15-8ffd-4f1f23957ff1",
+            "source": "sx-dg-own",
+            "route": "straight",
+            "target": "sx-dg-amend",
+            "label": "Yes",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-25-71d21a56-8d9c-4ae8-b8ee-521a18333b9f",
+            "source": "sx-dg-own",
+            "route": "straight",
+            "target": "sx-dg-wait",
+            "label": "No",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-26-7cf9bc05-d95f-4461-875f-94fd8a76ef86",
+            "source": "sx-dg-d1",
+            "route": "straight",
+            "target": "sx-dg-prop",
+            "label": "Yes",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-27-061d93b7-ad77-465d-b274-1414aabe28f9",
+            "source": "sx-dg-prop",
+            "route": "straight",
+            "target": "sx-dg-lock",
+            "label": "Guard",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-28-9bfceae6-ede1-48e8-915b-12d7247d2b15",
+            "source": "sx-pm-start",
+            "route": "straight",
+            "target": "sx-pm-d1",
+            "label": "Size",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-29-6223d7d1-baf6-4549-bace-9fee53b5ce45",
+            "source": "sx-pm-d1",
+            "route": "straight",
+            "target": "sx-pm-solo",
+            "label": "No",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-30-f65a2f1c-54b7-4666-b625-dac2097faf92",
+            "source": "sx-pm-solo",
+            "route": "straight",
+            "target": "sx-pm-ship",
+            "label": "Fast",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-31-162e5fed-1eba-4ea2-92e8-c2e38f6deca7",
+            "source": "sx-pm-d1",
+            "route": "straight",
+            "target": "sx-pm-swarm",
+            "label": "Yes",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-32-c476ab05-c46e-47ff-b309-88ac7399621a",
+            "source": "sx-pm-swarm",
+            "route": "straight",
+            "target": "sx-pm-iso",
+            "label": "Split",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-33-7d7e361b-aad7-499c-a0cc-39cfb5b48fa3",
+            "source": "sx-pm-swarm",
+            "route": "straight",
+            "target": "sx-pm-lease",
+            "label": "Lease",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-34-bf6e9557-54b2-48d9-ad27-896b21e575fd",
+            "source": "sx-wf-1",
+            "route": "straight",
+            "target": "sx-wf-2",
+            "label": "Split",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-35-f41ea48e-2113-4d79-961a-1b8246d98517",
+            "source": "sx-wf-2",
+            "route": "straight",
+            "target": "sx-wf-3",
+            "label": "Review",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-36-b79bb6e4-c3bf-4186-b126-bc57ecbb778c",
+            "source": "sx-wf-3",
+            "route": "straight",
+            "target": "sx-wf-4",
+            "label": "Sync",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-37-472cc249-a8be-415b-9490-560c569771e6",
+            "source": "sx-wf-1",
+            "route": "straight",
+            "target": "sx-wf-1s",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-38-8e45ebe8-bb89-4d05-b9f3-e3abf04da44e",
+            "source": "sx-wf-2",
+            "route": "straight",
+            "target": "sx-wf-2s",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-39-19eecf8c-b8fd-44bd-9c28-eed97acc398a",
+            "source": "sx-wf-3",
+            "route": "straight",
+            "target": "sx-wf-3s",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          },
+          {
+            "id": "link-1-40-9b87a284-bb72-4107-8a7f-e66e360d3e83",
+            "source": "sx-wf-4",
+            "route": "straight",
+            "target": "sx-wf-4s",
+            "label": "",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4zxj-t5fhk",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "sx-frame-root",
+        "sx-masthead",
+        "sx-legend",
+        "sx-frame-ia",
+        "sx-ia-topbar",
+        "sx-ia-project",
+        "sx-ia-boards",
+        "sx-ia-frames",
+        "sx-ia-search",
+        "sx-ia-zero",
+        "sx-ia-drop",
+        "sx-ia-ctx",
+        "sx-ia-portal",
+        "sx-ia-hot",
+        "sx-frame-loop",
+        "sx-lp-01",
+        "sx-lp-02",
+        "sx-lp-03",
+        "sx-lp-04",
+        "sx-lp-05",
+        "sx-lp-06",
+        "sx-lp-07",
+        "sx-lp-08",
+        "sx-lp-09",
+        "sx-lp-10",
+        "sx-lp-11",
+        "sx-lp-12",
+        "sx-frame-gov",
+        "sx-dg-start",
+        "sx-dg-d1",
+        "sx-dg-own",
+        "sx-dg-amend",
+        "sx-dg-wait",
+        "sx-dg-prop",
+        "sx-dg-lock",
+        "sx-frame-mode",
+        "sx-pm-start",
+        "sx-pm-d1",
+        "sx-pm-solo",
+        "sx-pm-ship",
+        "sx-pm-swarm",
+        "sx-pm-iso",
+        "sx-pm-lease",
+        "sx-frame-wire",
+        "sx-wf-1",
+        "sx-wf-1s",
+        "sx-wf-2",
+        "sx-wf-2s",
+        "sx-wf-3",
+        "sx-wf-3s",
+        "sx-wf-4",
+        "sx-wf-4s"
+      ],
+      "affectedEdges": [
+        "link-1-0-ed6df151-c9ed-45e9-8419-f4a81197e4ea",
+        "link-1-1-cb81b015-9074-4ba6-a944-01279c2ae3d4",
+        "link-1-2-a9699d1f-bc88-4ea9-a62b-c68092bf9079",
+        "link-1-3-242512df-0b88-4af9-b6f8-e429c9a97c94",
+        "link-1-4-e6eaf14c-f31d-47dc-957e-f98953887f03",
+        "link-1-5-bcd6b8b1-2280-4125-b15a-84f68eea3421",
+        "link-1-6-d4e47864-6c5b-4c0a-9280-6778390052d1",
+        "link-1-7-546f4bf9-56be-41a4-bdc0-40b787d8434e",
+        "link-1-8-10ffecb4-a8d0-47ae-ab30-54085264f708",
+        "link-1-9-3f0ab65f-9b64-49ea-852e-80e1d5d01f1d",
+        "link-1-10-f204005b-b559-4359-989b-9c8c3bbffbde",
+        "link-1-11-c9439bd4-1bae-42eb-a259-e122e70f9ec4",
+        "link-1-12-c08597fb-ea09-4dc0-be8d-1fb65b57598d",
+        "link-1-13-0f7e576e-fa2f-4c0b-b95d-79b2f6133c2c",
+        "link-1-14-2c2f3f6e-ab76-4014-ace4-d2a62e9f6eab",
+        "link-1-15-28afb2de-bfa1-4e6a-a464-0218134f33b6",
+        "link-1-16-b6324250-3aff-44f9-a69c-4b78492f5218",
+        "link-1-17-bee38b52-efbe-4ff3-9e12-e627e97e39fc",
+        "link-1-18-93100643-6193-4a22-9b56-d95b84425a9e",
+        "link-1-19-0d0358b0-96d1-4d50-a1b2-1fee06135e54",
+        "link-1-20-85c6efeb-ac56-473d-b905-02f4a0b508f3",
+        "link-1-21-0128b2d6-24cc-492c-9e4c-e37edcb978de",
+        "link-1-22-761e8b1b-eba5-469b-b7ab-01bec2d2efc3",
+        "link-1-23-8c1f56fc-ae3a-4777-8375-5728ab2ad3f1",
+        "link-1-24-34b7fd38-5510-4c15-8ffd-4f1f23957ff1",
+        "link-1-25-71d21a56-8d9c-4ae8-b8ee-521a18333b9f",
+        "link-1-26-7cf9bc05-d95f-4461-875f-94fd8a76ef86",
+        "link-1-27-061d93b7-ad77-465d-b274-1414aabe28f9",
+        "link-1-28-9bfceae6-ede1-48e8-915b-12d7247d2b15",
+        "link-1-29-6223d7d1-baf6-4549-bace-9fee53b5ce45",
+        "link-1-30-f65a2f1c-54b7-4666-b625-dac2097faf92",
+        "link-1-31-162e5fed-1eba-4ea2-92e8-c2e38f6deca7",
+        "link-1-32-c476ab05-c46e-47ff-b309-88ac7399621a",
+        "link-1-33-7d7e361b-aad7-499c-a0cc-39cfb5b48fa3",
+        "link-1-34-bf6e9557-54b2-48d9-ad27-896b21e575fd",
+        "link-1-35-f41ea48e-2113-4d79-961a-1b8246d98517",
+        "link-1-36-b79bb6e4-c3bf-4186-b126-bc57ecbb778c",
+        "link-1-37-472cc249-a8be-415b-9490-560c569771e6",
+        "link-1-38-8e45ebe8-bb89-4d05-b9f3-e3abf04da44e",
+        "link-1-39-19eecf8c-b8fd-44bd-9c28-eed97acc398a",
+        "link-1-40-9b87a284-bb72-4107-8a7f-e66e360d3e83"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "sx-frame-root",
+        "sx-masthead",
+        "sx-legend",
+        "sx-frame-ia",
+        "sx-ia-topbar",
+        "sx-ia-project",
+        "sx-ia-boards",
+        "sx-ia-frames",
+        "sx-ia-search",
+        "sx-ia-zero",
+        "sx-ia-drop",
+        "sx-ia-ctx",
+        "sx-ia-portal",
+        "sx-ia-hot",
+        "sx-frame-loop",
+        "sx-lp-01",
+        "sx-lp-02",
+        "sx-lp-03",
+        "sx-lp-04",
+        "sx-lp-05",
+        "sx-lp-06",
+        "sx-lp-07",
+        "sx-lp-08",
+        "sx-lp-09",
+        "sx-lp-10",
+        "sx-lp-11",
+        "sx-lp-12",
+        "sx-frame-gov",
+        "sx-dg-start",
+        "sx-dg-d1",
+        "sx-dg-own",
+        "sx-dg-amend",
+        "sx-dg-wait",
+        "sx-dg-prop",
+        "sx-dg-lock",
+        "sx-frame-mode",
+        "sx-pm-start",
+        "sx-pm-d1",
+        "sx-pm-solo",
+        "sx-pm-ship",
+        "sx-pm-swarm",
+        "sx-pm-iso",
+        "sx-pm-lease",
+        "sx-frame-wire",
+        "sx-wf-1",
+        "sx-wf-1s",
+        "sx-wf-2",
+        "sx-wf-2s",
+        "sx-wf-3",
+        "sx-wf-3s",
+        "sx-wf-4",
+        "sx-wf-4s"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-ed6df151-c9ed-45e9-8419-f4a81197e4ea",
+        "link-1-1-cb81b015-9074-4ba6-a944-01279c2ae3d4",
+        "link-1-2-a9699d1f-bc88-4ea9-a62b-c68092bf9079",
+        "link-1-3-242512df-0b88-4af9-b6f8-e429c9a97c94",
+        "link-1-4-e6eaf14c-f31d-47dc-957e-f98953887f03",
+        "link-1-5-bcd6b8b1-2280-4125-b15a-84f68eea3421",
+        "link-1-6-d4e47864-6c5b-4c0a-9280-6778390052d1",
+        "link-1-7-546f4bf9-56be-41a4-bdc0-40b787d8434e",
+        "link-1-8-10ffecb4-a8d0-47ae-ab30-54085264f708",
+        "link-1-9-3f0ab65f-9b64-49ea-852e-80e1d5d01f1d",
+        "link-1-10-f204005b-b559-4359-989b-9c8c3bbffbde",
+        "link-1-11-c9439bd4-1bae-42eb-a259-e122e70f9ec4",
+        "link-1-12-c08597fb-ea09-4dc0-be8d-1fb65b57598d",
+        "link-1-13-0f7e576e-fa2f-4c0b-b95d-79b2f6133c2c",
+        "link-1-14-2c2f3f6e-ab76-4014-ace4-d2a62e9f6eab",
+        "link-1-15-28afb2de-bfa1-4e6a-a464-0218134f33b6",
+        "link-1-16-b6324250-3aff-44f9-a69c-4b78492f5218",
+        "link-1-17-bee38b52-efbe-4ff3-9e12-e627e97e39fc",
+        "link-1-18-93100643-6193-4a22-9b56-d95b84425a9e",
+        "link-1-19-0d0358b0-96d1-4d50-a1b2-1fee06135e54",
+        "link-1-20-85c6efeb-ac56-473d-b905-02f4a0b508f3",
+        "link-1-21-0128b2d6-24cc-492c-9e4c-e37edcb978de",
+        "link-1-22-761e8b1b-eba5-469b-b7ab-01bec2d2efc3",
+        "link-1-23-8c1f56fc-ae3a-4777-8375-5728ab2ad3f1",
+        "link-1-24-34b7fd38-5510-4c15-8ffd-4f1f23957ff1",
+        "link-1-25-71d21a56-8d9c-4ae8-b8ee-521a18333b9f",
+        "link-1-26-7cf9bc05-d95f-4461-875f-94fd8a76ef86",
+        "link-1-27-061d93b7-ad77-465d-b274-1414aabe28f9",
+        "link-1-28-9bfceae6-ede1-48e8-915b-12d7247d2b15",
+        "link-1-29-6223d7d1-baf6-4549-bace-9fee53b5ce45",
+        "link-1-30-f65a2f1c-54b7-4666-b625-dac2097faf92",
+        "link-1-31-162e5fed-1eba-4ea2-92e8-c2e38f6deca7",
+        "link-1-32-c476ab05-c46e-47ff-b309-88ac7399621a",
+        "link-1-33-7d7e361b-aad7-499c-a0cc-39cfb5b48fa3",
+        "link-1-34-bf6e9557-54b2-48d9-ad27-896b21e575fd",
+        "link-1-35-f41ea48e-2113-4d79-961a-1b8246d98517",
+        "link-1-36-b79bb6e4-c3bf-4186-b126-bc57ecbb778c",
+        "link-1-37-472cc249-a8be-415b-9490-560c569771e6",
+        "link-1-38-8e45ebe8-bb89-4d05-b9f3-e3abf04da44e",
+        "link-1-39-19eecf8c-b8fd-44bd-9c28-eed97acc398a",
+        "link-1-40-9b87a284-bb72-4107-8a7f-e66e360d3e83"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyn4zxj-t5fhk"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "sx-ia-project"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "sx-lp-08"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "sx-dg-d1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 6,
+      "nodes": [
+        "bdf2407f-7dcb-47db-b915-dfd50c0a8d5b"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 7,
+      "nodes": [
+        "b72fc697-10c6-48f1-9cb9-019ffc42ba75"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 8,
+      "nodes": [
+        "1e97e847-a19e-4798-bc62-2ed5bea6e614"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 9,
+      "nodes": [
+        "1e97e847-a19e-4798-bc62-2ed5bea6e614"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 10,
+      "nodes": [
+        "1e97e847-a19e-4798-bc62-2ed5bea6e614"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 11,
+      "nodes": [
+        "1e97e847-a19e-4798-bc62-2ed5bea6e614"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 12,
+      "nodes": [
+        "b72fc697-10c6-48f1-9cb9-019ffc42ba75"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 13,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "bdf2407f-7dcb-47db-b915-dfd50c0a8d5b"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-22T17:07:51.214Z"
+}

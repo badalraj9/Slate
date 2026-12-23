@@ -1,0 +1,1999 @@
+{
+  "schemaVersion": 1,
+  "boardId": "brand-dir",
+  "name": "brand-dir",
+  "revision": 15,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "cb-frame-root",
+        "title": "Maison Calder — Brand & Editorial Identity (Measured in centuries.)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2240,
+        "height": 1690,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-masthead",
+        "title": "MAISON CALDER  ·  Geneva × Kyoto Independent Mechanical Watchmaking  ·  \"Measured in centuries.\"  ·  Return to Master Hub",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 48
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2120,
+        "height": 58,
+        "color": "#12151a",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-hdr-palette",
+        "title": "01 · BRAND PALETTE — 7 MAISON TOKENS (WCAG VERIFIED)",
+        "type": "text",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 640
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 580,
+        "height": 53,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-swatch-slate",
+        "title": "Midnight Slate\n#12151a\nGround & Dial Void\n16.2:1 vs Alabaster",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 717
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjhryq-5u8y",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:19:13.106Z",
+            "kind": "finding",
+            "text": "Palette rule: 60% Warm Alabaster (#f4f1ea) / Midnight Slate (#12151a) alternation by page chapter, 25% Titanium Silver / Smoked Walnut neutrals, 10% Blued Steel interactive cues, <=5% Brushed Rose Gold accents. All paired text passes WCAG AA+ (16.2:1 primary, 6.8:1 accent on dark).",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 284,
+        "height": 166,
+        "color": "#12151a",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-swatch-alabaster",
+        "title": "Warm Alabaster\n#f4f1ea\nEditorial Paper & Plaster\n16.2:1 vs Slate",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 366,
+          "y": 717
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 284,
+        "height": 166,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-swatch-rosegold",
+        "title": "Brushed Rose Gold\n#c29572\nHands, Rotor & Accents\n6.8:1 vs Slate",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 672,
+          "y": 684
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 284,
+        "height": 166,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-swatch-blued",
+        "title": "Blued Steel\n#253c59\nThermal Screws & Links\n10.0:1 vs Alabaster",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 978,
+          "y": 684
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 284,
+        "height": 166,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-swatch-titanium",
+        "title": "Titanium Silver\n#9da4ad\nBridges, Rules & Specs\n7.3:1 vs Slate",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1284,
+          "y": 684
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 284,
+        "height": 166,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-swatch-walnut",
+        "title": "Smoked Walnut\n#2e2520\nSalon, Bench & Box Wood\n13.3:1 vs Alabaster",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1590,
+          "y": 684
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 284,
+        "height": 166,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-swatch-sage",
+        "title": "Sage Moss\n#6e7b70\nCOSC Verified & Kyoto\n3.9:1 vs Alabaster",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1896,
+          "y": 684
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjvo3-88tj",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:20:51.219Z",
+            "kind": "warning",
+            "text": "Contrast note: Sage Moss (#6e7b70) is 3.9:1 vs Alabaster and 4.1:1 vs Slate — use strictly for badges, borders, large labels, and COSC status pills (>=3:1 UI/large text), not body copy <18px.",
+            "revision": 14
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 284,
+        "height": 166,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-hdr-type",
+        "title": "02 · TYPOGRAPHY & HIERARCHY — SERIF · GROTESK · MONO",
+        "type": "text",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 907
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 600,
+        "height": 53,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-typo-display",
+        "title": "Display Serif — Cormorant Garamond\nWeights 300 / 400 / 500 · Hero 64–88px · Tracking -0.02em\nEditorial headlines, caliber Roman numerals & dossier covers",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 984
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjhrzj-kns9",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:19:13.135Z",
+            "kind": "finding",
+            "text": "Type scale (1.250 Major Third, base 16px): Display Hero 72px/1.05 Cormorant Garamond 300; Section H2 40px/1.15; Card Title 20px/1.25 Inter 500; Body 16px/1.65 Inter 400; Spec/COSC 13px/1.4 JetBrains Mono tabular-nums.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 162,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-typo-body",
+        "title": "Grotesk Body — Inter\nWeights 400 / 500 · Body 15–17px · Line-height 1.65\nLong-form provenance essays, UI labels & salon concierge copy",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 790,
+          "y": 928
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 162,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-typo-mono",
+        "title": "Chronometer Mono — JetBrains Mono\nTabular Lining Numerals · 12–14px · Tracking +0.06em\nCOSC rates (-1/+2 s/d), serial IDs, bph & escrow ledgers",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1520,
+          "y": 928
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 162,
+        "color": "#12151a",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-hdr-calibers",
+        "title": "03 · CALIBER LINEUP — IN-HOUSE MANUFACTURE SERIES",
+        "type": "text",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 1170
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 560,
+        "height": 53,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-cal-mc01",
+        "title": "MC-01 Automatic\n22k Micro-Rotor · 72h\n38mm Gr.5 Titanium\n45 Pieces / Year",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 1247
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 384,
+        "height": 164,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-cal-mc02",
+        "title": "MC-02 Flying Tourbillon\nSingle-Bridge Cage · 80h\n39mm Platinum / Rose Gold\n18 Pieces / Year",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 494,
+          "y": 1247
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjhs09-xd2y",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:19:13.161Z",
+            "kind": "finding",
+            "text": "Annual output capped at 101 numbered timepieces across all 5 lines (MC-01: 45, MC-02: 18, MC-03: 25, MC-04: 10, Bespoke: 3). Every movement carries a unique hand-engraved serial linked to its NFC Digital Passport and 15-day COSC test plate.",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 384,
+        "height": 164,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-cal-mc03",
+        "title": "MC-03 Dual-Zone Worldtime\n24-City Enamel Ring · 68h\n40mm Brushed Titanium\n25 Pieces / Year",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 928,
+          "y": 1168
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 384,
+        "height": 164,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-cal-mc04",
+        "title": "MC-04 Perpetual Regulator\nHand-Guilloche Dial · 96h\n40.5mm 18k Rose Gold\n10 Pieces / Year",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1362,
+          "y": 1168
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 384,
+        "height": 164,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-cal-bespoke",
+        "title": "Bespoke Piece Unique\nCommissioned Complication\nPrivate Client Engraving\n3 Commissions / Year",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1796,
+          "y": 1168
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 384,
+        "height": 164,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-hdr-voice",
+        "title": "04 · VOICE, COPY & UNBOXING RITUAL — EDITORIAL RESTRAINT",
+        "type": "text",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 1435
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 600,
+        "height": 53,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-voice-hero",
+        "title": "Hero Headline & Tagline\n\"Measured in centuries.\"\nQuiet confidence, zero urgency.\nNo countdowns, no discount copy.",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 1512
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 485,
+        "height": 166,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-voice-dossier",
+        "title": "Allocation Dossier Tone\nPersonal correspondence, not checkout.\nTransparent 40/60 escrow schedule\nand named Geneva / Kyoto advisor.",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 605,
+          "y": 1512
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 485,
+        "height": 166,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-voice-signature",
+        "title": "Horologist Signature Cards\nCotton-rag numbered card signed by\nthe master watchmaker, pairing\nCOSC 5-position test sheets.",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1150,
+          "y": 1410
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 485,
+        "height": 166,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "cb-voice-box",
+        "title": "Kyoto Lacquered Presentation Box\nUrushi-finished smoked walnut chest,\nlinen watch roll, walnut 10x loupe\nand sealed NFC digital passport.",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1695,
+          "y": 1410
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjhs0v-t1lh",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:19:13.183Z",
+            "kind": "finding",
+            "text": "Copy prohibition list: never use \"limited time\", \"buy now\", \"hurry\", exclamation marks, or promotional badges. Primary CTAs read \"Request Allocation\", \"Enter the Vault\", or \"Arrange Private Viewing\".",
+            "revision": 5
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 485,
+        "height": 166,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-c64d84c4-tfvf",
+        "title": "01 · Hero Watch — MC-02 Flying Tourbillon",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 154
+        },
+        "humanNotes": "ART DIRECTION — HERO CAMPAIGN (4:3)\nSubject: MC-02 Flying Tourbillon in brushed Grade 5 titanium, radial sunburst Midnight Slate (#12151a) guilloche dial, brushed rose-gold (#c29572) baton indices and lance hands, 4 o’clock flying tourbillon cage with blued steel screws and ruby jewel, hand-stitched espresso alligator strap.\nLighting: Low-angle warm raking key light highlighting brushed lug chamfers and guilloche facets against matte dark slate stone; controlled chiaroscuro falloff.\nUse: Storefront hero banner (full-bleed), allocation dossier cover, press lookbook spread. Keep logo/text off dial face.",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjg0y-bqua",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:20:30.946Z",
+            "kind": "finding",
+            "text": "Hero watch photo check: verify crop keeps the 4 o’clock tourbillon cage and rose-gold lance hands unobstructed inside 16:9 desktop and 4:5 mobile viewports.",
+            "revision": 10
+          }
+        ],
+        "fileAnchors": [],
+        "assetSlot": "asset-hero-watch-c64d84c4",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjjftd-qb7sy",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-6c7772b9-5ojn",
+        "title": "02 · Craft Flat-Lay — Smoked Walnut Watchmaker Bench",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 588,
+          "y": 154
+        },
+        "humanNotes": "ART DIRECTION — MANUFACTURE STORY (4:3)\nSubject: Overhead flat-lay on smoked walnut (#2e2520) bench featuring separated Côtes de Genève bridges around a perlage mainplate, loose thermally blued (#253c59) screws, brass jewel tray with rubies and gears, turned walnut/brass 10x loupe, empty brushed rose-gold case ring, navy & espresso alligator straps, steel tweezers, screwdriver, dusting brush.\nLighting: Diffused natural north-window side light revealing wood grain and metal bevels.\nUse: Manufacture chapter, Bespoke Configurator strap/metal pairing moodboard, Collector Dossier insert.",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjg1j-ne4f",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:20:30.967Z",
+            "kind": "finding",
+            "text": "Bench flat-lay photo check: pair with interactive hotspot callouts for Côtes de Genève bridges, thermally blued screws, and rose-gold case ring in the Craftsmanship section.",
+            "revision": 11
+          }
+        ],
+        "fileAnchors": [],
+        "assetSlot": "asset-caliber-flatlay-6c7772b9",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjjfuu-n2eob",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-388080e7-l3yg",
+        "title": "03 · Movement Macro — Micro-Rotor Exhibition Caseback",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 1116,
+          "y": 154
+        },
+        "humanNotes": "ART DIRECTION — CALIBER & FINISHING MACRO (4:3)\nSubject: Close-up sapphire exhibition caseback resting on dark veined slate/marble. Shows linear Côtes de Genève bridges with beveled anglage, thermally blued screws (#253c59), gold gear train with ruby jewels in countersunk sinks, perlage baseplate, and a 22k brushed rose-gold (#c29572) wave-guilloche micro-rotor.\nLighting: Crisp axial studio softbox to cleanly separate brushed stripes, specular chamfers, and rotor engraving without blown glare.\nUse: Caliber spec detail pages, 20x watchmaker loupe inspection demo, COSC certification dossier.",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjg28-ku59",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:20:30.992Z",
+            "kind": "finding",
+            "text": "Movement macro photo check: serve high-res tile pyramid for the 20x watchmaker loupe zoom component documented on board ui-design.",
+            "revision": 12
+          }
+        ],
+        "fileAnchors": [],
+        "assetSlot": "asset-movement-macro-388080e7",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjjfww-r4s7e",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-cebeeca5-1pc6",
+        "title": "04 · Salon Interior — Geneva × Kyoto Private Lounge",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 1644,
+          "y": 154
+        },
+        "humanNotes": "ART DIRECTION — SALON ARCHITECTURE (4:3)\nSubject: Private collector salon overlooking Lake Geneva. Warm alabaster (#f4f1ea) limewash plaster walls & ceiling, floor-to-ceiling sheer linen drapes, charred smoked-walnut (#2e2520) pilasters framing four recessed dark-stone vitrine niches with museum pin spots, monolithic travertine table, pair of walnut & espresso leather armchairs, wide-plank pale oak floor.\nLighting: Soft diffused morning lakeside daylight balanced with warm 2700K recessed vitrine spots.\nUse: Private Salons booking page (Geneva & Kyoto), VIP appointment confirmation email, brand book architecture chapter.",
+        "agentNotes": [
+          {
+            "id": "note-mxxjjg2u-vi8n",
+            "author": "horo-brand",
+            "createdAt": "2026-12-21T17:20:31.014Z",
+            "kind": "finding",
+            "text": "Salon interior photo check: reference alabaster limewash (#f4f1ea) and smoked walnut (#2e2520) lighting palette for both Geneva lakeside and Kyoto Higashiyama private salons.",
+            "revision": 13
+          }
+        ],
+        "fileAnchors": [],
+        "assetSlot": "asset-salon-interior-cebeeca5",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjjfzw-571na",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-3d86a790-6ac6-499e-a8fc-dcef42bea726",
+        "source": "cb-typo-display",
+        "route": "straight",
+        "target": "cb-typo-body",
+        "label": "pairs",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-26e309d6-5d88-4a0a-ad9b-64b33323530c",
+        "source": "cb-typo-body",
+        "route": "straight",
+        "target": "cb-typo-mono",
+        "label": "metrics",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-37f99750-7c62-455c-8948-949f1803fd2d",
+        "source": "cb-swatch-blued",
+        "route": "straight",
+        "target": "cb-typo-body",
+        "label": "UI text",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-3-51fc154a-94cf-4f03-ba4a-1708e043756d",
+        "source": "cb-swatch-sage",
+        "route": "elbow",
+        "target": "cb-typo-mono",
+        "label": "COSC pass",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-4-aa74e270-3a90-47bb-b34c-f3162083cb0b",
+        "source": "cb-typo-body",
+        "route": "straight",
+        "target": "cb-cal-mc03",
+        "label": "spec",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-5-aa25acb6-97ae-4173-88f9-f94bee0c9d53",
+        "source": "cb-typo-mono",
+        "route": "straight",
+        "target": "cb-cal-bespoke",
+        "label": "serial",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-6-5c30ed2a-bf86-47da-8e43-653724b30662",
+        "source": "cb-cal-mc01",
+        "route": "straight",
+        "target": "cb-cal-mc02",
+        "label": "tier 2",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-7-a185a7ef-8542-4e3c-8636-128c9c313f07",
+        "source": "cb-cal-mc02",
+        "route": "straight",
+        "target": "cb-cal-mc03",
+        "label": "travel",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-8-e5ed4b62-975d-4418-8a0b-087ad1d36ccc",
+        "source": "cb-cal-mc03",
+        "route": "straight",
+        "target": "cb-cal-mc04",
+        "label": "high",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-9-28f18791-93cf-490b-a5eb-16415256c6e8",
+        "source": "cb-cal-mc04",
+        "route": "straight",
+        "target": "cb-cal-bespoke",
+        "label": "unique",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-10-9552510e-0482-441e-9da8-de5ae5ec47a0",
+        "source": "cb-voice-hero",
+        "route": "straight",
+        "target": "cb-voice-dossier",
+        "label": "inquire",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-11-f6d5cdf7-f677-4b4f-9447-23bf8160dfbc",
+        "source": "cb-voice-dossier",
+        "route": "straight",
+        "target": "cb-voice-signature",
+        "label": "certify",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-12-bee08a35-0b84-4318-b231-f807c45a2f0a",
+        "source": "cb-voice-signature",
+        "route": "straight",
+        "target": "cb-voice-box",
+        "label": "deliver",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-13-8c62bdad-9603-4215-b2f0-e12426b0a305",
+        "source": "cb-cal-mc04",
+        "route": "elbow",
+        "target": "cb-voice-signature",
+        "label": "signed",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      },
+      {
+        "id": "link-1-14-aa0cfcf5-7244-4c57-be3e-6362e7ad6bc0",
+        "source": "cb-cal-bespoke",
+        "route": "elbow",
+        "target": "cb-voice-box",
+        "label": "ritual",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjhrv6-wk24f",
+        "ghost": true
+      }
+    ],
+    "assets": {
+      "asset-hero-watch-c64d84c4": {
+        "slot": "asset-hero-watch-c64d84c4",
+        "path": "assets/asset-hero-watch-c64d84c4/c64d84c49587baba1eff033e8f3087f9bd461ba84392d6663ebd4481c1a08e7d.jpg",
+        "mime": "image/jpeg",
+        "size": 622561,
+        "width": 488,
+        "height": 366,
+        "hash": "c64d84c49587baba1eff033e8f3087f9bd461ba84392d6663ebd4481c1a08e7d",
+        "rationale": "Primary editorial hero photograph establishing Maison Calder visual direction: brushed titanium, midnight slate guilloche, rose gold hands, open-worked flying tourbillon."
+      },
+      "asset-caliber-flatlay-6c7772b9": {
+        "slot": "asset-caliber-flatlay-6c7772b9",
+        "path": "assets/asset-caliber-flatlay-6c7772b9/6c7772b9312f12e6b386fc911a109a86c11d9e7412d6b5c773a4f33bdae1cb0f.jpg",
+        "mime": "image/jpeg",
+        "size": 871447,
+        "width": 488,
+        "height": 366,
+        "hash": "6c7772b9312f12e6b386fc911a109a86c11d9e7412d6b5c773a4f33bdae1cb0f",
+        "rationale": "Overhead atelier craft composition demonstrating Swiss mechanical rigor and raw materials (blued screws, rubies, rose-gold case ring, Côtes de Genève bridges)."
+      },
+      "asset-movement-macro-388080e7": {
+        "slot": "asset-movement-macro-388080e7",
+        "path": "assets/asset-movement-macro-388080e7/388080e750500454c3a915b2dd5074830b850c150b41a8b68dfd8e375bbcb170.jpg",
+        "mime": "image/jpeg",
+        "size": 664123,
+        "width": 488,
+        "height": 366,
+        "hash": "388080e750500454c3a915b2dd5074830b850c150b41a8b68dfd8e375bbcb170",
+        "rationale": "Exhibition sapphire caseback macro highlighting hand-finishing standards: linear Côtes de Genève, anglage bevels, blued steel screws, and 22k rose-gold wave-guilloche micro-rotor."
+      },
+      "asset-salon-interior-cebeeca5": {
+        "slot": "asset-salon-interior-cebeeca5",
+        "path": "assets/asset-salon-interior-cebeeca5/cebeeca5a3159c9723f7f375783e78cba57fd906a99ca92478b01a518e1538b8.jpg",
+        "mime": "image/jpeg",
+        "size": 593726,
+        "width": 488,
+        "height": 366,
+        "hash": "cebeeca5a3159c9723f7f375783e78cba57fd906a99ca92478b01a518e1538b8",
+        "rationale": "Architectural expression of the Geneva × Kyoto private collector salon uniting alabaster limewash plaster, smoked walnut millwork, travertine plinth, and daylight serenity."
+      }
+    }
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxxjhrv6-wk24f",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:19:12.978Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build Maison Calder Brand Identity Foundation (palette, typography, calibers, voice & unboxing ritual) leaving y:120..580 clear for 4 editorial photographs.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "cb-frame-root",
+            "title": "Maison Calder — Brand & Editorial Identity (Measured in centuries.)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2240,
+            "height": 1690,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-masthead",
+            "title": "MAISON CALDER  ·  Geneva × Kyoto Independent Mechanical Watchmaking  ·  \"Measured in centuries.\"  ·  Return to Master Hub",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 48
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2120,
+            "height": 58,
+            "color": "#12151a",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-hdr-palette",
+            "title": "01 · BRAND PALETTE — 7 MAISON TOKENS (WCAG VERIFIED)",
+            "type": "text",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 640
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 580,
+            "height": 53,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-swatch-slate",
+            "title": "Midnight Slate\n#12151a\nGround & Dial Void\n16.2:1 vs Alabaster",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 717
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 284,
+            "height": 166,
+            "color": "#12151a",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-swatch-alabaster",
+            "title": "Warm Alabaster\n#f4f1ea\nEditorial Paper & Plaster\n16.2:1 vs Slate",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 366,
+              "y": 717
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 284,
+            "height": 166,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-swatch-rosegold",
+            "title": "Brushed Rose Gold\n#c29572\nHands, Rotor & Accents\n6.8:1 vs Slate",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 672,
+              "y": 684
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 284,
+            "height": 166,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-swatch-blued",
+            "title": "Blued Steel\n#253c59\nThermal Screws & Links\n10.0:1 vs Alabaster",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 978,
+              "y": 684
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 284,
+            "height": 166,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-swatch-titanium",
+            "title": "Titanium Silver\n#9da4ad\nBridges, Rules & Specs\n7.3:1 vs Slate",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1284,
+              "y": 684
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 284,
+            "height": 166,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-swatch-walnut",
+            "title": "Smoked Walnut\n#2e2520\nSalon, Bench & Box Wood\n13.3:1 vs Alabaster",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1590,
+              "y": 684
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 284,
+            "height": 166,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-swatch-sage",
+            "title": "Sage Moss\n#6e7b70\nCOSC Verified & Kyoto\n3.9:1 vs Alabaster",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1896,
+              "y": 684
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 284,
+            "height": 166,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-hdr-type",
+            "title": "02 · TYPOGRAPHY & HIERARCHY — SERIF · GROTESK · MONO",
+            "type": "text",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 907
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 600,
+            "height": 53,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-typo-display",
+            "title": "Display Serif — Cormorant Garamond\nWeights 300 / 400 / 500 · Hero 64–88px · Tracking -0.02em\nEditorial headlines, caliber Roman numerals & dossier covers",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 984
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 162,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-typo-body",
+            "title": "Grotesk Body — Inter\nWeights 400 / 500 · Body 15–17px · Line-height 1.65\nLong-form provenance essays, UI labels & salon concierge copy",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 790,
+              "y": 928
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 162,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-typo-mono",
+            "title": "Chronometer Mono — JetBrains Mono\nTabular Lining Numerals · 12–14px · Tracking +0.06em\nCOSC rates (-1/+2 s/d), serial IDs, bph & escrow ledgers",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1520,
+              "y": 928
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 162,
+            "color": "#12151a",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-hdr-calibers",
+            "title": "03 · CALIBER LINEUP — IN-HOUSE MANUFACTURE SERIES",
+            "type": "text",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 1170
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 560,
+            "height": 53,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-cal-mc01",
+            "title": "MC-01 Automatic\n22k Micro-Rotor · 72h\n38mm Gr.5 Titanium\n45 Pieces / Year",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 1247
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 384,
+            "height": 164,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-cal-mc02",
+            "title": "MC-02 Flying Tourbillon\nSingle-Bridge Cage · 80h\n39mm Platinum / Rose Gold\n18 Pieces / Year",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 494,
+              "y": 1247
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 384,
+            "height": 164,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-cal-mc03",
+            "title": "MC-03 Dual-Zone Worldtime\n24-City Enamel Ring · 68h\n40mm Brushed Titanium\n25 Pieces / Year",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 928,
+              "y": 1168
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 384,
+            "height": 164,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-cal-mc04",
+            "title": "MC-04 Perpetual Regulator\nHand-Guilloche Dial · 96h\n40.5mm 18k Rose Gold\n10 Pieces / Year",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1362,
+              "y": 1168
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 384,
+            "height": 164,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-cal-bespoke",
+            "title": "Bespoke Piece Unique\nCommissioned Complication\nPrivate Client Engraving\n3 Commissions / Year",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1796,
+              "y": 1168
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 384,
+            "height": 164,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-hdr-voice",
+            "title": "04 · VOICE, COPY & UNBOXING RITUAL — EDITORIAL RESTRAINT",
+            "type": "text",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 1435
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 600,
+            "height": 53,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-voice-hero",
+            "title": "Hero Headline & Tagline\n\"Measured in centuries.\"\nQuiet confidence, zero urgency.\nNo countdowns, no discount copy.",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 1512
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 485,
+            "height": 166,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-voice-dossier",
+            "title": "Allocation Dossier Tone\nPersonal correspondence, not checkout.\nTransparent 40/60 escrow schedule\nand named Geneva / Kyoto advisor.",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 605,
+              "y": 1512
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 485,
+            "height": 166,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-voice-signature",
+            "title": "Horologist Signature Cards\nCotton-rag numbered card signed by\nthe master watchmaker, pairing\nCOSC 5-position test sheets.",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1150,
+              "y": 1410
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 485,
+            "height": 166,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "cb-voice-box",
+            "title": "Kyoto Lacquered Presentation Box\nUrushi-finished smoked walnut chest,\nlinen watch roll, walnut 10x loupe\nand sealed NFC digital passport.",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1695,
+              "y": 1410
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 485,
+            "height": 166,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-3d86a790-6ac6-499e-a8fc-dcef42bea726",
+            "source": "cb-typo-display",
+            "route": "straight",
+            "target": "cb-typo-body",
+            "label": "pairs",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-26e309d6-5d88-4a0a-ad9b-64b33323530c",
+            "source": "cb-typo-body",
+            "route": "straight",
+            "target": "cb-typo-mono",
+            "label": "metrics",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-37f99750-7c62-455c-8948-949f1803fd2d",
+            "source": "cb-swatch-blued",
+            "route": "straight",
+            "target": "cb-typo-body",
+            "label": "UI text",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-3-51fc154a-94cf-4f03-ba4a-1708e043756d",
+            "source": "cb-swatch-sage",
+            "route": "elbow",
+            "target": "cb-typo-mono",
+            "label": "COSC pass",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-4-aa74e270-3a90-47bb-b34c-f3162083cb0b",
+            "source": "cb-typo-body",
+            "route": "straight",
+            "target": "cb-cal-mc03",
+            "label": "spec",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-5-aa25acb6-97ae-4173-88f9-f94bee0c9d53",
+            "source": "cb-typo-mono",
+            "route": "straight",
+            "target": "cb-cal-bespoke",
+            "label": "serial",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-6-5c30ed2a-bf86-47da-8e43-653724b30662",
+            "source": "cb-cal-mc01",
+            "route": "straight",
+            "target": "cb-cal-mc02",
+            "label": "tier 2",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-7-a185a7ef-8542-4e3c-8636-128c9c313f07",
+            "source": "cb-cal-mc02",
+            "route": "straight",
+            "target": "cb-cal-mc03",
+            "label": "travel",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-8-e5ed4b62-975d-4418-8a0b-087ad1d36ccc",
+            "source": "cb-cal-mc03",
+            "route": "straight",
+            "target": "cb-cal-mc04",
+            "label": "high",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-9-28f18791-93cf-490b-a5eb-16415256c6e8",
+            "source": "cb-cal-mc04",
+            "route": "straight",
+            "target": "cb-cal-bespoke",
+            "label": "unique",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-10-9552510e-0482-441e-9da8-de5ae5ec47a0",
+            "source": "cb-voice-hero",
+            "route": "straight",
+            "target": "cb-voice-dossier",
+            "label": "inquire",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-11-f6d5cdf7-f677-4b4f-9447-23bf8160dfbc",
+            "source": "cb-voice-dossier",
+            "route": "straight",
+            "target": "cb-voice-signature",
+            "label": "certify",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-12-bee08a35-0b84-4318-b231-f807c45a2f0a",
+            "source": "cb-voice-signature",
+            "route": "straight",
+            "target": "cb-voice-box",
+            "label": "deliver",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-13-8c62bdad-9603-4215-b2f0-e12426b0a305",
+            "source": "cb-cal-mc04",
+            "route": "elbow",
+            "target": "cb-voice-signature",
+            "label": "signed",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          },
+          {
+            "id": "link-1-14-aa0cfcf5-7244-4c57-be3e-6362e7ad6bc0",
+            "source": "cb-cal-bespoke",
+            "route": "elbow",
+            "target": "cb-voice-box",
+            "label": "ritual",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjhrv6-wk24f",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "cb-frame-root",
+        "cb-masthead",
+        "cb-hdr-palette",
+        "cb-swatch-slate",
+        "cb-swatch-alabaster",
+        "cb-swatch-rosegold",
+        "cb-swatch-blued",
+        "cb-swatch-titanium",
+        "cb-swatch-walnut",
+        "cb-swatch-sage",
+        "cb-hdr-type",
+        "cb-typo-display",
+        "cb-typo-body",
+        "cb-typo-mono",
+        "cb-hdr-calibers",
+        "cb-cal-mc01",
+        "cb-cal-mc02",
+        "cb-cal-mc03",
+        "cb-cal-mc04",
+        "cb-cal-bespoke",
+        "cb-hdr-voice",
+        "cb-voice-hero",
+        "cb-voice-dossier",
+        "cb-voice-signature",
+        "cb-voice-box"
+      ],
+      "affectedEdges": [
+        "link-1-0-3d86a790-6ac6-499e-a8fc-dcef42bea726",
+        "link-1-1-26e309d6-5d88-4a0a-ad9b-64b33323530c",
+        "link-1-2-37f99750-7c62-455c-8948-949f1803fd2d",
+        "link-1-3-51fc154a-94cf-4f03-ba4a-1708e043756d",
+        "link-1-4-aa74e270-3a90-47bb-b34c-f3162083cb0b",
+        "link-1-5-aa25acb6-97ae-4173-88f9-f94bee0c9d53",
+        "link-1-6-5c30ed2a-bf86-47da-8e43-653724b30662",
+        "link-1-7-a185a7ef-8542-4e3c-8636-128c9c313f07",
+        "link-1-8-e5ed4b62-975d-4418-8a0b-087ad1d36ccc",
+        "link-1-9-28f18791-93cf-490b-a5eb-16415256c6e8",
+        "link-1-10-9552510e-0482-441e-9da8-de5ae5ec47a0",
+        "link-1-11-f6d5cdf7-f677-4b4f-9447-23bf8160dfbc",
+        "link-1-12-bee08a35-0b84-4318-b231-f807c45a2f0a",
+        "link-1-13-8c62bdad-9603-4215-b2f0-e12426b0a305",
+        "link-1-14-aa0cfcf5-7244-4c57-be3e-6362e7ad6bc0"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxxjjftd-qb7sy",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:20:30.673Z",
+      "revision": 6,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Primary editorial hero photograph establishing Maison Calder visual direction: brushed titanium, midnight slate guilloche, rose gold hands, open-worked flying tourbillon.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-c64d84c4-tfvf",
+            "title": "01 · Hero Watch — MC-02 Flying Tourbillon",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 154
+            },
+            "humanNotes": "ART DIRECTION — HERO CAMPAIGN (4:3)\nSubject: MC-02 Flying Tourbillon in brushed Grade 5 titanium, radial sunburst Midnight Slate (#12151a) guilloche dial, brushed rose-gold (#c29572) baton indices and lance hands, 4 o’clock flying tourbillon cage with blued steel screws and ruby jewel, hand-stitched espresso alligator strap.\nLighting: Low-angle warm raking key light highlighting brushed lug chamfers and guilloche facets against matte dark slate stone; controlled chiaroscuro falloff.\nUse: Storefront hero banner (full-bleed), allocation dossier cover, press lookbook spread. Keep logo/text off dial face.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-hero-watch-c64d84c4",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjjftd-qb7sy",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-hero-watch-c64d84c4": {
+            "slot": "asset-hero-watch-c64d84c4",
+            "path": "assets/asset-hero-watch-c64d84c4/c64d84c49587baba1eff033e8f3087f9bd461ba84392d6663ebd4481c1a08e7d.jpg",
+            "mime": "image/jpeg",
+            "size": 622561,
+            "width": 488,
+            "height": 366,
+            "hash": "c64d84c49587baba1eff033e8f3087f9bd461ba84392d6663ebd4481c1a08e7d",
+            "rationale": "Primary editorial hero photograph establishing Maison Calder visual direction: brushed titanium, midnight slate guilloche, rose gold hands, open-worked flying tourbillon."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-c64d84c4-tfvf"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-hero-watch-c64d84c4"
+      ]
+    },
+    {
+      "changeId": "chg-mxxjjfuu-n2eob",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:20:30.726Z",
+      "revision": 7,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Overhead atelier craft composition demonstrating Swiss mechanical rigor and raw materials (blued screws, rubies, rose-gold case ring, Côtes de Genève bridges).",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-6c7772b9-5ojn",
+            "title": "02 · Craft Flat-Lay — Smoked Walnut Watchmaker Bench",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 588,
+              "y": 154
+            },
+            "humanNotes": "ART DIRECTION — MANUFACTURE STORY (4:3)\nSubject: Overhead flat-lay on smoked walnut (#2e2520) bench featuring separated Côtes de Genève bridges around a perlage mainplate, loose thermally blued (#253c59) screws, brass jewel tray with rubies and gears, turned walnut/brass 10x loupe, empty brushed rose-gold case ring, navy & espresso alligator straps, steel tweezers, screwdriver, dusting brush.\nLighting: Diffused natural north-window side light revealing wood grain and metal bevels.\nUse: Manufacture chapter, Bespoke Configurator strap/metal pairing moodboard, Collector Dossier insert.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-caliber-flatlay-6c7772b9",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjjfuu-n2eob",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-caliber-flatlay-6c7772b9": {
+            "slot": "asset-caliber-flatlay-6c7772b9",
+            "path": "assets/asset-caliber-flatlay-6c7772b9/6c7772b9312f12e6b386fc911a109a86c11d9e7412d6b5c773a4f33bdae1cb0f.jpg",
+            "mime": "image/jpeg",
+            "size": 871447,
+            "width": 488,
+            "height": 366,
+            "hash": "6c7772b9312f12e6b386fc911a109a86c11d9e7412d6b5c773a4f33bdae1cb0f",
+            "rationale": "Overhead atelier craft composition demonstrating Swiss mechanical rigor and raw materials (blued screws, rubies, rose-gold case ring, Côtes de Genève bridges)."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-6c7772b9-5ojn"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-caliber-flatlay-6c7772b9"
+      ]
+    },
+    {
+      "changeId": "chg-mxxjjfww-r4s7e",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:20:30.800Z",
+      "revision": 8,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Exhibition sapphire caseback macro highlighting hand-finishing standards: linear Côtes de Genève, anglage bevels, blued steel screws, and 22k rose-gold wave-guilloche micro-rotor.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-388080e7-l3yg",
+            "title": "03 · Movement Macro — Micro-Rotor Exhibition Caseback",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 1116,
+              "y": 154
+            },
+            "humanNotes": "ART DIRECTION — CALIBER & FINISHING MACRO (4:3)\nSubject: Close-up sapphire exhibition caseback resting on dark veined slate/marble. Shows linear Côtes de Genève bridges with beveled anglage, thermally blued screws (#253c59), gold gear train with ruby jewels in countersunk sinks, perlage baseplate, and a 22k brushed rose-gold (#c29572) wave-guilloche micro-rotor.\nLighting: Crisp axial studio softbox to cleanly separate brushed stripes, specular chamfers, and rotor engraving without blown glare.\nUse: Caliber spec detail pages, 20x watchmaker loupe inspection demo, COSC certification dossier.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-movement-macro-388080e7",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjjfww-r4s7e",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-movement-macro-388080e7": {
+            "slot": "asset-movement-macro-388080e7",
+            "path": "assets/asset-movement-macro-388080e7/388080e750500454c3a915b2dd5074830b850c150b41a8b68dfd8e375bbcb170.jpg",
+            "mime": "image/jpeg",
+            "size": 664123,
+            "width": 488,
+            "height": 366,
+            "hash": "388080e750500454c3a915b2dd5074830b850c150b41a8b68dfd8e375bbcb170",
+            "rationale": "Exhibition sapphire caseback macro highlighting hand-finishing standards: linear Côtes de Genève, anglage bevels, blued steel screws, and 22k rose-gold wave-guilloche micro-rotor."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-388080e7-l3yg"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-movement-macro-388080e7"
+      ]
+    },
+    {
+      "changeId": "chg-mxxjjfzw-571na",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:20:30.908Z",
+      "revision": 9,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Architectural expression of the Geneva × Kyoto private collector salon uniting alabaster limewash plaster, smoked walnut millwork, travertine plinth, and daylight serenity.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-cebeeca5-1pc6",
+            "title": "04 · Salon Interior — Geneva × Kyoto Private Lounge",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 1644,
+              "y": 154
+            },
+            "humanNotes": "ART DIRECTION — SALON ARCHITECTURE (4:3)\nSubject: Private collector salon overlooking Lake Geneva. Warm alabaster (#f4f1ea) limewash plaster walls & ceiling, floor-to-ceiling sheer linen drapes, charred smoked-walnut (#2e2520) pilasters framing four recessed dark-stone vitrine niches with museum pin spots, monolithic travertine table, pair of walnut & espresso leather armchairs, wide-plank pale oak floor.\nLighting: Soft diffused morning lakeside daylight balanced with warm 2700K recessed vitrine spots.\nUse: Private Salons booking page (Geneva & Kyoto), VIP appointment confirmation email, brand book architecture chapter.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-salon-interior-cebeeca5",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjjfzw-571na",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-salon-interior-cebeeca5": {
+            "slot": "asset-salon-interior-cebeeca5",
+            "path": "assets/asset-salon-interior-cebeeca5/cebeeca5a3159c9723f7f375783e78cba57fd906a99ca92478b01a518e1538b8.jpg",
+            "mime": "image/jpeg",
+            "size": 593726,
+            "width": 488,
+            "height": 366,
+            "hash": "cebeeca5a3159c9723f7f375783e78cba57fd906a99ca92478b01a518e1538b8",
+            "rationale": "Architectural expression of the Geneva × Kyoto private collector salon uniting alabaster limewash plaster, smoked walnut millwork, travertine plinth, and daylight serenity."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-cebeeca5-1pc6"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-salon-interior-cebeeca5"
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "cb-frame-root",
+        "cb-masthead",
+        "cb-hdr-palette",
+        "cb-swatch-slate",
+        "cb-swatch-alabaster",
+        "cb-swatch-rosegold",
+        "cb-swatch-blued",
+        "cb-swatch-titanium",
+        "cb-swatch-walnut",
+        "cb-swatch-sage",
+        "cb-hdr-type",
+        "cb-typo-display",
+        "cb-typo-body",
+        "cb-typo-mono",
+        "cb-hdr-calibers",
+        "cb-cal-mc01",
+        "cb-cal-mc02",
+        "cb-cal-mc03",
+        "cb-cal-mc04",
+        "cb-cal-bespoke",
+        "cb-hdr-voice",
+        "cb-voice-hero",
+        "cb-voice-dossier",
+        "cb-voice-signature",
+        "cb-voice-box"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-3d86a790-6ac6-499e-a8fc-dcef42bea726",
+        "link-1-1-26e309d6-5d88-4a0a-ad9b-64b33323530c",
+        "link-1-2-37f99750-7c62-455c-8948-949f1803fd2d",
+        "link-1-3-51fc154a-94cf-4f03-ba4a-1708e043756d",
+        "link-1-4-aa74e270-3a90-47bb-b34c-f3162083cb0b",
+        "link-1-5-aa25acb6-97ae-4173-88f9-f94bee0c9d53",
+        "link-1-6-5c30ed2a-bf86-47da-8e43-653724b30662",
+        "link-1-7-a185a7ef-8542-4e3c-8636-128c9c313f07",
+        "link-1-8-e5ed4b62-975d-4418-8a0b-087ad1d36ccc",
+        "link-1-9-28f18791-93cf-490b-a5eb-16415256c6e8",
+        "link-1-10-9552510e-0482-441e-9da8-de5ae5ec47a0",
+        "link-1-11-f6d5cdf7-f677-4b4f-9447-23bf8160dfbc",
+        "link-1-12-bee08a35-0b84-4318-b231-f807c45a2f0a",
+        "link-1-13-8c62bdad-9603-4215-b2f0-e12426b0a305",
+        "link-1-14-aa0cfcf5-7244-4c57-be3e-6362e7ad6bc0"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxxjhrv6-wk24f"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "cb-swatch-slate"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "cb-typo-display"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "cb-cal-mc02"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 6,
+      "nodes": [
+        "cb-voice-box"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 7,
+      "nodes": [
+        "asset-node-c64d84c4-tfvf"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-hero-watch-c64d84c4"
+      ],
+      "changes": [
+        "chg-mxxjjftd-qb7sy"
+      ]
+    },
+    {
+      "revision": 8,
+      "nodes": [
+        "asset-node-6c7772b9-5ojn"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-caliber-flatlay-6c7772b9"
+      ],
+      "changes": [
+        "chg-mxxjjfuu-n2eob"
+      ]
+    },
+    {
+      "revision": 9,
+      "nodes": [
+        "asset-node-388080e7-l3yg"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-movement-macro-388080e7"
+      ],
+      "changes": [
+        "chg-mxxjjfww-r4s7e"
+      ]
+    },
+    {
+      "revision": 10,
+      "nodes": [
+        "asset-node-cebeeca5-1pc6"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-salon-interior-cebeeca5"
+      ],
+      "changes": [
+        "chg-mxxjjfzw-571na"
+      ]
+    },
+    {
+      "revision": 11,
+      "nodes": [
+        "asset-node-c64d84c4-tfvf"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 12,
+      "nodes": [
+        "asset-node-6c7772b9-5ojn"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 13,
+      "nodes": [
+        "asset-node-388080e7-l3yg"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 14,
+      "nodes": [
+        "asset-node-cebeeca5-1pc6"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 15,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "cb-swatch-sage"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-21T17:20:51.228Z"
+}

@@ -1,0 +1,7601 @@
+{
+  "schemaVersion": 1,
+  "boardId": "conflict-lab",
+  "name": "conflict-lab",
+  "revision": 118,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "n-target",
+        "title": "RebasedAfterT2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 100
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynyfvl-m146",
+            "author": "conflict-agent-2",
+            "createdAt": "2026-12-22T12:11:55.233Z",
+            "kind": "finding",
+            "text": "T2 drift write #1 by conflict-agent-2",
+            "revision": 24
+          },
+          {
+            "id": "note-mxynyfww-2ak5",
+            "author": "conflict-agent-2",
+            "createdAt": "2026-12-22T12:11:55.280Z",
+            "kind": "finding",
+            "text": "T2 drift write #2 by conflict-agent-2",
+            "revision": 25
+          },
+          {
+            "id": "note-mxynyfz4-dsel",
+            "author": "conflict-agent-2",
+            "createdAt": "2026-12-22T12:11:55.360Z",
+            "kind": "finding",
+            "text": "T2 drift write #3 by conflict-agent-2",
+            "revision": 26
+          },
+          {
+            "id": "note-mxynyg10-6tip",
+            "author": "conflict-agent-2",
+            "createdAt": "2026-12-22T12:11:55.428Z",
+            "kind": "finding",
+            "text": "T2 drift write #4 by conflict-agent-2",
+            "revision": 27
+          },
+          {
+            "id": "note-mxynyg2g-jgs4",
+            "author": "conflict-agent-2",
+            "createdAt": "2026-12-22T12:11:55.480Z",
+            "kind": "finding",
+            "text": "T2 drift write #5 by conflict-agent-2",
+            "revision": 28
+          },
+          {
+            "id": "note-mxynyk8h-lqwt",
+            "author": "conflict-agent-4",
+            "createdAt": "2026-12-22T12:12:00.882Z",
+            "kind": "finding",
+            "text": "T4 post-crash note from conflict-agent-4",
+            "revision": 31
+          },
+          {
+            "id": "note-mxynyk9s-2ay7",
+            "author": "conflict-agent-2",
+            "createdAt": "2026-12-22T12:12:00.928Z",
+            "kind": "finding",
+            "text": "T4 post-crash note from conflict-agent-2",
+            "revision": 32
+          },
+          {
+            "id": "note-mxynykb0-fahq",
+            "author": "conflict-agent-8",
+            "createdAt": "2026-12-22T12:12:00.972Z",
+            "kind": "finding",
+            "text": "T4 post-crash note from conflict-agent-8",
+            "revision": 33
+          },
+          {
+            "id": "note-mxynykc8-bilf",
+            "author": "conflict-agent-5",
+            "createdAt": "2026-12-22T12:12:01.016Z",
+            "kind": "finding",
+            "text": "T4 post-crash note from conflict-agent-5",
+            "revision": 34
+          },
+          {
+            "id": "note-mxynykd5-i38b",
+            "author": "conflict-agent-3",
+            "createdAt": "2026-12-22T12:12:01.049Z",
+            "kind": "finding",
+            "text": "T4 post-crash note from conflict-agent-3",
+            "revision": 35
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 100,
+        "color": "#c47f2b"
+      },
+      {
+        "id": "n-review-race",
+        "title": "Ghost conflict-agent-3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 500,
+          "y": 140
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 220,
+        "height": 100,
+        "color": "#2f5a8c",
+        "pendingChangeId": "chg-mxynykej-b69c1",
+        "ghost": true
+      },
+      {
+        "id": "t6-r1-w3",
+        "title": "R1 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykmk-ce0bf",
+        "ghost": true
+      },
+      {
+        "id": "t6-r1-w2",
+        "title": "R1 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyko8-mxm52",
+        "ghost": true
+      },
+      {
+        "id": "t6-r1-w4",
+        "title": "R1 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykp8-w0ok0",
+        "ghost": true
+      },
+      {
+        "id": "t6-r1-w1",
+        "title": "R1 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykq6-qxji5",
+        "ghost": true
+      },
+      {
+        "id": "t6-r2-w1",
+        "title": "R2 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykqy-po8ch",
+        "ghost": true
+      },
+      {
+        "id": "t6-r2-w3",
+        "title": "R2 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyks9-gevvv",
+        "ghost": true
+      },
+      {
+        "id": "t6-r2-w4",
+        "title": "R2 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykt7-n1kms",
+        "ghost": true
+      },
+      {
+        "id": "t6-r2-w2",
+        "title": "R2 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyku7-v0jtq",
+        "ghost": true
+      },
+      {
+        "id": "t6-r3-w2",
+        "title": "R3 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykvf-1z2it",
+        "ghost": true
+      },
+      {
+        "id": "t6-r3-w4",
+        "title": "R3 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykwr-vksjr",
+        "ghost": true
+      },
+      {
+        "id": "t6-r3-w3",
+        "title": "R3 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykxm-dtacf",
+        "ghost": true
+      },
+      {
+        "id": "t6-r3-w1",
+        "title": "R3 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykyl-evb8b",
+        "ghost": true
+      },
+      {
+        "id": "t6-r4-w1",
+        "title": "R4 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynykz9-k056e",
+        "ghost": true
+      },
+      {
+        "id": "t6-r4-w4",
+        "title": "R4 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl0a-9nw9v",
+        "ghost": true
+      },
+      {
+        "id": "t6-r4-w3",
+        "title": "R4 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl1d-1sopg",
+        "ghost": true
+      },
+      {
+        "id": "t6-r4-w2",
+        "title": "R4 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl2c-16ykt",
+        "ghost": true
+      },
+      {
+        "id": "t6-r5-w2",
+        "title": "R5 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl34-gon83",
+        "ghost": true
+      },
+      {
+        "id": "t6-r5-w3",
+        "title": "R5 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl47-v3wey",
+        "ghost": true
+      },
+      {
+        "id": "t6-r5-w1",
+        "title": "R5 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl58-nazae",
+        "ghost": true
+      },
+      {
+        "id": "t6-r5-w4",
+        "title": "R5 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl64-4hy3t",
+        "ghost": true
+      },
+      {
+        "id": "t6-r6-w4",
+        "title": "R6 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl6t-twf1m",
+        "ghost": true
+      },
+      {
+        "id": "t6-r6-w1",
+        "title": "R6 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl7v-b98h8",
+        "ghost": true
+      },
+      {
+        "id": "t6-r6-w3",
+        "title": "R6 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyl9e-8btrs",
+        "ghost": true
+      },
+      {
+        "id": "t6-r6-w2",
+        "title": "R6 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylaf-orwkz",
+        "ghost": true
+      },
+      {
+        "id": "t6-r7-w2",
+        "title": "R7 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylb8-ndsnu",
+        "ghost": true
+      },
+      {
+        "id": "t6-r7-w3",
+        "title": "R7 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylc5-9qi8p",
+        "ghost": true
+      },
+      {
+        "id": "t6-r7-w1",
+        "title": "R7 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyld2-5dj34",
+        "ghost": true
+      },
+      {
+        "id": "t6-r7-w4",
+        "title": "R7 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyldx-wj8cs",
+        "ghost": true
+      },
+      {
+        "id": "t6-r8-w4",
+        "title": "R8 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylep-oh1eh",
+        "ghost": true
+      },
+      {
+        "id": "t6-r8-w2",
+        "title": "R8 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylfn-2vn76",
+        "ghost": true
+      },
+      {
+        "id": "t6-r8-w3",
+        "title": "R8 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylgl-c1exn",
+        "ghost": true
+      },
+      {
+        "id": "t6-r8-w1",
+        "title": "R8 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylhu-10bdr",
+        "ghost": true
+      },
+      {
+        "id": "t6-r9-w3",
+        "title": "R9 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyliz-lj9i3",
+        "ghost": true
+      },
+      {
+        "id": "t6-r9-w1",
+        "title": "R9 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyljx-5559b",
+        "ghost": true
+      },
+      {
+        "id": "t6-r9-w4",
+        "title": "R9 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylkx-poii6",
+        "ghost": true
+      },
+      {
+        "id": "t6-r9-w2",
+        "title": "R9 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyllu-uzurn",
+        "ghost": true
+      },
+      {
+        "id": "t6-r10-w2",
+        "title": "R10 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1810,
+          "y": 430
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylna-5fkzn",
+        "ghost": true
+      },
+      {
+        "id": "t6-r10-w3",
+        "title": "R10 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1810,
+          "y": 540
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylqp-ulxmn",
+        "ghost": true
+      },
+      {
+        "id": "t6-r10-w1",
+        "title": "R10 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1810,
+          "y": 320
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyltn-7kdeu",
+        "ghost": true
+      },
+      {
+        "id": "t6-r10-w4",
+        "title": "R10 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1810,
+          "y": 650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylw3-g0qiq",
+        "ghost": true
+      },
+      {
+        "id": "t6-r11-w1",
+        "title": "R11 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynylyv-pifpf",
+        "ghost": true
+      },
+      {
+        "id": "t6-r11-w2",
+        "title": "R11 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynym0u-41gny",
+        "ghost": true
+      },
+      {
+        "id": "t6-r11-w3",
+        "title": "R11 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynym4w-skfkd",
+        "ghost": true
+      },
+      {
+        "id": "t6-r11-w4",
+        "title": "R11 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynym6p-sl4oz",
+        "ghost": true
+      },
+      {
+        "id": "t6-r12-w2",
+        "title": "R12 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyma0-mrzpd",
+        "ghost": true
+      },
+      {
+        "id": "t6-r12-w4",
+        "title": "R12 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymdf-yebgs",
+        "ghost": true
+      },
+      {
+        "id": "t6-r12-w3",
+        "title": "R12 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymgm-yrhs3",
+        "ghost": true
+      },
+      {
+        "id": "t6-r12-w1",
+        "title": "R12 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 290,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymja-wubag",
+        "ghost": true
+      },
+      {
+        "id": "t6-r13-w1",
+        "title": "R13 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymmj-f1yfw",
+        "ghost": true
+      },
+      {
+        "id": "t6-r13-w3",
+        "title": "R13 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymp2-37qxb",
+        "ghost": true
+      },
+      {
+        "id": "t6-r13-w4",
+        "title": "R13 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymsg-4ivek",
+        "ghost": true
+      },
+      {
+        "id": "t6-r13-w2",
+        "title": "R13 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 480,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymv2-3rwa9",
+        "ghost": true
+      },
+      {
+        "id": "t6-r14-w3",
+        "title": "R14 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynymy1-5qrlv",
+        "ghost": true
+      },
+      {
+        "id": "t6-r14-w2",
+        "title": "R14 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyn0g-7c9jr",
+        "ghost": true
+      },
+      {
+        "id": "t6-r14-w1",
+        "title": "R14 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyn4t-ovuec",
+        "ghost": true
+      },
+      {
+        "id": "t6-r14-w4",
+        "title": "R14 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 670,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyn7x-b4qgk",
+        "ghost": true
+      },
+      {
+        "id": "t6-r15-w1",
+        "title": "R15 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynync5-cicrq",
+        "ghost": true
+      },
+      {
+        "id": "t6-r15-w4",
+        "title": "R15 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynex-o9otp",
+        "ghost": true
+      },
+      {
+        "id": "t6-r15-w3",
+        "title": "R15 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynha-2zq4z",
+        "ghost": true
+      },
+      {
+        "id": "t6-r15-w2",
+        "title": "R15 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynjh-75ipd",
+        "ghost": true
+      },
+      {
+        "id": "t6-r16-w1",
+        "title": "R16 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynn1-hyuhg",
+        "ghost": true
+      },
+      {
+        "id": "t6-r16-w4",
+        "title": "R16 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynpz-020yk",
+        "ghost": true
+      },
+      {
+        "id": "t6-r16-w3",
+        "title": "R16 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynrt-ad6mp",
+        "ghost": true
+      },
+      {
+        "id": "t6-r16-w2",
+        "title": "R16 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynul-nhan0",
+        "ghost": true
+      },
+      {
+        "id": "t6-r17-w2",
+        "title": "R17 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynynxi-fnrar",
+        "ghost": true
+      },
+      {
+        "id": "t6-r17-w1",
+        "title": "R17 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyo09-hfveq",
+        "ghost": true
+      },
+      {
+        "id": "t6-r17-w4",
+        "title": "R17 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyo53-75tc3",
+        "ghost": true
+      },
+      {
+        "id": "t6-r17-w3",
+        "title": "R17 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1240,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyo88-vn7dm",
+        "ghost": true
+      },
+      {
+        "id": "t6-r18-w4",
+        "title": "R18 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyobj-rv265",
+        "ghost": true
+      },
+      {
+        "id": "t6-r18-w2",
+        "title": "R18 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyode-3h5k3",
+        "ghost": true
+      },
+      {
+        "id": "t6-r18-w1",
+        "title": "R18 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyofc-paa8s",
+        "ghost": true
+      },
+      {
+        "id": "t6-r18-w3",
+        "title": "R18 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1430,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyoio-8a0h6",
+        "ghost": true
+      },
+      {
+        "id": "t6-r19-w1",
+        "title": "R19 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyom8-2jrv9",
+        "ghost": true
+      },
+      {
+        "id": "t6-r19-w3",
+        "title": "R19 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyopv-pe7v9",
+        "ghost": true
+      },
+      {
+        "id": "t6-r19-w4",
+        "title": "R19 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 1130
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyotd-19p3y",
+        "ghost": true
+      },
+      {
+        "id": "t6-r19-w2",
+        "title": "R19 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1620,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyovr-ki3it",
+        "ghost": true
+      },
+      {
+        "id": "t6-r20-w2",
+        "title": "R20 W2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1810,
+          "y": 910
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyozd-rr0m3",
+        "ghost": true
+      },
+      {
+        "id": "t6-r20-w3",
+        "title": "R20 W3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1810,
+          "y": 1020
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyp1t-4aw1f",
+        "ghost": true
+      },
+      {
+        "id": "t6-r20-w1",
+        "title": "R20 W1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1810,
+          "y": 800
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynyp47-ki3vv",
+        "ghost": true
+      },
+      {
+        "id": "t6-r20-w4",
+        "title": "R20 W4",
+        "type": "rectangle",
+        "shape": "box",
+        "width": 160,
+        "height": 70,
+        "color": "#f7f5f0",
+        "position": {
+          "x": 1810,
+          "y": 1130
+        },
+        "status": "todo",
+        "humanNotes": "",
+        "fileAnchors": [],
+        "agentNotes": [],
+        "locked": false,
+        "ghost": true,
+        "pendingChangeId": "chg-mxynyp7e-76jdd"
+      }
+    ],
+    "edges": [],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxynyefr-2rqjr",
+      "kind": "apply",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:11:53.367Z",
+      "revision": 4,
+      "status": "accepted",
+      "applied": true,
+      "staged": false,
+      "rationale": "Seed target node n-target for conflict-lab",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Seed Target",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyefr-2rqjr"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyeiz-rc088",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:11:53.483Z",
+      "revision": 6,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 concurrent edit by conflict-agent-1",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Seed Target",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#f7f5f0"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Edited by conflict-agent-1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#2e6f65",
+            "pendingChangeId": "chg-mxynyeiz-rc088",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyeu8-0jv0o",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:11:53.888Z",
+      "revision": 8,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 rebased edit by conflict-agent-2",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Edited by conflict-agent-1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#2e6f65"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#c47f2b",
+            "pendingChangeId": "chg-mxynyeu8-0jv0o",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyeyb-jb6ai",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:11:54.035Z",
+      "revision": 10,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 rebased edit by conflict-agent-3",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#c47f2b"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#2f5a8c",
+            "pendingChangeId": "chg-mxynyeyb-jb6ai",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyf23-twuo0",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:11:54.171Z",
+      "revision": 12,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 rebased edit by conflict-agent-4",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#2f5a8c"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#a84c3d",
+            "pendingChangeId": "chg-mxynyf23-twuo0",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyf5b-j9718",
+      "kind": "ghost",
+      "author": "conflict-agent-5",
+      "createdAt": "2026-12-22T12:11:54.287Z",
+      "revision": 14,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 rebased edit by conflict-agent-5",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#a84c3d"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxynyf5b-j9718",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyf8x-014zc",
+      "kind": "ghost",
+      "author": "conflict-agent-6",
+      "createdAt": "2026-12-22T12:11:54.417Z",
+      "revision": 16,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 rebased edit by conflict-agent-6",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#6e7b70"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-6",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#3a3f47",
+            "pendingChangeId": "chg-mxynyf8x-014zc",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyfcd-cvska",
+      "kind": "ghost",
+      "author": "conflict-agent-7",
+      "createdAt": "2026-12-22T12:11:54.542Z",
+      "revision": 18,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 rebased edit by conflict-agent-7",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-6",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#3a3f47"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-7",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxynyfcd-cvska",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyffr-s8f7p",
+      "kind": "ghost",
+      "author": "conflict-agent-8",
+      "createdAt": "2026-12-22T12:11:54.664Z",
+      "revision": 20,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T1 rebased edit by conflict-agent-8",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-7",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#c29572"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-8",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxynyffr-s8f7p",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyfjo-cvqii",
+      "kind": "apply",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:11:54.804Z",
+      "revision": 22,
+      "status": "accepted",
+      "applied": true,
+      "staged": false,
+      "rationale": "T1b apply-mode propose_change race by conflict-agent-2",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "Rebased by conflict-agent-8",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#253c59"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "ProposeRace conflict-agent-2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#c47f2b",
+            "pendingChangeId": "chg-mxynyfjo-cvqii"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyg54-o6va1",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:11:55.576Z",
+      "revision": 29,
+      "status": "accepted",
+      "applied": true,
+      "staged": true,
+      "rationale": "T2 rebase & retry against N+5",
+      "before": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "ProposeRace conflict-agent-2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [
+              {
+                "id": "note-mxynyfvl-m146",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.233Z",
+                "kind": "finding",
+                "text": "T2 drift write #1 by conflict-agent-2",
+                "revision": 24
+              },
+              {
+                "id": "note-mxynyfww-2ak5",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.280Z",
+                "kind": "finding",
+                "text": "T2 drift write #2 by conflict-agent-2",
+                "revision": 25
+              },
+              {
+                "id": "note-mxynyfz4-dsel",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.360Z",
+                "kind": "finding",
+                "text": "T2 drift write #3 by conflict-agent-2",
+                "revision": 26
+              },
+              {
+                "id": "note-mxynyg10-6tip",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.428Z",
+                "kind": "finding",
+                "text": "T2 drift write #4 by conflict-agent-2",
+                "revision": 27
+              },
+              {
+                "id": "note-mxynyg2g-jgs4",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.480Z",
+                "kind": "finding",
+                "text": "T2 drift write #5 by conflict-agent-2",
+                "revision": 28
+              }
+            ],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#c47f2b"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-target",
+            "title": "RebasedAfterT2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 100
+            },
+            "humanNotes": "",
+            "agentNotes": [
+              {
+                "id": "note-mxynyfvl-m146",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.233Z",
+                "kind": "finding",
+                "text": "T2 drift write #1 by conflict-agent-2",
+                "revision": 24
+              },
+              {
+                "id": "note-mxynyfww-2ak5",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.280Z",
+                "kind": "finding",
+                "text": "T2 drift write #2 by conflict-agent-2",
+                "revision": 25
+              },
+              {
+                "id": "note-mxynyfz4-dsel",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.360Z",
+                "kind": "finding",
+                "text": "T2 drift write #3 by conflict-agent-2",
+                "revision": 26
+              },
+              {
+                "id": "note-mxynyg10-6tip",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.428Z",
+                "kind": "finding",
+                "text": "T2 drift write #4 by conflict-agent-2",
+                "revision": 27
+              },
+              {
+                "id": "note-mxynyg2g-jgs4",
+                "author": "conflict-agent-2",
+                "createdAt": "2026-12-22T12:11:55.480Z",
+                "kind": "finding",
+                "text": "T2 drift write #5 by conflict-agent-2",
+                "revision": 28
+              }
+            ],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 100,
+            "color": "#c47f2b",
+            "pendingChangeId": "chg-mxynyg54-o6va1",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-target"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykej-b69c1",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:01.099Z",
+      "revision": 37,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T5 ghost proposal #3 on n-review-race by conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "n-review-race",
+            "title": "Ghost conflict-agent-3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 500,
+              "y": 140
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 220,
+            "height": 100,
+            "color": "#2f5a8c",
+            "pendingChangeId": "chg-mxynykej-b69c1",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "n-review-race"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykmk-ce0bf",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:01.388Z",
+      "revision": 38,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 1 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r1-w3",
+            "title": "R1 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykmk-ce0bf",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r1-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyko8-mxm52",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:01.448Z",
+      "revision": 39,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 1 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r1-w2",
+            "title": "R1 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyko8-mxm52",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r1-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykp8-w0ok0",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:01.484Z",
+      "revision": 40,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 1 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r1-w4",
+            "title": "R1 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykp8-w0ok0",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r1-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykq6-qxji5",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:01.518Z",
+      "revision": 41,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 1 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r1-w1",
+            "title": "R1 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykq6-qxji5",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r1-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykqy-po8ch",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:01.546Z",
+      "revision": 42,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 2 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r2-w1",
+            "title": "R2 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykqy-po8ch",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r2-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyks9-gevvv",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:01.593Z",
+      "revision": 43,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 2 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r2-w3",
+            "title": "R2 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyks9-gevvv",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r2-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykt7-n1kms",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:01.627Z",
+      "revision": 44,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 2 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r2-w4",
+            "title": "R2 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykt7-n1kms",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r2-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyku7-v0jtq",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:01.663Z",
+      "revision": 45,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 2 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r2-w2",
+            "title": "R2 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyku7-v0jtq",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r2-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykvf-1z2it",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:01.707Z",
+      "revision": 46,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 3 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r3-w2",
+            "title": "R3 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykvf-1z2it",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r3-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykwr-vksjr",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:01.755Z",
+      "revision": 47,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 3 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r3-w4",
+            "title": "R3 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykwr-vksjr",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r3-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykxm-dtacf",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:01.786Z",
+      "revision": 48,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 3 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r3-w3",
+            "title": "R3 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykxm-dtacf",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r3-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykyl-evb8b",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:01.821Z",
+      "revision": 49,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 3 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r3-w1",
+            "title": "R3 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykyl-evb8b",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r3-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynykz9-k056e",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:01.845Z",
+      "revision": 50,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 4 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r4-w1",
+            "title": "R4 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynykz9-k056e",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r4-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl0a-9nw9v",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:01.882Z",
+      "revision": 51,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 4 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r4-w4",
+            "title": "R4 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl0a-9nw9v",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r4-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl1d-1sopg",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:01.921Z",
+      "revision": 52,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 4 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r4-w3",
+            "title": "R4 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl1d-1sopg",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r4-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl2c-16ykt",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:01.956Z",
+      "revision": 53,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 4 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r4-w2",
+            "title": "R4 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl2c-16ykt",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r4-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl34-gon83",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:01.984Z",
+      "revision": 54,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 5 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r5-w2",
+            "title": "R5 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl34-gon83",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r5-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl47-v3wey",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:02.023Z",
+      "revision": 55,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 5 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r5-w3",
+            "title": "R5 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl47-v3wey",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r5-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl58-nazae",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:02.060Z",
+      "revision": 56,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 5 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r5-w1",
+            "title": "R5 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl58-nazae",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r5-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl64-4hy3t",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:02.092Z",
+      "revision": 57,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 5 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r5-w4",
+            "title": "R5 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl64-4hy3t",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r5-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl6t-twf1m",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:02.118Z",
+      "revision": 58,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 6 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r6-w4",
+            "title": "R6 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl6t-twf1m",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r6-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl7v-b98h8",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:02.155Z",
+      "revision": 59,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 6 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r6-w1",
+            "title": "R6 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl7v-b98h8",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r6-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyl9e-8btrs",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:02.210Z",
+      "revision": 60,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 6 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r6-w3",
+            "title": "R6 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyl9e-8btrs",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r6-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylaf-orwkz",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:02.247Z",
+      "revision": 61,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 6 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r6-w2",
+            "title": "R6 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylaf-orwkz",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r6-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylb8-ndsnu",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:02.276Z",
+      "revision": 62,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 7 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r7-w2",
+            "title": "R7 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylb8-ndsnu",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r7-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylc5-9qi8p",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:02.310Z",
+      "revision": 63,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 7 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r7-w3",
+            "title": "R7 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylc5-9qi8p",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r7-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyld2-5dj34",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:02.342Z",
+      "revision": 64,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 7 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r7-w1",
+            "title": "R7 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyld2-5dj34",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r7-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyldx-wj8cs",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:02.373Z",
+      "revision": 65,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 7 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r7-w4",
+            "title": "R7 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyldx-wj8cs",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r7-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylep-oh1eh",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:02.401Z",
+      "revision": 66,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 8 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r8-w4",
+            "title": "R8 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylep-oh1eh",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r8-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylfn-2vn76",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:02.435Z",
+      "revision": 67,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 8 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r8-w2",
+            "title": "R8 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylfn-2vn76",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r8-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylgl-c1exn",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:02.469Z",
+      "revision": 68,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 8 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r8-w3",
+            "title": "R8 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylgl-c1exn",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r8-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylhu-10bdr",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:02.514Z",
+      "revision": 69,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 8 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r8-w1",
+            "title": "R8 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylhu-10bdr",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r8-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyliz-lj9i3",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:02.555Z",
+      "revision": 70,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 9 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r9-w3",
+            "title": "R9 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyliz-lj9i3",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r9-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyljx-5559b",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:02.589Z",
+      "revision": 71,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 9 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r9-w1",
+            "title": "R9 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyljx-5559b",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r9-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylkx-poii6",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:02.625Z",
+      "revision": 72,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 9 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r9-w4",
+            "title": "R9 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylkx-poii6",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r9-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyllu-uzurn",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:02.658Z",
+      "revision": 73,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 9 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r9-w2",
+            "title": "R9 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyllu-uzurn",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r9-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylna-5fkzn",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:02.710Z",
+      "revision": 74,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 10 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r10-w2",
+            "title": "R10 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 430
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylna-5fkzn",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r10-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylqp-ulxmn",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:02.833Z",
+      "revision": 75,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 10 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r10-w3",
+            "title": "R10 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 540
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylqp-ulxmn",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r10-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyltn-7kdeu",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:02.939Z",
+      "revision": 76,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 10 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r10-w1",
+            "title": "R10 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 320
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyltn-7kdeu",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r10-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylw3-g0qiq",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:03.027Z",
+      "revision": 77,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 10 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r10-w4",
+            "title": "R10 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylw3-g0qiq",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r10-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynylyv-pifpf",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:03.127Z",
+      "revision": 78,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 11 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r11-w1",
+            "title": "R11 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynylyv-pifpf",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r11-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynym0u-41gny",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:03.198Z",
+      "revision": 79,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 11 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r11-w2",
+            "title": "R11 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynym0u-41gny",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r11-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynym4w-skfkd",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:03.344Z",
+      "revision": 80,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 11 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r11-w3",
+            "title": "R11 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynym4w-skfkd",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r11-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynym6p-sl4oz",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:03.409Z",
+      "revision": 81,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 11 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r11-w4",
+            "title": "R11 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynym6p-sl4oz",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r11-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyma0-mrzpd",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:03.528Z",
+      "revision": 82,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 12 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r12-w2",
+            "title": "R12 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyma0-mrzpd",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r12-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymdf-yebgs",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:03.651Z",
+      "revision": 83,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 12 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r12-w4",
+            "title": "R12 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymdf-yebgs",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r12-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymgm-yrhs3",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:03.766Z",
+      "revision": 84,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 12 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r12-w3",
+            "title": "R12 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymgm-yrhs3",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r12-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymja-wubag",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:03.862Z",
+      "revision": 85,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 12 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r12-w1",
+            "title": "R12 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 290,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymja-wubag",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r12-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymmj-f1yfw",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:03.979Z",
+      "revision": 86,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 13 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r13-w1",
+            "title": "R13 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymmj-f1yfw",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r13-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymp2-37qxb",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:04.070Z",
+      "revision": 87,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 13 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r13-w3",
+            "title": "R13 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymp2-37qxb",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r13-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymsg-4ivek",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:04.193Z",
+      "revision": 88,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 13 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r13-w4",
+            "title": "R13 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymsg-4ivek",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r13-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymv2-3rwa9",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:04.286Z",
+      "revision": 89,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 13 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r13-w2",
+            "title": "R13 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 480,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymv2-3rwa9",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r13-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynymy1-5qrlv",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:04.394Z",
+      "revision": 90,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 14 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r14-w3",
+            "title": "R14 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynymy1-5qrlv",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r14-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyn0g-7c9jr",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:04.480Z",
+      "revision": 91,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 14 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r14-w2",
+            "title": "R14 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyn0g-7c9jr",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r14-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyn4t-ovuec",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:04.638Z",
+      "revision": 92,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 14 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r14-w1",
+            "title": "R14 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyn4t-ovuec",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r14-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyn7x-b4qgk",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:04.749Z",
+      "revision": 93,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 14 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r14-w4",
+            "title": "R14 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 670,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyn7x-b4qgk",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r14-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynync5-cicrq",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:04.901Z",
+      "revision": 94,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 15 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r15-w1",
+            "title": "R15 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynync5-cicrq",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r15-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynex-o9otp",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:05.001Z",
+      "revision": 95,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 15 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r15-w4",
+            "title": "R15 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynex-o9otp",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r15-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynha-2zq4z",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:05.086Z",
+      "revision": 96,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 15 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r15-w3",
+            "title": "R15 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynha-2zq4z",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r15-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynjh-75ipd",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:05.165Z",
+      "revision": 97,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 15 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r15-w2",
+            "title": "R15 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynjh-75ipd",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r15-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynn1-hyuhg",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:05.293Z",
+      "revision": 98,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 16 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r16-w1",
+            "title": "R16 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynn1-hyuhg",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r16-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynpz-020yk",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:05.399Z",
+      "revision": 99,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 16 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r16-w4",
+            "title": "R16 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynpz-020yk",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r16-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynrt-ad6mp",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:05.465Z",
+      "revision": 100,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 16 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r16-w3",
+            "title": "R16 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynrt-ad6mp",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r16-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynul-nhan0",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:05.566Z",
+      "revision": 101,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 16 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r16-w2",
+            "title": "R16 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynul-nhan0",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r16-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynynxi-fnrar",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:05.670Z",
+      "revision": 102,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 17 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r17-w2",
+            "title": "R17 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynynxi-fnrar",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r17-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyo09-hfveq",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:05.769Z",
+      "revision": 103,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 17 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r17-w1",
+            "title": "R17 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyo09-hfveq",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r17-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyo53-75tc3",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:05.943Z",
+      "revision": 104,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 17 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r17-w4",
+            "title": "R17 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyo53-75tc3",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r17-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyo88-vn7dm",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:06.056Z",
+      "revision": 105,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 17 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r17-w3",
+            "title": "R17 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyo88-vn7dm",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r17-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyobj-rv265",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:06.175Z",
+      "revision": 106,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 18 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r18-w4",
+            "title": "R18 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyobj-rv265",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r18-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyode-3h5k3",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:06.242Z",
+      "revision": 107,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 18 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r18-w2",
+            "title": "R18 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyode-3h5k3",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r18-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyofc-paa8s",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:06.312Z",
+      "revision": 108,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 18 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r18-w1",
+            "title": "R18 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyofc-paa8s",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r18-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyoio-8a0h6",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:06.432Z",
+      "revision": 109,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 18 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r18-w3",
+            "title": "R18 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1430,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyoio-8a0h6",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r18-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyom8-2jrv9",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:06.560Z",
+      "revision": 110,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 19 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r19-w1",
+            "title": "R19 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyom8-2jrv9",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r19-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyopv-pe7v9",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:06.691Z",
+      "revision": 111,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 19 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r19-w3",
+            "title": "R19 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyopv-pe7v9",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r19-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyotd-19p3y",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:06.817Z",
+      "revision": 112,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 19 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r19-w4",
+            "title": "R19 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 1130
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyotd-19p3y",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r19-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyovr-ki3it",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:06.903Z",
+      "revision": 113,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 19 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r19-w2",
+            "title": "R19 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1620,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyovr-ki3it",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r19-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyozd-rr0m3",
+      "kind": "ghost",
+      "author": "conflict-agent-2",
+      "createdAt": "2026-12-22T12:12:07.033Z",
+      "revision": 114,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 20 writer conflict-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r20-w2",
+            "title": "R20 W2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 910
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyozd-rr0m3",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r20-w2"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyp1t-4aw1f",
+      "kind": "ghost",
+      "author": "conflict-agent-3",
+      "createdAt": "2026-12-22T12:12:07.121Z",
+      "revision": 115,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 20 writer conflict-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r20-w3",
+            "title": "R20 W3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 1020
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyp1t-4aw1f",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r20-w3"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyp47-ki3vv",
+      "kind": "ghost",
+      "author": "conflict-agent-1",
+      "createdAt": "2026-12-22T12:12:07.207Z",
+      "revision": 116,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 20 writer conflict-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r20-w1",
+            "title": "R20 W1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 800
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynyp47-ki3vv",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r20-w1"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynyp7e-76jdd",
+      "kind": "ghost",
+      "author": "conflict-agent-4",
+      "createdAt": "2026-12-22T12:12:07.322Z",
+      "revision": 117,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "T6 round 20 writer conflict-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "t6-r20-w4",
+            "title": "R20 W4",
+            "type": "rectangle",
+            "shape": "box",
+            "width": 160,
+            "height": 70,
+            "color": "#f7f5f0",
+            "position": {
+              "x": 1810,
+              "y": 1130
+            },
+            "status": "todo",
+            "humanNotes": "",
+            "fileAnchors": [],
+            "agentNotes": [],
+            "locked": false,
+            "ghost": true,
+            "pendingChangeId": "chg-mxynyp7e-76jdd"
+          }
+        ],
+        "edges": [],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "t6-r20-w4"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 19,
+      "nodes": [],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyfcd-cvska"
+      ]
+    },
+    {
+      "revision": 20,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyfcd-cvska"
+      ]
+    },
+    {
+      "revision": 21,
+      "nodes": [],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyffr-s8f7p"
+      ]
+    },
+    {
+      "revision": 22,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyffr-s8f7p"
+      ]
+    },
+    {
+      "revision": 23,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyfjo-cvqii"
+      ]
+    },
+    {
+      "revision": 24,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyfjo-cvqii"
+      ]
+    },
+    {
+      "revision": 25,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 26,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 27,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 28,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 29,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 30,
+      "nodes": [],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyg54-o6va1"
+      ]
+    },
+    {
+      "revision": 31,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyg54-o6va1"
+      ]
+    },
+    {
+      "revision": 32,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 33,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 34,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 35,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 36,
+      "nodes": [
+        "n-target"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 37,
+      "nodes": [],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 38,
+      "nodes": [
+        "n-review-race"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykej-b69c1"
+      ]
+    },
+    {
+      "revision": 39,
+      "nodes": [
+        "t6-r1-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykmk-ce0bf"
+      ]
+    },
+    {
+      "revision": 40,
+      "nodes": [
+        "t6-r1-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyko8-mxm52"
+      ]
+    },
+    {
+      "revision": 41,
+      "nodes": [
+        "t6-r1-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykp8-w0ok0"
+      ]
+    },
+    {
+      "revision": 42,
+      "nodes": [
+        "t6-r1-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykq6-qxji5"
+      ]
+    },
+    {
+      "revision": 43,
+      "nodes": [
+        "t6-r2-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykqy-po8ch"
+      ]
+    },
+    {
+      "revision": 44,
+      "nodes": [
+        "t6-r2-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyks9-gevvv"
+      ]
+    },
+    {
+      "revision": 45,
+      "nodes": [
+        "t6-r2-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykt7-n1kms"
+      ]
+    },
+    {
+      "revision": 46,
+      "nodes": [
+        "t6-r2-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyku7-v0jtq"
+      ]
+    },
+    {
+      "revision": 47,
+      "nodes": [
+        "t6-r3-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykvf-1z2it"
+      ]
+    },
+    {
+      "revision": 48,
+      "nodes": [
+        "t6-r3-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykwr-vksjr"
+      ]
+    },
+    {
+      "revision": 49,
+      "nodes": [
+        "t6-r3-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykxm-dtacf"
+      ]
+    },
+    {
+      "revision": 50,
+      "nodes": [
+        "t6-r3-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykyl-evb8b"
+      ]
+    },
+    {
+      "revision": 51,
+      "nodes": [
+        "t6-r4-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynykz9-k056e"
+      ]
+    },
+    {
+      "revision": 52,
+      "nodes": [
+        "t6-r4-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl0a-9nw9v"
+      ]
+    },
+    {
+      "revision": 53,
+      "nodes": [
+        "t6-r4-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl1d-1sopg"
+      ]
+    },
+    {
+      "revision": 54,
+      "nodes": [
+        "t6-r4-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl2c-16ykt"
+      ]
+    },
+    {
+      "revision": 55,
+      "nodes": [
+        "t6-r5-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl34-gon83"
+      ]
+    },
+    {
+      "revision": 56,
+      "nodes": [
+        "t6-r5-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl47-v3wey"
+      ]
+    },
+    {
+      "revision": 57,
+      "nodes": [
+        "t6-r5-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl58-nazae"
+      ]
+    },
+    {
+      "revision": 58,
+      "nodes": [
+        "t6-r5-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl64-4hy3t"
+      ]
+    },
+    {
+      "revision": 59,
+      "nodes": [
+        "t6-r6-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl6t-twf1m"
+      ]
+    },
+    {
+      "revision": 60,
+      "nodes": [
+        "t6-r6-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl7v-b98h8"
+      ]
+    },
+    {
+      "revision": 61,
+      "nodes": [
+        "t6-r6-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyl9e-8btrs"
+      ]
+    },
+    {
+      "revision": 62,
+      "nodes": [
+        "t6-r6-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylaf-orwkz"
+      ]
+    },
+    {
+      "revision": 63,
+      "nodes": [
+        "t6-r7-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylb8-ndsnu"
+      ]
+    },
+    {
+      "revision": 64,
+      "nodes": [
+        "t6-r7-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylc5-9qi8p"
+      ]
+    },
+    {
+      "revision": 65,
+      "nodes": [
+        "t6-r7-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyld2-5dj34"
+      ]
+    },
+    {
+      "revision": 66,
+      "nodes": [
+        "t6-r7-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyldx-wj8cs"
+      ]
+    },
+    {
+      "revision": 67,
+      "nodes": [
+        "t6-r8-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylep-oh1eh"
+      ]
+    },
+    {
+      "revision": 68,
+      "nodes": [
+        "t6-r8-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylfn-2vn76"
+      ]
+    },
+    {
+      "revision": 69,
+      "nodes": [
+        "t6-r8-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylgl-c1exn"
+      ]
+    },
+    {
+      "revision": 70,
+      "nodes": [
+        "t6-r8-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylhu-10bdr"
+      ]
+    },
+    {
+      "revision": 71,
+      "nodes": [
+        "t6-r9-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyliz-lj9i3"
+      ]
+    },
+    {
+      "revision": 72,
+      "nodes": [
+        "t6-r9-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyljx-5559b"
+      ]
+    },
+    {
+      "revision": 73,
+      "nodes": [
+        "t6-r9-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylkx-poii6"
+      ]
+    },
+    {
+      "revision": 74,
+      "nodes": [
+        "t6-r9-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyllu-uzurn"
+      ]
+    },
+    {
+      "revision": 75,
+      "nodes": [
+        "t6-r10-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylna-5fkzn"
+      ]
+    },
+    {
+      "revision": 76,
+      "nodes": [
+        "t6-r10-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylqp-ulxmn"
+      ]
+    },
+    {
+      "revision": 77,
+      "nodes": [
+        "t6-r10-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyltn-7kdeu"
+      ]
+    },
+    {
+      "revision": 78,
+      "nodes": [
+        "t6-r10-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylw3-g0qiq"
+      ]
+    },
+    {
+      "revision": 79,
+      "nodes": [
+        "t6-r11-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynylyv-pifpf"
+      ]
+    },
+    {
+      "revision": 80,
+      "nodes": [
+        "t6-r11-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynym0u-41gny"
+      ]
+    },
+    {
+      "revision": 81,
+      "nodes": [
+        "t6-r11-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynym4w-skfkd"
+      ]
+    },
+    {
+      "revision": 82,
+      "nodes": [
+        "t6-r11-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynym6p-sl4oz"
+      ]
+    },
+    {
+      "revision": 83,
+      "nodes": [
+        "t6-r12-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyma0-mrzpd"
+      ]
+    },
+    {
+      "revision": 84,
+      "nodes": [
+        "t6-r12-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymdf-yebgs"
+      ]
+    },
+    {
+      "revision": 85,
+      "nodes": [
+        "t6-r12-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymgm-yrhs3"
+      ]
+    },
+    {
+      "revision": 86,
+      "nodes": [
+        "t6-r12-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymja-wubag"
+      ]
+    },
+    {
+      "revision": 87,
+      "nodes": [
+        "t6-r13-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymmj-f1yfw"
+      ]
+    },
+    {
+      "revision": 88,
+      "nodes": [
+        "t6-r13-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymp2-37qxb"
+      ]
+    },
+    {
+      "revision": 89,
+      "nodes": [
+        "t6-r13-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymsg-4ivek"
+      ]
+    },
+    {
+      "revision": 90,
+      "nodes": [
+        "t6-r13-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymv2-3rwa9"
+      ]
+    },
+    {
+      "revision": 91,
+      "nodes": [
+        "t6-r14-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynymy1-5qrlv"
+      ]
+    },
+    {
+      "revision": 92,
+      "nodes": [
+        "t6-r14-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyn0g-7c9jr"
+      ]
+    },
+    {
+      "revision": 93,
+      "nodes": [
+        "t6-r14-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyn4t-ovuec"
+      ]
+    },
+    {
+      "revision": 94,
+      "nodes": [
+        "t6-r14-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyn7x-b4qgk"
+      ]
+    },
+    {
+      "revision": 95,
+      "nodes": [
+        "t6-r15-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynync5-cicrq"
+      ]
+    },
+    {
+      "revision": 96,
+      "nodes": [
+        "t6-r15-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynex-o9otp"
+      ]
+    },
+    {
+      "revision": 97,
+      "nodes": [
+        "t6-r15-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynha-2zq4z"
+      ]
+    },
+    {
+      "revision": 98,
+      "nodes": [
+        "t6-r15-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynjh-75ipd"
+      ]
+    },
+    {
+      "revision": 99,
+      "nodes": [
+        "t6-r16-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynn1-hyuhg"
+      ]
+    },
+    {
+      "revision": 100,
+      "nodes": [
+        "t6-r16-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynpz-020yk"
+      ]
+    },
+    {
+      "revision": 101,
+      "nodes": [
+        "t6-r16-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynrt-ad6mp"
+      ]
+    },
+    {
+      "revision": 102,
+      "nodes": [
+        "t6-r16-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynul-nhan0"
+      ]
+    },
+    {
+      "revision": 103,
+      "nodes": [
+        "t6-r17-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynynxi-fnrar"
+      ]
+    },
+    {
+      "revision": 104,
+      "nodes": [
+        "t6-r17-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyo09-hfveq"
+      ]
+    },
+    {
+      "revision": 105,
+      "nodes": [
+        "t6-r17-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyo53-75tc3"
+      ]
+    },
+    {
+      "revision": 106,
+      "nodes": [
+        "t6-r17-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyo88-vn7dm"
+      ]
+    },
+    {
+      "revision": 107,
+      "nodes": [
+        "t6-r18-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyobj-rv265"
+      ]
+    },
+    {
+      "revision": 108,
+      "nodes": [
+        "t6-r18-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyode-3h5k3"
+      ]
+    },
+    {
+      "revision": 109,
+      "nodes": [
+        "t6-r18-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyofc-paa8s"
+      ]
+    },
+    {
+      "revision": 110,
+      "nodes": [
+        "t6-r18-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyoio-8a0h6"
+      ]
+    },
+    {
+      "revision": 111,
+      "nodes": [
+        "t6-r19-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyom8-2jrv9"
+      ]
+    },
+    {
+      "revision": 112,
+      "nodes": [
+        "t6-r19-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyopv-pe7v9"
+      ]
+    },
+    {
+      "revision": 113,
+      "nodes": [
+        "t6-r19-w4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyotd-19p3y"
+      ]
+    },
+    {
+      "revision": 114,
+      "nodes": [
+        "t6-r19-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyovr-ki3it"
+      ]
+    },
+    {
+      "revision": 115,
+      "nodes": [
+        "t6-r20-w2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyozd-rr0m3"
+      ]
+    },
+    {
+      "revision": 116,
+      "nodes": [
+        "t6-r20-w3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyp1t-4aw1f"
+      ]
+    },
+    {
+      "revision": 117,
+      "nodes": [
+        "t6-r20-w1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyp47-ki3vv"
+      ]
+    },
+    {
+      "revision": 118,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "t6-r20-w4"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": [
+        "chg-mxynyp7e-76jdd"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-22T12:12:07.336Z"
+}

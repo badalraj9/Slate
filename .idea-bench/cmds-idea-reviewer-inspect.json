@@ -1,0 +1,5 @@
+[
+  ["validate_board", {"limit": 10}],
+  ["get_board_overview", {}],
+  ["list_changes", {}]
+]

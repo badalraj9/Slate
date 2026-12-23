@@ -1,0 +1,66 @@
+{
+  "agent": "idea-ops",
+  "project": "idea",
+  "board": "default",
+  "runs": [
+    {
+      "at": "2026-12-22T17:00:14.135Z",
+      "mode": "full",
+      "handshakeMs": 2410.3,
+      "callCount": 4,
+      "totalWallMs": 110.5,
+      "reqBytes": 2239,
+      "resBytes": 650,
+      "reqEstTok": 561,
+      "resEstTok": 164,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "sketch_plan",
+          "wallMs": 41.6,
+          "serverMs": 25,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 1784,
+          "resBytes": 188,
+          "reqEstTok": 446,
+          "resEstTok": 47
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 23.6,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 207,
+          "resBytes": 14,
+          "reqEstTok": 52,
+          "resEstTok": 4
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 22.7,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 198,
+          "resBytes": 14,
+          "reqEstTok": 50,
+          "resEstTok": 4
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 16.8,
+          "serverMs": 11,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 434,
+          "reqEstTok": 13,
+          "resEstTok": 109
+        }
+      ]
+    }
+  ]
+}

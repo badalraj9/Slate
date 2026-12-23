@@ -15,12 +15,12 @@ export async function existing(root:string,id:string){
   if(!await stat(boardFile(root,id)).catch(()=>null))throw new ValidationError('Board not found');
   return readBoard(root,id);
 }
-export async function presence(root:string,id:string){
+export async function presence(root:string,id:string,saved=false){
   const dir=join(boardsDir(root),id);
   const entries=await readdir(dir).catch(()=>[] as string[]);
-  const names=await Promise.all(entries.filter(n=>n.startsWith('.active-')).map(async file=>{
+  const names=await Promise.all(entries.filter(n=>n.startsWith(saved?'.participant-':'.active-')).map(async file=>{
     try{const data=JSON.parse(await readFile(join(dir,file),'utf8'));
-      return data.until>Date.now()&&typeof data.name==='string'?data.name:undefined;
+      return (saved||data.until>Date.now())&&typeof data.name==='string'?data.name:undefined;
     }catch{return undefined}
   }));
   return names.filter((n):n is string=>!!n);

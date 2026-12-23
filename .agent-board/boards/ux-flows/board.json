@@ -1,0 +1,3044 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ux-flows",
+  "name": "ux-flows",
+  "revision": 5,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "ux-frame-root",
+        "title": "Maison Calder — UX Architecture: Sitemap, Collector Flows & Wireframes",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2560,
+        "height": 1680,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-masthead",
+        "title": "Maison Calder  ·  Website Sitemap, Collector Allocation Flows & Page Wireframe Stacks\n\"Measured in centuries.\"  —  Geneva × Kyoto Independent Mechanical Watchmaking",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 48
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1730,
+        "height": 92,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-legend",
+        "title": "Legend:  Alabaster = Editorial/Page  ·  Rose Gold = Allocation/Escrow\nBlued Steel = Vault/Logistics  ·  Sage = COSC/Verified  ·  Walnut = Craft",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1840,
+          "y": 48
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 680,
+        "height": 92,
+        "color": "#eae5da",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-frame-sitemap",
+        "title": "01 · Website Sitemap (7 Primary Destinations)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 164
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2480,
+        "height": 300,
+        "color": "#b8bec5",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-root",
+        "title": "maisoncalder.com  ·  Global Entry & Salon Nav",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1050,
+          "y": 208
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 70,
+        "color": "#d9b597",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-mkt",
+        "title": "Marketing & House\nStory · Atelier · Journal",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 85,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 314,
+        "height": 84,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-cal",
+        "title": "Timepieces & Calibers\nMC-01 to MC-04 · Specs",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 431,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 314,
+        "height": 84,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-cfg",
+        "title": "Bespoke Configurator\nCase · Dial · Rotor · Strap",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 777,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 314,
+        "height": 84,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-dos",
+        "title": "Allocation Dossier\nApplication · Escrow · KYC",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1123,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 314,
+        "height": 84,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-vlt",
+        "title": "Collector Vault\nPassport · COSC · Ledger",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1469,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 314,
+        "height": 84,
+        "color": "#dde5ee",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-sal",
+        "title": "Private Salons\nGeneva · Kyoto Visits",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1815,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 314,
+        "height": 84,
+        "color": "#e6dcd4",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-sm-srv",
+        "title": "Watchmaker Servicing\nOverhaul · Warranty · Intake",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2161,
+          "y": 356
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 314,
+        "height": 84,
+        "color": "#d6dfd8",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-frame-journey",
+        "title": "02 · Collector Allocation-to-Wrist Journey (12-Step Serpentine Flow · 14–18 Months)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 486
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2480,
+        "height": 344,
+        "color": "#b8bec5",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j01",
+        "title": "01 · Discover Caliber\nEditorial · Macro 20x",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 78,
+          "y": 538
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j02",
+        "title": "02 · Configure Piece\n3D · Metal · Dial · Rotor",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 494,
+          "y": 538
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j03",
+        "title": "03 · Submit Dossier\nProfile · Intent · KYC",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 910,
+          "y": 538
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j04",
+        "title": "04 · Salon / Video Interview\nGeneva · Kyoto · Live",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1326,
+          "y": 538
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#eae5da",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j05",
+        "title": "05 · Allocation Approved\nSerial Slot Reserved",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1742,
+          "y": 538
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjizbx-q995",
+            "author": "horo-ux",
+            "createdAt": "2026-12-21T17:20:09.309Z",
+            "kind": "finding",
+            "text": "TRUST · Anti-Scalping Allocation Fairness: Every new collector completes a brief video intro and collecting profile reviewed by the Maison committee, paired with a signed Right-of-First-Refusal (ROFR) covenant. Returning patrons unlock priority slots and matching serial pairing — keeping annual production in collector hands rather than speculative grey-market flips.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#d9b597",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j06",
+        "title": "06 · 40% Escrow Deposit\nLocked Metal · Wire / SCA",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2158,
+          "y": 538
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjizcd-7wg3",
+            "author": "horo-ux",
+            "createdAt": "2026-12-21T17:20:09.325Z",
+            "kind": "finding",
+            "text": "CONVERSION · 40/60 Escrow Transparency: The 40% deposit is held in segregated escrow upon allocation approval to lock the precious-metal spot quote and fund billet machining. The remaining 60% balance is released only after the collector personally signs off on high-resolution macro exhibition QC plates and the official 15-day COSC certificate.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j07",
+        "title": "07 · Bridges Cut & Finished\nCNC · Hand Anglage",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2158,
+          "y": 710
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#e6dcd4",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j08",
+        "title": "08 · 15-Day COSC Lab\n5-Position Certified",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1742,
+          "y": 710
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#d6dfd8",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j09",
+        "title": "09 · Exhibition Photo Sign-off\nMacro QC Plate Review",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1326,
+          "y": 710
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j10",
+        "title": "10 · Balance Settlement\n60% Final Escrow Release",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 910,
+          "y": 710
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j11",
+        "title": "11 · Armored Delivery\nBrink's · Tamper Seal",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 494,
+          "y": 710
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#dde5ee",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-j12",
+        "title": "12 · Lifetime Vault & Servicing\nNFC Passport · Archive",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 78,
+          "y": 710
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjizd0-reqa",
+            "author": "horo-ux",
+            "createdAt": "2026-12-21T17:20:09.348Z",
+            "kind": "finding",
+            "text": "RETENTION · Lifetime Serial Provenance: Each caseback embeds a tamper-evident NFC seal bound to the watchmaker-signed Digital Passport in the Collector Vault. An append-only provenance ledger permanently records COSC rate certificates, hand-finishing artisan signatures, 5-year overhauls, and verified ownership transfers across generations.",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 96,
+        "color": "#d6dfd8",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-frame-dec-alloc",
+        "title": "03A · Allocation Path Decision Tree (Anti-Scalping Gate)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 852
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1200,
+        "height": 382,
+        "color": "#b8bec5",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-da-start",
+        "title": "Existing\nPatron?",
+        "type": "rectangle",
+        "shape": "diamond",
+        "status": "todo",
+        "position": {
+          "x": 68,
+          "y": 952
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 292,
+        "height": 196,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-da-new",
+        "title": "New Collector\nVideo Intro + Collecting Profile",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 458,
+          "y": 912
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 96,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-da-new-out",
+        "title": "Committee Queue\nStandard 14–18 mo Slot",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 874,
+          "y": 912
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 332,
+        "height": 96,
+        "color": "#d9b597",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-da-ret",
+        "title": "Returning Patron\nVerified Vault History",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 458,
+          "y": 1084
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 96,
+        "color": "#dde5ee",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-da-ret-out",
+        "title": "Priority Slot + Pairing\nMatching Serial Reserved",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 874,
+          "y": 1084
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 332,
+        "height": 96,
+        "color": "#d6dfd8",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-frame-dec-care",
+        "title": "03B · Aftercare & Overhaul Decision Tree",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1272,
+          "y": 852
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1248,
+        "height": 382,
+        "color": "#b8bec5",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-dc-start",
+        "title": "Service\nType?",
+        "type": "rectangle",
+        "shape": "diamond",
+        "status": "todo",
+        "position": {
+          "x": 1300,
+          "y": 952
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 292,
+        "height": 196,
+        "color": "#dde5ee",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-dc-5yr",
+        "title": "Routine 5-Yr Service\nGaskets · Oil · Regulation",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1696,
+          "y": 898
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 344,
+        "height": 84,
+        "color": "#d6dfd8",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-dc-5yr-out",
+        "title": "6-Wk Bench Turnaround\nFresh 5-Yr Seal Stamp",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2138,
+          "y": 898
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 348,
+        "height": 84,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-dc-drift",
+        "title": "Accuracy Drift\nOutside -1 / +2 s/day",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1696,
+          "y": 1008
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 344,
+        "height": 84,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-dc-drift-out",
+        "title": "COSC Re-Check Lab\n15-Day Rate Certificate",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2138,
+          "y": 1008
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 348,
+        "height": 84,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-dc-rest",
+        "title": "Case / Dial Restoration\nPatina · Damage Review",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1696,
+          "y": 1118
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 344,
+        "height": 84,
+        "color": "#e6dcd4",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-dc-rest-out",
+        "title": "Master Watchmaker Approval\nHeritage Quote & Consent",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2138,
+          "y": 1118
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 348,
+        "height": 84,
+        "color": "#d9b597",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-frame-wireframes",
+        "title": "04 · Page-by-Page Wireframe Section Stacks (Key Conversion & Vault Screens)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1256
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2480,
+        "height": 396,
+        "color": "#b8bec5",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-home-hd",
+        "title": "WF1 · Homepage (/)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 80,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 60,
+        "color": "#eae5da",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-home-bd",
+        "title": "1. Minimal Nav + Private Salon Trigger\n2. Full-Bleed Hero · \"Measured in centuries.\"\n3. Geneva × Kyoto Craft Manifesto\n4. Caliber Quartet (MC-01 to MC-04)\n5. Allocation Fairness & Waitlist Strip\n6. Salons, Journal & Archive Footer",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 80,
+          "y": 1404
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 224,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-cfg-hd",
+        "title": "WF2 · Configurator (/configure)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 574,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 60,
+        "color": "#efe2d6",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-cfg-bd",
+        "title": "1. 3D Movement Stage + 20x Loupe\n2. Caseback Flip Reveal Toggle\n3. Metal, Dial & Guilloche Swatches\n4. Rotor Engraving & Strap Picker\n5. Live Price Lock & Lead-Time Band\n6. Sticky CTA: Save to Dossier",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 574,
+          "y": 1404
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 224,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-dos-hd",
+        "title": "WF3 · Allocation Dossier (/dossier)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1068,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 60,
+        "color": "#d9b597",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-dos-bd",
+        "title": "1. Locked Spec Sheet & Serial Class\n2. Patron ID / Collector Profile Form\n3. KYC / AML + Video Interview Slot\n4. Anti-Scalping ROFR Covenant\n5. 40% Escrow Deposit (Wire / SCA)\n6. Signed Receipt & Build Queue ID",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1068,
+          "y": 1404
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 224,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-vlt-hd",
+        "title": "WF4 · Collector Vault (/vault)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1562,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 60,
+        "color": "#dde5ee",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-vlt-bd",
+        "title": "1. Verified Watch Header + NFC Seal\n2. Signed Digital Passport & Hash\n3. 15-Day COSC Rate & Sparkline\n4. Macro Exhibition QC Photo Plates\n5. Append-Only Provenance Ledger\n6. One-Tap Service & Appraisal CTA",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1562,
+          "y": 1404
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 224,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-srv-hd",
+        "title": "WF5 · Service Tracker (/service)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2056,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 60,
+        "color": "#d6dfd8",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "ux-wf-srv-bd",
+        "title": "1. Warranty Status & 5-Yr Due Timer\n2. Intake: Routine / Drift / Restore\n3. Armored Pickup Slot Scheduler\n4. Bench Milestone Timeline & Logs\n5. Watchmaker Quote Approval Gate\n6. COSC Re-Cert & Return Tracking",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2056,
+          "y": 1404
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 424,
+        "height": 224,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-543e6ec3-b646-45d2-9133-c26c46cf9a0a",
+        "source": "ux-masthead",
+        "route": "straight",
+        "target": "ux-legend",
+        "label": "Key",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-ca0e9f33-7982-44b6-840d-b09f56be4636",
+        "source": "ux-sm-root",
+        "route": "elbow",
+        "target": "ux-sm-mkt",
+        "label": "01",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-e35e6d60-5af6-4eab-ab90-21ac5279fffd",
+        "source": "ux-sm-root",
+        "route": "elbow",
+        "target": "ux-sm-cal",
+        "label": "02",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-3-ded3fdb9-5c4a-427f-9614-e2b27733088d",
+        "source": "ux-sm-root",
+        "route": "elbow",
+        "target": "ux-sm-cfg",
+        "label": "03",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-4-15383a49-2283-471c-aa77-be57e23cc364",
+        "source": "ux-sm-root",
+        "route": "straight",
+        "target": "ux-sm-dos",
+        "label": "04",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-5-ecf033ea-0650-433d-a980-7046f8eec98a",
+        "source": "ux-sm-root",
+        "route": "elbow",
+        "target": "ux-sm-vlt",
+        "label": "05",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-6-8ed2c462-ed8d-4f4d-9ad5-3e54aee958f6",
+        "source": "ux-sm-root",
+        "route": "elbow",
+        "target": "ux-sm-sal",
+        "label": "06",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-7-b50ac077-22ea-46bd-af2f-0ecad48ae241",
+        "source": "ux-sm-root",
+        "route": "elbow",
+        "target": "ux-sm-srv",
+        "label": "07",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-8-782ff9ac-5580-4189-b973-0903fab0d3f6",
+        "source": "ux-j01",
+        "route": "straight",
+        "target": "ux-j02",
+        "label": "Build",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-9-4bee3f98-1bb8-445b-a1f2-00e9a3506ccc",
+        "source": "ux-j02",
+        "route": "straight",
+        "target": "ux-j03",
+        "label": "Apply",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-10-c5d96743-1dc0-4b3a-aa7f-8c770034a116",
+        "source": "ux-j03",
+        "route": "straight",
+        "target": "ux-j04",
+        "label": "Vet",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-11-d80689a5-2032-4d54-8357-9ad8f00d71e8",
+        "source": "ux-j04",
+        "route": "straight",
+        "target": "ux-j05",
+        "label": "Grant",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-12-8fb7fad7-5d99-46e9-a9ca-f39396063e63",
+        "source": "ux-j05",
+        "route": "straight",
+        "target": "ux-j06",
+        "label": "Fund",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-13-3d06bf48-0543-42b6-ae77-36681ed541b8",
+        "source": "ux-j06",
+        "route": "straight",
+        "target": "ux-j07",
+        "label": "Start",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-14-c2bd2471-1a84-4a35-9cdd-3544b30ff168",
+        "source": "ux-j07",
+        "route": "straight",
+        "target": "ux-j08",
+        "label": "Test",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-15-aede29c5-4086-44a8-b040-c7cd8c7ed1b8",
+        "source": "ux-j08",
+        "route": "straight",
+        "target": "ux-j09",
+        "label": "Pass",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-16-3c40a98c-7526-43f9-8a0b-f25789884b2b",
+        "source": "ux-j09",
+        "route": "straight",
+        "target": "ux-j10",
+        "label": "OK",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-17-56e26569-673a-46ef-804a-1f9f01376fb3",
+        "source": "ux-j10",
+        "route": "straight",
+        "target": "ux-j11",
+        "label": "Ship",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-18-68280e2b-7104-4f33-bcde-47b3fa4d712d",
+        "source": "ux-j11",
+        "route": "straight",
+        "target": "ux-j12",
+        "label": "Seal",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-19-064e06fa-04b7-461a-87c2-c4dd0551bec5",
+        "source": "ux-da-start",
+        "route": "elbow",
+        "target": "ux-da-new",
+        "label": "No",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-20-04617467-ecf3-4b9c-b231-7ed577cfaf3d",
+        "source": "ux-da-new",
+        "route": "straight",
+        "target": "ux-da-new-out",
+        "label": "Vet",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-21-9cdf1122-9f05-4fff-94ad-bff435ef9af6",
+        "source": "ux-da-start",
+        "route": "elbow",
+        "target": "ux-da-ret",
+        "label": "Yes",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-22-c0d98dc6-0f6b-450c-981a-061db28bc39a",
+        "source": "ux-da-ret",
+        "route": "straight",
+        "target": "ux-da-ret-out",
+        "label": "Fast",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-23-64c87c5e-5d17-437f-870c-550721a91229",
+        "source": "ux-dc-start",
+        "route": "elbow",
+        "target": "ux-dc-5yr",
+        "label": "5-Yr",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-24-a0fd7306-7d1d-4523-af44-cc0a267dd44f",
+        "source": "ux-dc-5yr",
+        "route": "straight",
+        "target": "ux-dc-5yr-out",
+        "label": "Book",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-25-14a811cd-611a-467e-8941-282d91b25a86",
+        "source": "ux-dc-start",
+        "route": "straight",
+        "target": "ux-dc-drift",
+        "label": "Drift",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-26-5956dead-3cd2-4d6e-acd4-fecd10353839",
+        "source": "ux-dc-drift",
+        "route": "straight",
+        "target": "ux-dc-drift-out",
+        "label": "Lab",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-27-78b2e771-5199-4b93-852f-3866a03bbb81",
+        "source": "ux-dc-start",
+        "route": "elbow",
+        "target": "ux-dc-rest",
+        "label": "Restore",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-28-2bfbe888-fafe-416b-a0af-15bb5dde534f",
+        "source": "ux-dc-rest",
+        "route": "straight",
+        "target": "ux-dc-rest-out",
+        "label": "Gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-29-06f9a435-cfda-4fcc-ab9a-772eeaaf0e6b",
+        "source": "ux-wf-home-hd",
+        "route": "straight",
+        "target": "ux-wf-cfg-hd",
+        "label": "Spec",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-30-21b8c909-02ce-4bb7-bfb0-7b6391454eb7",
+        "source": "ux-wf-cfg-hd",
+        "route": "straight",
+        "target": "ux-wf-dos-hd",
+        "label": "Apply",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-31-8550e5ec-2ef6-40c9-b68d-4d9be31f50de",
+        "source": "ux-wf-dos-hd",
+        "route": "straight",
+        "target": "ux-wf-vlt-hd",
+        "label": "Own",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-32-e6dfafd4-d002-46b6-9c65-8f9791cf4b2a",
+        "source": "ux-wf-vlt-hd",
+        "route": "straight",
+        "target": "ux-wf-srv-hd",
+        "label": "Care",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-33-542849a3-d1d9-4361-b159-746d0a814f8f",
+        "source": "ux-wf-home-hd",
+        "route": "straight",
+        "target": "ux-wf-home-bd",
+        "label": "Stack",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-34-2ab0640f-250c-4cc2-8920-e90a773c5c02",
+        "source": "ux-wf-cfg-hd",
+        "route": "straight",
+        "target": "ux-wf-cfg-bd",
+        "label": "Stack",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-35-c0a07ed4-eae1-4a2b-a0ba-40d86a4736c5",
+        "source": "ux-wf-dos-hd",
+        "route": "straight",
+        "target": "ux-wf-dos-bd",
+        "label": "Stack",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-36-bc47829d-a6e5-4e54-8a84-6697344fefbf",
+        "source": "ux-wf-vlt-hd",
+        "route": "straight",
+        "target": "ux-wf-vlt-bd",
+        "label": "Stack",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      },
+      {
+        "id": "link-1-37-7db23eb4-1fd1-4356-a804-3e46fbe49c8b",
+        "source": "ux-wf-srv-hd",
+        "route": "straight",
+        "target": "ux-wf-srv-bd",
+        "label": "Stack",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjizb7-021o7",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxxjizb7-021o7",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:20:09.284Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build complete Maison Calder UX architecture board (sitemap, 12-step allocation-to-wrist journey, allocation & aftercare decision trees, and 5 wireframe section stacks) under ux-frame-root.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "ux-frame-root",
+            "title": "Maison Calder — UX Architecture: Sitemap, Collector Flows & Wireframes",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2560,
+            "height": 1680,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-masthead",
+            "title": "Maison Calder  ·  Website Sitemap, Collector Allocation Flows & Page Wireframe Stacks\n\"Measured in centuries.\"  —  Geneva × Kyoto Independent Mechanical Watchmaking",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 48
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1730,
+            "height": 92,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-legend",
+            "title": "Legend:  Alabaster = Editorial/Page  ·  Rose Gold = Allocation/Escrow\nBlued Steel = Vault/Logistics  ·  Sage = COSC/Verified  ·  Walnut = Craft",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1840,
+              "y": 48
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 680,
+            "height": 92,
+            "color": "#eae5da",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-frame-sitemap",
+            "title": "01 · Website Sitemap (7 Primary Destinations)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 164
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2480,
+            "height": 300,
+            "color": "#b8bec5",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-root",
+            "title": "maisoncalder.com  ·  Global Entry & Salon Nav",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1050,
+              "y": 208
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 70,
+            "color": "#d9b597",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-mkt",
+            "title": "Marketing & House\nStory · Atelier · Journal",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 85,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 314,
+            "height": 84,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-cal",
+            "title": "Timepieces & Calibers\nMC-01 to MC-04 · Specs",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 431,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 314,
+            "height": 84,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-cfg",
+            "title": "Bespoke Configurator\nCase · Dial · Rotor · Strap",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 777,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 314,
+            "height": 84,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-dos",
+            "title": "Allocation Dossier\nApplication · Escrow · KYC",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1123,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 314,
+            "height": 84,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-vlt",
+            "title": "Collector Vault\nPassport · COSC · Ledger",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1469,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 314,
+            "height": 84,
+            "color": "#dde5ee",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-sal",
+            "title": "Private Salons\nGeneva · Kyoto Visits",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1815,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 314,
+            "height": 84,
+            "color": "#e6dcd4",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-sm-srv",
+            "title": "Watchmaker Servicing\nOverhaul · Warranty · Intake",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2161,
+              "y": 356
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 314,
+            "height": 84,
+            "color": "#d6dfd8",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-frame-journey",
+            "title": "02 · Collector Allocation-to-Wrist Journey (12-Step Serpentine Flow · 14–18 Months)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 486
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2480,
+            "height": 344,
+            "color": "#b8bec5",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j01",
+            "title": "01 · Discover Caliber\nEditorial · Macro 20x",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 78,
+              "y": 538
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j02",
+            "title": "02 · Configure Piece\n3D · Metal · Dial · Rotor",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 494,
+              "y": 538
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j03",
+            "title": "03 · Submit Dossier\nProfile · Intent · KYC",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 910,
+              "y": 538
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j04",
+            "title": "04 · Salon / Video Interview\nGeneva · Kyoto · Live",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1326,
+              "y": 538
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#eae5da",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j05",
+            "title": "05 · Allocation Approved\nSerial Slot Reserved",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1742,
+              "y": 538
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#d9b597",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j06",
+            "title": "06 · 40% Escrow Deposit\nLocked Metal · Wire / SCA",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2158,
+              "y": 538
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j07",
+            "title": "07 · Bridges Cut & Finished\nCNC · Hand Anglage",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2158,
+              "y": 710
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#e6dcd4",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j08",
+            "title": "08 · 15-Day COSC Lab\n5-Position Certified",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1742,
+              "y": 710
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#d6dfd8",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j09",
+            "title": "09 · Exhibition Photo Sign-off\nMacro QC Plate Review",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1326,
+              "y": 710
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j10",
+            "title": "10 · Balance Settlement\n60% Final Escrow Release",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 910,
+              "y": 710
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j11",
+            "title": "11 · Armored Delivery\nBrink's · Tamper Seal",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 494,
+              "y": 710
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#dde5ee",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-j12",
+            "title": "12 · Lifetime Vault & Servicing\nNFC Passport · Archive",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 78,
+              "y": 710
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 96,
+            "color": "#d6dfd8",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-frame-dec-alloc",
+            "title": "03A · Allocation Path Decision Tree (Anti-Scalping Gate)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 852
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1200,
+            "height": 382,
+            "color": "#b8bec5",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-da-start",
+            "title": "Existing\nPatron?",
+            "type": "rectangle",
+            "shape": "diamond",
+            "status": "todo",
+            "position": {
+              "x": 68,
+              "y": 952
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 292,
+            "height": 196,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-da-new",
+            "title": "New Collector\nVideo Intro + Collecting Profile",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 458,
+              "y": 912
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 96,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-da-new-out",
+            "title": "Committee Queue\nStandard 14–18 mo Slot",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 874,
+              "y": 912
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 332,
+            "height": 96,
+            "color": "#d9b597",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-da-ret",
+            "title": "Returning Patron\nVerified Vault History",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 458,
+              "y": 1084
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 96,
+            "color": "#dde5ee",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-da-ret-out",
+            "title": "Priority Slot + Pairing\nMatching Serial Reserved",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 874,
+              "y": 1084
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 332,
+            "height": 96,
+            "color": "#d6dfd8",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-frame-dec-care",
+            "title": "03B · Aftercare & Overhaul Decision Tree",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1272,
+              "y": 852
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1248,
+            "height": 382,
+            "color": "#b8bec5",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-dc-start",
+            "title": "Service\nType?",
+            "type": "rectangle",
+            "shape": "diamond",
+            "status": "todo",
+            "position": {
+              "x": 1300,
+              "y": 952
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 292,
+            "height": 196,
+            "color": "#dde5ee",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-dc-5yr",
+            "title": "Routine 5-Yr Service\nGaskets · Oil · Regulation",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1696,
+              "y": 898
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 344,
+            "height": 84,
+            "color": "#d6dfd8",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-dc-5yr-out",
+            "title": "6-Wk Bench Turnaround\nFresh 5-Yr Seal Stamp",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2138,
+              "y": 898
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 348,
+            "height": 84,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-dc-drift",
+            "title": "Accuracy Drift\nOutside -1 / +2 s/day",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1696,
+              "y": 1008
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 344,
+            "height": 84,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-dc-drift-out",
+            "title": "COSC Re-Check Lab\n15-Day Rate Certificate",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2138,
+              "y": 1008
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 348,
+            "height": 84,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-dc-rest",
+            "title": "Case / Dial Restoration\nPatina · Damage Review",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1696,
+              "y": 1118
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 344,
+            "height": 84,
+            "color": "#e6dcd4",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-dc-rest-out",
+            "title": "Master Watchmaker Approval\nHeritage Quote & Consent",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2138,
+              "y": 1118
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 348,
+            "height": 84,
+            "color": "#d9b597",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-frame-wireframes",
+            "title": "04 · Page-by-Page Wireframe Section Stacks (Key Conversion & Vault Screens)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1256
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2480,
+            "height": 396,
+            "color": "#b8bec5",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-home-hd",
+            "title": "WF1 · Homepage (/)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 80,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 60,
+            "color": "#eae5da",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-home-bd",
+            "title": "1. Minimal Nav + Private Salon Trigger\n2. Full-Bleed Hero · \"Measured in centuries.\"\n3. Geneva × Kyoto Craft Manifesto\n4. Caliber Quartet (MC-01 to MC-04)\n5. Allocation Fairness & Waitlist Strip\n6. Salons, Journal & Archive Footer",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 80,
+              "y": 1404
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 224,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-cfg-hd",
+            "title": "WF2 · Configurator (/configure)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 574,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 60,
+            "color": "#efe2d6",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-cfg-bd",
+            "title": "1. 3D Movement Stage + 20x Loupe\n2. Caseback Flip Reveal Toggle\n3. Metal, Dial & Guilloche Swatches\n4. Rotor Engraving & Strap Picker\n5. Live Price Lock & Lead-Time Band\n6. Sticky CTA: Save to Dossier",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 574,
+              "y": 1404
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 224,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-dos-hd",
+            "title": "WF3 · Allocation Dossier (/dossier)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1068,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 60,
+            "color": "#d9b597",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-dos-bd",
+            "title": "1. Locked Spec Sheet & Serial Class\n2. Patron ID / Collector Profile Form\n3. KYC / AML + Video Interview Slot\n4. Anti-Scalping ROFR Covenant\n5. 40% Escrow Deposit (Wire / SCA)\n6. Signed Receipt & Build Queue ID",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1068,
+              "y": 1404
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 224,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-vlt-hd",
+            "title": "WF4 · Collector Vault (/vault)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1562,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 60,
+            "color": "#dde5ee",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-vlt-bd",
+            "title": "1. Verified Watch Header + NFC Seal\n2. Signed Digital Passport & Hash\n3. 15-Day COSC Rate & Sparkline\n4. Macro Exhibition QC Photo Plates\n5. Append-Only Provenance Ledger\n6. One-Tap Service & Appraisal CTA",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1562,
+              "y": 1404
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 224,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-srv-hd",
+            "title": "WF5 · Service Tracker (/service)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2056,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 60,
+            "color": "#d6dfd8",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "ux-wf-srv-bd",
+            "title": "1. Warranty Status & 5-Yr Due Timer\n2. Intake: Routine / Drift / Restore\n3. Armored Pickup Slot Scheduler\n4. Bench Milestone Timeline & Logs\n5. Watchmaker Quote Approval Gate\n6. COSC Re-Cert & Return Tracking",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2056,
+              "y": 1404
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 424,
+            "height": 224,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-543e6ec3-b646-45d2-9133-c26c46cf9a0a",
+            "source": "ux-masthead",
+            "route": "straight",
+            "target": "ux-legend",
+            "label": "Key",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-ca0e9f33-7982-44b6-840d-b09f56be4636",
+            "source": "ux-sm-root",
+            "route": "elbow",
+            "target": "ux-sm-mkt",
+            "label": "01",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-e35e6d60-5af6-4eab-ab90-21ac5279fffd",
+            "source": "ux-sm-root",
+            "route": "elbow",
+            "target": "ux-sm-cal",
+            "label": "02",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-3-ded3fdb9-5c4a-427f-9614-e2b27733088d",
+            "source": "ux-sm-root",
+            "route": "elbow",
+            "target": "ux-sm-cfg",
+            "label": "03",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-4-15383a49-2283-471c-aa77-be57e23cc364",
+            "source": "ux-sm-root",
+            "route": "straight",
+            "target": "ux-sm-dos",
+            "label": "04",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-5-ecf033ea-0650-433d-a980-7046f8eec98a",
+            "source": "ux-sm-root",
+            "route": "elbow",
+            "target": "ux-sm-vlt",
+            "label": "05",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-6-8ed2c462-ed8d-4f4d-9ad5-3e54aee958f6",
+            "source": "ux-sm-root",
+            "route": "elbow",
+            "target": "ux-sm-sal",
+            "label": "06",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-7-b50ac077-22ea-46bd-af2f-0ecad48ae241",
+            "source": "ux-sm-root",
+            "route": "elbow",
+            "target": "ux-sm-srv",
+            "label": "07",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-8-782ff9ac-5580-4189-b973-0903fab0d3f6",
+            "source": "ux-j01",
+            "route": "straight",
+            "target": "ux-j02",
+            "label": "Build",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-9-4bee3f98-1bb8-445b-a1f2-00e9a3506ccc",
+            "source": "ux-j02",
+            "route": "straight",
+            "target": "ux-j03",
+            "label": "Apply",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-10-c5d96743-1dc0-4b3a-aa7f-8c770034a116",
+            "source": "ux-j03",
+            "route": "straight",
+            "target": "ux-j04",
+            "label": "Vet",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-11-d80689a5-2032-4d54-8357-9ad8f00d71e8",
+            "source": "ux-j04",
+            "route": "straight",
+            "target": "ux-j05",
+            "label": "Grant",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-12-8fb7fad7-5d99-46e9-a9ca-f39396063e63",
+            "source": "ux-j05",
+            "route": "straight",
+            "target": "ux-j06",
+            "label": "Fund",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-13-3d06bf48-0543-42b6-ae77-36681ed541b8",
+            "source": "ux-j06",
+            "route": "straight",
+            "target": "ux-j07",
+            "label": "Start",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-14-c2bd2471-1a84-4a35-9cdd-3544b30ff168",
+            "source": "ux-j07",
+            "route": "straight",
+            "target": "ux-j08",
+            "label": "Test",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-15-aede29c5-4086-44a8-b040-c7cd8c7ed1b8",
+            "source": "ux-j08",
+            "route": "straight",
+            "target": "ux-j09",
+            "label": "Pass",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-16-3c40a98c-7526-43f9-8a0b-f25789884b2b",
+            "source": "ux-j09",
+            "route": "straight",
+            "target": "ux-j10",
+            "label": "OK",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-17-56e26569-673a-46ef-804a-1f9f01376fb3",
+            "source": "ux-j10",
+            "route": "straight",
+            "target": "ux-j11",
+            "label": "Ship",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-18-68280e2b-7104-4f33-bcde-47b3fa4d712d",
+            "source": "ux-j11",
+            "route": "straight",
+            "target": "ux-j12",
+            "label": "Seal",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-19-064e06fa-04b7-461a-87c2-c4dd0551bec5",
+            "source": "ux-da-start",
+            "route": "elbow",
+            "target": "ux-da-new",
+            "label": "No",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-20-04617467-ecf3-4b9c-b231-7ed577cfaf3d",
+            "source": "ux-da-new",
+            "route": "straight",
+            "target": "ux-da-new-out",
+            "label": "Vet",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-21-9cdf1122-9f05-4fff-94ad-bff435ef9af6",
+            "source": "ux-da-start",
+            "route": "elbow",
+            "target": "ux-da-ret",
+            "label": "Yes",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-22-c0d98dc6-0f6b-450c-981a-061db28bc39a",
+            "source": "ux-da-ret",
+            "route": "straight",
+            "target": "ux-da-ret-out",
+            "label": "Fast",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-23-64c87c5e-5d17-437f-870c-550721a91229",
+            "source": "ux-dc-start",
+            "route": "elbow",
+            "target": "ux-dc-5yr",
+            "label": "5-Yr",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-24-a0fd7306-7d1d-4523-af44-cc0a267dd44f",
+            "source": "ux-dc-5yr",
+            "route": "straight",
+            "target": "ux-dc-5yr-out",
+            "label": "Book",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-25-14a811cd-611a-467e-8941-282d91b25a86",
+            "source": "ux-dc-start",
+            "route": "straight",
+            "target": "ux-dc-drift",
+            "label": "Drift",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-26-5956dead-3cd2-4d6e-acd4-fecd10353839",
+            "source": "ux-dc-drift",
+            "route": "straight",
+            "target": "ux-dc-drift-out",
+            "label": "Lab",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-27-78b2e771-5199-4b93-852f-3866a03bbb81",
+            "source": "ux-dc-start",
+            "route": "elbow",
+            "target": "ux-dc-rest",
+            "label": "Restore",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-28-2bfbe888-fafe-416b-a0af-15bb5dde534f",
+            "source": "ux-dc-rest",
+            "route": "straight",
+            "target": "ux-dc-rest-out",
+            "label": "Gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-29-06f9a435-cfda-4fcc-ab9a-772eeaaf0e6b",
+            "source": "ux-wf-home-hd",
+            "route": "straight",
+            "target": "ux-wf-cfg-hd",
+            "label": "Spec",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-30-21b8c909-02ce-4bb7-bfb0-7b6391454eb7",
+            "source": "ux-wf-cfg-hd",
+            "route": "straight",
+            "target": "ux-wf-dos-hd",
+            "label": "Apply",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-31-8550e5ec-2ef6-40c9-b68d-4d9be31f50de",
+            "source": "ux-wf-dos-hd",
+            "route": "straight",
+            "target": "ux-wf-vlt-hd",
+            "label": "Own",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-32-e6dfafd4-d002-46b6-9c65-8f9791cf4b2a",
+            "source": "ux-wf-vlt-hd",
+            "route": "straight",
+            "target": "ux-wf-srv-hd",
+            "label": "Care",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-33-542849a3-d1d9-4361-b159-746d0a814f8f",
+            "source": "ux-wf-home-hd",
+            "route": "straight",
+            "target": "ux-wf-home-bd",
+            "label": "Stack",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-34-2ab0640f-250c-4cc2-8920-e90a773c5c02",
+            "source": "ux-wf-cfg-hd",
+            "route": "straight",
+            "target": "ux-wf-cfg-bd",
+            "label": "Stack",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-35-c0a07ed4-eae1-4a2b-a0ba-40d86a4736c5",
+            "source": "ux-wf-dos-hd",
+            "route": "straight",
+            "target": "ux-wf-dos-bd",
+            "label": "Stack",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-36-bc47829d-a6e5-4e54-8a84-6697344fefbf",
+            "source": "ux-wf-vlt-hd",
+            "route": "straight",
+            "target": "ux-wf-vlt-bd",
+            "label": "Stack",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          },
+          {
+            "id": "link-1-37-7db23eb4-1fd1-4356-a804-3e46fbe49c8b",
+            "source": "ux-wf-srv-hd",
+            "route": "straight",
+            "target": "ux-wf-srv-bd",
+            "label": "Stack",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjizb7-021o7",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "ux-frame-root",
+        "ux-masthead",
+        "ux-legend",
+        "ux-frame-sitemap",
+        "ux-sm-root",
+        "ux-sm-mkt",
+        "ux-sm-cal",
+        "ux-sm-cfg",
+        "ux-sm-dos",
+        "ux-sm-vlt",
+        "ux-sm-sal",
+        "ux-sm-srv",
+        "ux-frame-journey",
+        "ux-j01",
+        "ux-j02",
+        "ux-j03",
+        "ux-j04",
+        "ux-j05",
+        "ux-j06",
+        "ux-j07",
+        "ux-j08",
+        "ux-j09",
+        "ux-j10",
+        "ux-j11",
+        "ux-j12",
+        "ux-frame-dec-alloc",
+        "ux-da-start",
+        "ux-da-new",
+        "ux-da-new-out",
+        "ux-da-ret",
+        "ux-da-ret-out",
+        "ux-frame-dec-care",
+        "ux-dc-start",
+        "ux-dc-5yr",
+        "ux-dc-5yr-out",
+        "ux-dc-drift",
+        "ux-dc-drift-out",
+        "ux-dc-rest",
+        "ux-dc-rest-out",
+        "ux-frame-wireframes",
+        "ux-wf-home-hd",
+        "ux-wf-home-bd",
+        "ux-wf-cfg-hd",
+        "ux-wf-cfg-bd",
+        "ux-wf-dos-hd",
+        "ux-wf-dos-bd",
+        "ux-wf-vlt-hd",
+        "ux-wf-vlt-bd",
+        "ux-wf-srv-hd",
+        "ux-wf-srv-bd"
+      ],
+      "affectedEdges": [
+        "link-1-0-543e6ec3-b646-45d2-9133-c26c46cf9a0a",
+        "link-1-1-ca0e9f33-7982-44b6-840d-b09f56be4636",
+        "link-1-2-e35e6d60-5af6-4eab-ab90-21ac5279fffd",
+        "link-1-3-ded3fdb9-5c4a-427f-9614-e2b27733088d",
+        "link-1-4-15383a49-2283-471c-aa77-be57e23cc364",
+        "link-1-5-ecf033ea-0650-433d-a980-7046f8eec98a",
+        "link-1-6-8ed2c462-ed8d-4f4d-9ad5-3e54aee958f6",
+        "link-1-7-b50ac077-22ea-46bd-af2f-0ecad48ae241",
+        "link-1-8-782ff9ac-5580-4189-b973-0903fab0d3f6",
+        "link-1-9-4bee3f98-1bb8-445b-a1f2-00e9a3506ccc",
+        "link-1-10-c5d96743-1dc0-4b3a-aa7f-8c770034a116",
+        "link-1-11-d80689a5-2032-4d54-8357-9ad8f00d71e8",
+        "link-1-12-8fb7fad7-5d99-46e9-a9ca-f39396063e63",
+        "link-1-13-3d06bf48-0543-42b6-ae77-36681ed541b8",
+        "link-1-14-c2bd2471-1a84-4a35-9cdd-3544b30ff168",
+        "link-1-15-aede29c5-4086-44a8-b040-c7cd8c7ed1b8",
+        "link-1-16-3c40a98c-7526-43f9-8a0b-f25789884b2b",
+        "link-1-17-56e26569-673a-46ef-804a-1f9f01376fb3",
+        "link-1-18-68280e2b-7104-4f33-bcde-47b3fa4d712d",
+        "link-1-19-064e06fa-04b7-461a-87c2-c4dd0551bec5",
+        "link-1-20-04617467-ecf3-4b9c-b231-7ed577cfaf3d",
+        "link-1-21-9cdf1122-9f05-4fff-94ad-bff435ef9af6",
+        "link-1-22-c0d98dc6-0f6b-450c-981a-061db28bc39a",
+        "link-1-23-64c87c5e-5d17-437f-870c-550721a91229",
+        "link-1-24-a0fd7306-7d1d-4523-af44-cc0a267dd44f",
+        "link-1-25-14a811cd-611a-467e-8941-282d91b25a86",
+        "link-1-26-5956dead-3cd2-4d6e-acd4-fecd10353839",
+        "link-1-27-78b2e771-5199-4b93-852f-3866a03bbb81",
+        "link-1-28-2bfbe888-fafe-416b-a0af-15bb5dde534f",
+        "link-1-29-06f9a435-cfda-4fcc-ab9a-772eeaaf0e6b",
+        "link-1-30-21b8c909-02ce-4bb7-bfb0-7b6391454eb7",
+        "link-1-31-8550e5ec-2ef6-40c9-b68d-4d9be31f50de",
+        "link-1-32-e6dfafd4-d002-46b6-9c65-8f9791cf4b2a",
+        "link-1-33-542849a3-d1d9-4361-b159-746d0a814f8f",
+        "link-1-34-2ab0640f-250c-4cc2-8920-e90a773c5c02",
+        "link-1-35-c0a07ed4-eae1-4a2b-a0ba-40d86a4736c5",
+        "link-1-36-bc47829d-a6e5-4e54-8a84-6697344fefbf",
+        "link-1-37-7db23eb4-1fd1-4356-a804-3e46fbe49c8b"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "ux-frame-root",
+        "ux-masthead",
+        "ux-legend",
+        "ux-frame-sitemap",
+        "ux-sm-root",
+        "ux-sm-mkt",
+        "ux-sm-cal",
+        "ux-sm-cfg",
+        "ux-sm-dos",
+        "ux-sm-vlt",
+        "ux-sm-sal",
+        "ux-sm-srv",
+        "ux-frame-journey",
+        "ux-j01",
+        "ux-j02",
+        "ux-j03",
+        "ux-j04",
+        "ux-j05",
+        "ux-j06",
+        "ux-j07",
+        "ux-j08",
+        "ux-j09",
+        "ux-j10",
+        "ux-j11",
+        "ux-j12",
+        "ux-frame-dec-alloc",
+        "ux-da-start",
+        "ux-da-new",
+        "ux-da-new-out",
+        "ux-da-ret",
+        "ux-da-ret-out",
+        "ux-frame-dec-care",
+        "ux-dc-start",
+        "ux-dc-5yr",
+        "ux-dc-5yr-out",
+        "ux-dc-drift",
+        "ux-dc-drift-out",
+        "ux-dc-rest",
+        "ux-dc-rest-out",
+        "ux-frame-wireframes",
+        "ux-wf-home-hd",
+        "ux-wf-home-bd",
+        "ux-wf-cfg-hd",
+        "ux-wf-cfg-bd",
+        "ux-wf-dos-hd",
+        "ux-wf-dos-bd",
+        "ux-wf-vlt-hd",
+        "ux-wf-vlt-bd",
+        "ux-wf-srv-hd",
+        "ux-wf-srv-bd"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-543e6ec3-b646-45d2-9133-c26c46cf9a0a",
+        "link-1-1-ca0e9f33-7982-44b6-840d-b09f56be4636",
+        "link-1-2-e35e6d60-5af6-4eab-ab90-21ac5279fffd",
+        "link-1-3-ded3fdb9-5c4a-427f-9614-e2b27733088d",
+        "link-1-4-15383a49-2283-471c-aa77-be57e23cc364",
+        "link-1-5-ecf033ea-0650-433d-a980-7046f8eec98a",
+        "link-1-6-8ed2c462-ed8d-4f4d-9ad5-3e54aee958f6",
+        "link-1-7-b50ac077-22ea-46bd-af2f-0ecad48ae241",
+        "link-1-8-782ff9ac-5580-4189-b973-0903fab0d3f6",
+        "link-1-9-4bee3f98-1bb8-445b-a1f2-00e9a3506ccc",
+        "link-1-10-c5d96743-1dc0-4b3a-aa7f-8c770034a116",
+        "link-1-11-d80689a5-2032-4d54-8357-9ad8f00d71e8",
+        "link-1-12-8fb7fad7-5d99-46e9-a9ca-f39396063e63",
+        "link-1-13-3d06bf48-0543-42b6-ae77-36681ed541b8",
+        "link-1-14-c2bd2471-1a84-4a35-9cdd-3544b30ff168",
+        "link-1-15-aede29c5-4086-44a8-b040-c7cd8c7ed1b8",
+        "link-1-16-3c40a98c-7526-43f9-8a0b-f25789884b2b",
+        "link-1-17-56e26569-673a-46ef-804a-1f9f01376fb3",
+        "link-1-18-68280e2b-7104-4f33-bcde-47b3fa4d712d",
+        "link-1-19-064e06fa-04b7-461a-87c2-c4dd0551bec5",
+        "link-1-20-04617467-ecf3-4b9c-b231-7ed577cfaf3d",
+        "link-1-21-9cdf1122-9f05-4fff-94ad-bff435ef9af6",
+        "link-1-22-c0d98dc6-0f6b-450c-981a-061db28bc39a",
+        "link-1-23-64c87c5e-5d17-437f-870c-550721a91229",
+        "link-1-24-a0fd7306-7d1d-4523-af44-cc0a267dd44f",
+        "link-1-25-14a811cd-611a-467e-8941-282d91b25a86",
+        "link-1-26-5956dead-3cd2-4d6e-acd4-fecd10353839",
+        "link-1-27-78b2e771-5199-4b93-852f-3866a03bbb81",
+        "link-1-28-2bfbe888-fafe-416b-a0af-15bb5dde534f",
+        "link-1-29-06f9a435-cfda-4fcc-ab9a-772eeaaf0e6b",
+        "link-1-30-21b8c909-02ce-4bb7-bfb0-7b6391454eb7",
+        "link-1-31-8550e5ec-2ef6-40c9-b68d-4d9be31f50de",
+        "link-1-32-e6dfafd4-d002-46b6-9c65-8f9791cf4b2a",
+        "link-1-33-542849a3-d1d9-4361-b159-746d0a814f8f",
+        "link-1-34-2ab0640f-250c-4cc2-8920-e90a773c5c02",
+        "link-1-35-c0a07ed4-eae1-4a2b-a0ba-40d86a4736c5",
+        "link-1-36-bc47829d-a6e5-4e54-8a84-6697344fefbf",
+        "link-1-37-7db23eb4-1fd1-4356-a804-3e46fbe49c8b"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxxjizb7-021o7"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "ux-j05"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "ux-j06"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "ux-j12"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-21T17:20:09.349Z"
+}

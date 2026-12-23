@@ -1,6 +1,7 @@
 import { defaultOutline } from './FillChoice';
 import {Eraser} from './Eraser';
-import { Instrument } from './Tools';
+import {Menu} from './Chrome';
+import { Glyph } from './Tools';
 import { heldShape, simplify, markPath, type MarkKind } from '../stroke';
 import { useEffect, useRef, useState } from 'react';
 import { useReactFlow } from '@xyflow/react';
@@ -17,18 +18,24 @@ const tools = [
 ] as const;
 type Tool = (typeof tools)[number];
 const xy = (e: { clientX: number; clientY: number }) => ({ x: e.clientX, y: e.clientY });
-export function Palette({ remove,library }: { remove: () => void; library:()=>void }) {
+export function Palette({ remove,library,tool,choose,map,toggleMap }: {tool:string;choose:(v:string)=>void;map:boolean;toggleMap:()=>void; remove: () => void; library:()=>void }) {
   const { commit, notice } = useBoardActions();
   const flow = useReactFlow();
   const [toolMode,setToolMode]=useState<'pen'|'eraser'|null>(null);
+  useEffect(()=>{
+    const reset=()=>select();
+    window.addEventListener('slate-quiet',reset);
+    return ()=>window.removeEventListener('slate-quiet',reset);
+  },[]);
   const pen=toolMode==='pen';
   const pause=useRef<number>();
   const snap=useRef<ReturnType<typeof heldShape>>();
   const points = useRef<Point[]>([]);
   const path = useRef<SVGPathElement>(null);
   const [kind, setKind] = useState<MarkKind>('pen');
-  const [color, setColor] = useState('#86dbff');
+  const [color, setColor] = useState('#292732');
   const frame = useRef(0);
+  function select(v='pointer'){clear();setToolMode(null);choose(v)}
   function clear() {
     clearTimeout(pause.current);
     snap.current=undefined;
@@ -37,11 +44,11 @@ export function Palette({ remove,library }: { remove: () => void; library:()=>vo
     points.current = [];
     path.current?.setAttribute('d', '');
   }
-  function togglePen() {
+  function togglePen(){choose('pointer');
     clear();
     setToolMode(v=>v==='pen'?null:'pen');
   }
-  function toggleEraser(){
+  function toggleEraser(){choose('pointer');
     clear();setToolMode(v=>v==='eraser'?null:'eraser');
   }
   useEffect(() => () => {cancelAnimationFrame(frame.current);clearTimeout(pause.current)}, []);
@@ -66,7 +73,7 @@ export function Palette({ remove,library }: { remove: () => void; library:()=>vo
   }
   function add([type, label, , width, height]: Tool) {
     clear();
-    setToolMode(null);
+    select();
     const view = viewBounds();
     void commit({
       type: 'insert',
@@ -90,7 +97,7 @@ export function Palette({ remove,library }: { remove: () => void; library:()=>vo
   async function images(files: File[], at?: Point) {
     if (!files.length) return;
     clear();
-    setToolMode(null);
+    select();
     const p = flow.screenToFlowPosition(at ?? center());
     for (const [i, file] of files.entries()) {
       try {
@@ -135,14 +142,15 @@ export function Palette({ remove,library }: { remove: () => void; library:()=>vo
       const k = e.key.toUpperCase();
       const tool = tools.find((t) => t[2] === k);
       if (tool) add(tool);
+      if(k==='H')select('hand');
       if (k === 'P') togglePen();
       if(k==='E')toggleEraser();
       if (k === 'ESCAPE') {
         clear();
-        setToolMode(null);
+        select();
       }
       if (k === 'DELETE' || k === 'BACKSPACE') remove();
-      if (k === '0') void flow.fitView({ duration: 250, padding: 0.25 });
+      if (k === '0') void flow.fitView({ duration: 250, padding: 0.36 });
     }
     function drop(e: DragEvent) {
       e.preventDefault();
@@ -168,25 +176,28 @@ export function Palette({ remove,library }: { remove: () => void; library:()=>vo
   return (
     <>
       <div className="palette" role="toolbar" aria-label="Create">
-        {tools.map(([type, label, key], i) => (
-          <button
-            key={type}
-            aria-label={type==='rectangle'?'Shape library':label}
-            data-tip={type==='rectangle'?'Shapes  ·  /':label + '  ·  ' + key}
-            onClick={() => {if(type==='rectangle'){clear();setToolMode(null);library();}else add(tools[i])}}
-          >
-            <Instrument name={type} />
+        {['pointer','hand'].map(v=><button key={v} aria-label={v==='hand'?'Pan':'Select'} title={v==='hand'?'Pan anywhere, even over objects · H':'Select and move objects · Esc'} aria-pressed={!toolMode&&tool===v} onClick={()=>select(v)}><Glyph name={v}/></button>)}
+        <hr/>
+        {[0,1,3,2].map(i=>{
+          const [type,label,key]=tools[i];
+          return <button key={type} aria-label={label} title={label+' · '+key} onClick={()=>add(tools[i])}>
+            {i===0?<i className="paper-icon"/>:i===1?<em>T</em>:<Glyph name={type}/>}
           </button>
-        ))}
-        <button aria-label="Pen" data-tip="Pen  ·  P" aria-pressed={pen} onClick={togglePen}>
-          <Instrument name="pen" />
-        </button>
-        <button aria-label="Eraser" data-tip="Erase ink  ·  E" aria-pressed={toolMode==='eraser'} onClick={toggleEraser}>
-          <Instrument name="eraser"/>
-        </button>
-        <button aria-label="Image"  data-tip="Add image" onClick={() => input.current?.click()}>
-          <Instrument name="image" />
-        </button>
+        })}
+        <button aria-label="Connect" title="Connect two objects" aria-pressed={tool==='arrow'||tool.startsWith('from:')} onClick={()=>{select('arrow');notice('Choose the start of your connection')}}><Glyph name="arrow"/></button>
+        <button aria-label="Pen" title="Pen · P" aria-pressed={pen} onClick={togglePen}><Glyph name="pen"/></button>
+        <button aria-label="Eraser" title="Erase ink · E" aria-pressed={toolMode==='eraser'} onClick={toggleEraser}><i className="rubber"/></button>
+        <hr/>
+        <Menu label="More tools" kind="more" trigger={<Glyph name="plus"/>} onOpen={()=>select()}>
+          <button onClick={library}>Shape library <kbd>/</kbd></button>
+          <button onClick={()=>add(tools[4])}>Frame <kbd>F</kbd></button>
+          <button onClick={()=>add(tools[5])}>Island <kbd>N</kbd></button>
+          <button onClick={()=>input.current?.click()}>Import image ↗</button>
+          <button onClick={toggleMap}>{map?'Hide':'Show'} minimap</button>
+          <button onClick={()=>window.dispatchEvent(new Event('find-board'))}>Find on board <kbd>⌃ K</kbd></button>
+          <button onClick={()=>window.dispatchEvent(new Event('commands'))}>Commands & exports <kbd>⌃ J</kbd></button>
+          <button onClick={()=>window.dispatchEvent(new CustomEvent('desk',{detail:'Keys'}))}>Keyboard shortcuts <kbd>?</kbd></button>
+        </Menu>
         <input
           hidden
           ref={input}
@@ -213,7 +224,7 @@ export function Palette({ remove,library }: { remove: () => void; library:()=>vo
                 {tool}
               </button>
             ))}
-            {['#86dbff', '#ffe399', '#ffacb5', '#87ebc4', '#fafafa'].map((c) => (
+            {['#292732','#6845d7','#86dbff', '#ffe399', '#ffacb5', '#87ebc4', '#fafafa'].map((c) => (
               <button
                 key={c}
                 title={'Ink ' + c}

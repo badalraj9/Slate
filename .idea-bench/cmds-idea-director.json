@@ -1,0 +1,198 @@
+[
+  [
+    "sketch_plan",
+    {
+      "rationale": "Create outer master frame, Header Band (masthead + core guarantees), and Lane E (05 · Trade-offs, Risks & Mitigations) with 4 risk-to-mitigation pairs.",
+      "items": [
+        {
+          "id": "idea-root",
+          "type": "frame",
+          "outline": true,
+          "color": "#1a1d24",
+          "x": 0,
+          "y": 0,
+          "width": 2440,
+          "height": 1860,
+          "title": "KINETIC — Spatial Voice & Sketch Copilot  |  Live Multi-Agent Swarm Board"
+        },
+        {
+          "id": "idea-masthead",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#1a1d24",
+          "x": 40,
+          "y": 56,
+          "width": 1580,
+          "height": 112,
+          "title": "KINETIC  ·  \"Think out loud. Watch structure appear.\"\nReal-Time Spatial Voice & Sketch Copilot for Architects and Engineers  ·  Single-Board Swarm Showcase"
+        },
+        {
+          "id": "idea-thesis",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#25528a",
+          "x": 1660,
+          "y": 56,
+          "width": 740,
+          "height": 112,
+          "title": "Core Guarantees\n<400ms Voice-to-Node  ·  Review-First Diffs\nZero Silent Overwrites  ·  Local-First Option"
+        },
+        {
+          "id": "idea-lane-risks",
+          "type": "frame",
+          "outline": true,
+          "color": "#b86b43",
+          "x": 1240,
+          "y": 1044,
+          "width": 1160,
+          "height": 408,
+          "title": "05 · Trade-offs, Risks & Mitigations"
+        },
+        {
+          "id": "rk-halluc",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#b86b43",
+          "x": 1272,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "title": "Risk: Hallucination\nInvented nodes from\nambiguous speech"
+        },
+        {
+          "id": "mit-halluc",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#3b6e61",
+          "x": 1272,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "title": "Mitigation\nGhost Diffs Only\nApprove or discard"
+        },
+        {
+          "id": "rk-lat",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#b86b43",
+          "x": 1554,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "title": "Risk: Latency Spike\nASR / LLM jitter\nbreaks flow >400ms"
+        },
+        {
+          "id": "mit-lat",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#3b6e61",
+          "x": 1554,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "title": "Mitigation\nOptimistic Local Ink\nReconcile on stream"
+        },
+        {
+          "id": "rk-race",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#b86b43",
+          "x": 1836,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "title": "Risk: Write Races\nSame-node collisions\n& silent overwrites"
+        },
+        {
+          "id": "mit-race",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#3b6e61",
+          "x": 1836,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "title": "Mitigation\nRev Check + Delta\nRetry on typed 409"
+        },
+        {
+          "id": "rk-clutter",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#b86b43",
+          "x": 2118,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "title": "Risk: Canvas Clutter\nDense sketches hide\ncore dependencies"
+        },
+        {
+          "id": "mit-clutter",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#3b6e61",
+          "x": 2118,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "title": "Mitigation\nAuto-Pack + Folded\nClean lane frames"
+        }
+      ],
+      "links": [
+        {
+          "source": "idea-masthead",
+          "target": "idea-thesis",
+          "label": "promise",
+          "route": "straight"
+        },
+        {
+          "source": "rk-halluc",
+          "target": "mit-halluc",
+          "label": "mitigate",
+          "route": "straight"
+        },
+        {
+          "source": "rk-lat",
+          "target": "mit-lat",
+          "label": "mitigate",
+          "route": "straight"
+        },
+        {
+          "source": "rk-race",
+          "target": "mit-race",
+          "label": "mitigate",
+          "route": "straight"
+        },
+        {
+          "source": "rk-clutter",
+          "target": "mit-clutter",
+          "label": "mitigate",
+          "route": "straight"
+        }
+      ]
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "idea-masthead",
+      "kind": "finding",
+      "compact": true,
+      "text": "Header & Lane E authored by idea-director on project 'idea'. Palette: Stone #f4f1ea, Graphite #1a1d24, Cobalt #25528a, Copper #b86b43, Sage #3b6e61. Master frame spans 2440×1860 for Lanes A–E + Reviewer Audit."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "rk-race",
+      "kind": "warning",
+      "compact": true,
+      "text": "conflict-lab lesson (8-way race): edit_plan caught 7/8 stale writes via revision_mismatch (7/7 rebase OK), but propose_change lacks expectedRevision, stale errors omit delta/latestRev, T4 hit 2/7 lock_timeout (~5.04s), and T5 deadlocked with no amend/withdraw tool for pending drafts."
+    }
+  ],
+  [
+    "validate_board",
+    {
+      "limit": 10
+    }
+  ]
+]

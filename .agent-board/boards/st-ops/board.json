@@ -1,0 +1,2336 @@
+{
+  "schemaVersion": 1,
+  "boardId": "st-ops",
+  "name": "st-ops",
+  "revision": 5,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "so-frame-root",
+        "title": "STRATA — Operations, SLAs, Roadmap & Risk Register (st-ops)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2200,
+        "height": 1720,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-hdr-frame",
+        "title": "STRATA — Plan-to-Ship Operations & Delivery Command Center",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 32,
+          "y": 44
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2136,
+        "height": 120,
+        "color": "#eeeae0",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-hdr-banner",
+        "title": "Plan-to-Ship Loop  •  60fps @ 2,000 Nodes  •  MCP <5ms Read / <30ms Write  •  20-Week Public Beta",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 64,
+          "y": 82
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1410,
+        "height": 64,
+        "color": "#e2ecea",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-hdr-badge",
+        "title": "Owner: st-ops-w  |  Mode: --lean (13 tools)  |  Review",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1606,
+          "y": 82
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 528,
+        "height": 64,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-frame-loop",
+        "title": "1. Plan-to-Ship Operational Loop (10-Station End-to-End Flow)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 32,
+          "y": 188
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2136,
+        "height": 388,
+        "color": "#faf8f3",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-01",
+        "title": "1. Idea Spark\nCapture goal, scope & constraints",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 236
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-02",
+        "title": "2. Spatial Draft\nsketch_plan zones, nodes & links",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 514,
+          "y": 236
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-03",
+        "title": "3. Swarm Critique\nPeer findings via add_agent_note",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 938,
+          "y": 236
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#e2ecea",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-04",
+        "title": "4. Text / Geometry Check\nvalidate_board + refine() gate",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1362,
+          "y": 236
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4dmc-7bdf",
+            "author": "st-ops-w",
+            "createdAt": "2026-12-22T11:48:32.628Z",
+            "kind": "finding",
+            "text": "Pre-sizing cards with fit.ts math keeps autoFixed=0 and validate_board clean (0 overlaps, 0 containment, 0 textFitRisks, 0 label collisions) on the first pass.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#e2ecea",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-05",
+        "title": "5. Human Review\nInspect ghost proposals & diff",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1786,
+          "y": 236
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#f6ebd9",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-06",
+        "title": "6. Decision Lock\nFreeze accepted frame & owners",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1786,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-07",
+        "title": "7. Ticket Export\nCompile MD / Linear / GH Issues",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1362,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-08",
+        "title": "8. Code Implementation\nLink PRs & file anchors",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 938,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-09",
+        "title": "9. Drift Check\nAnchor SHA diff vs plan graph",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 514,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#f4e1de",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-loop-10",
+        "title": "10. Retrospective Archive\nSnapshot KPIs; feed next Spark",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 324,
+        "height": 116,
+        "color": "#eae6f0",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-frame-sla",
+        "title": "2. SLAs, Benchmarks & North-Star KPIs",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 32,
+          "y": 600
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2136,
+        "height": 358,
+        "color": "#faf8f3",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-sla-canvas",
+        "title": "Canvas Frame Rate (SLA)\n60 fps @ 2,000 nodes\nR-Tree spatial viewport index",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 104,
+          "y": 648
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-sla-read",
+        "title": "MCP Read Latency (SLA)\n< 5 ms target\nfind_ideas / board_context",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 628,
+          "y": 648
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-sla-write",
+        "title": "MCP Write Latency (SLA)\n< 30 ms target\nAtomic write + revision bump",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1152,
+          "y": 648
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-sla-cold",
+        "title": "Cold Start Time (SLA)\n< 400 ms target\nLocal-first boot & hydrate",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1676,
+          "y": 648
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-kpi-wamp",
+        "title": "Weekly Active Multi-Agent Plans\nNorth-Star Adoption KPI\nBoards with >=2 active agents",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 104,
+          "y": 824
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#f6ebd9",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-kpi-tokens",
+        "title": "Tokens / 50-Node Board (KPI)\n< 4K tokens target\n--lean MCP + progressive paging",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 628,
+          "y": 824
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4dn4-x525",
+            "author": "st-ops-w",
+            "createdAt": "2026-12-22T11:48:32.656Z",
+            "kind": "finding",
+            "text": "Running --lean (13 tools) vs full (21 tools) omits get_board_overview, propose_change, list_changes, get_changes_since, get_brief, get_path_context, import_asset, and propose_asset_replacement — saving schema tokens with zero friction for authoring boards.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-kpi-conflict",
+        "title": "Swarm Conflict Rate (KPI)\n< 1% colliding edits\nZone leases + board isolation",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1152,
+          "y": 824
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-kpi-cycle",
+        "title": "Draft-to-Accept Cycle Time\nNorth-Star Velocity KPI\nSpark -> Human Lock duration",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1676,
+          "y": 824
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 420,
+        "height": 108,
+        "color": "#f6ebd9",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-frame-roadmap",
+        "title": "3. 20-Week Build & Beta Roadmap (5 Phases × 4 Weeks)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 32,
+          "y": 984
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2136,
+        "height": 296,
+        "color": "#faf8f3",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-rm-p1",
+        "title": "Phase 1  •  Wk 1–4\nLocal-First Core &\nR-Tree Canvas\n\n• 60fps @ 2K nodes\n• Stdio MCP + JSON store",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 1038
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 332,
+        "height": 196,
+        "color": "#e5edf5",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-rm-p2",
+        "title": "Phase 2  •  Wk 5–8\nProject Dropdown,\nZone Leases & Presence\n\n• Active & participant dots\n• Named zone lease locks",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 512,
+          "y": 1038
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 332,
+        "height": 196,
+        "color": "#e2ecea",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-rm-p3",
+        "title": "Phase 3  •  Wk 9–12\nSplit Prose-to-Canvas\n+ CRDT Sync\n\n• Yjs live co-editing\n• Bidirectional anchors",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 934,
+          "y": 1038
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 332,
+        "height": 196,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-rm-p4",
+        "title": "Phase 4  •  Wk 13–16\nDraft Amend / Withdraw,\nBatch Notes & HTTP MCP\n\n• Streamable HTTP MCP\n• Batched agent notes",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1356,
+          "y": 1038
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 332,
+        "height": 196,
+        "color": "#f6ebd9",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-rm-p5",
+        "title": "Phase 5  •  Wk 17–20\nTeam Cloud, Code-Drift\n& Public Beta\n\n• SHA drift watcher\n• Multi-AZ DR + launch",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1778,
+          "y": 1038
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 332,
+        "height": 196,
+        "color": "#dcebe4",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-frame-risks",
+        "title": "4. Risk Register & Mitigations (Top 5 Operational Risks)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 32,
+          "y": 1308
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2136,
+        "height": 380,
+        "color": "#faf8f3",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-risk-01",
+        "title": "RISK 1  [HIGH]\nContext-Window Bloat\nFull schemas & board dumps\nexhaust agent tokens",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 86,
+          "y": 1360
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#f4e1de",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-risk-02",
+        "title": "RISK 2  [HIGH]\nAgent Layout Clobbering\nConcurrent writers overlap\ncards or corrupt layout",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 504,
+          "y": 1360
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#f4e1de",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-risk-03",
+        "title": "RISK 3  [MED]\nStale Plans vs Code\nDiagrams drift silently\nafter PRs merge",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 922,
+          "y": 1360
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#f6ebd9",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-risk-04",
+        "title": "RISK 4  [HIGH]\nAccidental Destructive Edits\nUnreviewed mutations wipe\nlocked decisions",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1340,
+          "y": 1360
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#f4e1de",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-risk-05",
+        "title": "RISK 5  [MED]\nWindows Encoding / Locking\nPowerShell UTF-8 mojibake\n& transient file locks",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1758,
+          "y": 1360
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4dnv-dc71",
+            "author": "st-ops-w",
+            "createdAt": "2026-12-22T11:48:32.683Z",
+            "kind": "warning",
+            "text": "On Windows PowerShell 5.1, inline CLI JSON args can introduce UTF-8 mojibake. Passing UTF-8 JSON command files via slate-run.mjs guarantees clean Unicode (•, –, ×).",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#f6ebd9",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-mit-01",
+        "title": "MITIGATION 1\nLean MCP (--lean 13 tools)\n+ progressive paging &\ncompact batched writes",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 86,
+          "y": 1546
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-mit-02",
+        "title": "MITIGATION 2\nNamed zone leases +\nstrict per-board isolation\n(.agent-board/boards/*)",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 504,
+          "y": 1546
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-mit-03",
+        "title": "MITIGATION 3\nFile-anchor SHA drift checks\nflag modified source files\nfor re-review",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 922,
+          "y": 1546
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-mit-04",
+        "title": "MITIGATION 4\nAuthor-scoped ghost drafts\n+ human review lock before\naccepting edits",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1340,
+          "y": 1546
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "so-mit-05",
+        "title": "MITIGATION 5\nUTF-8 JSON file arguments\n(no shell escaping) +\natomic write retries",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1758,
+          "y": 1546
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 356,
+        "height": 122,
+        "color": "#dfece6",
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-18dcaf62-bcb2-49d3-be1e-531d72827ef0",
+        "source": "so-hdr-banner",
+        "route": "straight",
+        "target": "so-hdr-badge",
+        "label": "spec",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-27785894-9d04-4885-a13c-982ee672ebc1",
+        "source": "so-loop-01",
+        "route": "straight",
+        "target": "so-loop-02",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-d285583f-c484-4a43-804e-30a5d58bbbf1",
+        "source": "so-loop-02",
+        "route": "straight",
+        "target": "so-loop-03",
+        "label": "review",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-3-c8db0790-1200-4c13-bc0d-7263470c369f",
+        "source": "so-loop-03",
+        "route": "straight",
+        "target": "so-loop-04",
+        "label": "audit",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-4-90ebce4c-68b6-4fdd-aa8b-8a0e605f485f",
+        "source": "so-loop-04",
+        "route": "straight",
+        "target": "so-loop-05",
+        "label": "gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-5-89d002f6-ad40-408c-9310-f0743d26c0ba",
+        "source": "so-loop-05",
+        "route": "straight",
+        "target": "so-loop-06",
+        "label": "lock",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-6-97a98738-c6f3-4c14-a4f8-ec40ea2a1191",
+        "source": "so-loop-06",
+        "route": "straight",
+        "target": "so-loop-07",
+        "label": "export",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-7-057cc36e-24fa-47d1-abc5-cb3b78dadf64",
+        "source": "so-loop-07",
+        "route": "straight",
+        "target": "so-loop-08",
+        "label": "build",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-8-d72e13a1-10a0-4690-8616-eff48b543fac",
+        "source": "so-loop-08",
+        "route": "straight",
+        "target": "so-loop-09",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-9-ae695d54-0afe-4f58-a7b7-5cb17a8ab0c9",
+        "source": "so-loop-09",
+        "route": "straight",
+        "target": "so-loop-10",
+        "label": "learn",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-10-b2f7655e-3ab5-4cf7-8673-e18fc6310d7b",
+        "source": "so-sla-canvas",
+        "route": "straight",
+        "target": "so-kpi-wamp",
+        "label": "enables",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-11-87c47096-eb69-48a5-9ef2-789dc5caf513",
+        "source": "so-sla-read",
+        "route": "straight",
+        "target": "so-kpi-tokens",
+        "label": "lean",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-12-a1af667e-803d-4e3a-98e5-dea23c4d7394",
+        "source": "so-sla-write",
+        "route": "straight",
+        "target": "so-kpi-conflict",
+        "label": "atomic",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-13-f04385e5-03d5-4564-9f70-ff8886901959",
+        "source": "so-sla-cold",
+        "route": "straight",
+        "target": "so-kpi-cycle",
+        "label": "speed",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-14-2bb3690e-27a3-4eb2-8010-db24053f79d4",
+        "source": "so-rm-p1",
+        "route": "straight",
+        "target": "so-rm-p2",
+        "label": "Wk 5",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-15-ad109602-ba6d-4d22-b0b0-276547bc3016",
+        "source": "so-rm-p2",
+        "route": "straight",
+        "target": "so-rm-p3",
+        "label": "Wk 9",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-16-fcbf37fe-94de-4958-bb05-85b794bb1010",
+        "source": "so-rm-p3",
+        "route": "straight",
+        "target": "so-rm-p4",
+        "label": "Wk 13",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-17-01428b26-cefd-4af5-a093-c87e979a0c48",
+        "source": "so-rm-p4",
+        "route": "straight",
+        "target": "so-rm-p5",
+        "label": "Wk 17",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-18-e8b7a411-a049-44a8-b967-93ddb49a0460",
+        "source": "so-risk-01",
+        "route": "straight",
+        "target": "so-mit-01",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-19-81c1c47d-26b4-4f45-978f-3bd5f7017a68",
+        "source": "so-risk-02",
+        "route": "straight",
+        "target": "so-mit-02",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-20-8c2ce400-786a-4011-b8b6-03cf5cff6ab9",
+        "source": "so-risk-03",
+        "route": "straight",
+        "target": "so-mit-03",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-21-f7de56dc-7f79-49f7-9f6f-c5b52db49171",
+        "source": "so-risk-04",
+        "route": "straight",
+        "target": "so-mit-04",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      },
+      {
+        "id": "link-1-22-0a463b35-93da-4ebd-9e06-64b11a8468f3",
+        "source": "so-risk-05",
+        "route": "straight",
+        "target": "so-mit-05",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4dlc-tbegq",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxyn4dlc-tbegq",
+      "kind": "ghost",
+      "author": "st-ops-w",
+      "createdAt": "2026-12-22T11:48:32.592Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Create STRATA st-ops operations board with 10-station Plan-to-Ship loop, SLAs & KPIs, 20-week roadmap, and 5-risk register inside so-frame-root (2200x1720).",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "so-frame-root",
+            "title": "STRATA — Operations, SLAs, Roadmap & Risk Register (st-ops)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2200,
+            "height": 1720,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-hdr-frame",
+            "title": "STRATA — Plan-to-Ship Operations & Delivery Command Center",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 32,
+              "y": 44
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2136,
+            "height": 120,
+            "color": "#eeeae0",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-hdr-banner",
+            "title": "Plan-to-Ship Loop  •  60fps @ 2,000 Nodes  •  MCP <5ms Read / <30ms Write  •  20-Week Public Beta",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 64,
+              "y": 82
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1410,
+            "height": 64,
+            "color": "#e2ecea",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-hdr-badge",
+            "title": "Owner: st-ops-w  |  Mode: --lean (13 tools)  |  Review",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1606,
+              "y": 82
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 528,
+            "height": 64,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-frame-loop",
+            "title": "1. Plan-to-Ship Operational Loop (10-Station End-to-End Flow)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 32,
+              "y": 188
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2136,
+            "height": 388,
+            "color": "#faf8f3",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-01",
+            "title": "1. Idea Spark\nCapture goal, scope & constraints",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 236
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-02",
+            "title": "2. Spatial Draft\nsketch_plan zones, nodes & links",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 514,
+              "y": 236
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-03",
+            "title": "3. Swarm Critique\nPeer findings via add_agent_note",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 938,
+              "y": 236
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#e2ecea",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-04",
+            "title": "4. Text / Geometry Check\nvalidate_board + refine() gate",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1362,
+              "y": 236
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#e2ecea",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-05",
+            "title": "5. Human Review\nInspect ghost proposals & diff",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1786,
+              "y": 236
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#f6ebd9",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-06",
+            "title": "6. Decision Lock\nFreeze accepted frame & owners",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1786,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-07",
+            "title": "7. Ticket Export\nCompile MD / Linear / GH Issues",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1362,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-08",
+            "title": "8. Code Implementation\nLink PRs & file anchors",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 938,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-09",
+            "title": "9. Drift Check\nAnchor SHA diff vs plan graph",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 514,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#f4e1de",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-loop-10",
+            "title": "10. Retrospective Archive\nSnapshot KPIs; feed next Spark",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 324,
+            "height": 116,
+            "color": "#eae6f0",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-frame-sla",
+            "title": "2. SLAs, Benchmarks & North-Star KPIs",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 32,
+              "y": 600
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2136,
+            "height": 358,
+            "color": "#faf8f3",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-sla-canvas",
+            "title": "Canvas Frame Rate (SLA)\n60 fps @ 2,000 nodes\nR-Tree spatial viewport index",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 104,
+              "y": 648
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-sla-read",
+            "title": "MCP Read Latency (SLA)\n< 5 ms target\nfind_ideas / board_context",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 628,
+              "y": 648
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-sla-write",
+            "title": "MCP Write Latency (SLA)\n< 30 ms target\nAtomic write + revision bump",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1152,
+              "y": 648
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-sla-cold",
+            "title": "Cold Start Time (SLA)\n< 400 ms target\nLocal-first boot & hydrate",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1676,
+              "y": 648
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-kpi-wamp",
+            "title": "Weekly Active Multi-Agent Plans\nNorth-Star Adoption KPI\nBoards with >=2 active agents",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 104,
+              "y": 824
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#f6ebd9",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-kpi-tokens",
+            "title": "Tokens / 50-Node Board (KPI)\n< 4K tokens target\n--lean MCP + progressive paging",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 628,
+              "y": 824
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-kpi-conflict",
+            "title": "Swarm Conflict Rate (KPI)\n< 1% colliding edits\nZone leases + board isolation",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1152,
+              "y": 824
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-kpi-cycle",
+            "title": "Draft-to-Accept Cycle Time\nNorth-Star Velocity KPI\nSpark -> Human Lock duration",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1676,
+              "y": 824
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 420,
+            "height": 108,
+            "color": "#f6ebd9",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-frame-roadmap",
+            "title": "3. 20-Week Build & Beta Roadmap (5 Phases × 4 Weeks)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 32,
+              "y": 984
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2136,
+            "height": 296,
+            "color": "#faf8f3",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-rm-p1",
+            "title": "Phase 1  •  Wk 1–4\nLocal-First Core &\nR-Tree Canvas\n\n• 60fps @ 2K nodes\n• Stdio MCP + JSON store",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 1038
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 332,
+            "height": 196,
+            "color": "#e5edf5",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-rm-p2",
+            "title": "Phase 2  •  Wk 5–8\nProject Dropdown,\nZone Leases & Presence\n\n• Active & participant dots\n• Named zone lease locks",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 512,
+              "y": 1038
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 332,
+            "height": 196,
+            "color": "#e2ecea",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-rm-p3",
+            "title": "Phase 3  •  Wk 9–12\nSplit Prose-to-Canvas\n+ CRDT Sync\n\n• Yjs live co-editing\n• Bidirectional anchors",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 934,
+              "y": 1038
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 332,
+            "height": 196,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-rm-p4",
+            "title": "Phase 4  •  Wk 13–16\nDraft Amend / Withdraw,\nBatch Notes & HTTP MCP\n\n• Streamable HTTP MCP\n• Batched agent notes",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1356,
+              "y": 1038
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 332,
+            "height": 196,
+            "color": "#f6ebd9",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-rm-p5",
+            "title": "Phase 5  •  Wk 17–20\nTeam Cloud, Code-Drift\n& Public Beta\n\n• SHA drift watcher\n• Multi-AZ DR + launch",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1778,
+              "y": 1038
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 332,
+            "height": 196,
+            "color": "#dcebe4",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-frame-risks",
+            "title": "4. Risk Register & Mitigations (Top 5 Operational Risks)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 32,
+              "y": 1308
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2136,
+            "height": 380,
+            "color": "#faf8f3",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-risk-01",
+            "title": "RISK 1  [HIGH]\nContext-Window Bloat\nFull schemas & board dumps\nexhaust agent tokens",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 86,
+              "y": 1360
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#f4e1de",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-risk-02",
+            "title": "RISK 2  [HIGH]\nAgent Layout Clobbering\nConcurrent writers overlap\ncards or corrupt layout",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 504,
+              "y": 1360
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#f4e1de",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-risk-03",
+            "title": "RISK 3  [MED]\nStale Plans vs Code\nDiagrams drift silently\nafter PRs merge",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 922,
+              "y": 1360
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#f6ebd9",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-risk-04",
+            "title": "RISK 4  [HIGH]\nAccidental Destructive Edits\nUnreviewed mutations wipe\nlocked decisions",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1340,
+              "y": 1360
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#f4e1de",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-risk-05",
+            "title": "RISK 5  [MED]\nWindows Encoding / Locking\nPowerShell UTF-8 mojibake\n& transient file locks",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1758,
+              "y": 1360
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#f6ebd9",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-mit-01",
+            "title": "MITIGATION 1\nLean MCP (--lean 13 tools)\n+ progressive paging &\ncompact batched writes",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 86,
+              "y": 1546
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-mit-02",
+            "title": "MITIGATION 2\nNamed zone leases +\nstrict per-board isolation\n(.agent-board/boards/*)",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 504,
+              "y": 1546
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-mit-03",
+            "title": "MITIGATION 3\nFile-anchor SHA drift checks\nflag modified source files\nfor re-review",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 922,
+              "y": 1546
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-mit-04",
+            "title": "MITIGATION 4\nAuthor-scoped ghost drafts\n+ human review lock before\naccepting edits",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1340,
+              "y": 1546
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "so-mit-05",
+            "title": "MITIGATION 5\nUTF-8 JSON file arguments\n(no shell escaping) +\natomic write retries",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1758,
+              "y": 1546
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 356,
+            "height": 122,
+            "color": "#dfece6",
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-18dcaf62-bcb2-49d3-be1e-531d72827ef0",
+            "source": "so-hdr-banner",
+            "route": "straight",
+            "target": "so-hdr-badge",
+            "label": "spec",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-27785894-9d04-4885-a13c-982ee672ebc1",
+            "source": "so-loop-01",
+            "route": "straight",
+            "target": "so-loop-02",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-d285583f-c484-4a43-804e-30a5d58bbbf1",
+            "source": "so-loop-02",
+            "route": "straight",
+            "target": "so-loop-03",
+            "label": "review",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-3-c8db0790-1200-4c13-bc0d-7263470c369f",
+            "source": "so-loop-03",
+            "route": "straight",
+            "target": "so-loop-04",
+            "label": "audit",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-4-90ebce4c-68b6-4fdd-aa8b-8a0e605f485f",
+            "source": "so-loop-04",
+            "route": "straight",
+            "target": "so-loop-05",
+            "label": "gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-5-89d002f6-ad40-408c-9310-f0743d26c0ba",
+            "source": "so-loop-05",
+            "route": "straight",
+            "target": "so-loop-06",
+            "label": "lock",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-6-97a98738-c6f3-4c14-a4f8-ec40ea2a1191",
+            "source": "so-loop-06",
+            "route": "straight",
+            "target": "so-loop-07",
+            "label": "export",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-7-057cc36e-24fa-47d1-abc5-cb3b78dadf64",
+            "source": "so-loop-07",
+            "route": "straight",
+            "target": "so-loop-08",
+            "label": "build",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-8-d72e13a1-10a0-4690-8616-eff48b543fac",
+            "source": "so-loop-08",
+            "route": "straight",
+            "target": "so-loop-09",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-9-ae695d54-0afe-4f58-a7b7-5cb17a8ab0c9",
+            "source": "so-loop-09",
+            "route": "straight",
+            "target": "so-loop-10",
+            "label": "learn",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-10-b2f7655e-3ab5-4cf7-8673-e18fc6310d7b",
+            "source": "so-sla-canvas",
+            "route": "straight",
+            "target": "so-kpi-wamp",
+            "label": "enables",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-11-87c47096-eb69-48a5-9ef2-789dc5caf513",
+            "source": "so-sla-read",
+            "route": "straight",
+            "target": "so-kpi-tokens",
+            "label": "lean",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-12-a1af667e-803d-4e3a-98e5-dea23c4d7394",
+            "source": "so-sla-write",
+            "route": "straight",
+            "target": "so-kpi-conflict",
+            "label": "atomic",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-13-f04385e5-03d5-4564-9f70-ff8886901959",
+            "source": "so-sla-cold",
+            "route": "straight",
+            "target": "so-kpi-cycle",
+            "label": "speed",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-14-2bb3690e-27a3-4eb2-8010-db24053f79d4",
+            "source": "so-rm-p1",
+            "route": "straight",
+            "target": "so-rm-p2",
+            "label": "Wk 5",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-15-ad109602-ba6d-4d22-b0b0-276547bc3016",
+            "source": "so-rm-p2",
+            "route": "straight",
+            "target": "so-rm-p3",
+            "label": "Wk 9",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-16-fcbf37fe-94de-4958-bb05-85b794bb1010",
+            "source": "so-rm-p3",
+            "route": "straight",
+            "target": "so-rm-p4",
+            "label": "Wk 13",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-17-01428b26-cefd-4af5-a093-c87e979a0c48",
+            "source": "so-rm-p4",
+            "route": "straight",
+            "target": "so-rm-p5",
+            "label": "Wk 17",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-18-e8b7a411-a049-44a8-b967-93ddb49a0460",
+            "source": "so-risk-01",
+            "route": "straight",
+            "target": "so-mit-01",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-19-81c1c47d-26b4-4f45-978f-3bd5f7017a68",
+            "source": "so-risk-02",
+            "route": "straight",
+            "target": "so-mit-02",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-20-8c2ce400-786a-4011-b8b6-03cf5cff6ab9",
+            "source": "so-risk-03",
+            "route": "straight",
+            "target": "so-mit-03",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-21-f7de56dc-7f79-49f7-9f6f-c5b52db49171",
+            "source": "so-risk-04",
+            "route": "straight",
+            "target": "so-mit-04",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          },
+          {
+            "id": "link-1-22-0a463b35-93da-4ebd-9e06-64b11a8468f3",
+            "source": "so-risk-05",
+            "route": "straight",
+            "target": "so-mit-05",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4dlc-tbegq",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "so-frame-root",
+        "so-hdr-frame",
+        "so-hdr-banner",
+        "so-hdr-badge",
+        "so-frame-loop",
+        "so-loop-01",
+        "so-loop-02",
+        "so-loop-03",
+        "so-loop-04",
+        "so-loop-05",
+        "so-loop-06",
+        "so-loop-07",
+        "so-loop-08",
+        "so-loop-09",
+        "so-loop-10",
+        "so-frame-sla",
+        "so-sla-canvas",
+        "so-sla-read",
+        "so-sla-write",
+        "so-sla-cold",
+        "so-kpi-wamp",
+        "so-kpi-tokens",
+        "so-kpi-conflict",
+        "so-kpi-cycle",
+        "so-frame-roadmap",
+        "so-rm-p1",
+        "so-rm-p2",
+        "so-rm-p3",
+        "so-rm-p4",
+        "so-rm-p5",
+        "so-frame-risks",
+        "so-risk-01",
+        "so-risk-02",
+        "so-risk-03",
+        "so-risk-04",
+        "so-risk-05",
+        "so-mit-01",
+        "so-mit-02",
+        "so-mit-03",
+        "so-mit-04",
+        "so-mit-05"
+      ],
+      "affectedEdges": [
+        "link-1-0-18dcaf62-bcb2-49d3-be1e-531d72827ef0",
+        "link-1-1-27785894-9d04-4885-a13c-982ee672ebc1",
+        "link-1-2-d285583f-c484-4a43-804e-30a5d58bbbf1",
+        "link-1-3-c8db0790-1200-4c13-bc0d-7263470c369f",
+        "link-1-4-90ebce4c-68b6-4fdd-aa8b-8a0e605f485f",
+        "link-1-5-89d002f6-ad40-408c-9310-f0743d26c0ba",
+        "link-1-6-97a98738-c6f3-4c14-a4f8-ec40ea2a1191",
+        "link-1-7-057cc36e-24fa-47d1-abc5-cb3b78dadf64",
+        "link-1-8-d72e13a1-10a0-4690-8616-eff48b543fac",
+        "link-1-9-ae695d54-0afe-4f58-a7b7-5cb17a8ab0c9",
+        "link-1-10-b2f7655e-3ab5-4cf7-8673-e18fc6310d7b",
+        "link-1-11-87c47096-eb69-48a5-9ef2-789dc5caf513",
+        "link-1-12-a1af667e-803d-4e3a-98e5-dea23c4d7394",
+        "link-1-13-f04385e5-03d5-4564-9f70-ff8886901959",
+        "link-1-14-2bb3690e-27a3-4eb2-8010-db24053f79d4",
+        "link-1-15-ad109602-ba6d-4d22-b0b0-276547bc3016",
+        "link-1-16-fcbf37fe-94de-4958-bb05-85b794bb1010",
+        "link-1-17-01428b26-cefd-4af5-a093-c87e979a0c48",
+        "link-1-18-e8b7a411-a049-44a8-b967-93ddb49a0460",
+        "link-1-19-81c1c47d-26b4-4f45-978f-3bd5f7017a68",
+        "link-1-20-8c2ce400-786a-4011-b8b6-03cf5cff6ab9",
+        "link-1-21-f7de56dc-7f79-49f7-9f6f-c5b52db49171",
+        "link-1-22-0a463b35-93da-4ebd-9e06-64b11a8468f3"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "so-frame-root",
+        "so-hdr-frame",
+        "so-hdr-banner",
+        "so-hdr-badge",
+        "so-frame-loop",
+        "so-loop-01",
+        "so-loop-02",
+        "so-loop-03",
+        "so-loop-04",
+        "so-loop-05",
+        "so-loop-06",
+        "so-loop-07",
+        "so-loop-08",
+        "so-loop-09",
+        "so-loop-10",
+        "so-frame-sla",
+        "so-sla-canvas",
+        "so-sla-read",
+        "so-sla-write",
+        "so-sla-cold",
+        "so-kpi-wamp",
+        "so-kpi-tokens",
+        "so-kpi-conflict",
+        "so-kpi-cycle",
+        "so-frame-roadmap",
+        "so-rm-p1",
+        "so-rm-p2",
+        "so-rm-p3",
+        "so-rm-p4",
+        "so-rm-p5",
+        "so-frame-risks",
+        "so-risk-01",
+        "so-risk-02",
+        "so-risk-03",
+        "so-risk-04",
+        "so-risk-05",
+        "so-mit-01",
+        "so-mit-02",
+        "so-mit-03",
+        "so-mit-04",
+        "so-mit-05"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-18dcaf62-bcb2-49d3-be1e-531d72827ef0",
+        "link-1-1-27785894-9d04-4885-a13c-982ee672ebc1",
+        "link-1-2-d285583f-c484-4a43-804e-30a5d58bbbf1",
+        "link-1-3-c8db0790-1200-4c13-bc0d-7263470c369f",
+        "link-1-4-90ebce4c-68b6-4fdd-aa8b-8a0e605f485f",
+        "link-1-5-89d002f6-ad40-408c-9310-f0743d26c0ba",
+        "link-1-6-97a98738-c6f3-4c14-a4f8-ec40ea2a1191",
+        "link-1-7-057cc36e-24fa-47d1-abc5-cb3b78dadf64",
+        "link-1-8-d72e13a1-10a0-4690-8616-eff48b543fac",
+        "link-1-9-ae695d54-0afe-4f58-a7b7-5cb17a8ab0c9",
+        "link-1-10-b2f7655e-3ab5-4cf7-8673-e18fc6310d7b",
+        "link-1-11-87c47096-eb69-48a5-9ef2-789dc5caf513",
+        "link-1-12-a1af667e-803d-4e3a-98e5-dea23c4d7394",
+        "link-1-13-f04385e5-03d5-4564-9f70-ff8886901959",
+        "link-1-14-2bb3690e-27a3-4eb2-8010-db24053f79d4",
+        "link-1-15-ad109602-ba6d-4d22-b0b0-276547bc3016",
+        "link-1-16-fcbf37fe-94de-4958-bb05-85b794bb1010",
+        "link-1-17-01428b26-cefd-4af5-a093-c87e979a0c48",
+        "link-1-18-e8b7a411-a049-44a8-b967-93ddb49a0460",
+        "link-1-19-81c1c47d-26b4-4f45-978f-3bd5f7017a68",
+        "link-1-20-8c2ce400-786a-4011-b8b6-03cf5cff6ab9",
+        "link-1-21-f7de56dc-7f79-49f7-9f6f-c5b52db49171",
+        "link-1-22-0a463b35-93da-4ebd-9e06-64b11a8468f3"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyn4dlc-tbegq"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "so-loop-04"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "so-kpi-tokens"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "so-risk-05"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-22T11:48:32.684Z"
+}

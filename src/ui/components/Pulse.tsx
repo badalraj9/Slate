@@ -10,9 +10,11 @@ export function Pulse({draft,waiting,pointer,show,preview}:{draft:BoardState;wai
   const panel=useRef<HTMLDialogElement>(null);
   const key='slate.seen.'+(new URLSearchParams(scope).get('project')??'default')+'.'+draft.boardId;
   const [seen,mark]=useState(()=>Number(localStorage.getItem(key)??draft.revision));
+  const [saved,remember]=useState<string[]>([]);
   const [agents,online]=useState<string[]>([]);
   useEffect(()=>{
-    const sync=()=>{if(!document.hidden)void fetch('/api/workspace?'+scope+'&presence=1').then(r=>r.ok?r.json():[]).then(online).catch(()=>online([]))};
+    const sync=()=>{if(!document.hidden)void fetch('/api/workspace?'+scope+'&presence=1').then(r=>r.ok?r.json():[]).then((names:string[])=>{online(names);if(names.length)remember(old=>[...new Set([...old,...names])])}).catch(()=>online([]))};
+    void fetch('/api/workspace?'+scope+'&presence=saved').then(r=>r.ok?r.json():[]).then(remember).catch(()=>{});
     sync();const timer=setInterval(sync,6000);return ()=>clearInterval(timer);
   },[]);
   const [follow,set]=useState(false);
@@ -52,6 +54,7 @@ export function Pulse({draft,waiting,pointer,show,preview}:{draft:BoardState;wai
     return ()=>{clearTimeout(fit);clearTimeout(timer)};
   },[replay]);
   useEffect(()=>{if(!preview?.play&&replay!==null)step(null)},[preview]);
+  const people=[...new Set([...agents,...saved,...changes.map(c=>c.author),...draft.graph.nodes.flatMap(n=>n.agentNotes.map(a=>a.author))])].filter(n=>n&&!/^(agent|human|you)$/i.test(n));
   if(preview)return null;
   const offscreen=unread.length>0&&draft.graph.nodes.some(n=>{
     if(!unread.some(c=>c.affectedNodes.includes(n.id)))return false;
@@ -60,13 +63,18 @@ export function Pulse({draft,waiting,pointer,show,preview}:{draft:BoardState;wai
   });
   return <>
     <div className="pulse">
-      <button onClick={()=>{panel.current?.showModal();read()}}><i className={waiting||pointer||agents.length?'awake':''}/>Activity {unread.length?'· '+unread.length:waiting?'· Listening':agents.length?'· '+agents.length+' active':''}</button>
-      {!!unread.length&&latest&&<button onClick={()=>jump(unread.flatMap(ids))}>{offscreen?'Off screen · ':''}Jump ↗</button>}
-      <button aria-pressed={follow} onClick={()=>set(!follow)}>{follow?'Following':'Follow'}</button>
-    </div>
+      <button title={['Agent activity',...people].join(' · ')} aria-label="Agent activity" onClick={()=>{panel.current?.showModal();read()}}>
+        <svg viewBox="0 0 32 32" aria-hidden="true" fill="currentColor">
+          <path d="M13.6 5.4c.3-1.2 1.7-1.2 2 0C17.2 13 19 15 26 16.5c1.3.3 1.3 1.8 0 2.1-7 1.6-9 3.7-10.4 11-.3 1.2-1.7 1.2-2 0C12 22.3 10 20.2 3 18.6c-1.3-.3-1.3-1.8 0-2.1C10 15 12 13 13.6 5.4Z"/>
+          <path fill="#a087ee" d="M25 1q1 5 6 6-5 1-6 6-1-5-6-6 5-1 6-6"/>
+        </svg>{(waiting||pointer||agents.length>0)&&<i className="awake"/>}{!!unread.length&&<sup>{unread.length}</sup>}</button></div>
     <dialog ref={panel} className="desk stream" onClick={e=>{if(e.target===panel.current)panel.current.close()}}>
       <div><header><small>AGENT ACTIVITY</small><button onClick={()=>panel.current?.close()}>Close ×</button></header>
-      <p>{agents.length?agents.join(', ')+' · ':''}{waiting?'Agent listening for instructions':pointer?'Agent pointing on canvas':'No active listener'} · {changes.length} proposals</p>
+      <section className="people">{people.map(name=><div key={name}><b>{name}</b><small>{agents.includes(name)?'Recently active':'Contributor'}</small></div>)}
+      {!people.length&&<p>No named agents yet. Reconnect MCP to record the client name.</p>}</section>
+      {!!unread.length&&latest&&<button onClick={()=>jump(unread.flatMap(ids))}>{offscreen?'Off screen · ':''}Jump ↗</button>}
+      <button aria-pressed={follow} onClick={()=>set(!follow)}>{follow?'Following':'Follow'}</button>
+      <p>{waiting?'Agent listening for instructions':pointer?'Agent pointing on canvas':'No active listener'} · {changes.length} proposals</p>
       {changes.length>0&&<button className="primary" onClick={()=>{panel.current?.close();step(0)}}>▷ Replay agent proposals</button>}
       {[...changes].reverse().map(c=><button key={c.changeId} onClick={()=>jump(ids(c))} className="event">
         <small>{c.author} · {new Date(c.createdAt).toLocaleString()} · {c.status}</small>

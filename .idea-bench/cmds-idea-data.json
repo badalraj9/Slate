@@ -1,0 +1,205 @@
+[
+  [
+    "propose_change",
+    {
+      "author": "idea-data",
+      "kind": "ghost",
+      "rationale": "Build Lane C (03 · Data Contracts & Safety): frame, 6 serpentine contract cards, and 5 labeled links for KINETIC.",
+      "patch": {
+        "upsertNodes": [
+          {
+            "id": "data-frame",
+            "title": "03 · Data Contracts & Safety",
+            "type": "frame",
+            "outline": true,
+            "color": "#3b6e61",
+            "status": "done",
+            "position": { "x": 1640, "y": 608 },
+            "width": 760,
+            "height": 408,
+            "humanNotes": "Lane C: KINETIC data contracts, optimistic concurrency, author-scoped draft safety, immutable provenance, and KMS-backed blob vault.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": ["lane-c", "data"]
+          },
+          {
+            "id": "data-01",
+            "title": "01 · Ephemeral\nAudio Buf",
+            "type": "rectangle",
+            "shape": "box",
+            "color": "#f4f1ea",
+            "status": "done",
+            "position": { "x": 1672, "y": 682 },
+            "width": 208,
+            "height": 108,
+            "humanNotes": "Ring buffer for live 16kHz PCM voice + ink strokes. Zero disk persistence by default; TTL <= 30s in volatile memory, wiped on session close or mute. Raw audio is redacted before downstream graph commit.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": ["lane-c", "data", "privacy"]
+          },
+          {
+            "id": "data-02",
+            "title": "02 · Typed\nGraph Delta",
+            "type": "rectangle",
+            "shape": "box",
+            "color": "#25528a",
+            "status": "done",
+            "position": { "x": 1916, "y": 682 },
+            "width": 208,
+            "height": 108,
+            "humanNotes": "Schema-validated atomic patch envelope: { baseRev, actorId, opId, upsertNodes, upsertEdges, removeIds }. Rejects unknown fields, invalid geometry, and locked-node mutations before storage.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": ["lane-c", "data", "schema"]
+          },
+          {
+            "id": "data-03",
+            "title": "03 · Revision\n& Lease",
+            "type": "rectangle",
+            "shape": "box",
+            "color": "#b86b43",
+            "status": "done",
+            "position": { "x": 2160, "y": 682 },
+            "width": 208,
+            "height": 108,
+            "humanNotes": "Monotonic board revision with CAS write lock and bounded lease TTL. Stale writers get typed 409 Conflict with server revision + delta patch; lock takeover requires staleMs < deadline.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": ["lane-c", "data", "concurrency"]
+          },
+          {
+            "id": "data-04",
+            "title": "04 · Scoped\nSnapshots",
+            "type": "rectangle",
+            "shape": "box",
+            "color": "#3b6e61",
+            "status": "done",
+            "position": { "x": 2160, "y": 858 },
+            "width": 208,
+            "height": 108,
+            "humanNotes": "Per-change scoped before/after entity snapshots (only touched nodes/edges/assets) for non-clobbering undo/revert. Pending ghost drafts are author-scoped: only creator may amend or withdraw pre-accept.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": ["lane-c", "data", "safety"]
+          },
+          {
+            "id": "data-05",
+            "title": "05 · Provenance\nLog",
+            "type": "rectangle",
+            "shape": "box",
+            "color": "#1a1d24",
+            "status": "done",
+            "position": { "x": 1916, "y": 858 },
+            "width": 208,
+            "height": 108,
+            "humanNotes": "Append-only hash-chained audit trail recording { changeId, actorId, authScope, sourceTurn, baseRev, nextRev, ts }. Tracks human vs agent attribution and enables deterministic replay.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": ["lane-c", "data", "audit"]
+          },
+          {
+            "id": "data-06",
+            "title": "06 · KMS\nBlob Vault",
+            "type": "rectangle",
+            "shape": "box",
+            "color": "#25528a",
+            "status": "done",
+            "position": { "x": 1672, "y": 858 },
+            "width": 208,
+            "height": 108,
+            "humanNotes": "Content-addressed (sha256) encrypted store for CAD/PDF/sketch exports and approved artifacts. Per-tenant envelope encryption (AES-256-GCM) via KMS-rotated DEKs with signed short-TTL URLs.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": ["lane-c", "data", "security"]
+          }
+        ],
+        "upsertEdges": [
+          {
+            "id": "edge-data-12",
+            "source": "data-01",
+            "target": "data-02",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "label": "parse",
+            "locked": false,
+            "direction": "forward"
+          },
+          {
+            "id": "edge-data-23",
+            "source": "data-02",
+            "target": "data-03",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "label": "CAS",
+            "locked": false,
+            "direction": "forward"
+          },
+          {
+            "id": "edge-data-34",
+            "source": "data-03",
+            "target": "data-04",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "straight",
+            "label": "snap",
+            "locked": false,
+            "direction": "forward"
+          },
+          {
+            "id": "edge-data-45",
+            "source": "data-04",
+            "target": "data-05",
+            "route": "auto",
+            "label": "audit",
+            "locked": false,
+            "direction": "forward"
+          },
+          {
+            "id": "edge-data-56",
+            "source": "data-05",
+            "target": "data-06",
+            "route": "auto",
+            "label": "seal",
+            "locked": false,
+            "direction": "forward"
+          }
+        ]
+      }
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "data-03",
+      "kind": "warning",
+      "compact": true,
+      "author": "idea-data",
+      "text": "CAS lease contract: stale revisions return typed 409 + current revision + delta patch (never silent overwrite). Enforce staleMs < deadline before stale-lock takeover; abort with typed lock_timeout if exceeded."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "data-04",
+      "kind": "finding",
+      "compact": true,
+      "author": "idea-data",
+      "text": "Author-scoped draft rule: only the creating authorId may amend or withdraw pending ghost snapshots before accept. Other actors receive 403 and can only post review notes or file a separate proposal."
+    }
+  ],
+  [
+    "validate_board",
+    {
+      "limit": 10
+    }
+  ]
+]

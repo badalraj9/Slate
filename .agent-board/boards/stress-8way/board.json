@@ -1,0 +1,3827 @@
+{
+  "schemaVersion": 1,
+  "boardId": "stress-8way",
+  "name": "stress-8way",
+  "revision": 41,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "a1-frame",
+        "title": "Lane 1 · stress-agent-1",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "a1-n1",
+        "title": "Idea 1.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqb0x-2qi4",
+            "author": "stress-agent-1",
+            "createdAt": "2026-12-22T12:05:35.697Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-1",
+            "revision": 23
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "a1-n2",
+        "title": "Spec 1.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 250,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqasd-y419",
+            "author": "stress-agent-8",
+            "createdAt": "2026-12-22T12:05:35.389Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-8 on lane 1",
+            "revision": 18
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "a1-n3",
+        "title": "Check 1.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 460,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "a1-n4",
+        "title": "Note 1.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 250,
+          "y": 240
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqak1-osm5",
+            "author": "stress-agent-1",
+            "createdAt": "2026-12-22T12:05:35.089Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-1",
+            "revision": 12
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "a8-frame",
+        "title": "Lane 8 · stress-agent-8",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 2160,
+          "y": 500
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "a8-n1",
+        "title": "Idea 8.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2200,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqatz-26z8",
+            "author": "stress-agent-8",
+            "createdAt": "2026-12-22T12:05:35.447Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-8",
+            "revision": 19
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "a8-n2",
+        "title": "Spec 8.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2410,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqbba-ro74",
+            "author": "stress-agent-7",
+            "createdAt": "2026-12-22T12:05:36.070Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-7 on lane 8",
+            "revision": 30
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "a8-n3",
+        "title": "Check 8.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2620,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "a8-n4",
+        "title": "Note 8.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 2410,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqav7-glya",
+            "author": "stress-agent-8",
+            "createdAt": "2026-12-22T12:05:35.491Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-8",
+            "revision": 20
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "a7-frame",
+        "title": "Lane 7 · stress-agent-7",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1440,
+          "y": 500
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "a7-n1",
+        "title": "Idea 7.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1480,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqaz0-95k1",
+            "author": "stress-agent-7",
+            "createdAt": "2026-12-22T12:05:35.628Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-7",
+            "revision": 22
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "a7-n2",
+        "title": "Spec 7.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1690,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqbcc-2nmf",
+            "author": "stress-agent-6",
+            "createdAt": "2026-12-22T12:05:36.108Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-6 on lane 7",
+            "revision": 31
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "a7-n3",
+        "title": "Check 7.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1900,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "a7-n4",
+        "title": "Note 7.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 1690,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqb77-kzuh",
+            "author": "stress-agent-7",
+            "createdAt": "2026-12-22T12:05:35.923Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-7",
+            "revision": 27
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "a5-frame",
+        "title": "Lane 5 · stress-agent-5",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 500
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "a5-n1",
+        "title": "Idea 5.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqb3t-efho",
+            "author": "stress-agent-5",
+            "createdAt": "2026-12-22T12:05:35.804Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-5",
+            "revision": 25
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "a5-n2",
+        "title": "Spec 5.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 250,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqan1-v35l",
+            "author": "stress-agent-4",
+            "createdAt": "2026-12-22T12:05:35.197Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-4 on lane 5",
+            "revision": 15
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "a5-n3",
+        "title": "Check 5.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 460,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "a5-n4",
+        "title": "Note 5.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 250,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqb5x-jn63",
+            "author": "stress-agent-5",
+            "createdAt": "2026-12-22T12:05:35.877Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-5",
+            "revision": 26
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "a6-frame",
+        "title": "Lane 6 · stress-agent-6",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 720,
+          "y": 500
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "a6-n1",
+        "title": "Idea 6.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 760,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqb25-3r2r",
+            "author": "stress-agent-6",
+            "createdAt": "2026-12-22T12:05:35.741Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-6",
+            "revision": 24
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "a6-n2",
+        "title": "Spec 6.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 970,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqb8h-a8cx",
+            "author": "stress-agent-5",
+            "createdAt": "2026-12-22T12:05:35.969Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-5 on lane 6",
+            "revision": 28
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "a6-n3",
+        "title": "Check 6.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1180,
+          "y": 580
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "a6-n4",
+        "title": "Note 6.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 970,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqaiu-jfaf",
+            "author": "stress-agent-6",
+            "createdAt": "2026-12-22T12:05:35.046Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-6",
+            "revision": 11
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "a2-frame",
+        "title": "Lane 2 · stress-agent-2",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 720,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "a2-n1",
+        "title": "Idea 2.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 760,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqagl-nnsx",
+            "author": "stress-agent-2",
+            "createdAt": "2026-12-22T12:05:34.965Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-2",
+            "revision": 9
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "a2-n2",
+        "title": "Spec 2.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 970,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqba1-6m9w",
+            "author": "stress-agent-1",
+            "createdAt": "2026-12-22T12:05:36.025Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-1 on lane 2",
+            "revision": 29
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "a2-n3",
+        "title": "Check 2.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1180,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "a2-n4",
+        "title": "Note 2.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 970,
+          "y": 240
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqaxd-1nlb",
+            "author": "stress-agent-2",
+            "createdAt": "2026-12-22T12:05:35.569Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-2",
+            "revision": 21
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "a3-frame",
+        "title": "Lane 3 · stress-agent-3",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1440,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "a3-n1",
+        "title": "Idea 3.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1480,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqaho-t49w",
+            "author": "stress-agent-3",
+            "createdAt": "2026-12-22T12:05:35.004Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-3",
+            "revision": 10
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "a3-n2",
+        "title": "Spec 3.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1690,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqapb-ujsf",
+            "author": "stress-agent-2",
+            "createdAt": "2026-12-22T12:05:35.279Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-2 on lane 3",
+            "revision": 17
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "a3-n3",
+        "title": "Check 3.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1900,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "a3-n4",
+        "title": "Note 3.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 1690,
+          "y": 240
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqam5-op7p",
+            "author": "stress-agent-3",
+            "createdAt": "2026-12-22T12:05:35.165Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-3",
+            "revision": 14
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "a4-frame",
+        "title": "Lane 4 · stress-agent-4",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 2160,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 660,
+        "height": 420,
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "a4-n1",
+        "title": "Idea 4.1",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2200,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqao2-1t6y",
+            "author": "stress-agent-4",
+            "createdAt": "2026-12-22T12:05:35.234Z",
+            "kind": "finding",
+            "text": "Self note from stress-agent-4",
+            "revision": 16
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "a4-n2",
+        "title": "Spec 4.2",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2410,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqbde-vmmt",
+            "author": "stress-agent-3",
+            "createdAt": "2026-12-22T12:05:36.146Z",
+            "kind": "question",
+            "text": "Cross-agent review from stress-agent-3 on lane 4",
+            "revision": 32
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d5e2dc",
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "a4-n3",
+        "title": "Check 4.3",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2620,
+          "y": 80
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#e8d5b5",
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "a4-n4",
+        "title": "Note 4.4",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 2410,
+          "y": 240
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxynqakz-i3v8",
+            "author": "stress-agent-4",
+            "createdAt": "2026-12-22T12:05:35.123Z",
+            "kind": "warning",
+            "text": "Risk note from stress-agent-4",
+            "revision": 13
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 100,
+        "color": "#ead9d3",
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "a2-n5",
+        "title": "Ship 2.5",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1180,
+          "y": 240
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "pendingChangeId": "chg-mxynqbq8-gwd9j",
+        "ghost": true
+      },
+      {
+        "id": "a3-n5",
+        "title": "Ship 3.5",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1900,
+          "y": 240
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "pendingChangeId": "chg-mxynqbrx-p3ovd",
+        "ghost": true
+      },
+      {
+        "id": "a7-n5",
+        "title": "Ship 7.5",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1900,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "pendingChangeId": "chg-mxynqbu4-5d0vy",
+        "ghost": true
+      },
+      {
+        "id": "a6-n5",
+        "title": "Ship 6.5",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1180,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "pendingChangeId": "chg-mxynqbwh-dni4a",
+        "ghost": true
+      },
+      {
+        "id": "a5-n5",
+        "title": "Ship 5.5",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 460,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "pendingChangeId": "chg-mxynqbyx-muf2d",
+        "ghost": true
+      },
+      {
+        "id": "a8-n5",
+        "title": "Ship 8.5",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2620,
+          "y": 740
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "pendingChangeId": "chg-mxynqc1k-svs7h",
+        "ghost": true
+      },
+      {
+        "id": "a1-n5",
+        "title": "Ship 1.5",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 460,
+          "y": 240
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "pendingChangeId": "chg-mxynqc3w-stsmx",
+        "ghost": true
+      },
+      {
+        "id": "a4-n5",
+        "title": "Ship 4.5",
+        "type": "rectangle",
+        "shape": "box",
+        "width": 160,
+        "height": 80,
+        "color": "#d7dde6",
+        "position": {
+          "x": 2620,
+          "y": 240
+        },
+        "status": "todo",
+        "humanNotes": "",
+        "fileAnchors": [],
+        "agentNotes": [],
+        "locked": false,
+        "ghost": true,
+        "pendingChangeId": "chg-mxynqc66-r1ryh"
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-28902a3d-190b-4045-8e16-6ecad5b6586d",
+        "source": "a1-n1",
+        "route": "straight",
+        "target": "a1-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-62d3f884-8021-495d-8efa-41bba5a0bc78",
+        "source": "a1-n2",
+        "route": "straight",
+        "target": "a1-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-5313bcfb-b413-43b6-8264-36f874977347",
+        "source": "a1-n2",
+        "route": "straight",
+        "target": "a1-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa5m-gsea6",
+        "ghost": true
+      },
+      {
+        "id": "link-2-0-e6db6f06-1a68-4281-a3dd-3f3db32a9528",
+        "source": "a8-n1",
+        "route": "straight",
+        "target": "a8-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "link-2-1-4ade1523-7c55-4ec6-b96f-fe080a55fee9",
+        "source": "a8-n2",
+        "route": "straight",
+        "target": "a8-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "link-2-2-23d5229d-577f-4f95-a68e-41d946770ddb",
+        "source": "a8-n2",
+        "route": "straight",
+        "target": "a8-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa6s-comoh",
+        "ghost": true
+      },
+      {
+        "id": "link-3-0-0881ff28-18f1-46a1-9d94-2d6358ecf983",
+        "source": "a7-n1",
+        "route": "straight",
+        "target": "a7-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "link-3-1-f64dc2f8-fba8-41f9-8fb4-8c8df656355c",
+        "source": "a7-n2",
+        "route": "straight",
+        "target": "a7-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "link-3-2-dc2196e2-7faa-4c6a-9390-ee34198f32d2",
+        "source": "a7-n2",
+        "route": "straight",
+        "target": "a7-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa7w-eze6w",
+        "ghost": true
+      },
+      {
+        "id": "link-4-0-96fffb48-081b-4f3d-9c44-94029cab58ca",
+        "source": "a5-n1",
+        "route": "straight",
+        "target": "a5-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "link-4-1-e57b4002-565b-495d-b412-9c59e0980883",
+        "source": "a5-n2",
+        "route": "straight",
+        "target": "a5-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "link-4-2-10745274-019d-4f5d-9387-51e82a83eb86",
+        "source": "a5-n2",
+        "route": "straight",
+        "target": "a5-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqa97-lnlwn",
+        "ghost": true
+      },
+      {
+        "id": "link-5-0-6413bc66-5259-46d9-8a78-361c94d420a5",
+        "source": "a6-n1",
+        "route": "straight",
+        "target": "a6-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "link-5-1-24f10c7f-c708-419a-9c8c-d72224c828ce",
+        "source": "a6-n2",
+        "route": "straight",
+        "target": "a6-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "link-5-2-2abc5c1d-af38-45dc-901f-db4e312694a7",
+        "source": "a6-n2",
+        "route": "straight",
+        "target": "a6-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqaal-rn43l",
+        "ghost": true
+      },
+      {
+        "id": "link-6-0-b923c890-77a3-46f0-a9dc-3d1859e8544f",
+        "source": "a2-n1",
+        "route": "straight",
+        "target": "a2-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "link-6-1-e7c1346e-aa06-45e7-aa64-9936ad670a58",
+        "source": "a2-n2",
+        "route": "straight",
+        "target": "a2-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "link-6-2-7804a102-7b6d-4e19-b821-edf009a4bccb",
+        "source": "a2-n2",
+        "route": "straight",
+        "target": "a2-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqacd-h0knt",
+        "ghost": true
+      },
+      {
+        "id": "link-7-0-9aa20d0f-834e-4b4c-9c86-bd8babd82a7b",
+        "source": "a3-n1",
+        "route": "straight",
+        "target": "a3-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "link-7-1-5d4f2734-0994-4cbd-9318-e0031f7094e7",
+        "source": "a3-n2",
+        "route": "straight",
+        "target": "a3-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "link-7-2-e1f47498-7d1d-4f17-9c41-abb6265ed5d7",
+        "source": "a3-n2",
+        "route": "straight",
+        "target": "a3-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqadu-xxy5f",
+        "ghost": true
+      },
+      {
+        "id": "link-8-0-e93a3456-8f36-4cd6-9768-048ebb69164e",
+        "source": "a4-n1",
+        "route": "straight",
+        "target": "a4-n2",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "link-8-1-8b23c10d-453a-4d7f-8b00-baadf544c118",
+        "source": "a4-n2",
+        "route": "straight",
+        "target": "a4-n3",
+        "label": "verify",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "link-8-2-af0b9920-f470-440c-b954-11343def32bb",
+        "source": "a4-n2",
+        "route": "straight",
+        "target": "a4-n4",
+        "label": "risk",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqafq-cpp1n",
+        "ghost": true
+      },
+      {
+        "id": "link-33-0-9b54abbf-2317-4f2d-8b47-cb7402e6748f",
+        "source": "a2-n3",
+        "route": "straight",
+        "target": "a2-n5",
+        "label": "done",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqbq8-gwd9j",
+        "ghost": true
+      },
+      {
+        "id": "link-34-0-dd6ff1fb-e09a-4d23-9b82-0d3c859ee67e",
+        "source": "a3-n3",
+        "route": "straight",
+        "target": "a3-n5",
+        "label": "done",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqbrx-p3ovd",
+        "ghost": true
+      },
+      {
+        "id": "link-35-0-a7b5a5f6-d3b1-42a6-b6a6-1614a8cac7e7",
+        "source": "a7-n3",
+        "route": "straight",
+        "target": "a7-n5",
+        "label": "done",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqbu4-5d0vy",
+        "ghost": true
+      },
+      {
+        "id": "link-36-0-9221b433-fb1f-4dfb-8e73-59fe8fcc314a",
+        "source": "a6-n3",
+        "route": "straight",
+        "target": "a6-n5",
+        "label": "done",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqbwh-dni4a",
+        "ghost": true
+      },
+      {
+        "id": "link-37-0-a3ee845d-1985-46f3-b060-d4e0a8697e79",
+        "source": "a5-n3",
+        "route": "straight",
+        "target": "a5-n5",
+        "label": "done",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqbyx-muf2d",
+        "ghost": true
+      },
+      {
+        "id": "link-38-0-2c86c2fb-df2f-4b8e-a2c0-2f2e9cea88a6",
+        "source": "a8-n3",
+        "route": "straight",
+        "target": "a8-n5",
+        "label": "done",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqc1k-svs7h",
+        "ghost": true
+      },
+      {
+        "id": "link-39-0-0759c35a-3afa-4c66-8b30-bd932a9bbff5",
+        "source": "a1-n3",
+        "route": "straight",
+        "target": "a1-n5",
+        "label": "done",
+        "locked": false,
+        "pendingChangeId": "chg-mxynqc3w-stsmx",
+        "ghost": true
+      },
+      {
+        "source": "a4-n3",
+        "target": "a4-n5",
+        "label": "done",
+        "route": "straight",
+        "id": "link-40-0-a8d2567e-98f0-46e0-9df8-6cffb57d2cfc",
+        "locked": false,
+        "ghost": true,
+        "pendingChangeId": "chg-mxynqc66-r1ryh"
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxynqa5m-gsea6",
+      "kind": "ghost",
+      "author": "stress-agent-1",
+      "createdAt": "2026-12-22T12:05:34.570Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 1 by stress-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a1-frame",
+            "title": "Lane 1 · stress-agent-1",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          },
+          {
+            "id": "a1-n1",
+            "title": "Idea 1.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          },
+          {
+            "id": "a1-n2",
+            "title": "Spec 1.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 250,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          },
+          {
+            "id": "a1-n3",
+            "title": "Check 1.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 460,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          },
+          {
+            "id": "a1-n4",
+            "title": "Note 1.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 250,
+              "y": 240
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-28902a3d-190b-4045-8e16-6ecad5b6586d",
+            "source": "a1-n1",
+            "route": "straight",
+            "target": "a1-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-62d3f884-8021-495d-8efa-41bba5a0bc78",
+            "source": "a1-n2",
+            "route": "straight",
+            "target": "a1-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-5313bcfb-b413-43b6-8264-36f874977347",
+            "source": "a1-n2",
+            "route": "straight",
+            "target": "a1-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa5m-gsea6",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a1-frame",
+        "a1-n1",
+        "a1-n2",
+        "a1-n3",
+        "a1-n4"
+      ],
+      "affectedEdges": [
+        "link-1-0-28902a3d-190b-4045-8e16-6ecad5b6586d",
+        "link-1-1-62d3f884-8021-495d-8efa-41bba5a0bc78",
+        "link-1-2-5313bcfb-b413-43b6-8264-36f874977347"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqa6s-comoh",
+      "kind": "ghost",
+      "author": "stress-agent-8",
+      "createdAt": "2026-12-22T12:05:34.612Z",
+      "revision": 2,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 8 by stress-agent-8",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a8-frame",
+            "title": "Lane 8 · stress-agent-8",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 2160,
+              "y": 500
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          },
+          {
+            "id": "a8-n1",
+            "title": "Idea 8.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2200,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          },
+          {
+            "id": "a8-n2",
+            "title": "Spec 8.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2410,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          },
+          {
+            "id": "a8-n3",
+            "title": "Check 8.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2620,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          },
+          {
+            "id": "a8-n4",
+            "title": "Note 8.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 2410,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-2-0-e6db6f06-1a68-4281-a3dd-3f3db32a9528",
+            "source": "a8-n1",
+            "route": "straight",
+            "target": "a8-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          },
+          {
+            "id": "link-2-1-4ade1523-7c55-4ec6-b96f-fe080a55fee9",
+            "source": "a8-n2",
+            "route": "straight",
+            "target": "a8-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          },
+          {
+            "id": "link-2-2-23d5229d-577f-4f95-a68e-41d946770ddb",
+            "source": "a8-n2",
+            "route": "straight",
+            "target": "a8-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa6s-comoh",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a8-frame",
+        "a8-n1",
+        "a8-n2",
+        "a8-n3",
+        "a8-n4"
+      ],
+      "affectedEdges": [
+        "link-2-0-e6db6f06-1a68-4281-a3dd-3f3db32a9528",
+        "link-2-1-4ade1523-7c55-4ec6-b96f-fe080a55fee9",
+        "link-2-2-23d5229d-577f-4f95-a68e-41d946770ddb"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqa7w-eze6w",
+      "kind": "ghost",
+      "author": "stress-agent-7",
+      "createdAt": "2026-12-22T12:05:34.652Z",
+      "revision": 3,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 7 by stress-agent-7",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a7-frame",
+            "title": "Lane 7 · stress-agent-7",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1440,
+              "y": 500
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          },
+          {
+            "id": "a7-n1",
+            "title": "Idea 7.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1480,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          },
+          {
+            "id": "a7-n2",
+            "title": "Spec 7.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1690,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          },
+          {
+            "id": "a7-n3",
+            "title": "Check 7.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1900,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          },
+          {
+            "id": "a7-n4",
+            "title": "Note 7.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 1690,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-3-0-0881ff28-18f1-46a1-9d94-2d6358ecf983",
+            "source": "a7-n1",
+            "route": "straight",
+            "target": "a7-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          },
+          {
+            "id": "link-3-1-f64dc2f8-fba8-41f9-8fb4-8c8df656355c",
+            "source": "a7-n2",
+            "route": "straight",
+            "target": "a7-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          },
+          {
+            "id": "link-3-2-dc2196e2-7faa-4c6a-9390-ee34198f32d2",
+            "source": "a7-n2",
+            "route": "straight",
+            "target": "a7-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa7w-eze6w",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a7-frame",
+        "a7-n1",
+        "a7-n2",
+        "a7-n3",
+        "a7-n4"
+      ],
+      "affectedEdges": [
+        "link-3-0-0881ff28-18f1-46a1-9d94-2d6358ecf983",
+        "link-3-1-f64dc2f8-fba8-41f9-8fb4-8c8df656355c",
+        "link-3-2-dc2196e2-7faa-4c6a-9390-ee34198f32d2"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqa97-lnlwn",
+      "kind": "ghost",
+      "author": "stress-agent-5",
+      "createdAt": "2026-12-22T12:05:34.699Z",
+      "revision": 4,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 5 by stress-agent-5",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a5-frame",
+            "title": "Lane 5 · stress-agent-5",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 500
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          },
+          {
+            "id": "a5-n1",
+            "title": "Idea 5.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          },
+          {
+            "id": "a5-n2",
+            "title": "Spec 5.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 250,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          },
+          {
+            "id": "a5-n3",
+            "title": "Check 5.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 460,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          },
+          {
+            "id": "a5-n4",
+            "title": "Note 5.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 250,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-4-0-96fffb48-081b-4f3d-9c44-94029cab58ca",
+            "source": "a5-n1",
+            "route": "straight",
+            "target": "a5-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          },
+          {
+            "id": "link-4-1-e57b4002-565b-495d-b412-9c59e0980883",
+            "source": "a5-n2",
+            "route": "straight",
+            "target": "a5-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          },
+          {
+            "id": "link-4-2-10745274-019d-4f5d-9387-51e82a83eb86",
+            "source": "a5-n2",
+            "route": "straight",
+            "target": "a5-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqa97-lnlwn",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a5-frame",
+        "a5-n1",
+        "a5-n2",
+        "a5-n3",
+        "a5-n4"
+      ],
+      "affectedEdges": [
+        "link-4-0-96fffb48-081b-4f3d-9c44-94029cab58ca",
+        "link-4-1-e57b4002-565b-495d-b412-9c59e0980883",
+        "link-4-2-10745274-019d-4f5d-9387-51e82a83eb86"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqaal-rn43l",
+      "kind": "ghost",
+      "author": "stress-agent-6",
+      "createdAt": "2026-12-22T12:05:34.749Z",
+      "revision": 5,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 6 by stress-agent-6",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a6-frame",
+            "title": "Lane 6 · stress-agent-6",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 720,
+              "y": 500
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          },
+          {
+            "id": "a6-n1",
+            "title": "Idea 6.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 760,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          },
+          {
+            "id": "a6-n2",
+            "title": "Spec 6.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 970,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          },
+          {
+            "id": "a6-n3",
+            "title": "Check 6.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1180,
+              "y": 580
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          },
+          {
+            "id": "a6-n4",
+            "title": "Note 6.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 970,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-5-0-6413bc66-5259-46d9-8a78-361c94d420a5",
+            "source": "a6-n1",
+            "route": "straight",
+            "target": "a6-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          },
+          {
+            "id": "link-5-1-24f10c7f-c708-419a-9c8c-d72224c828ce",
+            "source": "a6-n2",
+            "route": "straight",
+            "target": "a6-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          },
+          {
+            "id": "link-5-2-2abc5c1d-af38-45dc-901f-db4e312694a7",
+            "source": "a6-n2",
+            "route": "straight",
+            "target": "a6-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqaal-rn43l",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a6-frame",
+        "a6-n1",
+        "a6-n2",
+        "a6-n3",
+        "a6-n4"
+      ],
+      "affectedEdges": [
+        "link-5-0-6413bc66-5259-46d9-8a78-361c94d420a5",
+        "link-5-1-24f10c7f-c708-419a-9c8c-d72224c828ce",
+        "link-5-2-2abc5c1d-af38-45dc-901f-db4e312694a7"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqacd-h0knt",
+      "kind": "ghost",
+      "author": "stress-agent-2",
+      "createdAt": "2026-12-22T12:05:34.814Z",
+      "revision": 6,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 2 by stress-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a2-frame",
+            "title": "Lane 2 · stress-agent-2",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 720,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          },
+          {
+            "id": "a2-n1",
+            "title": "Idea 2.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 760,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          },
+          {
+            "id": "a2-n2",
+            "title": "Spec 2.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 970,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          },
+          {
+            "id": "a2-n3",
+            "title": "Check 2.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1180,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          },
+          {
+            "id": "a2-n4",
+            "title": "Note 2.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 970,
+              "y": 240
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-6-0-b923c890-77a3-46f0-a9dc-3d1859e8544f",
+            "source": "a2-n1",
+            "route": "straight",
+            "target": "a2-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          },
+          {
+            "id": "link-6-1-e7c1346e-aa06-45e7-aa64-9936ad670a58",
+            "source": "a2-n2",
+            "route": "straight",
+            "target": "a2-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          },
+          {
+            "id": "link-6-2-7804a102-7b6d-4e19-b821-edf009a4bccb",
+            "source": "a2-n2",
+            "route": "straight",
+            "target": "a2-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqacd-h0knt",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a2-frame",
+        "a2-n1",
+        "a2-n2",
+        "a2-n3",
+        "a2-n4"
+      ],
+      "affectedEdges": [
+        "link-6-0-b923c890-77a3-46f0-a9dc-3d1859e8544f",
+        "link-6-1-e7c1346e-aa06-45e7-aa64-9936ad670a58",
+        "link-6-2-7804a102-7b6d-4e19-b821-edf009a4bccb"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqadu-xxy5f",
+      "kind": "ghost",
+      "author": "stress-agent-3",
+      "createdAt": "2026-12-22T12:05:34.866Z",
+      "revision": 7,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 3 by stress-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a3-frame",
+            "title": "Lane 3 · stress-agent-3",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1440,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          },
+          {
+            "id": "a3-n1",
+            "title": "Idea 3.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1480,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          },
+          {
+            "id": "a3-n2",
+            "title": "Spec 3.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1690,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          },
+          {
+            "id": "a3-n3",
+            "title": "Check 3.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1900,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          },
+          {
+            "id": "a3-n4",
+            "title": "Note 3.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 1690,
+              "y": 240
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-7-0-9aa20d0f-834e-4b4c-9c86-bd8babd82a7b",
+            "source": "a3-n1",
+            "route": "straight",
+            "target": "a3-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          },
+          {
+            "id": "link-7-1-5d4f2734-0994-4cbd-9318-e0031f7094e7",
+            "source": "a3-n2",
+            "route": "straight",
+            "target": "a3-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          },
+          {
+            "id": "link-7-2-e1f47498-7d1d-4f17-9c41-abb6265ed5d7",
+            "source": "a3-n2",
+            "route": "straight",
+            "target": "a3-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqadu-xxy5f",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a3-frame",
+        "a3-n1",
+        "a3-n2",
+        "a3-n3",
+        "a3-n4"
+      ],
+      "affectedEdges": [
+        "link-7-0-9aa20d0f-834e-4b4c-9c86-bd8babd82a7b",
+        "link-7-1-5d4f2734-0994-4cbd-9318-e0031f7094e7",
+        "link-7-2-e1f47498-7d1d-4f17-9c41-abb6265ed5d7"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqafq-cpp1n",
+      "kind": "ghost",
+      "author": "stress-agent-4",
+      "createdAt": "2026-12-22T12:05:34.934Z",
+      "revision": 8,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Concurrent lane 4 by stress-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a4-frame",
+            "title": "Lane 4 · stress-agent-4",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 2160,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 660,
+            "height": 420,
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          },
+          {
+            "id": "a4-n1",
+            "title": "Idea 4.1",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2200,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          },
+          {
+            "id": "a4-n2",
+            "title": "Spec 4.2",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2410,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d5e2dc",
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          },
+          {
+            "id": "a4-n3",
+            "title": "Check 4.3",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2620,
+              "y": 80
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#e8d5b5",
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          },
+          {
+            "id": "a4-n4",
+            "title": "Note 4.4",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 2410,
+              "y": 240
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 100,
+            "color": "#ead9d3",
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-8-0-e93a3456-8f36-4cd6-9768-048ebb69164e",
+            "source": "a4-n1",
+            "route": "straight",
+            "target": "a4-n2",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          },
+          {
+            "id": "link-8-1-8b23c10d-453a-4d7f-8b00-baadf544c118",
+            "source": "a4-n2",
+            "route": "straight",
+            "target": "a4-n3",
+            "label": "verify",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          },
+          {
+            "id": "link-8-2-af0b9920-f470-440c-b954-11343def32bb",
+            "source": "a4-n2",
+            "route": "straight",
+            "target": "a4-n4",
+            "label": "risk",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqafq-cpp1n",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a4-frame",
+        "a4-n1",
+        "a4-n2",
+        "a4-n3",
+        "a4-n4"
+      ],
+      "affectedEdges": [
+        "link-8-0-e93a3456-8f36-4cd6-9768-048ebb69164e",
+        "link-8-1-8b23c10d-453a-4d7f-8b00-baadf544c118",
+        "link-8-2-af0b9920-f470-440c-b954-11343def32bb"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqbq8-gwd9j",
+      "kind": "ghost",
+      "author": "stress-agent-2",
+      "createdAt": "2026-12-22T12:05:36.608Z",
+      "revision": 33,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-2",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a2-n5",
+            "title": "Ship 2.5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1180,
+              "y": 240
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "pendingChangeId": "chg-mxynqbq8-gwd9j",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-33-0-9b54abbf-2317-4f2d-8b47-cb7402e6748f",
+            "source": "a2-n3",
+            "route": "straight",
+            "target": "a2-n5",
+            "label": "done",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqbq8-gwd9j",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a2-n5"
+      ],
+      "affectedEdges": [
+        "link-33-0-9b54abbf-2317-4f2d-8b47-cb7402e6748f"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqbrx-p3ovd",
+      "kind": "ghost",
+      "author": "stress-agent-3",
+      "createdAt": "2026-12-22T12:05:36.669Z",
+      "revision": 34,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-3",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a3-n5",
+            "title": "Ship 3.5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1900,
+              "y": 240
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "pendingChangeId": "chg-mxynqbrx-p3ovd",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-34-0-dd6ff1fb-e09a-4d23-9b82-0d3c859ee67e",
+            "source": "a3-n3",
+            "route": "straight",
+            "target": "a3-n5",
+            "label": "done",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqbrx-p3ovd",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a3-n5"
+      ],
+      "affectedEdges": [
+        "link-34-0-dd6ff1fb-e09a-4d23-9b82-0d3c859ee67e"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqbu4-5d0vy",
+      "kind": "ghost",
+      "author": "stress-agent-7",
+      "createdAt": "2026-12-22T12:05:36.748Z",
+      "revision": 35,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-7",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a7-n5",
+            "title": "Ship 7.5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1900,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "pendingChangeId": "chg-mxynqbu4-5d0vy",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-35-0-a7b5a5f6-d3b1-42a6-b6a6-1614a8cac7e7",
+            "source": "a7-n3",
+            "route": "straight",
+            "target": "a7-n5",
+            "label": "done",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqbu4-5d0vy",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a7-n5"
+      ],
+      "affectedEdges": [
+        "link-35-0-a7b5a5f6-d3b1-42a6-b6a6-1614a8cac7e7"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqbwh-dni4a",
+      "kind": "ghost",
+      "author": "stress-agent-6",
+      "createdAt": "2026-12-22T12:05:36.833Z",
+      "revision": 36,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-6",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a6-n5",
+            "title": "Ship 6.5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1180,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "pendingChangeId": "chg-mxynqbwh-dni4a",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-36-0-9221b433-fb1f-4dfb-8e73-59fe8fcc314a",
+            "source": "a6-n3",
+            "route": "straight",
+            "target": "a6-n5",
+            "label": "done",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqbwh-dni4a",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a6-n5"
+      ],
+      "affectedEdges": [
+        "link-36-0-9221b433-fb1f-4dfb-8e73-59fe8fcc314a"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqbyx-muf2d",
+      "kind": "ghost",
+      "author": "stress-agent-5",
+      "createdAt": "2026-12-22T12:05:36.921Z",
+      "revision": 37,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-5",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a5-n5",
+            "title": "Ship 5.5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 460,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "pendingChangeId": "chg-mxynqbyx-muf2d",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-37-0-a3ee845d-1985-46f3-b060-d4e0a8697e79",
+            "source": "a5-n3",
+            "route": "straight",
+            "target": "a5-n5",
+            "label": "done",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqbyx-muf2d",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a5-n5"
+      ],
+      "affectedEdges": [
+        "link-37-0-a3ee845d-1985-46f3-b060-d4e0a8697e79"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqc1k-svs7h",
+      "kind": "ghost",
+      "author": "stress-agent-8",
+      "createdAt": "2026-12-22T12:05:37.016Z",
+      "revision": 38,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-8",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a8-n5",
+            "title": "Ship 8.5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2620,
+              "y": 740
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "pendingChangeId": "chg-mxynqc1k-svs7h",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-38-0-2c86c2fb-df2f-4b8e-a2c0-2f2e9cea88a6",
+            "source": "a8-n3",
+            "route": "straight",
+            "target": "a8-n5",
+            "label": "done",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqc1k-svs7h",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a8-n5"
+      ],
+      "affectedEdges": [
+        "link-38-0-2c86c2fb-df2f-4b8e-a2c0-2f2e9cea88a6"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqc3w-stsmx",
+      "kind": "ghost",
+      "author": "stress-agent-1",
+      "createdAt": "2026-12-22T12:05:37.100Z",
+      "revision": 39,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-1",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a1-n5",
+            "title": "Ship 1.5",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 460,
+              "y": 240
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "pendingChangeId": "chg-mxynqc3w-stsmx",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-39-0-0759c35a-3afa-4c66-8b30-bd932a9bbff5",
+            "source": "a1-n3",
+            "route": "straight",
+            "target": "a1-n5",
+            "label": "done",
+            "locked": false,
+            "pendingChangeId": "chg-mxynqc3w-stsmx",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a1-n5"
+      ],
+      "affectedEdges": [
+        "link-39-0-0759c35a-3afa-4c66-8b30-bd932a9bbff5"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxynqc66-r1ryh",
+      "kind": "ghost",
+      "author": "stress-agent-4",
+      "createdAt": "2026-12-22T12:05:37.182Z",
+      "revision": 40,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Round 3 follow-up by stress-agent-4",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "a4-n5",
+            "title": "Ship 4.5",
+            "type": "rectangle",
+            "shape": "box",
+            "width": 160,
+            "height": 80,
+            "color": "#d7dde6",
+            "position": {
+              "x": 2620,
+              "y": 240
+            },
+            "status": "todo",
+            "humanNotes": "",
+            "fileAnchors": [],
+            "agentNotes": [],
+            "locked": false,
+            "ghost": true,
+            "pendingChangeId": "chg-mxynqc66-r1ryh"
+          }
+        ],
+        "edges": [
+          {
+            "source": "a4-n3",
+            "target": "a4-n5",
+            "label": "done",
+            "route": "straight",
+            "id": "link-40-0-a8d2567e-98f0-46e0-9df8-6cffb57d2cfc",
+            "locked": false,
+            "ghost": true,
+            "pendingChangeId": "chg-mxynqc66-r1ryh"
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "a4-n5"
+      ],
+      "affectedEdges": [
+        "link-40-0-a8d2567e-98f0-46e0-9df8-6cffb57d2cfc"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "a1-frame",
+        "a1-n1",
+        "a1-n2",
+        "a1-n3",
+        "a1-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-28902a3d-190b-4045-8e16-6ecad5b6586d",
+        "link-1-1-62d3f884-8021-495d-8efa-41bba5a0bc78",
+        "link-1-2-5313bcfb-b413-43b6-8264-36f874977347"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqa5m-gsea6"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "a8-frame",
+        "a8-n1",
+        "a8-n2",
+        "a8-n3",
+        "a8-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-2-0-e6db6f06-1a68-4281-a3dd-3f3db32a9528",
+        "link-2-1-4ade1523-7c55-4ec6-b96f-fe080a55fee9",
+        "link-2-2-23d5229d-577f-4f95-a68e-41d946770ddb"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqa6s-comoh"
+      ]
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "a7-frame",
+        "a7-n1",
+        "a7-n2",
+        "a7-n3",
+        "a7-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-3-0-0881ff28-18f1-46a1-9d94-2d6358ecf983",
+        "link-3-1-f64dc2f8-fba8-41f9-8fb4-8c8df656355c",
+        "link-3-2-dc2196e2-7faa-4c6a-9390-ee34198f32d2"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqa7w-eze6w"
+      ]
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "a5-frame",
+        "a5-n1",
+        "a5-n2",
+        "a5-n3",
+        "a5-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-4-0-96fffb48-081b-4f3d-9c44-94029cab58ca",
+        "link-4-1-e57b4002-565b-495d-b412-9c59e0980883",
+        "link-4-2-10745274-019d-4f5d-9387-51e82a83eb86"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqa97-lnlwn"
+      ]
+    },
+    {
+      "revision": 6,
+      "nodes": [
+        "a6-frame",
+        "a6-n1",
+        "a6-n2",
+        "a6-n3",
+        "a6-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-5-0-6413bc66-5259-46d9-8a78-361c94d420a5",
+        "link-5-1-24f10c7f-c708-419a-9c8c-d72224c828ce",
+        "link-5-2-2abc5c1d-af38-45dc-901f-db4e312694a7"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqaal-rn43l"
+      ]
+    },
+    {
+      "revision": 7,
+      "nodes": [
+        "a2-frame",
+        "a2-n1",
+        "a2-n2",
+        "a2-n3",
+        "a2-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-6-0-b923c890-77a3-46f0-a9dc-3d1859e8544f",
+        "link-6-1-e7c1346e-aa06-45e7-aa64-9936ad670a58",
+        "link-6-2-7804a102-7b6d-4e19-b821-edf009a4bccb"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqacd-h0knt"
+      ]
+    },
+    {
+      "revision": 8,
+      "nodes": [
+        "a3-frame",
+        "a3-n1",
+        "a3-n2",
+        "a3-n3",
+        "a3-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-7-0-9aa20d0f-834e-4b4c-9c86-bd8babd82a7b",
+        "link-7-1-5d4f2734-0994-4cbd-9318-e0031f7094e7",
+        "link-7-2-e1f47498-7d1d-4f17-9c41-abb6265ed5d7"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqadu-xxy5f"
+      ]
+    },
+    {
+      "revision": 9,
+      "nodes": [
+        "a4-frame",
+        "a4-n1",
+        "a4-n2",
+        "a4-n3",
+        "a4-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-8-0-e93a3456-8f36-4cd6-9768-048ebb69164e",
+        "link-8-1-8b23c10d-453a-4d7f-8b00-baadf544c118",
+        "link-8-2-af0b9920-f470-440c-b954-11343def32bb"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqafq-cpp1n"
+      ]
+    },
+    {
+      "revision": 10,
+      "nodes": [
+        "a2-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 11,
+      "nodes": [
+        "a3-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 12,
+      "nodes": [
+        "a6-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 13,
+      "nodes": [
+        "a1-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 14,
+      "nodes": [
+        "a4-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 15,
+      "nodes": [
+        "a3-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 16,
+      "nodes": [
+        "a5-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 17,
+      "nodes": [
+        "a4-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 18,
+      "nodes": [
+        "a3-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 19,
+      "nodes": [
+        "a1-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 20,
+      "nodes": [
+        "a8-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 21,
+      "nodes": [
+        "a8-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 22,
+      "nodes": [
+        "a2-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 23,
+      "nodes": [
+        "a7-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 24,
+      "nodes": [
+        "a1-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 25,
+      "nodes": [
+        "a6-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 26,
+      "nodes": [
+        "a5-n1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 27,
+      "nodes": [
+        "a5-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 28,
+      "nodes": [
+        "a7-n4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 29,
+      "nodes": [
+        "a6-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 30,
+      "nodes": [
+        "a2-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 31,
+      "nodes": [
+        "a8-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 32,
+      "nodes": [
+        "a7-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 33,
+      "nodes": [
+        "a4-n2"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 34,
+      "nodes": [
+        "a2-n5"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-33-0-9b54abbf-2317-4f2d-8b47-cb7402e6748f"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqbq8-gwd9j"
+      ]
+    },
+    {
+      "revision": 35,
+      "nodes": [
+        "a3-n5"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-34-0-dd6ff1fb-e09a-4d23-9b82-0d3c859ee67e"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqbrx-p3ovd"
+      ]
+    },
+    {
+      "revision": 36,
+      "nodes": [
+        "a7-n5"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-35-0-a7b5a5f6-d3b1-42a6-b6a6-1614a8cac7e7"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqbu4-5d0vy"
+      ]
+    },
+    {
+      "revision": 37,
+      "nodes": [
+        "a6-n5"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-36-0-9221b433-fb1f-4dfb-8e73-59fe8fcc314a"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqbwh-dni4a"
+      ]
+    },
+    {
+      "revision": 38,
+      "nodes": [
+        "a5-n5"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-37-0-a3ee845d-1985-46f3-b060-d4e0a8697e79"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqbyx-muf2d"
+      ]
+    },
+    {
+      "revision": 39,
+      "nodes": [
+        "a8-n5"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-38-0-2c86c2fb-df2f-4b8e-a2c0-2f2e9cea88a6"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqc1k-svs7h"
+      ]
+    },
+    {
+      "revision": 40,
+      "nodes": [
+        "a1-n5"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-39-0-0759c35a-3afa-4c66-8b30-bd932a9bbff5"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqc3w-stsmx"
+      ]
+    },
+    {
+      "revision": 41,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "a4-n5"
+      ],
+      "edges": [
+        "link-40-0-a8d2567e-98f0-46e0-9df8-6cffb57d2cfc"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxynqc66-r1ryh"
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-22T12:05:37.191Z"
+}

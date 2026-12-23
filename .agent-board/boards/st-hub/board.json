@@ -1,0 +1,1586 @@
+{
+  "schemaVersion": 1,
+  "boardId": "st-hub",
+  "name": "st-hub",
+  "revision": 4,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "sh-root",
+        "title": "STRATA — Master Architecture Hub",
+        "type": "frame",
+        "outline": true,
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 22
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "Root frame for the STRATA 7-board spatial architecture suite. Warm Paper Linen (#f7f5f0) ground with hairline Rule (#d9d4c9) borders. Houses the masthead, thesis, mineral palette reference, 6 live linkedBoard domain portals, and 4 cross-domain architectural pillars.",
+        "agentNotes": [
+          {
+            "id": "note-mxyn59rx-bd7p",
+            "author": "st-lead",
+            "createdAt": "2026-12-22T11:49:14.301Z",
+            "kind": "finding",
+            "text": "All 6 domain portal cards (sh-p-vision through sh-p-ops) were created via propose_change with linkedBoard set immediately at creation time so cross-board navigation is live even in review mode.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "strata",
+          "hub",
+          "master"
+        ],
+        "width": 2200,
+        "height": 1320,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-masthead",
+        "title": "STRATA\nSpatial AI Plan-Making & Architecture Workspace\n\"Where specs, architecture, and live plans breathe on one spatial sheet.\"",
+        "type": "rectangle",
+        "shape": "box",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 20
+        },
+        "status": "done",
+        "position": {
+          "x": 60,
+          "y": 100
+        },
+        "humanNotes": "Primary editorial masthead on Deep Ink (#181a1f). Defines STRATA's positioning: an architectural sheet where specs, topology, and reviewable agent proposals coexist without losing calm clarity.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "masthead",
+          "brand"
+        ],
+        "group": "sh-root",
+        "width": 860,
+        "height": 220,
+        "color": "#181a1f",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-thesis",
+        "title": "Core Thesis\nSpatial planning built for humans AND multi-agent swarms.\nOne shared sheet. Review-first drafts. Sub-30ms local-first speed.",
+        "type": "rectangle",
+        "shape": "box",
+        "face": "Editorial",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "done",
+        "position": {
+          "x": 960,
+          "y": 100
+        },
+        "humanNotes": "Dual-audience thesis: humans gain spatial comprehension, calm typography, and explicit decision locks; multi-agent swarms gain isolated boards, lean MCP contracts, and non-destructive ghost draft proposals.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "thesis",
+          "strategy"
+        ],
+        "group": "sh-root",
+        "width": 560,
+        "height": 220,
+        "color": "#d9d4c9",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-palette",
+        "title": "Palette · Mineral Paper System\nLinen #f7f5f0 · Ink #181a1f · Graphite #3a3f47\nTeal #2e6f65 · Ochre #c47f2b · Cobalt #2f5a8c\nTerracotta #a84c3d · Rule #d9d4c9",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": true,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 13
+        },
+        "status": "done",
+        "position": {
+          "x": 1560,
+          "y": 100
+        },
+        "humanNotes": "Authoritative STRATA mineral paper palette shared across all 7 boards. Zero neon hues; every semantic accent (Verdigris Teal, Amber Ochre, Cobalt, Terracotta) sits calmly over Warm Paper Linen (#f7f5f0).",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "palette",
+          "tokens"
+        ],
+        "group": "sh-root",
+        "width": 580,
+        "height": 220,
+        "color": "#d9d4c9",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-lbl-portals",
+        "title": "WORKSPACE PORTALS  ·  06 LIVE DOMAIN BOARDS  (st-vision -> st-ops)",
+        "type": "text",
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 13
+        },
+        "status": "done",
+        "position": {
+          "x": 60,
+          "y": 368
+        },
+        "humanNotes": "Section heading for the 6 live cross-board portals.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "section-label"
+        ],
+        "group": "sh-root",
+        "width": 720,
+        "height": 36,
+        "color": "#3a3f47",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-p-vision",
+        "title": "01 · Vision & Editorial Direction\nIdentity, palette swatches, photography & positioning\nBoard: st-vision",
+        "type": "component",
+        "shape": "box",
+        "linkedBoard": "st-vision",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 60,
+          "y": 440
+        },
+        "humanNotes": "Owner: st-vision-w. Live portal to st-vision covering brand identity, 4 editorial art plates, 7 WCAG-checked swatches, typography rules, 5 differentiators vs Linear/Notion/Miro/Excalidraw, and calm voice guidelines.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "portal",
+          "vision"
+        ],
+        "group": "sh-root",
+        "width": 620,
+        "height": 180,
+        "color": "#2e6f65",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-p-ui",
+        "title": "02 · UI Mockups & Plan Canvas System\nSurface tokens, switcher dropdown, mockups & motion\nBoard: st-ui",
+        "type": "component",
+        "shape": "box",
+        "linkedBoard": "st-ui",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 790,
+          "y": 440
+        },
+        "humanNotes": "Owner: st-ui-w. Live portal to st-ui containing 4 UI mockups (canvas, split composer, review/diff queue, mobile companion), dot-grid/paper tokens, switcher dropdown spec, shortcuts, and motion curves.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "portal",
+          "ui"
+        ],
+        "group": "sh-root",
+        "width": 620,
+        "height": 180,
+        "color": "#2f5a8c",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-p-ux",
+        "title": "03 · Plan-Making UX & Collaboration Flows\n12-step loop, decision trees & 4 view wireframes\nBoard: st-ux",
+        "type": "component",
+        "shape": "box",
+        "linkedBoard": "st-ux",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1520,
+          "y": 440
+        },
+        "humanNotes": "Owner: st-ux-w (--lean benchmark). Live portal to st-ux detailing the single switcher dropdown IA, 12-step serpentine plan-making loop, draft governance & planning mode decision trees, and 4 wireframe stacks.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "portal",
+          "ux"
+        ],
+        "group": "sh-root",
+        "width": 620,
+        "height": 180,
+        "color": "#c47f2b",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-p-data",
+        "title": "04 · Plan Graph Schema, Diffs & APIs\nDomain ERD, 10-state proposal FSM & MCP contracts\nBoard: st-data",
+        "type": "component",
+        "shape": "box",
+        "linkedBoard": "st-data",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 60,
+          "y": 710
+        },
+        "humanNotes": "Owner: st-data-w. Live portal to st-data containing the 14-entity Plan Graph ERD, 10-state Proposal & Decision lifecycle FSM (with WITHDRAWN loop), 6 API/MCP bounded contexts, and CRDT/permission invariants.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "portal",
+          "data"
+        ],
+        "group": "sh-root",
+        "width": 620,
+        "height": 180,
+        "color": "#3a3f47",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-p-infra",
+        "title": "05 · Real-Time Sync Engine & Cloud Infra\nR-Tree canvas, Yjs CRDT, MCP gateway & DR tiers\nBoard: st-infra",
+        "type": "component",
+        "shape": "box",
+        "linkedBoard": "st-infra",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 790,
+          "y": 710
+        },
+        "humanNotes": "Owner: st-infra-w. Live portal to st-infra covering local-first client R-Tree renderer, dual-mode MCP gateway (stdio + Streamable HTTP), sync/lease services, external integrations, Postgres+pgvector/R2 storage, and security tiers.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "portal",
+          "infra"
+        ],
+        "group": "sh-root",
+        "width": 620,
+        "height": 180,
+        "color": "#2f5a8c",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-p-ops",
+        "title": "06 · Rollout, Benchmarks & Risk Register\n10-station ops loop, SLAs, 20-wk plan & risks\nBoard: st-ops",
+        "type": "component",
+        "shape": "box",
+        "linkedBoard": "st-ops",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1520,
+          "y": 710
+        },
+        "humanNotes": "Owner: st-ops-w (--lean benchmark). Live portal to st-ops covering the 10-station plan-to-ship loop, latency/fps/token SLAs, 20-week phased rollout roadmap, and 5-item risk register with mitigations.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "portal",
+          "ops"
+        ],
+        "group": "sh-root",
+        "width": 620,
+        "height": 180,
+        "color": "#a84c3d",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-pil-crdt",
+        "title": "P1 · CRDT + Spatial Graph\nBi-directional prose blocks (Yjs)\nand typed canvas topology with\noptimistic revision locking.",
+        "type": "component",
+        "shape": "box",
+        "face": "Sans",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 14
+        },
+        "status": "done",
+        "position": {
+          "x": 60,
+          "y": 1020
+        },
+        "humanNotes": "Cross-domain pillar 1: Prose blocks and spatial nodes share stable IDs so outline edits reflect on the canvas instantly without destructive full-graph rewrites. Optimistic revision locks guard concurrent updates.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "pillar",
+          "crdt"
+        ],
+        "group": "sh-root",
+        "width": 475,
+        "height": 210,
+        "color": "#d9d4c9",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-pil-review",
+        "title": "P2 · Review-First Agent Drafts\nEvery agent mutation lands as a\nghost proposal with diff preview,\nauthor amend/withdraw & rollback.",
+        "type": "component",
+        "shape": "box",
+        "face": "Sans",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 14
+        },
+        "status": "done",
+        "position": {
+          "x": 595,
+          "y": 1020
+        },
+        "humanNotes": "Cross-domain pillar 2: Humans stay in authority. Agents propose dashed ghost changes in review mode with full rationale and snapshot rollback; accepted decisions are protected from silent overwrite.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "pillar",
+          "review"
+        ],
+        "group": "sh-root",
+        "width": 475,
+        "height": 210,
+        "color": "#d9d4c9",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-pil-tokens",
+        "title": "P3 · Low-Token Tool Surface\nLean MCP profile, compact notes,\nprogressive paging & single-call\nvalidate_board geometry checks.",
+        "type": "component",
+        "shape": "box",
+        "face": "Sans",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 14
+        },
+        "status": "done",
+        "position": {
+          "x": 1130,
+          "y": 1020
+        },
+        "humanNotes": "Cross-domain pillar 3: Keep context budgets lean (<4K tokens per 50-node board). Measured live in this benchmark comparing --lean (13 tools) vs full (21 tools) and compact: true note responses.",
+        "agentNotes": [
+          {
+            "id": "note-mxyn59sg-865k",
+            "author": "st-lead",
+            "createdAt": "2026-12-22T11:49:14.320Z",
+            "kind": "finding",
+            "text": "Testing compact:true note payload weight vs default add_agent_note response for P3 token-budget benchmarking.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "pillar",
+          "mcp"
+        ],
+        "group": "sh-root",
+        "width": 475,
+        "height": 210,
+        "color": "#d9d4c9",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-pil-presence",
+        "title": "P4 · Live Multi-Agent Presence\nPer-board isolation, named zone\nleases, participant stamps &\nzero-conflict swarm execution.",
+        "type": "component",
+        "shape": "box",
+        "face": "Sans",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 14
+        },
+        "status": "done",
+        "position": {
+          "x": 1665,
+          "y": 1020
+        },
+        "humanNotes": "Cross-domain pillar 4: Every worker runs with BOARD_AGENT identity, dedicated board slug (st-*), and clean author attribution inside change records and participant presence heartbeats.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "pillar",
+          "swarm"
+        ],
+        "group": "sh-root",
+        "width": 475,
+        "height": 210,
+        "color": "#d9d4c9",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-lbl-pillars",
+        "title": "CROSS-DOMAIN ARCHITECTURE PILLARS (P1–P4)  ·  STRATA MASTER SHEET  ·  WARM PAPER LINEN #f7f5f0",
+        "type": "text",
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "done",
+        "position": {
+          "x": 60,
+          "y": 1256
+        },
+        "humanNotes": "Bottom caption for the 4 cross-domain architectural pillars, positioned cleanly below all edge routing.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "footer",
+          "section-label"
+        ],
+        "group": "sh-root",
+        "width": 980,
+        "height": 36,
+        "color": "#3a3f47",
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "sh-e-mh-thesis",
+        "source": "sh-masthead",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-thesis",
+        "label": "frames",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-thesis-pal",
+        "source": "sh-thesis",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-palette",
+        "label": "grounds",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-thesis-ui",
+        "source": "sh-thesis",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "elbow",
+        "dashed": true,
+        "tip": "open",
+        "direction": "forward",
+        "target": "sh-p-ui",
+        "label": "anchors",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-vis-ui",
+        "source": "sh-p-vision",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-p-ui",
+        "label": "tokens",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-ui-ux",
+        "source": "sh-p-ui",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-p-ux",
+        "label": "UI spec",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-data-infra",
+        "source": "sh-p-data",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-p-infra",
+        "label": "contracts",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-infra-ops",
+        "source": "sh-p-infra",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-p-ops",
+        "label": "SLAs",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-vis-data",
+        "source": "sh-p-vision",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-p-data",
+        "label": "intent",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-ui-infra",
+        "source": "sh-p-ui",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-p-infra",
+        "label": "renderer",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-ux-ops",
+        "source": "sh-p-ux",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "straight",
+        "tip": "solid",
+        "direction": "forward",
+        "target": "sh-p-ops",
+        "label": "KPIs",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-data-crdt",
+        "source": "sh-p-data",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "elbow",
+        "tip": "dot",
+        "direction": "forward",
+        "target": "sh-pil-crdt",
+        "label": "backs",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-data-review",
+        "source": "sh-p-data",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "elbow",
+        "tip": "dot",
+        "direction": "forward",
+        "target": "sh-pil-review",
+        "label": "governs",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-infra-tokens",
+        "source": "sh-p-infra",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "elbow",
+        "tip": "dot",
+        "direction": "forward",
+        "target": "sh-pil-tokens",
+        "label": "budgets",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      },
+      {
+        "id": "sh-e-ops-pres",
+        "source": "sh-p-ops",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "elbow",
+        "tip": "dot",
+        "direction": "forward",
+        "target": "sh-pil-presence",
+        "label": "tracks",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn59r0-gs1ki",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxyn59r0-gs1ki",
+      "kind": "ghost",
+      "author": "st-lead",
+      "createdAt": "2026-12-22T11:49:14.268Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build STRATA Master Hub (st-hub) with editorial masthead, mineral paper palette, thesis, 6 live domain portal cards (linkedBoard set at creation), 4 cross-domain architectural pillars, and clean non-crossing orthogonal links.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "sh-root",
+            "title": "STRATA — Master Architecture Hub",
+            "type": "frame",
+            "outline": true,
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 22
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "Root frame for the STRATA 7-board spatial architecture suite. Warm Paper Linen (#f7f5f0) ground with hairline Rule (#d9d4c9) borders. Houses the masthead, thesis, mineral palette reference, 6 live linkedBoard domain portals, and 4 cross-domain architectural pillars.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "strata",
+              "hub",
+              "master"
+            ],
+            "width": 2200,
+            "height": 1320,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-masthead",
+            "title": "STRATA\nSpatial AI Plan-Making & Architecture Workspace\n\"Where specs, architecture, and live plans breathe on one spatial sheet.\"",
+            "type": "rectangle",
+            "shape": "box",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 20
+            },
+            "status": "done",
+            "position": {
+              "x": 60,
+              "y": 100
+            },
+            "humanNotes": "Primary editorial masthead on Deep Ink (#181a1f). Defines STRATA's positioning: an architectural sheet where specs, topology, and reviewable agent proposals coexist without losing calm clarity.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "masthead",
+              "brand"
+            ],
+            "group": "sh-root",
+            "width": 860,
+            "height": 220,
+            "color": "#181a1f",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-thesis",
+            "title": "Core Thesis\nSpatial planning built for humans AND multi-agent swarms.\nOne shared sheet. Review-first drafts. Sub-30ms local-first speed.",
+            "type": "rectangle",
+            "shape": "box",
+            "face": "Editorial",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "done",
+            "position": {
+              "x": 960,
+              "y": 100
+            },
+            "humanNotes": "Dual-audience thesis: humans gain spatial comprehension, calm typography, and explicit decision locks; multi-agent swarms gain isolated boards, lean MCP contracts, and non-destructive ghost draft proposals.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "thesis",
+              "strategy"
+            ],
+            "group": "sh-root",
+            "width": 560,
+            "height": 220,
+            "color": "#d9d4c9",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-palette",
+            "title": "Palette · Mineral Paper System\nLinen #f7f5f0 · Ink #181a1f · Graphite #3a3f47\nTeal #2e6f65 · Ochre #c47f2b · Cobalt #2f5a8c\nTerracotta #a84c3d · Rule #d9d4c9",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": true,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 13
+            },
+            "status": "done",
+            "position": {
+              "x": 1560,
+              "y": 100
+            },
+            "humanNotes": "Authoritative STRATA mineral paper palette shared across all 7 boards. Zero neon hues; every semantic accent (Verdigris Teal, Amber Ochre, Cobalt, Terracotta) sits calmly over Warm Paper Linen (#f7f5f0).",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "palette",
+              "tokens"
+            ],
+            "group": "sh-root",
+            "width": 580,
+            "height": 220,
+            "color": "#d9d4c9",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-lbl-portals",
+            "title": "WORKSPACE PORTALS  ·  06 LIVE DOMAIN BOARDS  (st-vision -> st-ops)",
+            "type": "text",
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 13
+            },
+            "status": "done",
+            "position": {
+              "x": 60,
+              "y": 368
+            },
+            "humanNotes": "Section heading for the 6 live cross-board portals.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "section-label"
+            ],
+            "group": "sh-root",
+            "width": 720,
+            "height": 36,
+            "color": "#3a3f47",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-p-vision",
+            "title": "01 · Vision & Editorial Direction\nIdentity, palette swatches, photography & positioning\nBoard: st-vision",
+            "type": "component",
+            "shape": "box",
+            "linkedBoard": "st-vision",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 60,
+              "y": 440
+            },
+            "humanNotes": "Owner: st-vision-w. Live portal to st-vision covering brand identity, 4 editorial art plates, 7 WCAG-checked swatches, typography rules, 5 differentiators vs Linear/Notion/Miro/Excalidraw, and calm voice guidelines.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "portal",
+              "vision"
+            ],
+            "group": "sh-root",
+            "width": 620,
+            "height": 180,
+            "color": "#2e6f65",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-p-ui",
+            "title": "02 · UI Mockups & Plan Canvas System\nSurface tokens, switcher dropdown, mockups & motion\nBoard: st-ui",
+            "type": "component",
+            "shape": "box",
+            "linkedBoard": "st-ui",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 790,
+              "y": 440
+            },
+            "humanNotes": "Owner: st-ui-w. Live portal to st-ui containing 4 UI mockups (canvas, split composer, review/diff queue, mobile companion), dot-grid/paper tokens, switcher dropdown spec, shortcuts, and motion curves.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "portal",
+              "ui"
+            ],
+            "group": "sh-root",
+            "width": 620,
+            "height": 180,
+            "color": "#2f5a8c",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-p-ux",
+            "title": "03 · Plan-Making UX & Collaboration Flows\n12-step loop, decision trees & 4 view wireframes\nBoard: st-ux",
+            "type": "component",
+            "shape": "box",
+            "linkedBoard": "st-ux",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1520,
+              "y": 440
+            },
+            "humanNotes": "Owner: st-ux-w (--lean benchmark). Live portal to st-ux detailing the single switcher dropdown IA, 12-step serpentine plan-making loop, draft governance & planning mode decision trees, and 4 wireframe stacks.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "portal",
+              "ux"
+            ],
+            "group": "sh-root",
+            "width": 620,
+            "height": 180,
+            "color": "#c47f2b",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-p-data",
+            "title": "04 · Plan Graph Schema, Diffs & APIs\nDomain ERD, 10-state proposal FSM & MCP contracts\nBoard: st-data",
+            "type": "component",
+            "shape": "box",
+            "linkedBoard": "st-data",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 60,
+              "y": 710
+            },
+            "humanNotes": "Owner: st-data-w. Live portal to st-data containing the 14-entity Plan Graph ERD, 10-state Proposal & Decision lifecycle FSM (with WITHDRAWN loop), 6 API/MCP bounded contexts, and CRDT/permission invariants.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "portal",
+              "data"
+            ],
+            "group": "sh-root",
+            "width": 620,
+            "height": 180,
+            "color": "#3a3f47",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-p-infra",
+            "title": "05 · Real-Time Sync Engine & Cloud Infra\nR-Tree canvas, Yjs CRDT, MCP gateway & DR tiers\nBoard: st-infra",
+            "type": "component",
+            "shape": "box",
+            "linkedBoard": "st-infra",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 790,
+              "y": 710
+            },
+            "humanNotes": "Owner: st-infra-w. Live portal to st-infra covering local-first client R-Tree renderer, dual-mode MCP gateway (stdio + Streamable HTTP), sync/lease services, external integrations, Postgres+pgvector/R2 storage, and security tiers.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "portal",
+              "infra"
+            ],
+            "group": "sh-root",
+            "width": 620,
+            "height": 180,
+            "color": "#2f5a8c",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-p-ops",
+            "title": "06 · Rollout, Benchmarks & Risk Register\n10-station ops loop, SLAs, 20-wk plan & risks\nBoard: st-ops",
+            "type": "component",
+            "shape": "box",
+            "linkedBoard": "st-ops",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1520,
+              "y": 710
+            },
+            "humanNotes": "Owner: st-ops-w (--lean benchmark). Live portal to st-ops covering the 10-station plan-to-ship loop, latency/fps/token SLAs, 20-week phased rollout roadmap, and 5-item risk register with mitigations.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "portal",
+              "ops"
+            ],
+            "group": "sh-root",
+            "width": 620,
+            "height": 180,
+            "color": "#a84c3d",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-pil-crdt",
+            "title": "P1 · CRDT + Spatial Graph\nBi-directional prose blocks (Yjs)\nand typed canvas topology with\noptimistic revision locking.",
+            "type": "component",
+            "shape": "box",
+            "face": "Sans",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 14
+            },
+            "status": "done",
+            "position": {
+              "x": 60,
+              "y": 1020
+            },
+            "humanNotes": "Cross-domain pillar 1: Prose blocks and spatial nodes share stable IDs so outline edits reflect on the canvas instantly without destructive full-graph rewrites. Optimistic revision locks guard concurrent updates.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "pillar",
+              "crdt"
+            ],
+            "group": "sh-root",
+            "width": 475,
+            "height": 210,
+            "color": "#d9d4c9",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-pil-review",
+            "title": "P2 · Review-First Agent Drafts\nEvery agent mutation lands as a\nghost proposal with diff preview,\nauthor amend/withdraw & rollback.",
+            "type": "component",
+            "shape": "box",
+            "face": "Sans",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 14
+            },
+            "status": "done",
+            "position": {
+              "x": 595,
+              "y": 1020
+            },
+            "humanNotes": "Cross-domain pillar 2: Humans stay in authority. Agents propose dashed ghost changes in review mode with full rationale and snapshot rollback; accepted decisions are protected from silent overwrite.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "pillar",
+              "review"
+            ],
+            "group": "sh-root",
+            "width": 475,
+            "height": 210,
+            "color": "#d9d4c9",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-pil-tokens",
+            "title": "P3 · Low-Token Tool Surface\nLean MCP profile, compact notes,\nprogressive paging & single-call\nvalidate_board geometry checks.",
+            "type": "component",
+            "shape": "box",
+            "face": "Sans",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 14
+            },
+            "status": "done",
+            "position": {
+              "x": 1130,
+              "y": 1020
+            },
+            "humanNotes": "Cross-domain pillar 3: Keep context budgets lean (<4K tokens per 50-node board). Measured live in this benchmark comparing --lean (13 tools) vs full (21 tools) and compact: true note responses.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "pillar",
+              "mcp"
+            ],
+            "group": "sh-root",
+            "width": 475,
+            "height": 210,
+            "color": "#d9d4c9",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-pil-presence",
+            "title": "P4 · Live Multi-Agent Presence\nPer-board isolation, named zone\nleases, participant stamps &\nzero-conflict swarm execution.",
+            "type": "component",
+            "shape": "box",
+            "face": "Sans",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 14
+            },
+            "status": "done",
+            "position": {
+              "x": 1665,
+              "y": 1020
+            },
+            "humanNotes": "Cross-domain pillar 4: Every worker runs with BOARD_AGENT identity, dedicated board slug (st-*), and clean author attribution inside change records and participant presence heartbeats.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "pillar",
+              "swarm"
+            ],
+            "group": "sh-root",
+            "width": 475,
+            "height": 210,
+            "color": "#d9d4c9",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-lbl-pillars",
+            "title": "CROSS-DOMAIN ARCHITECTURE PILLARS (P1–P4)  ·  STRATA MASTER SHEET  ·  WARM PAPER LINEN #f7f5f0",
+            "type": "text",
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "done",
+            "position": {
+              "x": 60,
+              "y": 1256
+            },
+            "humanNotes": "Bottom caption for the 4 cross-domain architectural pillars, positioned cleanly below all edge routing.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "footer",
+              "section-label"
+            ],
+            "group": "sh-root",
+            "width": 980,
+            "height": 36,
+            "color": "#3a3f47",
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "sh-e-mh-thesis",
+            "source": "sh-masthead",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-thesis",
+            "label": "frames",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-thesis-pal",
+            "source": "sh-thesis",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-palette",
+            "label": "grounds",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-thesis-ui",
+            "source": "sh-thesis",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "elbow",
+            "dashed": true,
+            "tip": "open",
+            "direction": "forward",
+            "target": "sh-p-ui",
+            "label": "anchors",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-vis-ui",
+            "source": "sh-p-vision",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-p-ui",
+            "label": "tokens",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-ui-ux",
+            "source": "sh-p-ui",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-p-ux",
+            "label": "UI spec",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-data-infra",
+            "source": "sh-p-data",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-p-infra",
+            "label": "contracts",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-infra-ops",
+            "source": "sh-p-infra",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-p-ops",
+            "label": "SLAs",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-vis-data",
+            "source": "sh-p-vision",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-p-data",
+            "label": "intent",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-ui-infra",
+            "source": "sh-p-ui",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-p-infra",
+            "label": "renderer",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-ux-ops",
+            "source": "sh-p-ux",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "straight",
+            "tip": "solid",
+            "direction": "forward",
+            "target": "sh-p-ops",
+            "label": "KPIs",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-data-crdt",
+            "source": "sh-p-data",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "elbow",
+            "tip": "dot",
+            "direction": "forward",
+            "target": "sh-pil-crdt",
+            "label": "backs",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-data-review",
+            "source": "sh-p-data",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "elbow",
+            "tip": "dot",
+            "direction": "forward",
+            "target": "sh-pil-review",
+            "label": "governs",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-infra-tokens",
+            "source": "sh-p-infra",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "elbow",
+            "tip": "dot",
+            "direction": "forward",
+            "target": "sh-pil-tokens",
+            "label": "budgets",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          },
+          {
+            "id": "sh-e-ops-pres",
+            "source": "sh-p-ops",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "elbow",
+            "tip": "dot",
+            "direction": "forward",
+            "target": "sh-pil-presence",
+            "label": "tracks",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn59r0-gs1ki",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "sh-root",
+        "sh-masthead",
+        "sh-thesis",
+        "sh-palette",
+        "sh-lbl-portals",
+        "sh-p-vision",
+        "sh-p-ui",
+        "sh-p-ux",
+        "sh-p-data",
+        "sh-p-infra",
+        "sh-p-ops",
+        "sh-pil-crdt",
+        "sh-pil-review",
+        "sh-pil-tokens",
+        "sh-pil-presence",
+        "sh-lbl-pillars"
+      ],
+      "affectedEdges": [
+        "sh-e-mh-thesis",
+        "sh-e-thesis-pal",
+        "sh-e-thesis-ui",
+        "sh-e-vis-ui",
+        "sh-e-ui-ux",
+        "sh-e-data-infra",
+        "sh-e-infra-ops",
+        "sh-e-vis-data",
+        "sh-e-ui-infra",
+        "sh-e-ux-ops",
+        "sh-e-data-crdt",
+        "sh-e-data-review",
+        "sh-e-infra-tokens",
+        "sh-e-ops-pres"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "sh-root",
+        "sh-masthead",
+        "sh-thesis",
+        "sh-palette",
+        "sh-lbl-portals",
+        "sh-p-vision",
+        "sh-p-ui",
+        "sh-p-ux",
+        "sh-p-data",
+        "sh-p-infra",
+        "sh-p-ops",
+        "sh-pil-crdt",
+        "sh-pil-review",
+        "sh-pil-tokens",
+        "sh-pil-presence",
+        "sh-lbl-pillars"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "sh-e-mh-thesis",
+        "sh-e-thesis-pal",
+        "sh-e-thesis-ui",
+        "sh-e-vis-ui",
+        "sh-e-ui-ux",
+        "sh-e-data-infra",
+        "sh-e-infra-ops",
+        "sh-e-vis-data",
+        "sh-e-ui-infra",
+        "sh-e-ux-ops",
+        "sh-e-data-crdt",
+        "sh-e-data-review",
+        "sh-e-infra-tokens",
+        "sh-e-ops-pres"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyn59r0-gs1ki"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "sh-root"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "sh-pil-tokens"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-22T11:49:14.320Z"
+}

@@ -1,7 +1,7 @@
-export async function library<T>(action?:object,project?:string):Promise<T>{
+export async function library<T>(action?:object,project?:string,compact=false):Promise<T>{
   const params=new URLSearchParams(scope);
   if(project)params.set('project',project);
-  params.set(action?'manage':'library','1');
+  params.set(action?'manage':'library',compact?'compact':'1');
   const res=await fetch('/api/workspace?'+params,action?{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(action)}:undefined);
   const data=await res.json();
   if(!res.ok)throw Error(data.message??'Workspace unavailable');

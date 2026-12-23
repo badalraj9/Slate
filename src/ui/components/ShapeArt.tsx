@@ -5,7 +5,7 @@ export const contours:Record<Shape,[string,string?]> = {
   box:['M13 3H87Q97 3 97 13V87Q97 97 87 97H13Q3 97 3 87V13Q3 3 13 3Z'],
   circle:['M50 3A47 47 0 1 0 50 97A47 47 0 1 0 50 3Z'],
   triangle:['M50 3L98 96H2Z'],
-  diamond:['M50 2L98 50L50 98L2 50Z'],
+  diamond:['M46 6Q50 2 54 6L94 46Q98 50 94 54L54 94Q50 98 46 94L6 54Q2 50 6 46Z'],
   hexagon:['M23 4H77L98 50L77 96H23L2 50Z'],
   star:['M50 3L64 33L97 38L73 61L79 95L50 79L21 95L27 61L3 38L36 33Z'],
   capsule:['M25 4H75A23 46 0 0 1 75 96H25A23 46 0 0 1 25 4Z'],

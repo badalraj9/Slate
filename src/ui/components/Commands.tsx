@@ -1,7 +1,8 @@
+import {reduced} from './Motion';
 import {displayLabel} from '../../shared/labels';
-import {useEffect,useRef,useState} from 'react';
-import {useReactFlow} from '@xyflow/react';
-import {makeShape} from '../../shared/creative';
+import {useEffect,useMemo,useRef,useState} from 'react';
+import {useReactFlow,ViewportPortal} from '@xyflow/react';
+import {makeShape,ancestors} from '../../shared/creative';
 import {refine} from '../../shared/fit';
 import {validateBoard} from '../../shared/validate';
 import {size} from '../../shared/spatial';
@@ -10,35 +11,51 @@ import {useBoardActions} from '../context';
 import type {BoardState,BoardNode} from '../../shared/types';
 
 export const desk=(detail:string)=>window.dispatchEvent(new CustomEvent('desk',{detail}));
-export function Commands({board,selection,snap,toggle,present,setPresent,theme,setTheme}:{
- board:BoardState;selection:Set<string>;snap:boolean;toggle:()=>void;present:boolean;setPresent:(v:boolean)=>void;theme:string;setTheme:(v:string)=>void
+export function Commands({setSlideId,board,selection,snap,toggle,present,setPresent,theme,setTheme}:{
+ setSlideId:(id:string|undefined)=>void;board:BoardState;selection:Set<string>;snap:boolean;toggle:()=>void;present:boolean;setPresent:(v:boolean)=>void;theme:string;setTheme:(v:string)=>void
 }){
  const flow=useReactFlow();
  const {commit,notice}=useBoardActions();
  const ref=useRef<HTMLDialogElement>(null);
  const [query,search]=useState('');
  const [index,select]=useState(0);
+ const [transition,chooseTransition]=useState('Glide');
  const [slide,go]=useState(0);
  const [proposal,propose]=useState<{revision:number;nodes:BoardNode[];edges:BoardState['graph']['edges']}>();
  const [report,reportOn]=useState('');
  const viewport=useRef(flow.getViewport());
  const nodes=board.graph.nodes;
- const frames=nodes.filter(n=>n.type==='frame'&&!n.folded).sort((a,b)=>a.position.y-b.position.y||a.position.x-b.position.x);
+ const frames=useMemo(()=>{
+   const folded=new Set(nodes.filter(n=>n.folded).map(n=>n.id));
+   const parents=folded.size?ancestors(nodes):undefined;
+   return nodes.filter(n=>n.type==='frame'&&!n.folded&&!parents?.get(n.id)?.some(id=>folded.has(id)))
+     .sort((a,b)=>a.position.y-b.position.y||a.position.x-b.position.x);
+ },[nodes]);
+ const active=frames[slide];
  const picked=nodes.filter(n=>selection.has(n.id));
  const target=picked.length===1?picked[0]:undefined;
+ useEffect(()=>{window.addEventListener('commands',open);return ()=>window.removeEventListener('commands',open)},[]);
  function open(){propose(undefined);search('');select(0);reportOn('');ref.current?.showModal();ref.current?.querySelector('input')?.focus()}
  function presentNow(){
    if(!frames.length){notice('Add a frame to present');return}
    viewport.current=flow.getViewport();go(Math.max(0,frames.findIndex(n=>selection.has(n.id))));setPresent(true)
  }
- function exit(){setPresent(false);void flow.setViewport(viewport.current,{duration:240})}
+ function exit(){setPresent(false);void flow.setViewport(viewport.current,{duration:reduced()?0:240})}
  useEffect(()=>{
+   setSlideId(present?active?.id:undefined);
    if(!present)return;
    document.body.classList.add('presenting');
-   const frame=frames[slide];
-   if(frame)void flow.fitBounds({...frame.position,...size(frame)},{padding:.12,duration:420});
+   const frame=active;
+   if(frame){
+     const {width,height}=size(frame);
+     const zoom=Math.min(2,(innerWidth-90)/width,(innerHeight-146)/height);
+     const duration=reduced()||transition==='Cut'?0:transition==='Glide'?640:1000;
+     void flow.setViewport({x:innerWidth/2-(frame.position.x+width/2)*zoom,y:(innerHeight-62)/2-(frame.position.y+height/2)*zoom,zoom},
+       {duration,ease:t=>t*t*(3-2*t),interpolate:transition==='Glide'?'linear':'smooth'});
+   }else if(frames.length)go(frames.length-1);
+   else exit();
    return ()=>document.body.classList.remove('presenting');
- },[present,slide]);
+ },[present,slide,active?.id]);
  useEffect(()=>{
    function key(e:KeyboardEvent){
      if(ref.current?.open){e.stopPropagation();
@@ -49,6 +66,7 @@ export function Commands({board,selection,snap,toggle,present,setPresent,theme,s
      }
      if(document.querySelector('dialog[open]')||(e.target as HTMLElement).closest('textarea,input,select,[contenteditable]'))return;
      if(present){
+       if(e.target instanceof HTMLSelectElement&&e.key!=='Escape')return;
        if(e.key==='Escape')exit();
        if(e.key==='ArrowRight'||e.key===' ')go(i=>Math.min(frames.length-1,i+1));
        if(e.key==='ArrowLeft')go(i=>Math.max(0,i-1));
@@ -74,7 +92,7 @@ export function Commands({board,selection,snap,toggle,present,setPresent,theme,s
  function repair(routes=false){
    const next=structuredClone(nodes);
    const fixed=routes?new Set<string>():refine(next,new Set(next.map(n=>n.id)));
-   const upsertEdges=board.graph.edges.filter(e=>routes&&!e.locked&&!e.pendingChangeId&&e.route&&e.route!=='auto').map(e=>({...e,route:'auto' as const}));
+   const upsertEdges=board.graph.edges.filter(e=>routes&&!e.locked&&!e.pendingChangeId&&(e.bend||e.route&&e.route!=='auto')).map(e=>({...e,bend:undefined,route:'auto' as const}));
    if(!fixed.size&&!upsertEdges.length){propose(undefined);reportOn('No automatic corrections available');return}
    const graph={...board.graph,nodes:next,edges:board.graph.edges.map(e=>upsertEdges.find(a=>a.id===e.id)??e)};
    const before=validateBoard(board,0),after=validateBoard({...board,graph},0);
@@ -124,14 +142,12 @@ export function Commands({board,selection,snap,toggle,present,setPresent,theme,s
    void Promise.resolve().then(fn).catch(e=>notice(e.message))
  }
  return <>
-   <div className="grade-nav">
-     <button onClick={()=>desk('Projects')} title="Projects · Ctrl Shift P"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor"><path d="M1 1h5v5H1zM10 1h5v5h-5zM1 10h5v5H1zM10 10h5v5h-5z"/></svg>Library</button>
-     <button onClick={open} title="Commands · Ctrl J">Commands <kbd>⌃ J</kbd></button>
-     <button onClick={presentNow} title="Present · Shift Enter">▷ <span>Present</span></button>
-   </div>
-   {present&&<div className="slides"><button onClick={()=>go(i=>Math.max(0,i-1))}>←</button>
+
+   {present&&active&&<ViewportPortal><div key={active.id} className="slide-matte" style={{left:active.position.x-5,top:active.position.y-5,width:size(active).width+10,height:size(active).height+10}}/></ViewportPortal>}
+   {present&&<div className="slides"><select aria-label="Transition" value={transition} onChange={e=>chooseTransition(e.target.value)}><option>Glide</option><option>Fly</option><option>Cut</option></select>
+     <button disabled={!slide} onClick={()=>go(i=>Math.max(0,i-1))}>←</button>
      <span>{slide+1} / {frames.length} &nbsp; {displayLabel(frames[slide]?.title??'')}</span>
-     <button onClick={()=>go(i=>Math.min(frames.length-1,i+1))}>→</button><button onClick={exit}>Exit ×</button></div>}
+     <button disabled={slide===frames.length-1} onClick={()=>go(i=>Math.min(frames.length-1,i+1))}>→</button><button onClick={exit}>Exit ×</button></div>}
    <dialog ref={ref} className="desk commands" onClick={e=>{if(e.target===ref.current)ref.current.close()}}>
      <div><header><small>COMMANDS &nbsp; / &nbsp; {theme}</small><button onClick={()=>ref.current?.close()}>Esc</button></header>
        <input placeholder="Search actions, tools and exports…" aria-label="Search commands" value={query} onChange={e=>{search(e.target.value);select(0);propose(undefined);reportOn('')}}/>

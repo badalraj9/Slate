@@ -1,0 +1,15 @@
+[
+  [
+    "edit_plan",
+    {
+      "revision": 10,
+      "dryRun": true,
+      "rationale": "Check whether agent can resize its own pending su-masthead and su-back-hub from 74px to 112px to clear textFitRisks.",
+      "plan": "resize su-masthead 1760 112\nresize su-back-hub 490 112"
+    }
+  ],
+  [
+    "validate_board",
+    { "limit": 10 }
+  ]
+]

@@ -1,0 +1,155 @@
+[
+  [
+    "sketch_plan",
+    {
+      "rationale": "Build STRATA st-ux board: single-dropdown IA, 12-step serpentine plan-making loop, 2 diamond decision trees (Draft Governance & Planning Mode), and 4 page wireframe stacks inside sx-frame-root (2560x1680).",
+      "items": [
+        { "id": "sx-frame-root", "type": "frame", "title": "STRATA — 03 · Plan-Making UX & Collaboration Flows", "x": 0, "y": 0, "width": 2560, "height": 1680, "color": "#d9d4c9" },
+
+        { "id": "sx-masthead", "type": "rectangle", "shape": "box", "title": "STRATA  ·  03 Plan-Making UX & Collaboration Flows\nSingle-dropdown IA  ·  12-step serpentine loop  ·  Governance & swarm trees  ·  4 wireframe stacks", "x": 40, "y": 44, "width": 1700, "height": 88, "color": "#f7f5f0" },
+        { "id": "sx-legend", "type": "rectangle", "shape": "box", "title": "Color Key:  Cobalt #2f5a8c = IA / Swarm  ·  Verdigris #2e6f65 = Accept / Lock\nAmber #c47f2b = Draft / Decision  ·  Terracotta #a84c3d = Risk / Drift / Guard", "x": 1840, "y": 44, "width": 680, "height": 88, "color": "#e9e5dc" },
+
+        { "id": "sx-frame-ia", "type": "frame", "title": "01 · App Navigation & Single Switcher Dropdown IA (Replaces Heavy Sidebar Libraries)", "x": 40, "y": 160, "width": 2480, "height": 272, "color": "#b8c8d8" },
+        { "id": "sx-ia-topbar", "type": "rectangle", "shape": "capsule", "title": "Top Bar · Single Switcher\nNo permanent sidebar", "x": 76, "y": 216, "width": 280, "height": 84, "color": "#e2ebf4" },
+        { "id": "sx-ia-project", "type": "rectangle", "shape": "box", "title": "1 · Project Switcher\nSTRATA / Repos · Pin · + New", "x": 466, "y": 212, "width": 340, "height": 90, "color": "#e2ebf4" },
+        { "id": "sx-ia-boards", "type": "rectangle", "shape": "box", "title": "2 · Boards Menu\nst-hub · st-ux · st-data · Live dots", "x": 916, "y": 212, "width": 350, "height": 90, "color": "#e2ebf4" },
+        { "id": "sx-ia-frames", "type": "rectangle", "shape": "box", "title": "3 · Frames & Components\nOutline jump · Filter · Solo frame", "x": 1376, "y": 212, "width": 370, "height": 90, "color": "#dfece9" },
+        { "id": "sx-ia-search", "type": "rectangle", "shape": "box", "title": "4 · Quick Search (Cmd+K)\nNodes · Decisions · Cross-board", "x": 1856, "y": 212, "width": 340, "height": 90, "color": "#f7ebd8" },
+        { "id": "sx-ia-zero", "type": "rectangle", "shape": "capsule", "title": "Full Canvas\n96% viewport", "x": 2296, "y": 216, "width": 194, "height": 84, "color": "#f7f5f0" },
+
+        { "id": "sx-ia-drop", "type": "rectangle", "shape": "box", "title": "Replaces 3-pane tree\nSaves 260–340px width", "x": 466, "y": 348, "width": 340, "height": 68, "color": "#e9e5dc" },
+        { "id": "sx-ia-ctx", "type": "rectangle", "shape": "box", "title": "Board Context Pill\nReview · Apply · Pending count", "x": 916, "y": 348, "width": 350, "height": 68, "color": "#e9e5dc" },
+        { "id": "sx-ia-portal", "type": "rectangle", "shape": "box", "title": "Live Cross-Board Portals\nClick card to jump boards", "x": 1376, "y": 348, "width": 370, "height": 68, "color": "#dfece9" },
+        { "id": "sx-ia-hot", "type": "rectangle", "shape": "box", "title": "Keyboard First\nCmd+K · 0 Fit · F Focus", "x": 1856, "y": 348, "width": 340, "height": 68, "color": "#f7ebd8" },
+
+        { "id": "sx-frame-loop", "type": "frame", "title": "02 · End-to-End Plan-Making Loop (12-Step Serpentine Flow)", "x": 40, "y": 456, "width": 2480, "height": 334, "color": "#b9c7c4" },
+        { "id": "sx-lp-01", "type": "rectangle", "shape": "capsule", "title": "01 · Capture Raw Prompt\nVoice, paste or repo issue", "x": 76, "y": 514, "width": 310, "height": 92, "color": "#e2ebf4" },
+        { "id": "sx-lp-02", "type": "rectangle", "shape": "box", "title": "02 · Outline Brief\nGoals, constraints & scope", "x": 486, "y": 514, "width": 310, "height": 92, "color": "#e2ebf4" },
+        { "id": "sx-lp-03", "type": "rectangle", "shape": "box", "title": "03 · Spawn Plan Graph\nAuto-layout frames & nodes", "x": 896, "y": 514, "width": 310, "height": 92, "color": "#e2ebf4" },
+        { "id": "sx-lp-04", "type": "rectangle", "shape": "box", "title": "04 · Branch Alternatives\nGhost options A vs B", "x": 1306, "y": 514, "width": 310, "height": 92, "color": "#f7ebd8" },
+        { "id": "sx-lp-05", "type": "rectangle", "shape": "box", "title": "05 · Tag Risks & Open Qs\nUnknowns & blockers", "x": 1716, "y": 514, "width": 310, "height": 92, "color": "#f4e4e1" },
+        { "id": "sx-lp-06", "type": "rectangle", "shape": "box", "title": "06 · Human Focus Pin\nMark priority zone (F)", "x": 2126, "y": 514, "width": 310, "height": 92, "color": "#f7ebd8" },
+
+        { "id": "sx-lp-07", "type": "rectangle", "shape": "box", "title": "07 · Parallel Agent Critique\nIsolated swarm lenses", "x": 2126, "y": 668, "width": 310, "height": 92, "color": "#e2ebf4" },
+        { "id": "sx-lp-08", "type": "rectangle", "shape": "box", "title": "08 · Review Diffs\nGhost overlay queue", "x": 1716, "y": 668, "width": 310, "height": 92, "color": "#f7ebd8" },
+        { "id": "sx-lp-09", "type": "rectangle", "shape": "box", "title": "09 · Accept / Edit / Reject\nKey: A accept · R revert", "x": 1306, "y": 668, "width": 310, "height": 92, "color": "#dfece9" },
+        { "id": "sx-lp-10", "type": "rectangle", "shape": "box", "title": "10 · Lock Decisions\nImmutable ADR & rationale", "x": 896, "y": 668, "width": 310, "height": 92, "color": "#dfece9" },
+        { "id": "sx-lp-11", "type": "rectangle", "shape": "box", "title": "11 · Export Spec / Tickets\nMarkdown · Linear · GitHub", "x": 486, "y": 668, "width": 310, "height": 92, "color": "#e9e5dc" },
+        { "id": "sx-lp-12", "type": "rectangle", "shape": "capsule", "title": "12 · Track Live Drift\nFile-anchor SHA vs code", "x": 76, "y": 668, "width": 310, "height": 92, "color": "#f4e4e1" },
+
+        { "id": "sx-frame-gov", "type": "frame", "title": "03A · Decision Tree — Draft Governance (Pending vs Accepted)", "x": 40, "y": 816, "width": 1220, "height": 400, "color": "#d8c5aa" },
+        { "id": "sx-dg-start", "type": "rectangle", "shape": "box", "title": "Agent Edit\nTouch node or edge", "x": 68, "y": 992, "width": 190, "height": 88, "color": "#e9e5dc" },
+        { "id": "sx-dg-d1", "type": "rectangle", "shape": "diamond", "title": "Accepted\nDecision?", "x": 336, "y": 944, "width": 260, "height": 184, "color": "#f7ebd8" },
+        { "id": "sx-dg-own", "type": "rectangle", "shape": "diamond", "title": "Own\nDraft?", "x": 692, "y": 862, "width": 228, "height": 152, "color": "#e2ebf4" },
+        { "id": "sx-dg-amend", "type": "rectangle", "shape": "box", "title": "Amend / Withdraw\nEdit freely (no dup)", "x": 1004, "y": 864, "width": 232, "height": 76, "color": "#dfece9" },
+        { "id": "sx-dg-wait", "type": "rectangle", "shape": "box", "title": "Leave Note Only\nWait for review", "x": 1004, "y": 956, "width": 232, "height": 72, "color": "#f7ebd8" },
+        { "id": "sx-dg-prop", "type": "rectangle", "shape": "box", "title": "Propose Ghost Diff\nNever mutate in place", "x": 692, "y": 1076, "width": 228, "height": 88, "color": "#f4e4e1" },
+        { "id": "sx-dg-lock", "type": "rectangle", "shape": "box", "title": "Lock Guard Check\nHuman unlocks to edit", "x": 1004, "y": 1076, "width": 232, "height": 88, "color": "#f4e4e1" },
+
+        { "id": "sx-frame-mode", "type": "frame", "title": "03B · Decision Tree — Planning Mode (Solo vs Multi-Agent Swarm)", "x": 1300, "y": 816, "width": 1220, "height": 400, "color": "#b8c8d8" },
+        { "id": "sx-pm-start", "type": "rectangle", "shape": "box", "title": "New Plan\nScope & risk triage", "x": 1328, "y": 992, "width": 190, "height": 88, "color": "#e9e5dc" },
+        { "id": "sx-pm-d1", "type": "rectangle", "shape": "diamond", "title": "Multi-Domain\n& >15 Nodes?", "x": 1596, "y": 944, "width": 260, "height": 184, "color": "#f7ebd8" },
+        { "id": "sx-pm-solo", "type": "rectangle", "shape": "box", "title": "Solo Fast Outline\n1 agent · 1 board · Low tok", "x": 1952, "y": 872, "width": 232, "height": 84, "color": "#dfece9" },
+        { "id": "sx-pm-ship", "type": "rectangle", "shape": "capsule", "title": "Direct Review\nvalidate_board -> Ship", "x": 2264, "y": 876, "width": 232, "height": 76, "color": "#dfece9" },
+        { "id": "sx-pm-swarm", "type": "rectangle", "shape": "diamond", "title": "Board Split or\nZone Lease?", "x": 1952, "y": 1018, "width": 232, "height": 152, "color": "#e2ebf4" },
+        { "id": "sx-pm-iso", "type": "rectangle", "shape": "box", "title": "Board Isolation\n1 worker / st-* board", "x": 2264, "y": 1000, "width": 232, "height": 82, "color": "#e2ebf4" },
+        { "id": "sx-pm-lease", "type": "rectangle", "shape": "box", "title": "claim_zone + Verifier\nScoped lease · QA pass", "x": 2264, "y": 1100, "width": 232, "height": 82, "color": "#f7ebd8" },
+
+        { "id": "sx-frame-wire", "type": "frame", "title": "04 · Page Wireframe Stacks (4 Core Views)", "x": 40, "y": 1244, "width": 2480, "height": 396, "color": "#d4b8b2" },
+        { "id": "sx-wf-1", "type": "rectangle", "shape": "browser", "title": "Spatial Canvas View\n[Dropdown] · Cursors · 0 Fit\n24px grid · Frames · Ghosts", "x": 76, "y": 1300, "width": 500, "height": 200, "color": "#f7f5f0" },
+        { "id": "sx-wf-1s", "type": "rectangle", "shape": "box", "title": "Primary workspace · 96% canvas · R-Tree 60fps @ 2K nodes", "x": 76, "y": 1544, "width": 500, "height": 72, "color": "#e2ebf4" },
+        { "id": "sx-wf-2", "type": "rectangle", "shape": "browser", "title": "Split Prose-to-Canvas\nOutline | Live Plan Graph\nSync highlight · 2-way links", "x": 686, "y": 1300, "width": 500, "height": 200, "color": "#f7f5f0" },
+        { "id": "sx-wf-2s", "type": "rectangle", "shape": "box", "title": "Dual pane · Yjs CRDT prose <-> auto-laid spatial cards", "x": 686, "y": 1544, "width": 500, "height": 72, "color": "#dfece9" },
+        { "id": "sx-wf-3", "type": "rectangle", "shape": "browser", "title": "Diff Review Queue View\nGhost Batch | Before / After\nA Accept · R Revert · Note", "x": 1296, "y": 1300, "width": 500, "height": 200, "color": "#f7f5f0" },
+        { "id": "sx-wf-3s", "type": "rectangle", "shape": "box", "title": "Human review gate · Grouped changeId · Snapshot rollback", "x": 1296, "y": 1544, "width": 500, "height": 72, "color": "#f7ebd8" },
+        { "id": "sx-wf-4", "type": "rectangle", "shape": "phone", "title": "Mobile Brief\nFocus pin\nOpen diffs\nApprove\nVoice note", "x": 1926, "y": 1300, "width": 244, "height": 316, "color": "#f7f5f0" },
+        { "id": "sx-wf-4s", "type": "rectangle", "shape": "box", "title": "Mobile PWA\nQuick triage on go\nPush drift alerts\nRead-first brief", "x": 2240, "y": 1378, "width": 248, "height": 160, "color": "#f4e4e1" }
+      ],
+      "links": [
+        { "source": "sx-masthead", "target": "sx-legend", "label": "Key", "route": "straight" },
+
+        { "source": "sx-ia-topbar", "target": "sx-ia-project", "label": "Open", "route": "straight" },
+        { "source": "sx-ia-project", "target": "sx-ia-boards", "label": "Select", "route": "straight" },
+        { "source": "sx-ia-boards", "target": "sx-ia-frames", "label": "Drill", "route": "straight" },
+        { "source": "sx-ia-frames", "target": "sx-ia-search", "label": "Jump", "route": "straight" },
+        { "source": "sx-ia-search", "target": "sx-ia-zero", "label": "Focus", "route": "straight" },
+        { "source": "sx-ia-project", "target": "sx-ia-drop", "label": "", "route": "straight" },
+        { "source": "sx-ia-boards", "target": "sx-ia-ctx", "label": "", "route": "straight" },
+        { "source": "sx-ia-frames", "target": "sx-ia-portal", "label": "", "route": "straight" },
+        { "source": "sx-ia-search", "target": "sx-ia-hot", "label": "", "route": "straight" },
+
+        { "source": "sx-lp-01", "target": "sx-lp-02", "label": "Draft", "route": "straight" },
+        { "source": "sx-lp-02", "target": "sx-lp-03", "label": "Parse", "route": "straight" },
+        { "source": "sx-lp-03", "target": "sx-lp-04", "label": "Fork", "route": "straight" },
+        { "source": "sx-lp-04", "target": "sx-lp-05", "label": "Audit", "route": "straight" },
+        { "source": "sx-lp-05", "target": "sx-lp-06", "label": "Pin", "route": "straight" },
+        { "source": "sx-lp-06", "target": "sx-lp-07", "label": "Run", "route": "straight" },
+        { "source": "sx-lp-07", "target": "sx-lp-08", "label": "Stage", "route": "straight" },
+        { "source": "sx-lp-08", "target": "sx-lp-09", "label": "Decide", "route": "straight" },
+        { "source": "sx-lp-09", "target": "sx-lp-10", "label": "Seal", "route": "straight" },
+        { "source": "sx-lp-10", "target": "sx-lp-11", "label": "Emit", "route": "straight" },
+        { "source": "sx-lp-11", "target": "sx-lp-12", "label": "Watch", "route": "straight" },
+        { "source": "sx-lp-12", "target": "sx-lp-01", "label": "Drift", "route": "straight", "dashed": true },
+
+        { "source": "sx-dg-start", "target": "sx-dg-d1", "label": "Check", "route": "straight" },
+        { "source": "sx-dg-d1", "target": "sx-dg-own", "label": "No", "route": "straight" },
+        { "source": "sx-dg-own", "target": "sx-dg-amend", "label": "Yes", "route": "straight" },
+        { "source": "sx-dg-own", "target": "sx-dg-wait", "label": "No", "route": "straight" },
+        { "source": "sx-dg-d1", "target": "sx-dg-prop", "label": "Yes", "route": "straight" },
+        { "source": "sx-dg-prop", "target": "sx-dg-lock", "label": "Guard", "route": "straight" },
+
+        { "source": "sx-pm-start", "target": "sx-pm-d1", "label": "Size", "route": "straight" },
+        { "source": "sx-pm-d1", "target": "sx-pm-solo", "label": "No", "route": "straight" },
+        { "source": "sx-pm-solo", "target": "sx-pm-ship", "label": "Fast", "route": "straight" },
+        { "source": "sx-pm-d1", "target": "sx-pm-swarm", "label": "Yes", "route": "straight" },
+        { "source": "sx-pm-swarm", "target": "sx-pm-iso", "label": "Split", "route": "straight" },
+        { "source": "sx-pm-swarm", "target": "sx-pm-lease", "label": "Lease", "route": "straight" },
+
+        { "source": "sx-wf-1", "target": "sx-wf-2", "label": "Split", "route": "straight" },
+        { "source": "sx-wf-2", "target": "sx-wf-3", "label": "Review", "route": "straight" },
+        { "source": "sx-wf-3", "target": "sx-wf-4", "label": "Sync", "route": "straight" },
+        { "source": "sx-wf-1", "target": "sx-wf-1s", "label": "", "route": "straight" },
+        { "source": "sx-wf-2", "target": "sx-wf-2s", "label": "", "route": "straight" },
+        { "source": "sx-wf-3", "target": "sx-wf-3s", "label": "", "route": "straight" },
+        { "source": "sx-wf-4", "target": "sx-wf-4s", "label": "", "route": "straight" }
+      ]
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "sx-ia-project",
+      "kind": "finding",
+      "text": "Single dropdown replaces multi-pane sidebars, preserving ~96% canvas width for dense architectural plans.",
+      "compact": true
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "sx-lp-08",
+      "kind": "finding",
+      "text": "Batching agent proposals into one grouped diff queue lowers review fatigue and maps directly to A/R shortcuts.",
+      "compact": true
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "sx-dg-d1",
+      "kind": "warning",
+      "text": "Lean MCP lacks amend/withdraw for own pending drafts and lacks propose_change linkedBoard creation; recommend exposing amend_draft + optional linkedBoard in sketch_plan.",
+      "compact": true
+    }
+  ],
+  [
+    "validate_board",
+    {
+      "limit": 10
+    }
+  ],
+  [
+    "board_context",
+    {}
+  ]
+]

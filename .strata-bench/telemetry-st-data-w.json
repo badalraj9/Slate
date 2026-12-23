@@ -1,0 +1,188 @@
+{
+  "agent": "st-data-w",
+  "board": "st-data",
+  "runs": [
+    {
+      "at": "2026-12-22T11:48:30.282Z",
+      "mode": "full",
+      "toolCount": 21,
+      "handshakeMs": 1478,
+      "listToolsMs": 16.7,
+      "schemaBytes": 18378,
+      "schemaEstTok": 4595,
+      "callCount": 10,
+      "totalWallMs": 234.9,
+      "reqBytes": 33166,
+      "resBytes": 45231,
+      "reqEstTok": 8296,
+      "resEstTok": 11312,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "open_board",
+          "wallMs": 12.7,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 68,
+          "reqEstTok": 13,
+          "resEstTok": 17,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-data\",\"revision\":1,\"mode\":\"review\"}"
+        },
+        {
+          "tool": "propose_change",
+          "wallMs": 35.8,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 31779,
+          "resBytes": 36841,
+          "reqEstTok": 7945,
+          "resEstTok": 9211,
+          "outputPreview": "{\"changeId\":\"chg-mxyn4bm5-zuy3m\",\"kind\":\"ghost\",\"author\":\"st-data-w\",\"createdAt\":\"2026-12-22T11:48:30.030Z\",\"revision\":1,\"status\":\"pending\",\"applied\":false,\"staged\":false,\"rationale\":\"Populate st-data board with 14-entity Plan Graph ERD, 10-state Proposal FSM "
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 36.2,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 234,
+          "resBytes": 14,
+          "reqEstTok": 59,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":3}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 21.5,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 229,
+          "resBytes": 14,
+          "reqEstTok": 58,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":4}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 24.8,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 232,
+          "resBytes": 14,
+          "reqEstTok": 58,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":5}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 28.7,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 225,
+          "resBytes": 14,
+          "reqEstTok": 57,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":6}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 30.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 224,
+          "resBytes": 14,
+          "reqEstTok": 56,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":7}"
+        },
+        {
+          "tool": "get_path_context",
+          "wallMs": 10.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 77,
+          "resBytes": 7375,
+          "reqEstTok": 20,
+          "resEstTok": 1844,
+          "outputPreview": "{\"found\":true,\"nodes\":[{\"id\":\"sd-fsm-01\",\"title\":\"01 · DRAFT\\nAuthor sandbox\",\"type\":\"rectangle\",\"shape\":\"capsule\",\"outline\":false,\"face\":\"Mono\",\"typography\":{\"bold\":true,\"italic\":false,\"align\":\"center\",\"size\":12},\"status\":\"in_progress\",\"position\":{\"x\":100,\"y\""
+        },
+        {
+          "tool": "get_changes_since",
+          "wallMs": 9.2,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 66,
+          "resBytes": 37,
+          "reqEstTok": 17,
+          "resEstTok": 10,
+          "outputPreview": "{\"revision\":7,\"refresh\":\"find_ideas\"}"
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 21.2,
+          "serverMs": 19,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 840,
+          "reqEstTok": 13,
+          "resEstTok": 210,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-data\",\"mode\":\"review\",\"versions\":0,\"textFitRisks\":33,\"revision\":7,\"nodes\":44,\"edges\":31,\"frames\":5,\"broken\":0,\"isolated\":2,\"overlaps\":0,\"containment\":0,\"obstructed\":0,\"crossings\":0,\"estimatedLabelOverlaps\":0,\"details\":{\"isolate"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T11:49:50.378Z",
+      "mode": "full",
+      "toolCount": 21,
+      "handshakeMs": 1407.2,
+      "listToolsMs": 22.7,
+      "schemaBytes": 18378,
+      "schemaEstTok": 4595,
+      "callCount": 2,
+      "totalWallMs": 60,
+      "reqBytes": 116,
+      "resBytes": 17445,
+      "reqEstTok": 30,
+      "resEstTok": 4362,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "open_board",
+          "wallMs": 34.8,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 68,
+          "reqEstTok": 13,
+          "resEstTok": 17,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-data\",\"revision\":7,\"mode\":\"review\"}"
+        },
+        {
+          "tool": "get_changes_since",
+          "wallMs": 22.1,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 66,
+          "resBytes": 17377,
+          "reqEstTok": 17,
+          "resEstTok": 4345,
+          "outputPreview": "{\"revision\":7,\"mode\":\"review\",\"next\":40,\"nodes\":[{\"id\":\"sd-frame-root\",\"type\":\"frame\",\"linkedBoard\":\"st-hub\",\"title\":\"STRATA · Plan Graph Schema, Lifecycle FSM & API Surface\",\"at\":[0,0],\"width\":2460,\"height\":1720,\"color\":\"#f7f5f0\",\"notes\":\"Canonical data archi"
+        }
+      ]
+    }
+  ]
+}

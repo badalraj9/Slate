@@ -1,3 +1,5 @@
+import {faceNames} from './lettering';
+import {symbols} from './symbols';
 import { shapes, routes } from './shapes';
 import { z } from 'zod';
 
@@ -54,10 +56,13 @@ export const boardNodeSchema = z.object({
   type: nodeTypeSchema,
   alias: z.string().regex(/^[a-zA-Z0-9_-]{1,32}\.[a-zA-Z0-9_-]{1,64}$/).optional(),
   shape: z.enum(shapes).optional(),
+  symbol:z.enum(symbols).optional(),
   opacity: z.number().min(0.15).max(1).optional(),
   outline: z.boolean().optional(),
   portal: z.string().optional(),
   linkedBoard:z.string().regex(/^[a-z0-9][a-z0-9_-]{0,39}$/).optional(),
+  face:z.enum(faceNames).optional(),
+  annotation:z.string().max(180).optional(),
   typography:z.object({bold:z.boolean(),italic:z.boolean(),align:z.enum(['left','center','right']),size:z.number().min(12).max(60)}).optional(),
   matrix:z.array(z.array(z.string()).max(16)).max(40).optional(),
   assembly: z.boolean().optional(),
@@ -96,6 +101,8 @@ export const boardEdgeSchema = z.object({
   targetPort: z.enum(['top','left']).optional(),
   route: z.enum(routes).optional(),
   dashed: z.boolean().optional(),
+  tip:z.enum(['solid','open','dot','diamond']).optional(),
+  bend:pointSchema.optional(),
   direction: z.enum(['forward','both','none']).optional(),
   target: z.string(),
   label: z.string(),

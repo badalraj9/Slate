@@ -1,3 +1,4 @@
+import {cardFont} from '../../shared/fit';
 import {canFill} from './FillChoice';
 import {useBoardActions} from '../context';
 import { Glyph } from './Tools';
@@ -49,6 +50,10 @@ export function WorkspaceTools({
 }: Props) {
   const flow = useReactFlow<BoardFlowNode, BoardFlowEdge>();
   const {commit}=useBoardActions();
+  const single=count===1?board.graph.nodes.find(n=>selection.has(n.id)):undefined;
+  const editable=single&&!single.pendingChangeId&&!single.locked&&single.type!=='ink'&&!single.assetSlot?single:undefined;
+  const pending=count===1&&!hidden?board.graph.nodes.find(n=>selection.has(n.id))?.pendingChangeId:undefined;
+  const change=pending?board.changes.find(c=>c.changeId===pending&&c.status==='pending'):undefined;
   const fillable=count?board.graph.nodes.filter(n=>selection.has(n.id)&&canFill(n)):[];
   const toOutline=fillable.some(n=>!n.outline);
   const fillLabel=toOutline?'Make outline only':'Fill shapes';
@@ -102,6 +107,7 @@ export function WorkspaceTools({
     window.addEventListener('keydown', key);
     return () => window.removeEventListener('keydown', key);
   });
+  useEffect(()=>{const show=()=>setOpen(true);window.addEventListener('find-board',show);return ()=>window.removeEventListener('find-board',show)},[]);
   return (
     <>
       <div className="quick" role="toolbar" aria-label="History and search">
@@ -116,9 +122,7 @@ export function WorkspaceTools({
         >
           <Glyph name="redo" />
         </button>
-        <button aria-label="Find" title="Search board (Ctrl K)" onClick={() => setOpen(true)}>
-          <Glyph name="find" />
-        </button>
+        <hr/><button aria-label="History" title="History · Ctrl S" onClick={()=>window.dispatchEvent(new CustomEvent('desk',{detail:'Versions'}))}><Glyph name="history"/></button>
       </div>
       {!!board.focus?.length && (
         <button
@@ -132,6 +136,14 @@ export function WorkspaceTools({
       {!hidden && (count > 0 || edgeSelected) && (
         <Float>
           <div className="arrange" role="toolbar" aria-label="Selection">
+            {editable&&<>
+              <button title="Bold" aria-label="Bold" aria-pressed={editable.typography?.bold??true}
+                onClick={()=>void commit({type:'style',id:editable.id,fields:{typography:{italic:false,align:'center',size:cardFont(editable),...editable.typography,bold:!(editable.typography?.bold??true)}}})}><b>B</b></button>
+              <button title="Italic" aria-label="Italic" aria-pressed={!!editable.typography?.italic}
+                onClick={()=>void commit({type:'style',id:editable.id,fields:{typography:{bold:true,align:'center',size:cardFont(editable),...editable.typography,italic:!editable.typography?.italic}}})}><em>I</em></button>
+              {canFill(editable)&&['#b39ee9','#83b69d','#e7a077'].map(color=><button key={color} title={'Tint '+color} aria-label={'Tint '+color} className="tint" style={{backgroundColor:color}} onClick={()=>void commit({type:'style',id:editable.id,fields:{color}})}/>)}
+              <hr/>
+            </>}
             {count > 1 &&
               layouts.map(([value, name]) => (
                 <button key={value} aria-label={name} title={name} onClick={() => organize(value)}>
@@ -155,13 +167,12 @@ export function WorkspaceTools({
                   <Glyph name="duplicate" />
                 </button>
                 <button
-                  className="focus-set"
+                  className="focus-set" aria-label="Focus for Codex"
                   disabled={count > 12}
                   title="Mark up to 12 items for your next message"
                   onClick={() => focus(false)}
                 >
                   <Glyph name="focus" />
-                  Focus for Codex
                 </button>
               </>
             )}
@@ -185,6 +196,12 @@ export function WorkspaceTools({
           </div>
         </Float>
       )}
+      {change&&<Float details><aside className="decision">
+        <b>✦ {change.author}</b><p>{change.rationale}</p>
+        <small>Entire proposal · {change.affectedNodes.length} objects</small>
+        <div><button className="primary" onClick={()=>void commit({type:'acceptChange',changeId:change.changeId})}>Accept</button>
+        <button onClick={()=>void commit({type:'revertChange',changeId:change.changeId,reason:'Dismissed on board'})}>Dismiss</button></div>
+      </aside></Float>}
       {open && (
         <div
           className="search-shade"

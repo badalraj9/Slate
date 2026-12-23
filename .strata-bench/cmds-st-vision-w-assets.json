@@ -1,0 +1,58 @@
+[
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-vision/desk-flatlay.png",
+      "mime": "image/png",
+      "title": "Plate 01 · Architect's Spatial Desk Flat-Lay",
+      "rationale": "Import editorial monograph plate 01 into reserved top gallery slot 1 (x:60..560, y:152..527). Crafted as HTML/SVG 1200x900 PNG due to image-gen 503.",
+      "position": { "x": 60, "y": 152 },
+      "width": 500,
+      "height": 375,
+      "humanNotes": "PLATE 01 (1200x900 4:3 PNG). Art direction: warm daylight overhead drafting flat-lay showing vellum spatial graph + amber ghost draft card, matte black fountain pen, brass 12-unit scale ruler, and swatch chips on a 24px dot-grid sheet. Grounds STRATA in tactile architectural craft rather than generic dark-mode SaaS chrome."
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-vision/layered-glass.png",
+      "mime": "image/png",
+      "title": "Plate 02 · Layered Glass Architecture Planes",
+      "rationale": "Import editorial monograph plate 02 into reserved top gallery slot 2 (x:600..1100, y:152..527). Crafted as HTML/SVG 1200x900 PNG due to image-gen 503.",
+      "position": { "x": 600, "y": 152 },
+      "width": 500,
+      "height": 375,
+      "humanNotes": "PLATE 02 (1200x900 4:3 PNG). Art direction: Deep Ink #181a1f monograph plate depicting STRATA's five translucent architectural strata — L01 Prose Sheet, L02 Spatial Graph (Cobalt), L03 Agent Drafts (Amber dashed), L04 Review Queue (Verdigris), L05 Drift Check (Terracotta) — aligned along precision vertical datum rails."
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-vision/studio-warroom.png",
+      "mime": "image/png",
+      "title": "Plate 03 · Calm Studio Planning Wall",
+      "rationale": "Import editorial monograph plate 03 into reserved top gallery slot 3 (x:1140..1640, y:152..527). Crafted as HTML/SVG 1200x900 PNG due to image-gen 503.",
+      "position": { "x": 1140, "y": 152 },
+      "width": 500,
+      "height": 375,
+      "humanNotes": "PLATE 03 (1200x900 4:3 PNG). Art direction: sunlit north-elevation studio wall with oak pinning rail, three pinned archival boards (Vision, Multi-Board Swarm Map, Review Notes with semantic tabs), diagonal afternoon mullion light, rolled drawings, and oxidized verdigris ceramic vessel."
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-vision/material-palette.png",
+      "mime": "image/png",
+      "title": "Plate 04 · Material & Chromatic Specimen Sheet",
+      "rationale": "Import editorial monograph plate 04 into reserved top gallery slot 4 (x:1680..2180, y:152..527). Crafted as HTML/SVG 1200x900 PNG due to image-gen 503.",
+      "position": { "x": 1680, "y": 152 },
+      "width": 500,
+      "height": 375,
+      "humanNotes": "PLATE 04 (1200x900 4:3 PNG). Art direction: tactile archival specimen plate documenting all 8 STRATA color tokens (Warm Paper Linen, Deep Ink, Graphite, Verdigris Teal, Amber Ochre, Cobalt, Terracotta, Hairline Rule) with woven material texture and WCAG 2.1 contrast badges."
+    }
+  ],
+  [
+    "validate_board",
+    { "limit": 10 }
+  ]
+]

@@ -90,8 +90,8 @@ function boardStorePlugin(): Plugin {
           if(req.method==='POST'&&query.has('manage')){
             return sendJson(res,200,await manage(root,manageSchema.parse(JSON.parse(await readBody(req)))));
           }
-          if(query.has('presence'))return sendJson(res,200,await activeAgents(root,board));
-          if(query.has('library'))return sendJson(res,200,{boards:await catalog(root,true),brand:await brand(root)});
+          if(query.has('presence'))return sendJson(res,200,await activeAgents(root,board,query.get('presence')==='saved'));
+          if(query.has('library'))return sendJson(res,200,{boards:await catalog(root,query.get('library')!=='compact'),brand:await brand(root)});
           if(req.method==='POST'){
             const {revision,action}=z.object({revision:z.number().int(),action:z.union([
               z.object({message:z.string()}),z.object({restore:z.string().uuid()})

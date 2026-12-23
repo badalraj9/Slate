@@ -4,6 +4,8 @@ import type { BoardNode, ChangeRecord } from '../shared/types';
 export type IslandData = BoardNode & Record<string, unknown>;
 
 export interface CapsuleEdgeData extends Record<string, unknown> {
+  edge?:import('../shared/types').BoardEdge;
+  tip?:import('../shared/types').BoardEdge['tip'];
   route?: import('../shared/types').BoardEdge['route'];
   dashed?: boolean;
   drawing?:import('../shared/routes').Drawing;

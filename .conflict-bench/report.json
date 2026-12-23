@@ -1,0 +1,336 @@
+{
+  "runStart": "2026-12-22T12:11:40.351Z",
+  "runEnd": "2026-12-22T12:12:07.641Z",
+  "boardId": "conflict-lab",
+  "bootWallMs": 2880.7,
+  "handshakesMs": [
+    {
+      "agent": "conflict-agent-1",
+      "handshakeMs": 2610.8
+    },
+    {
+      "agent": "conflict-agent-2",
+      "handshakeMs": 2547.8
+    },
+    {
+      "agent": "conflict-agent-3",
+      "handshakeMs": 2578.1
+    },
+    {
+      "agent": "conflict-agent-4",
+      "handshakeMs": 2554.1
+    },
+    {
+      "agent": "conflict-agent-5",
+      "handshakeMs": 2508.1
+    },
+    {
+      "agent": "conflict-agent-6",
+      "handshakeMs": 2509.4
+    },
+    {
+      "agent": "conflict-agent-7",
+      "handshakeMs": 2626.5
+    },
+    {
+      "agent": "conflict-agent-8",
+      "handshakeMs": 2645.5
+    }
+  ],
+  "uncontendedBaselineWriteMs": 29.2,
+  "totalLoggedCalls": 218,
+  "afterSeed": {
+    "revision": 6,
+    "nodes": 1,
+    "edges": 0,
+    "notes": 0,
+    "changes": 1
+  },
+  "results": {
+    "T1": {
+      "status": "PASS",
+      "start": "2026-12-22T12:11:53.458Z",
+      "end": "2026-12-22T12:11:55.177Z",
+      "uncontendedWriteMs": 29.2,
+      "contended": {
+        "n": 8,
+        "minMs": 26.4,
+        "medMs": 160.8,
+        "p95Ms": 276.7,
+        "maxMs": 319.6
+      },
+      "baseRevision": 6,
+      "editPlanRace": {
+        "ok": 1,
+        "err": 7,
+        "hasTyped409": true,
+        "hasDeltaAndLatestRev": true,
+        "sampleErr": "{\"error\":\"revision_mismatch\",\"message\":\"Revision mismatch: expected 6, found 7\"}"
+      },
+      "rebaseRetries": {
+        "ok": 7,
+        "err": 0
+      },
+      "proposeChangeRace": {
+        "ok": 1,
+        "err": 7,
+        "sampleErr": "{\"error\":\"change_conflict\",\"message\":\"Review the overlapping change first\"}",
+        "note": "propose_change accepts NO baseRevision/expectedRevision param"
+      },
+      "finalTitle": "ProposeRace conflict-agent-2",
+      "snapshot": {
+        "revision": 24,
+        "mode": "apply",
+        "nodes": 1,
+        "edges": 0,
+        "notes": 0,
+        "changes": 10
+      }
+    },
+    "T2": {
+      "status": "FAIL",
+      "start": "2026-12-22T12:11:55.179Z",
+      "end": "2026-12-22T12:11:55.682Z",
+      "uncontendedWriteMs": 57.5,
+      "contended": {
+        "n": 2,
+        "minMs": 11,
+        "medMs": 11,
+        "p95Ms": 11,
+        "maxMs": 74.5
+      },
+      "revN": 24,
+      "expectedRevAfterB": 29,
+      "actualRevAfterB": 29,
+      "staleRejected": true,
+      "staleError": "{\"error\":\"internal_error\",\"message\":\"Stale revision. Refresh first.\"}",
+      "errIncludesNewRev": false,
+      "errIncludesDelta": false,
+      "retryOk": true,
+      "snapshot": {
+        "revision": 31,
+        "mode": "apply",
+        "nodes": 1,
+        "edges": 0,
+        "notes": 5,
+        "changes": 11
+      }
+    },
+    "T3": {
+      "status": "FAIL",
+      "start": "2026-12-22T12:11:55.682Z",
+      "end": "2026-12-22T12:11:55.748Z",
+      "uncontendedWriteMs": 29.2,
+      "contended": {
+        "n": 0,
+        "minMs": null,
+        "medMs": null,
+        "p95Ms": null,
+        "maxMs": null
+      },
+      "availableLeaseTools": [],
+      "allTools": [
+        "list_boards",
+        "open_board",
+        "create_board",
+        "board_context",
+        "edit_plan",
+        "validate_board",
+        "slate_sync",
+        "get_brief",
+        "get_board_overview",
+        "get_node_details",
+        "get_path_context",
+        "add_agent_note",
+        "propose_change",
+        "propose_asset_replacement",
+        "import_asset",
+        "list_changes",
+        "inspect_reference",
+        "sketch_plan",
+        "get_changes_since",
+        "find_ideas",
+        "get_region"
+      ],
+      "reason": "Zone/bbox lease feature does NOT exist in Slate MCP server (0 zone/lease/claim tools; grep of src/ confirms only .waiting-* presence leases in src/server/inbox.ts:63). Cannot claim, reject overlapping bbox, or enforce lease owner/TTL.",
+      "snapshot": {
+        "revision": 31,
+        "mode": "apply",
+        "nodes": 1,
+        "edges": 0,
+        "notes": 5,
+        "changes": 11
+      }
+    },
+    "T4": {
+      "status": "FAIL",
+      "start": "2026-12-22T12:11:55.748Z",
+      "end": "2026-12-22T12:12:01.061Z",
+      "uncontendedWriteMs": 29.2,
+      "contended": {
+        "n": 7,
+        "minMs": 4886,
+        "medMs": 5015.4,
+        "p95Ms": 5041.3,
+        "maxMs": 5047.1
+      },
+      "recoveryWallMs": 5057.2,
+      "writesOk": 5,
+      "writesErr": 2,
+      "errors": [
+        {
+          "agent": "conflict-agent-6",
+          "ms": 5040.7,
+          "error": "{\"error\":\"lock_timeout\",\"message\":\"Timed out acquiring board lock\"}"
+        },
+        {
+          "agent": "conflict-agent-7",
+          "ms": 5041.3,
+          "error": "{\"error\":\"lock_timeout\",\"message\":\"Timed out acquiring board lock\"}"
+        }
+      ],
+      "boardParseOk": true,
+      "tmpLeftovers": [],
+      "lockStillExists": false,
+      "snapshot": {
+        "revision": 36,
+        "mode": "apply",
+        "nodes": 1,
+        "edges": 0,
+        "notes": 10,
+        "changes": 11
+      }
+    },
+    "T5": {
+      "status": "FAIL",
+      "start": "2026-12-22T12:12:01.062Z",
+      "end": "2026-12-22T12:12:01.370Z",
+      "uncontendedWriteMs": 29.2,
+      "contended": {
+        "n": 8,
+        "minMs": 24.9,
+        "medMs": 68.4,
+        "p95Ms": 130.9,
+        "maxMs": 136.6
+      },
+      "sameNewNode": {
+        "ok": 1,
+        "err": 3,
+        "sampleErr": "{\"error\":\"validation_error\",\"message\":\"Ghost proposal cannot modify existing node n-review-race\"}",
+        "winner": "conflict-agent-3"
+      },
+      "existingNodeInReview": {
+        "ok": 0,
+        "err": 4,
+        "sampleErr": "{\"error\":\"validation_error\",\"message\":\"Preserve existing notes and use add_agent_note\"}"
+      },
+      "amendOwnPendingDryRun": {
+        "ok": false,
+        "error": "{\"error\":\"internal_error\",\"message\":\"Resolve overlapping proposals first\"}"
+      },
+      "withdrawOrAmendTools": [],
+      "deadlockObserved": true,
+      "snapshot": {
+        "revision": 38,
+        "mode": "review",
+        "nodes": 2,
+        "edges": 0,
+        "notes": 10,
+        "changes": 12,
+        "pendingChanges": 1
+      }
+    },
+    "T6": {
+      "status": "PASS",
+      "start": "2026-12-22T12:12:01.371Z",
+      "end": "2026-12-22T12:12:07.378Z",
+      "uncontendedWriteMs": 29.2,
+      "contended": {
+        "n": 80,
+        "minMs": 26.6,
+        "medMs": 139.8,
+        "p95Ms": 428.3,
+        "maxMs": 502.2
+      },
+      "reads": {
+        "n": 80,
+        "minMs": 9.3,
+        "medMs": 33.9,
+        "p95Ms": 53.1,
+        "maxMs": 59
+      },
+      "maxReadMs": 59,
+      "readThresholdMs": 500,
+      "anomalies": [],
+      "expectedWritesAdded": 80,
+      "snapshot": {
+        "revision": 118,
+        "mode": "review",
+        "nodes": 82,
+        "edges": 0,
+        "notes": 10,
+        "changes": 92,
+        "pendingChanges": 81
+      }
+    }
+  },
+  "worst3RawCalls": [
+    {
+      "ts": "2026-12-22T12:11:56.008Z",
+      "test": "T4-post-crash",
+      "agent": "conflict-agent-3",
+      "tool": "add_agent_note",
+      "args": "{\"nodeId\":\"n-target\",\"text\":\"T4 post-crash note from conflict-agent-3\",\"kind\":\"finding\",\"compact\":true,\"author\":\"conflict-agent-3\"}",
+      "ms": 5047.1,
+      "ok": true,
+      "error": null,
+      "resPreview": "{\"revision\":36}"
+    },
+    {
+      "ts": "2026-12-22T12:11:56.008Z",
+      "test": "T4-post-crash",
+      "agent": "conflict-agent-7",
+      "tool": "add_agent_note",
+      "args": "{\"nodeId\":\"n-target\",\"text\":\"T4 post-crash note from conflict-agent-7\",\"kind\":\"finding\",\"compact\":true,\"author\":\"conflict-agent-7\"}",
+      "ms": 5041.3,
+      "ok": false,
+      "error": "{\"error\":\"lock_timeout\",\"message\":\"Timed out acquiring board lock\"}"
+    },
+    {
+      "ts": "2026-12-22T12:11:56.008Z",
+      "test": "T4-post-crash",
+      "agent": "conflict-agent-6",
+      "tool": "add_agent_note",
+      "args": "{\"nodeId\":\"n-target\",\"text\":\"T4 post-crash note from conflict-agent-6\",\"kind\":\"finding\",\"compact\":true,\"author\":\"conflict-agent-6\"}",
+      "ms": 5040.7,
+      "ok": false,
+      "error": "{\"error\":\"lock_timeout\",\"message\":\"Timed out acquiring board lock\"}"
+    }
+  ],
+  "cleanup": {
+    "activeFiles": [
+      ".active-31e3c2af-dba8-4bfd-a90c-6422f8b48e43",
+      ".active-479d2c2a-6dce-450b-8085-9de489570d31",
+      ".active-4ecf3890-4b17-4401-8c07-b5917e603d96",
+      ".active-6035ca60-56e6-43fb-801b-f22e57961571",
+      ".active-7ee7bf4d-c47c-435e-a6f7-8e75257d048b",
+      ".active-b24e4dcb-c39e-4404-bc90-88df80afd092",
+      ".active-d18c394f-1c89-4627-9b3e-d9b7df6aa3a9",
+      ".active-f7a66e4b-5647-46c0-b914-e5c5bd185154"
+    ],
+    "participantFiles": [
+      "antigravity-client",
+      "conflict-agent-1",
+      "conflict-agent-2",
+      "conflict-agent-3",
+      "conflict-agent-4",
+      "conflict-agent-5",
+      "conflict-agent-6",
+      "conflict-agent-7",
+      "conflict-agent-8"
+    ],
+    "tmpFiles": [],
+    "pointerFiles": [],
+    "lockExists": false
+  }
+}

@@ -1,0 +1,3300 @@
+{
+  "schemaVersion": 1,
+  "boardId": "data-api",
+  "name": "data-api",
+  "revision": 25,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "da-frame-root",
+        "title": "Maison Calder — Data Model, Serialized FSM & APIs",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2460,
+        "height": 1720,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-masthead",
+        "title": "04 · DATA, FSM & BOUNDED-CONTEXT APIS — Maison Calder (\"Measured in centuries.\")\n14 Core Domain Entities · 12-State Watch Build & COSC Machine (+ Re-Regulate Loop) · 6 Bounded-Context APIs · 6 Pricing, Escrow & Provenance Rules",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 48
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2380,
+        "height": 88,
+        "color": "#12151a",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-frame-erd",
+        "title": "1 · Core Domain ERD (PostgreSQL Multi-AZ · Full DDL & Constraints in Agent Notes)",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 158
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2380,
+        "height": 662,
+        "color": "#ede8de",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-kyc",
+        "title": "KYCProfile\nAML · PEP · Docs",
+        "type": "rectangle",
+        "shape": "document",
+        "status": "todo",
+        "position": {
+          "x": 215,
+          "y": 222
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku1d-5lsb",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.761Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK collector_id UNIQUE (1:1) | provider (onfido/persona), provider_ref, status (pending/verified/flagged/expired), pep_screened_at, doc_blob_kms_ref (AES-256-GCM envelope via HSM), expires_at. Never store raw passport scans in Postgres.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-collector",
+        "title": "Collector\nVault Identity",
+        "type": "rectangle",
+        "shape": "database",
+        "status": "todo",
+        "position": {
+          "x": 655,
+          "y": 222
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku0g-323t",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.728Z",
+            "kind": "finding",
+            "text": "PK id UUID | UNIQUE(email_norm) | full_name, preferred_locale (en/fr/ja), salon_home (GVA/TYO), vault_tier, created_at, deleted_at (soft delete for audit retention). Index: (email_norm), (salon_home, created_at).",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-alloc",
+        "title": "AllocationRequest\nDossier · Queue Rank\nFX Quote · Status",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1095,
+          "y": 222
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku2f-19as",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.799Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK collector_id, caliber_id, dial_id, case_id | queue_rank INT, currency (CHF/USD/JPY/EUR), quoted_total_minor BIGINT, fx_lock_expires_at, status (dossier/interview/approved/declined/cancelled), advisor_id. Partial UNIQUE(collector_id, caliber_id) WHERE status IN (dossier,interview,approved).",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-caliber",
+        "title": "CaliberSpec\nMC-01..04 · Cap",
+        "type": "rectangle",
+        "shape": "database",
+        "status": "todo",
+        "position": {
+          "x": 1535,
+          "y": 222
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku44-shp9",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.860Z",
+            "kind": "finding",
+            "text": "PK id UUID | code UNIQUE (MC-01..MC-04, PU) | name, escapement, power_reserve_hrs, total_cap INT, annual_cap INT, base_price_chf_minor BIGINT, cosc_min_spd (-1.0), cosc_max_spd (+2.0), lead_time_months (14-18).",
+            "revision": 6
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-dial",
+        "title": "DialVariant\nGuilloche · Enamel\nHands · Surcharge",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1975,
+          "y": 222
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku4w-t89u",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.888Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK caliber_id | sku UNIQUE | craft (guilloche/grand_feu_enamel/urushi), color_hex, hand_style, surcharge_chf_minor BIGINT, active BOOL. CHECK(surcharge_chf_minor >= 0).",
+            "revision": 7
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-salon",
+        "title": "SalonAppointment\nGeneva · Kyoto\nAdvisor · Dossier",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 215,
+          "y": 440
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku9v-sjhu",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.067Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK collector_id | salon_code (GVA/TYO), advisor_id, starts_at, ends_at, dossier_ready BOOL, status (booked/completed/cancelled). EXCLUDE/UNIQUE guard on overlapping (advisor_id, tstzrange).",
+            "revision": 14
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-escrow",
+        "title": "PaymentEscrow\n40% Hold · 60% Due",
+        "type": "rectangle",
+        "shape": "document",
+        "status": "todo",
+        "position": {
+          "x": 655,
+          "y": 440
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku6k-y9dh",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.948Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK allocation_id UNIQUE, serial_id | deposit_pct (40), deposit_minor BIGINT, balance_minor BIGINT, currency, psp_provider (adyen/stripe), psp_intent_ref UNIQUE, idempotency_key UNIQUE, deposit_settled_at, balance_settled_at, status (awaiting_deposit/escrow_held/balance_due/settled/refunded).",
+            "revision": 9
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-serial",
+        "title": "TimepieceSerial\nEdition # · Build FSM",
+        "type": "rectangle",
+        "shape": "database",
+        "status": "todo",
+        "position": {
+          "x": 1095,
+          "y": 440
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku38-kb1f",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.829Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK allocation_id UNIQUE, caliber_id, dial_id, case_id | edition_no INT NOT NULL, caseback_serial TEXT UNIQUE (e.g. MC02-0042), build_state FSM enum (12 states + re_regulate), assigned_master_id. Hard constraint: UNIQUE(caliber_id, edition_no) + CHECK(edition_no BETWEEN 1 AND caliber_cap).",
+            "revision": 5
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#12151a",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-bench",
+        "title": "BenchTask\nStation · Maker",
+        "type": "rectangle",
+        "shape": "server",
+        "status": "todo",
+        "position": {
+          "x": 1535,
+          "y": 440
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku76-ibbb",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.970Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK serial_id | station_code (01..10), watchmaker_id, started_at, completed_at, macro_photo_r2_key, signoff_sha256, notes. Index: (serial_id, station_code). Append-only revision history on rework.",
+            "revision": 10
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-cosc",
+        "title": "COSCCertificate\n15d 5-Pos · Rate",
+        "type": "rectangle",
+        "shape": "document",
+        "status": "todo",
+        "position": {
+          "x": 1975,
+          "y": 440
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku7t-oi2l",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.993Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK serial_id UNIQUE | cosc_ref UNIQUE, test_start, test_end (15d), pos_deltas_jsonb (5 positions), mean_daily_rate_spd NUMERIC(4,2), passed BOOL, signed_pdf_r2_key, pdf_sha256. Gate: passed=true required before CASED_QC.",
+            "revision": 11
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-ticket",
+        "title": "ServiceTicket\nOverhaul · Parts\nWarranty Claim",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 655,
+          "y": 658
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku93-9w91",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.039Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK passport_id | type (overhaul/warranty/repair/strap), intake_salon (GVA/TYO), sla_due_at (intake + 6 weeks), parts_replaced_jsonb, status (open/bench/qc/returned), cost_minor BIGINT (0 if warranty_active).",
+            "revision": 13
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-passport",
+        "title": "DigitalPassport\nNFC · Merkle Root",
+        "type": "rectangle",
+        "shape": "database",
+        "status": "todo",
+        "position": {
+          "x": 1095,
+          "y": 658
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku8i-8pz0",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.018Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK serial_id UNIQUE, current_collector_id | nfc_uid UNIQUE (NTAG 424 DNA), merkle_root CHAR(64), issued_at, rofr_expires_at (issued_at + 5y), warranty_active BOOL, last_overhaul_at. Events stored in append-only Merkle-hashed provenance_events table.",
+            "revision": 12
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-case",
+        "title": "CaseOption\nPt950 · Au750 · Ti5\nEngraving · Size",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1535,
+          "y": 658
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjku5w-v800",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:35.924Z",
+            "kind": "finding",
+            "text": "PK id UUID | sku UNIQUE | metal (Pt950/Au750_rose/Ti5), diameter_mm NUMERIC(4,1), thickness_mm NUMERIC(4,1), water_atm INT (5), rotor_engraving_allowed BOOL, surcharge_chf_minor BIGINT.",
+            "revision": 8
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-ent-ship",
+        "title": "ArmoredShipment\nBrinks · DDP Seal",
+        "type": "rectangle",
+        "shape": "server",
+        "status": "todo",
+        "position": {
+          "x": 1975,
+          "y": 658
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkuak-90wh",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.092Z",
+            "kind": "finding",
+            "text": "PK id UUID | FK cosc_id UNIQUE, serial_id | carrier (brinks/ferrari_group), awb_number UNIQUE, incoterm (DDP), tamper_seal_id, insured_value_minor BIGINT, dispatched_at, delivered_at, signature_hash. Requires balance_settled_at IS NOT NULL.",
+            "revision": 15
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 270,
+        "height": 124,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-frame-fsm",
+        "title": "2 · Serialized Build & Certification State Machine (12-State L→R Flow + RE_REGULATE Rework Loop)",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 844
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2380,
+        "height": 436,
+        "color": "#ede8de",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-01",
+        "title": "01 · DOSSIER\nSubmitted & Queued",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 120,
+          "y": 902
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-02",
+        "title": "02 · INTERVIEW\nSalon & KYC Review",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 512,
+          "y": 902
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-03",
+        "title": "03 · APPROVED\nSerial Slot Reserved",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 904,
+          "y": 902
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-04",
+        "title": "04 · ESCROW_PAID\n40% Deposit Settled",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1296,
+          "y": 902
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-05",
+        "title": "05 · BRIDGES_CUT\nCNC Billet Machined",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1688,
+          "y": 902
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-06",
+        "title": "06 · HAND_ANGLAGE\nBevel & Perlage",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2080,
+          "y": 902
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-07",
+        "title": "07 · ASSEMBLED\nMaster Bench Built",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 120,
+          "y": 1068
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-08",
+        "title": "08 · COSC_TESTING\n15d 5-Pos Lab Trial",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 512,
+          "y": 1068
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkuba-alqc",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.118Z",
+            "kind": "warning",
+            "text": "FSM Guard: COSC_TESTING -> CASED_QC requires passed=true AND mean_daily_rate_spd BETWEEN -1.0 AND +2.0 across 15d/5-pos log. On fail, transition to RE_REGULATE -> ASSEMBLED; max 2 automated retry cycles before Master Watchmaker escalation.",
+            "revision": 16
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-09",
+        "title": "09 · CASED_QC\n5-ATM & Macro QC",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 904,
+          "y": 1068
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-10",
+        "title": "10 · BALANCE_PAID\n60% Final Wire Cleared",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1296,
+          "y": 1068
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-11",
+        "title": "11 · ARMORED_TRANSIT\nInsured Split Custody",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1688,
+          "y": 1068
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#12151a",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-12",
+        "title": "12 · DELIVERED\nNFC Passport Sealed",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2080,
+          "y": 1068
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 80,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-fsm-reg",
+        "title": "RE_REGULATE\nOut-of-Rate Rework",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 316,
+          "y": 1196
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 260,
+        "height": 70,
+        "color": "#9b4437",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-frame-api",
+        "title": "3 · API Surface by Bounded Context (REST/OpenAPI + Signed Webhooks)",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1296
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1176,
+        "height": 396,
+        "color": "#ede8de",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-api-catalog",
+        "title": "Catalog & Calibers API\nGET /v1/calibers · /dials · /cases\nCDN-cached · ETag · Read Replica",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 76,
+          "y": 1352
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkuc2-f43c",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.146Z",
+            "kind": "finding",
+            "text": "GET /v1/calibers, /v1/calibers/:code, /v1/dials?caliber=, /v1/cases. Public read-replica, Cloudflare edge cache (s-maxage=300, SWR=3600), ETag/304. Returns remaining annual slot count (cached 15s from Redis).",
+            "revision": 17
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-api-alloc",
+        "title": "Configurator & Allocation API\nPOST /v1/allocations · /dossier\nRedis queue lock · KYC gate",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 468,
+          "y": 1352
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkucj-jt1p",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.163Z",
+            "kind": "finding",
+            "text": "POST /v1/allocations (auth + verified KYC), GET /v1/allocations/:id, POST /v1/allocations/:id/dossier. Uses Redis Redlock on (caliber_id) to prevent race over annual cap; writes outbox event for salon advisor notification.",
+            "revision": 18
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-api-payments",
+        "title": "Payments & Escrow Webhooks\nPOST /v1/escrow · /webhooks/adyen\nHMAC verify · Idempotent ledger",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 1352
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkud3-i4jb",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.183Z",
+            "kind": "finding",
+            "text": "POST /v1/escrow/intents (creates 40% or 60% wire/SCA session), POST /v1/webhooks/adyen (HMAC-SHA256 verified, raw-body check, idempotency_key dedupe). Triggers Temporal workflow transition ESCROW_PAID or BALANCE_PAID.",
+            "revision": 19
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-api-salon",
+        "title": "Salon Concierge API\nPOST /v1/salons/appointments\nGeneva/Kyoto slots · iPad dossier",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 76,
+          "y": 1532
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkudl-baua",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.201Z",
+            "kind": "finding",
+            "text": "GET /v1/salons/:code/slots, POST /v1/salons/appointments, GET /v1/salons/ipad/dossier/:collectorId (RBAC: salon_advisor). Syncs WhatsApp/Email confirmation via Resend & Twilio.",
+            "revision": 20
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-api-passport",
+        "title": "Digital Passport & Ledger API\nGET /v1/passports/:nfc · /proof\nMerkle verify · Ownership transfer",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 468,
+          "y": 1532
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkue0-zcu9",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.216Z",
+            "kind": "finding",
+            "text": "GET /v1/passports/:nfcUid (public signed verification + Merkle proof), POST /v1/passports/:id/transfers (dual-signed ROFR check + new collector KYC gate), GET /v1/passports/:id/services. Rate-limited per IP & device key.",
+            "revision": 21
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-api-mes",
+        "title": "Manufacture Bench MES API\nPATCH /v1/bench/:serial/tasks\nCOSC feed · Macro QC uploads",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 860,
+          "y": 1532
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkuei-26fl",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.234Z",
+            "kind": "finding",
+            "text": "PATCH /v1/bench/:serial/tasks/:station (RBAC: master_watchmaker, mTLS bench client), POST /v1/bench/:serial/macro-qc (presigned R2 upload), POST /v1/cosc/ingest (signed COSC Lab webhook). Advances FSM atomically with audit log.",
+            "revision": 22
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-frame-rules",
+        "title": "4 · Pricing, Escrow & Provenance Business Rules",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": 1244,
+          "y": 1296
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1176,
+        "height": 396,
+        "color": "#ede8de",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-rule-pricing",
+        "title": "Tiered Caliber & Metal Pricing\nBase MC-01..04 + Pt950 / Au750 / Ti5\nDial guilloche & bespoke surcharges",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1280,
+          "y": 1352
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-rule-fx",
+        "title": "Multi-Currency, VAT & DDP\nCHF / USD / JPY / EUR quotes\n8.1% CH VAT · Export zero-rated DDP",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1672,
+          "y": 1352
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-rule-escrow",
+        "title": "40% Escrow / 60% Pre-Dispatch\n40% locks CNC billet & 14d FX window\n60% due post-COSC before Brink's",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2064,
+          "y": 1352
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkuf4-87ec",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.256Z",
+            "kind": "finding",
+            "text": "Quote formula: total = base_caliber + case_surcharge + dial_surcharge + bespoke_fee. Escrow = ceil(total * 0.40), Balance = total - escrow. FX quote locked 14 calendar days from APPROVED.",
+            "revision": 23
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-rule-warranty",
+        "title": "Lifetime Warranty Transfer\nFollows signed NFC DigitalPassport\n10-yr overhaul keeps coverage active",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1280,
+          "y": 1532
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#6e7b70",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-rule-rofr",
+        "title": "ROFR Anti-Scalping Covenant\n5-yr Maison right of first refusal\nVerified private transfer window",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1672,
+          "y": 1532
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjkuft-ipga",
+            "author": "horo-data",
+            "createdAt": "2026-12-21T17:21:36.281Z",
+            "kind": "warning",
+            "text": "ROFR Covenant: Collector agrees not to publicly auction or resell within 5 years of delivered_at without offering Maison Calder 30-day Right of First Refusal at original CHF invoice price (inflation-indexed). Enforced during DigitalPassport ownership transfer.",
+            "revision": 24
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "da-rule-cap",
+        "title": "Serialized Limited-Run Cap\nDB UNIQUE(caliber_id, edition_no)\nHard row-lock prevents oversell",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 2064,
+          "y": 1532
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 320,
+        "height": 138,
+        "color": "#12151a",
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-1045d54e-0300-482e-8c70-330aec473367",
+        "source": "da-ent-kyc",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-collector",
+        "label": "1:1 verifies",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-b31475d4-c062-480a-b035-8ab3abe81676",
+        "source": "da-ent-collector",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-salon",
+        "label": "1:N books",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-1ae3de2e-9f3d-4644-bd47-ab096ee55c6a",
+        "source": "da-ent-collector",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-alloc",
+        "label": "1:N submits",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-3-bdf1c4bd-7c5e-4d18-8d85-e82c9bb987cb",
+        "source": "da-ent-alloc",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-escrow",
+        "label": "1:1 escrow",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-4-b656b7c7-44ac-464e-a549-fd545d576eac",
+        "source": "da-ent-alloc",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-serial",
+        "label": "1:1 mints",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-5-a6a4bc9f-b23f-4952-ad47-62a61e073770",
+        "source": "da-ent-caliber",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-serial",
+        "label": "1:N powers",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-6-d28fe8d1-93e5-4b0c-a4ee-f3c049d67a1b",
+        "source": "da-ent-caliber",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-dial",
+        "label": "1:N dials",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-7-e6655866-6ac5-4087-b6f8-d018d9cc7f75",
+        "source": "da-ent-escrow",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-serial",
+        "label": "1:1 funds",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-8-257296dd-e49e-4beb-af77-d963cde0b10e",
+        "source": "da-ent-serial",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-bench",
+        "label": "1:N builds",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-9-0412f4aa-45c8-48f9-8a84-5ed1dec289ed",
+        "source": "da-ent-bench",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-cosc",
+        "label": "1:1 tests",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-10-f16fff73-8057-47a6-a423-045530b9b6a6",
+        "source": "da-ent-cosc",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-ship",
+        "label": "1:1 clears",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-11-046819b1-a029-438e-af32-18b90bcc20f3",
+        "source": "da-ent-serial",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-case",
+        "label": "N:1 case",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-12-f43190bd-1f30-4fa6-9973-aa635ff4eeff",
+        "source": "da-ent-serial",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-passport",
+        "label": "1:1 passport",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-13-80cc1603-fe55-4806-a702-4fde24270113",
+        "source": "da-ent-passport",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-ent-ticket",
+        "label": "1:N services",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-14-59c9ba46-47b8-4877-b0b5-0b85472a3f42",
+        "source": "da-fsm-01",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-02",
+        "label": "vet",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-15-36073fe3-ced8-4625-b1be-3e6629d2715b",
+        "source": "da-fsm-02",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-03",
+        "label": "select",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-16-d7f3b412-5373-4a45-9272-1a3114809f05",
+        "source": "da-fsm-03",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-04",
+        "label": "40%",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-17-930abdfa-00b5-4d96-a9b2-97e6d30f335f",
+        "source": "da-fsm-04",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-05",
+        "label": "release",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-18-ff7f4234-091e-4324-8fca-aea08bf42c0f",
+        "source": "da-fsm-05",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-06",
+        "label": "cnc",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-19-96e44624-0386-4f7b-91f9-889960c68a38",
+        "source": "da-fsm-06",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-07",
+        "label": "bevel ready",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-20-72afa727-3433-4ec5-a8e7-cd95630434a5",
+        "source": "da-fsm-07",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-08",
+        "label": "cosc",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-21-3315ff97-038a-47fe-b1af-012288e47ea5",
+        "source": "da-fsm-08",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-09",
+        "label": "pass",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-22-c18cc52f-b02d-4392-8749-62f4396577d1",
+        "source": "da-fsm-09",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-10",
+        "label": "60%",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-23-6664f96f-c4a7-4d48-ac2f-1f1a699d0687",
+        "source": "da-fsm-10",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-11",
+        "label": "seal",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-24-37547159-7e89-4ea6-9830-3f0a0f504d9d",
+        "source": "da-fsm-11",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-fsm-12",
+        "label": "sign",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-25-6c6879c1-d40e-47f7-bd91-1bfe156d826f",
+        "source": "da-fsm-08",
+        "route": "straight",
+        "dashed": true,
+        "direction": "forward",
+        "target": "da-fsm-reg",
+        "label": "fail",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-26-381c1eed-0ab4-430a-b2a1-a3e76ea26690",
+        "source": "da-fsm-reg",
+        "route": "straight",
+        "dashed": true,
+        "direction": "forward",
+        "target": "da-fsm-07",
+        "label": "retry",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-27-f9788a71-5fb3-46d4-85c1-4d097405ecaf",
+        "source": "da-api-catalog",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-api-alloc",
+        "label": "spec",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-28-34452deb-81de-49ee-8160-c534aab1fd79",
+        "source": "da-api-alloc",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-api-payments",
+        "label": "40%",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-29-51f5a2e6-e1f0-4951-9aca-9fde91c3ac53",
+        "source": "da-api-payments",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-api-mes",
+        "label": "start",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-30-6d2ddb2f-b7ae-4760-8054-1a907a0db1a2",
+        "source": "da-api-mes",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-api-passport",
+        "label": "mint",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-31-3b870f23-092b-4cfa-be30-e4de5ebab4b3",
+        "source": "da-api-passport",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-api-salon",
+        "label": "show",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-32-756b642b-9c84-47a3-9d22-9884f7bc5dce",
+        "source": "da-rule-pricing",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-rule-fx",
+        "label": "quote",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-33-d5285d64-1b27-4377-b60e-1b6b2fb86f2f",
+        "source": "da-rule-fx",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-rule-escrow",
+        "label": "lock",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-34-76f06f12-1245-4713-8b24-ea6513e73b6d",
+        "source": "da-rule-escrow",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-rule-cap",
+        "label": "hold",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-35-f30ef95a-bca5-4302-b58f-bcae12c5d98f",
+        "source": "da-rule-cap",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-rule-rofr",
+        "label": "bind",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      },
+      {
+        "id": "link-1-36-d1ca240e-b1b3-4f1c-983b-26a20c3bf139",
+        "source": "da-rule-rofr",
+        "route": "straight",
+        "direction": "forward",
+        "target": "da-rule-warranty",
+        "label": "pass",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjji9i-m8woo",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxxjji9i-m8woo",
+      "kind": "ghost",
+      "author": "agent",
+      "createdAt": "2026-12-21T17:20:33.847Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build complete Maison Calder data-api board: 14-entity ERD, 12-state build & COSC FSM with RE_REGULATE loop, 6 bounded-context APIs, and 6 pricing/escrow/provenance rules under da-frame-root.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "da-frame-root",
+            "title": "Maison Calder — Data Model, Serialized FSM & APIs",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2460,
+            "height": 1720,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-masthead",
+            "title": "04 · DATA, FSM & BOUNDED-CONTEXT APIS — Maison Calder (\"Measured in centuries.\")\n14 Core Domain Entities · 12-State Watch Build & COSC Machine (+ Re-Regulate Loop) · 6 Bounded-Context APIs · 6 Pricing, Escrow & Provenance Rules",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 48
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2380,
+            "height": 88,
+            "color": "#12151a",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-frame-erd",
+            "title": "1 · Core Domain ERD (PostgreSQL Multi-AZ · Full DDL & Constraints in Agent Notes)",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 158
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2380,
+            "height": 662,
+            "color": "#ede8de",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-kyc",
+            "title": "KYCProfile\nAML · PEP · Docs",
+            "type": "rectangle",
+            "shape": "document",
+            "status": "todo",
+            "position": {
+              "x": 215,
+              "y": 222
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-collector",
+            "title": "Collector\nVault Identity",
+            "type": "rectangle",
+            "shape": "database",
+            "status": "todo",
+            "position": {
+              "x": 655,
+              "y": 222
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-alloc",
+            "title": "AllocationRequest\nDossier · Queue Rank\nFX Quote · Status",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1095,
+              "y": 222
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-caliber",
+            "title": "CaliberSpec\nMC-01..04 · Cap",
+            "type": "rectangle",
+            "shape": "database",
+            "status": "todo",
+            "position": {
+              "x": 1535,
+              "y": 222
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-dial",
+            "title": "DialVariant\nGuilloche · Enamel\nHands · Surcharge",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1975,
+              "y": 222
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-salon",
+            "title": "SalonAppointment\nGeneva · Kyoto\nAdvisor · Dossier",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 215,
+              "y": 440
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-escrow",
+            "title": "PaymentEscrow\n40% Hold · 60% Due",
+            "type": "rectangle",
+            "shape": "document",
+            "status": "todo",
+            "position": {
+              "x": 655,
+              "y": 440
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-serial",
+            "title": "TimepieceSerial\nEdition # · Build FSM",
+            "type": "rectangle",
+            "shape": "database",
+            "status": "todo",
+            "position": {
+              "x": 1095,
+              "y": 440
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#12151a",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-bench",
+            "title": "BenchTask\nStation · Maker",
+            "type": "rectangle",
+            "shape": "server",
+            "status": "todo",
+            "position": {
+              "x": 1535,
+              "y": 440
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-cosc",
+            "title": "COSCCertificate\n15d 5-Pos · Rate",
+            "type": "rectangle",
+            "shape": "document",
+            "status": "todo",
+            "position": {
+              "x": 1975,
+              "y": 440
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-ticket",
+            "title": "ServiceTicket\nOverhaul · Parts\nWarranty Claim",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 655,
+              "y": 658
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-passport",
+            "title": "DigitalPassport\nNFC · Merkle Root",
+            "type": "rectangle",
+            "shape": "database",
+            "status": "todo",
+            "position": {
+              "x": 1095,
+              "y": 658
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-case",
+            "title": "CaseOption\nPt950 · Au750 · Ti5\nEngraving · Size",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1535,
+              "y": 658
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-ent-ship",
+            "title": "ArmoredShipment\nBrinks · DDP Seal",
+            "type": "rectangle",
+            "shape": "server",
+            "status": "todo",
+            "position": {
+              "x": 1975,
+              "y": 658
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 270,
+            "height": 124,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-frame-fsm",
+            "title": "2 · Serialized Build & Certification State Machine (12-State L→R Flow + RE_REGULATE Rework Loop)",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 844
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2380,
+            "height": 436,
+            "color": "#ede8de",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-01",
+            "title": "01 · DOSSIER\nSubmitted & Queued",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 120,
+              "y": 902
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-02",
+            "title": "02 · INTERVIEW\nSalon & KYC Review",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 512,
+              "y": 902
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-03",
+            "title": "03 · APPROVED\nSerial Slot Reserved",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 904,
+              "y": 902
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-04",
+            "title": "04 · ESCROW_PAID\n40% Deposit Settled",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1296,
+              "y": 902
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-05",
+            "title": "05 · BRIDGES_CUT\nCNC Billet Machined",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1688,
+              "y": 902
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-06",
+            "title": "06 · HAND_ANGLAGE\nBevel & Perlage",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2080,
+              "y": 902
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-07",
+            "title": "07 · ASSEMBLED\nMaster Bench Built",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 120,
+              "y": 1068
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-08",
+            "title": "08 · COSC_TESTING\n15d 5-Pos Lab Trial",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 512,
+              "y": 1068
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-09",
+            "title": "09 · CASED_QC\n5-ATM & Macro QC",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 904,
+              "y": 1068
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-10",
+            "title": "10 · BALANCE_PAID\n60% Final Wire Cleared",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1296,
+              "y": 1068
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-11",
+            "title": "11 · ARMORED_TRANSIT\nInsured Split Custody",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1688,
+              "y": 1068
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#12151a",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-12",
+            "title": "12 · DELIVERED\nNFC Passport Sealed",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2080,
+              "y": 1068
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 80,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-fsm-reg",
+            "title": "RE_REGULATE\nOut-of-Rate Rework",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 316,
+              "y": 1196
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 260,
+            "height": 70,
+            "color": "#9b4437",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-frame-api",
+            "title": "3 · API Surface by Bounded Context (REST/OpenAPI + Signed Webhooks)",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1296
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1176,
+            "height": 396,
+            "color": "#ede8de",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-api-catalog",
+            "title": "Catalog & Calibers API\nGET /v1/calibers · /dials · /cases\nCDN-cached · ETag · Read Replica",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 76,
+              "y": 1352
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-api-alloc",
+            "title": "Configurator & Allocation API\nPOST /v1/allocations · /dossier\nRedis queue lock · KYC gate",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 468,
+              "y": 1352
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-api-payments",
+            "title": "Payments & Escrow Webhooks\nPOST /v1/escrow · /webhooks/adyen\nHMAC verify · Idempotent ledger",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 1352
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-api-salon",
+            "title": "Salon Concierge API\nPOST /v1/salons/appointments\nGeneva/Kyoto slots · iPad dossier",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 76,
+              "y": 1532
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-api-passport",
+            "title": "Digital Passport & Ledger API\nGET /v1/passports/:nfc · /proof\nMerkle verify · Ownership transfer",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 468,
+              "y": 1532
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-api-mes",
+            "title": "Manufacture Bench MES API\nPATCH /v1/bench/:serial/tasks\nCOSC feed · Macro QC uploads",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 860,
+              "y": 1532
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-frame-rules",
+            "title": "4 · Pricing, Escrow & Provenance Business Rules",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 1244,
+              "y": 1296
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1176,
+            "height": 396,
+            "color": "#ede8de",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-rule-pricing",
+            "title": "Tiered Caliber & Metal Pricing\nBase MC-01..04 + Pt950 / Au750 / Ti5\nDial guilloche & bespoke surcharges",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1280,
+              "y": 1352
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-rule-fx",
+            "title": "Multi-Currency, VAT & DDP\nCHF / USD / JPY / EUR quotes\n8.1% CH VAT · Export zero-rated DDP",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1672,
+              "y": 1352
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-rule-escrow",
+            "title": "40% Escrow / 60% Pre-Dispatch\n40% locks CNC billet & 14d FX window\n60% due post-COSC before Brink's",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2064,
+              "y": 1352
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-rule-warranty",
+            "title": "Lifetime Warranty Transfer\nFollows signed NFC DigitalPassport\n10-yr overhaul keeps coverage active",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1280,
+              "y": 1532
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#6e7b70",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-rule-rofr",
+            "title": "ROFR Anti-Scalping Covenant\n5-yr Maison right of first refusal\nVerified private transfer window",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1672,
+              "y": 1532
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "da-rule-cap",
+            "title": "Serialized Limited-Run Cap\nDB UNIQUE(caliber_id, edition_no)\nHard row-lock prevents oversell",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2064,
+              "y": 1532
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 320,
+            "height": 138,
+            "color": "#12151a",
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-1045d54e-0300-482e-8c70-330aec473367",
+            "source": "da-ent-kyc",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-collector",
+            "label": "1:1 verifies",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-b31475d4-c062-480a-b035-8ab3abe81676",
+            "source": "da-ent-collector",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-salon",
+            "label": "1:N books",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-1ae3de2e-9f3d-4644-bd47-ab096ee55c6a",
+            "source": "da-ent-collector",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-alloc",
+            "label": "1:N submits",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-3-bdf1c4bd-7c5e-4d18-8d85-e82c9bb987cb",
+            "source": "da-ent-alloc",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-escrow",
+            "label": "1:1 escrow",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-4-b656b7c7-44ac-464e-a549-fd545d576eac",
+            "source": "da-ent-alloc",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-serial",
+            "label": "1:1 mints",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-5-a6a4bc9f-b23f-4952-ad47-62a61e073770",
+            "source": "da-ent-caliber",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-serial",
+            "label": "1:N powers",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-6-d28fe8d1-93e5-4b0c-a4ee-f3c049d67a1b",
+            "source": "da-ent-caliber",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-dial",
+            "label": "1:N dials",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-7-e6655866-6ac5-4087-b6f8-d018d9cc7f75",
+            "source": "da-ent-escrow",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-serial",
+            "label": "1:1 funds",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-8-257296dd-e49e-4beb-af77-d963cde0b10e",
+            "source": "da-ent-serial",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-bench",
+            "label": "1:N builds",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-9-0412f4aa-45c8-48f9-8a84-5ed1dec289ed",
+            "source": "da-ent-bench",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-cosc",
+            "label": "1:1 tests",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-10-f16fff73-8057-47a6-a423-045530b9b6a6",
+            "source": "da-ent-cosc",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-ship",
+            "label": "1:1 clears",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-11-046819b1-a029-438e-af32-18b90bcc20f3",
+            "source": "da-ent-serial",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-case",
+            "label": "N:1 case",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-12-f43190bd-1f30-4fa6-9973-aa635ff4eeff",
+            "source": "da-ent-serial",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-passport",
+            "label": "1:1 passport",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-13-80cc1603-fe55-4806-a702-4fde24270113",
+            "source": "da-ent-passport",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-ent-ticket",
+            "label": "1:N services",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-14-59c9ba46-47b8-4877-b0b5-0b85472a3f42",
+            "source": "da-fsm-01",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-02",
+            "label": "vet",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-15-36073fe3-ced8-4625-b1be-3e6629d2715b",
+            "source": "da-fsm-02",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-03",
+            "label": "select",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-16-d7f3b412-5373-4a45-9272-1a3114809f05",
+            "source": "da-fsm-03",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-04",
+            "label": "40%",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-17-930abdfa-00b5-4d96-a9b2-97e6d30f335f",
+            "source": "da-fsm-04",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-05",
+            "label": "release",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-18-ff7f4234-091e-4324-8fca-aea08bf42c0f",
+            "source": "da-fsm-05",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-06",
+            "label": "cnc",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-19-96e44624-0386-4f7b-91f9-889960c68a38",
+            "source": "da-fsm-06",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-07",
+            "label": "bevel ready",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-20-72afa727-3433-4ec5-a8e7-cd95630434a5",
+            "source": "da-fsm-07",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-08",
+            "label": "cosc",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-21-3315ff97-038a-47fe-b1af-012288e47ea5",
+            "source": "da-fsm-08",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-09",
+            "label": "pass",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-22-c18cc52f-b02d-4392-8749-62f4396577d1",
+            "source": "da-fsm-09",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-10",
+            "label": "60%",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-23-6664f96f-c4a7-4d48-ac2f-1f1a699d0687",
+            "source": "da-fsm-10",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-11",
+            "label": "seal",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-24-37547159-7e89-4ea6-9830-3f0a0f504d9d",
+            "source": "da-fsm-11",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-fsm-12",
+            "label": "sign",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-25-6c6879c1-d40e-47f7-bd91-1bfe156d826f",
+            "source": "da-fsm-08",
+            "route": "straight",
+            "dashed": true,
+            "direction": "forward",
+            "target": "da-fsm-reg",
+            "label": "fail",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-26-381c1eed-0ab4-430a-b2a1-a3e76ea26690",
+            "source": "da-fsm-reg",
+            "route": "straight",
+            "dashed": true,
+            "direction": "forward",
+            "target": "da-fsm-07",
+            "label": "retry",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-27-f9788a71-5fb3-46d4-85c1-4d097405ecaf",
+            "source": "da-api-catalog",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-api-alloc",
+            "label": "spec",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-28-34452deb-81de-49ee-8160-c534aab1fd79",
+            "source": "da-api-alloc",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-api-payments",
+            "label": "40%",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-29-51f5a2e6-e1f0-4951-9aca-9fde91c3ac53",
+            "source": "da-api-payments",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-api-mes",
+            "label": "start",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-30-6d2ddb2f-b7ae-4760-8054-1a907a0db1a2",
+            "source": "da-api-mes",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-api-passport",
+            "label": "mint",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-31-3b870f23-092b-4cfa-be30-e4de5ebab4b3",
+            "source": "da-api-passport",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-api-salon",
+            "label": "show",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-32-756b642b-9c84-47a3-9d22-9884f7bc5dce",
+            "source": "da-rule-pricing",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-rule-fx",
+            "label": "quote",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-33-d5285d64-1b27-4377-b60e-1b6b2fb86f2f",
+            "source": "da-rule-fx",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-rule-escrow",
+            "label": "lock",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-34-76f06f12-1245-4713-8b24-ea6513e73b6d",
+            "source": "da-rule-escrow",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-rule-cap",
+            "label": "hold",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-35-f30ef95a-bca5-4302-b58f-bcae12c5d98f",
+            "source": "da-rule-cap",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-rule-rofr",
+            "label": "bind",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          },
+          {
+            "id": "link-1-36-d1ca240e-b1b3-4f1c-983b-26a20c3bf139",
+            "source": "da-rule-rofr",
+            "route": "straight",
+            "direction": "forward",
+            "target": "da-rule-warranty",
+            "label": "pass",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjji9i-m8woo",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "da-frame-root",
+        "da-masthead",
+        "da-frame-erd",
+        "da-ent-kyc",
+        "da-ent-collector",
+        "da-ent-alloc",
+        "da-ent-caliber",
+        "da-ent-dial",
+        "da-ent-salon",
+        "da-ent-escrow",
+        "da-ent-serial",
+        "da-ent-bench",
+        "da-ent-cosc",
+        "da-ent-ticket",
+        "da-ent-passport",
+        "da-ent-case",
+        "da-ent-ship",
+        "da-frame-fsm",
+        "da-fsm-01",
+        "da-fsm-02",
+        "da-fsm-03",
+        "da-fsm-04",
+        "da-fsm-05",
+        "da-fsm-06",
+        "da-fsm-07",
+        "da-fsm-08",
+        "da-fsm-09",
+        "da-fsm-10",
+        "da-fsm-11",
+        "da-fsm-12",
+        "da-fsm-reg",
+        "da-frame-api",
+        "da-api-catalog",
+        "da-api-alloc",
+        "da-api-payments",
+        "da-api-salon",
+        "da-api-passport",
+        "da-api-mes",
+        "da-frame-rules",
+        "da-rule-pricing",
+        "da-rule-fx",
+        "da-rule-escrow",
+        "da-rule-warranty",
+        "da-rule-rofr",
+        "da-rule-cap"
+      ],
+      "affectedEdges": [
+        "link-1-0-1045d54e-0300-482e-8c70-330aec473367",
+        "link-1-1-b31475d4-c062-480a-b035-8ab3abe81676",
+        "link-1-2-1ae3de2e-9f3d-4644-bd47-ab096ee55c6a",
+        "link-1-3-bdf1c4bd-7c5e-4d18-8d85-e82c9bb987cb",
+        "link-1-4-b656b7c7-44ac-464e-a549-fd545d576eac",
+        "link-1-5-a6a4bc9f-b23f-4952-ad47-62a61e073770",
+        "link-1-6-d28fe8d1-93e5-4b0c-a4ee-f3c049d67a1b",
+        "link-1-7-e6655866-6ac5-4087-b6f8-d018d9cc7f75",
+        "link-1-8-257296dd-e49e-4beb-af77-d963cde0b10e",
+        "link-1-9-0412f4aa-45c8-48f9-8a84-5ed1dec289ed",
+        "link-1-10-f16fff73-8057-47a6-a423-045530b9b6a6",
+        "link-1-11-046819b1-a029-438e-af32-18b90bcc20f3",
+        "link-1-12-f43190bd-1f30-4fa6-9973-aa635ff4eeff",
+        "link-1-13-80cc1603-fe55-4806-a702-4fde24270113",
+        "link-1-14-59c9ba46-47b8-4877-b0b5-0b85472a3f42",
+        "link-1-15-36073fe3-ced8-4625-b1be-3e6629d2715b",
+        "link-1-16-d7f3b412-5373-4a45-9272-1a3114809f05",
+        "link-1-17-930abdfa-00b5-4d96-a9b2-97e6d30f335f",
+        "link-1-18-ff7f4234-091e-4324-8fca-aea08bf42c0f",
+        "link-1-19-96e44624-0386-4f7b-91f9-889960c68a38",
+        "link-1-20-72afa727-3433-4ec5-a8e7-cd95630434a5",
+        "link-1-21-3315ff97-038a-47fe-b1af-012288e47ea5",
+        "link-1-22-c18cc52f-b02d-4392-8749-62f4396577d1",
+        "link-1-23-6664f96f-c4a7-4d48-ac2f-1f1a699d0687",
+        "link-1-24-37547159-7e89-4ea6-9830-3f0a0f504d9d",
+        "link-1-25-6c6879c1-d40e-47f7-bd91-1bfe156d826f",
+        "link-1-26-381c1eed-0ab4-430a-b2a1-a3e76ea26690",
+        "link-1-27-f9788a71-5fb3-46d4-85c1-4d097405ecaf",
+        "link-1-28-34452deb-81de-49ee-8160-c534aab1fd79",
+        "link-1-29-51f5a2e6-e1f0-4951-9aca-9fde91c3ac53",
+        "link-1-30-6d2ddb2f-b7ae-4760-8054-1a907a0db1a2",
+        "link-1-31-3b870f23-092b-4cfa-be30-e4de5ebab4b3",
+        "link-1-32-756b642b-9c84-47a3-9d22-9884f7bc5dce",
+        "link-1-33-d5285d64-1b27-4377-b60e-1b6b2fb86f2f",
+        "link-1-34-76f06f12-1245-4713-8b24-ea6513e73b6d",
+        "link-1-35-f30ef95a-bca5-4302-b58f-bcae12c5d98f",
+        "link-1-36-d1ca240e-b1b3-4f1c-983b-26a20c3bf139"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "da-frame-root",
+        "da-masthead",
+        "da-frame-erd",
+        "da-ent-kyc",
+        "da-ent-collector",
+        "da-ent-alloc",
+        "da-ent-caliber",
+        "da-ent-dial",
+        "da-ent-salon",
+        "da-ent-escrow",
+        "da-ent-serial",
+        "da-ent-bench",
+        "da-ent-cosc",
+        "da-ent-ticket",
+        "da-ent-passport",
+        "da-ent-case",
+        "da-ent-ship",
+        "da-frame-fsm",
+        "da-fsm-01",
+        "da-fsm-02",
+        "da-fsm-03",
+        "da-fsm-04",
+        "da-fsm-05",
+        "da-fsm-06",
+        "da-fsm-07",
+        "da-fsm-08",
+        "da-fsm-09",
+        "da-fsm-10",
+        "da-fsm-11",
+        "da-fsm-12",
+        "da-fsm-reg",
+        "da-frame-api",
+        "da-api-catalog",
+        "da-api-alloc",
+        "da-api-payments",
+        "da-api-salon",
+        "da-api-passport",
+        "da-api-mes",
+        "da-frame-rules",
+        "da-rule-pricing",
+        "da-rule-fx",
+        "da-rule-escrow",
+        "da-rule-warranty",
+        "da-rule-rofr",
+        "da-rule-cap"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-1045d54e-0300-482e-8c70-330aec473367",
+        "link-1-1-b31475d4-c062-480a-b035-8ab3abe81676",
+        "link-1-2-1ae3de2e-9f3d-4644-bd47-ab096ee55c6a",
+        "link-1-3-bdf1c4bd-7c5e-4d18-8d85-e82c9bb987cb",
+        "link-1-4-b656b7c7-44ac-464e-a549-fd545d576eac",
+        "link-1-5-a6a4bc9f-b23f-4952-ad47-62a61e073770",
+        "link-1-6-d28fe8d1-93e5-4b0c-a4ee-f3c049d67a1b",
+        "link-1-7-e6655866-6ac5-4087-b6f8-d018d9cc7f75",
+        "link-1-8-257296dd-e49e-4beb-af77-d963cde0b10e",
+        "link-1-9-0412f4aa-45c8-48f9-8a84-5ed1dec289ed",
+        "link-1-10-f16fff73-8057-47a6-a423-045530b9b6a6",
+        "link-1-11-046819b1-a029-438e-af32-18b90bcc20f3",
+        "link-1-12-f43190bd-1f30-4fa6-9973-aa635ff4eeff",
+        "link-1-13-80cc1603-fe55-4806-a702-4fde24270113",
+        "link-1-14-59c9ba46-47b8-4877-b0b5-0b85472a3f42",
+        "link-1-15-36073fe3-ced8-4625-b1be-3e6629d2715b",
+        "link-1-16-d7f3b412-5373-4a45-9272-1a3114809f05",
+        "link-1-17-930abdfa-00b5-4d96-a9b2-97e6d30f335f",
+        "link-1-18-ff7f4234-091e-4324-8fca-aea08bf42c0f",
+        "link-1-19-96e44624-0386-4f7b-91f9-889960c68a38",
+        "link-1-20-72afa727-3433-4ec5-a8e7-cd95630434a5",
+        "link-1-21-3315ff97-038a-47fe-b1af-012288e47ea5",
+        "link-1-22-c18cc52f-b02d-4392-8749-62f4396577d1",
+        "link-1-23-6664f96f-c4a7-4d48-ac2f-1f1a699d0687",
+        "link-1-24-37547159-7e89-4ea6-9830-3f0a0f504d9d",
+        "link-1-25-6c6879c1-d40e-47f7-bd91-1bfe156d826f",
+        "link-1-26-381c1eed-0ab4-430a-b2a1-a3e76ea26690",
+        "link-1-27-f9788a71-5fb3-46d4-85c1-4d097405ecaf",
+        "link-1-28-34452deb-81de-49ee-8160-c534aab1fd79",
+        "link-1-29-51f5a2e6-e1f0-4951-9aca-9fde91c3ac53",
+        "link-1-30-6d2ddb2f-b7ae-4760-8054-1a907a0db1a2",
+        "link-1-31-3b870f23-092b-4cfa-be30-e4de5ebab4b3",
+        "link-1-32-756b642b-9c84-47a3-9d22-9884f7bc5dce",
+        "link-1-33-d5285d64-1b27-4377-b60e-1b6b2fb86f2f",
+        "link-1-34-76f06f12-1245-4713-8b24-ea6513e73b6d",
+        "link-1-35-f30ef95a-bca5-4302-b58f-bcae12c5d98f",
+        "link-1-36-d1ca240e-b1b3-4f1c-983b-26a20c3bf139"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxxjji9i-m8woo"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "da-ent-collector"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "da-ent-kyc"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "da-ent-alloc"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 6,
+      "nodes": [
+        "da-ent-serial"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 7,
+      "nodes": [
+        "da-ent-caliber"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 8,
+      "nodes": [
+        "da-ent-dial"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 9,
+      "nodes": [
+        "da-ent-case"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 10,
+      "nodes": [
+        "da-ent-escrow"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 11,
+      "nodes": [
+        "da-ent-bench"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 12,
+      "nodes": [
+        "da-ent-cosc"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 13,
+      "nodes": [
+        "da-ent-passport"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 14,
+      "nodes": [
+        "da-ent-ticket"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 15,
+      "nodes": [
+        "da-ent-salon"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 16,
+      "nodes": [
+        "da-ent-ship"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 17,
+      "nodes": [
+        "da-fsm-08"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 18,
+      "nodes": [
+        "da-api-catalog"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 19,
+      "nodes": [
+        "da-api-alloc"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 20,
+      "nodes": [
+        "da-api-payments"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 21,
+      "nodes": [
+        "da-api-salon"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 22,
+      "nodes": [
+        "da-api-passport"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 23,
+      "nodes": [
+        "da-api-mes"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 24,
+      "nodes": [
+        "da-rule-escrow"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 25,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "da-rule-rofr"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-21T17:21:36.282Z"
+}

@@ -1,0 +1,136 @@
+{
+  "agent": "idea-reviewer",
+  "project": "idea",
+  "board": "default",
+  "runs": [
+    {
+      "at": "2026-12-22T17:02:24.637Z",
+      "mode": "full",
+      "handshakeMs": 1143.6,
+      "callCount": 3,
+      "totalWallMs": 73.9,
+      "reqBytes": 132,
+      "resBytes": 25039,
+      "reqEstTok": 34,
+      "resEstTok": 6262,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "validate_board",
+          "wallMs": 51.4,
+          "serverMs": 39,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 653,
+          "reqEstTok": 13,
+          "resEstTok": 164
+        },
+        {
+          "tool": "get_board_overview",
+          "wallMs": 13.4,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 44,
+          "resBytes": 19273,
+          "reqEstTok": 11,
+          "resEstTok": 4819
+        },
+        {
+          "tool": "list_changes",
+          "wallMs": 7.5,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 38,
+          "resBytes": 5113,
+          "reqEstTok": 10,
+          "resEstTok": 1279
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T17:03:45.059Z",
+      "mode": "full",
+      "handshakeMs": 1291.3,
+      "callCount": 6,
+      "totalWallMs": 197.7,
+      "reqBytes": 3769,
+      "resBytes": 935,
+      "reqEstTok": 945,
+      "resEstTok": 236,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "sketch_plan",
+          "wallMs": 83.1,
+          "serverMs": 71,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 2286,
+          "resBytes": 189,
+          "reqEstTok": 572,
+          "resEstTok": 48
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 17.2,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 330,
+          "resBytes": 15,
+          "reqEstTok": 83,
+          "resEstTok": 4
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 17.1,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 358,
+          "resBytes": 15,
+          "reqEstTok": 90,
+          "resEstTok": 4
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 17.9,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 358,
+          "resBytes": 15,
+          "reqEstTok": 90,
+          "resEstTok": 4
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 19.2,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 387,
+          "resBytes": 15,
+          "reqEstTok": 97,
+          "resEstTok": 4
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 41.2,
+          "serverMs": 39,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 686,
+          "reqEstTok": 13,
+          "resEstTok": 172
+        }
+      ]
+    }
+  ]
+}

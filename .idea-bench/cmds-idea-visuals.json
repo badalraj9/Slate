@@ -1,0 +1,54 @@
+[
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage/01-hero-desk.jpg",
+      "title": "01 · Hero Studio Desk — Hardware & Paper Anchor",
+      "mime": "image/jpeg",
+      "position": { "x": 40, "y": 204 },
+      "width": 550,
+      "height": 350,
+      "rationale": "Import Band 1 plate 1 establishing KINETIC's tactile drafting-table aesthetic, cobalt spatial graph glow, and copper stylus hardware anchor.",
+      "humanNotes": "ART DIRECTION — Hero Studio Desk (Band 1, x:40 y:204, 550x350). Photography establishes the physical-to-digital thesis: warm walnut drafting table lit by raking daylight, matte ceramic espresso cup, hand-drawn graphite elevation studies on deckle-edge archival paper (#f4f1ea), and a slim tablet rendering a luminous Blueprint Cobalt (#25528a) geometric node-graph lattice beside an Oxidized Copper (#b86b43) active stylus. Use as the landing hero and investor deck cover: crop conservatively to preserve the triangle formed by tablet graph, copper stylus, and elevation sheets. Overlay copy only in quiet dark-wood corners using Deep Graphite (#1a1d24) or Warm Archival Stone (#f4f1ea) with >=7:1 contrast; keep the center lattice unobstructed."
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage/02-ui-live-canvas.jpg",
+      "title": "02 · Live Spatial Canvas — Voice & Sketch to Ghost Graph",
+      "mime": "image/jpeg",
+      "position": { "x": 630, "y": 204 },
+      "width": 550,
+      "height": 350,
+      "rationale": "Import Band 1 plate 2 showing the core live voice-to-node interaction: rough ink sketch morphing into approved cobalt nodes and dashed copper AI proposals.",
+      "humanNotes": "UI SPEC — Live Spatial Canvas (Band 1, x:630 y:204, 550x350). Primary desktop workspace on Warm Archival Stone (#f4f1ea) dot-grid. Header bar carries the KINETIC mark, single board switcher dropdown (Auth Pipeline v2.4 / Edge Gateway Mesh / Telemetry Core), mode indicator (Spatial Canvas · Voice & Sketch), tool icons (Select, Ink, Pan), zoom (100%), and profile avatar. Core interaction: hand-sketched graphite box ('Auth Queue') transitions through drafting construction arcs into locked Blueprint Cobalt (#25528a) nodes ('API Gateway', 'Token Validator', 'Session Store') carrying Sage (#3b6e61) Approved/Locked pills. AI-suggested fan-out ('Auth Queue A — Fast Path', 'Auth Queue B — Retry') renders strictly as dashed Oxidized Copper (#b86b43) ghost cards with inline Accept/Dismiss controls above the floating bottom voice pill ('Listening... \"split the auth queue\"'). Target <400ms P95 voice-to-ghost appearance."
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage/03-ui-diff-review.jpg",
+      "title": "03 · Branch Review & Diff Drawer — Review-First Governance",
+      "mime": "image/jpeg",
+      "position": { "x": 1220, "y": 204 },
+      "width": 550,
+      "height": 350,
+      "rationale": "Import Band 1 plate 3 showing KINETIC's review-first diff governance: dashed copper ghost changes paired with rationale drawer and Accept/Revert actions.",
+      "humanNotes": "UI SPEC — Branch Review & Diff Drawer (Band 1, x:1220 y:204, 550x350). Desktop governance screen comparing main -> feature/audio-sync-v2 (3 Proposed Changes) with Graph View / Diff List segmented toggle in the top bar. Left dot-grid canvas anchors 4 solid cobalt-outlined baseline nodes (Client Ingress, CRDT Sync Engine, State Snapshot, Edge Routing) and attaches 3 dashed Oxidized Copper (#b86b43) proposal cards (+ ADD Edge Audio Buffer, ~ SPLIT CRDT Delta Log, + ADD Defer Auto-Export) with explicit author handles (@architect, @reviewer). Right Review Rationale drawer mirrors each diff with concise engineering justification, attribution, and binary Accept/Revert buttons above a sticky progress bar ('Review Progress: 0 of 3 resolved') and Apply Selected Changes primary action. Enforces zero silent overwrites."
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage/04-ui-mobile-capture.jpg",
+      "title": "04 · Mobile Field Capture & Plan Digest — Async Companion",
+      "mime": "image/jpeg",
+      "position": { "x": 1810, "y": 204 },
+      "width": 550,
+      "height": 350,
+      "rationale": "Import Band 1 plate 4 showing the mobile companion pair: voice-first field capture with waveform ring and structured Plan Digest status feed.",
+      "humanNotes": "UI SPEC — Mobile Field Capture & Plan Digest (Band 1, x:1810 y:204, 550x350). Dual frameless iOS screens photographed over warm travertine stone to reinforce KINETIC's calm architectural materiality on-site. Left screen (Quick Voice Capture): minimal KINETIC wordmark with live recording dot, concentric harmonic Oxidized Copper (#b86b43) waveform ring, crisp streaming transcript ('Shift the courtyard glazing east to soften late afternoon glare'), and quick-attach architectural sketch thumbnails. Right screen (Plan Digest): filterable daily feed ('3 Decisions · Today') using disciplined semantic badges — Decided in Blueprint Cobalt (#25528a), Proposed in Oxidized Copper (#b86b43), Verified in Sage (#3b6e61) — with collaborator initials (J.M. · A.K.) and a pinned 'Add decision or note...' composer at the bottom. Offline audio queues locally and reconciles on reconnect."
+    }
+  ]
+]

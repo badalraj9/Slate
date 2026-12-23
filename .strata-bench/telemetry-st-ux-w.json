@@ -1,0 +1,109 @@
+{
+  "agent": "st-ux-w",
+  "board": "st-ux",
+  "runs": [
+    {
+      "at": "2026-12-22T11:49:01.725Z",
+      "mode": "lean",
+      "toolCount": 13,
+      "handshakeMs": 1226.4,
+      "listToolsMs": 16.6,
+      "schemaBytes": 8953,
+      "schemaEstTok": 2239,
+      "callCount": 7,
+      "totalWallMs": 211.4,
+      "reqBytes": 13379,
+      "resBytes": 849,
+      "reqEstTok": 3347,
+      "resEstTok": 215,
+      "autoFixed": 12,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "open_board",
+          "wallMs": 19.7,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 48,
+          "resBytes": 66,
+          "reqEstTok": 12,
+          "resEstTok": 17,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-ux\",\"revision\":1,\"mode\":\"review\"}"
+        },
+        {
+          "tool": "sketch_plan",
+          "wallMs": 65.4,
+          "serverMs": 54,
+          "isError": false,
+          "autoFixed": 12,
+          "reqBytes": 12550,
+          "resBytes": 191,
+          "reqEstTok": 3138,
+          "resEstTok": 48,
+          "outputPreview": "{\"autoFixed\":12,\"checks\":{\"overlaps\":0,\"containment\":0,\"textRisks\":0,\"obstructed\":0,\"crossings\":1,\"labels\":4},\"revision\":2,\"changeId\":\"chg-mxyn4zxj-t5fhk\",\"nodes\":52,\"edges\":41,\"serverMs\":54}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 40.8,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 211,
+          "resBytes": 14,
+          "reqEstTok": 53,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":3}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 31.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 211,
+          "resBytes": 14,
+          "reqEstTok": 53,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":4}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 24.1,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 270,
+          "resBytes": 14,
+          "reqEstTok": 68,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":5}"
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 17.2,
+          "serverMs": 15,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 340,
+          "reqEstTok": 13,
+          "resEstTok": 85,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-ux\",\"mode\":\"review\",\"versions\":0,\"textFitRisks\":0,\"revision\":5,\"nodes\":52,\"edges\":41,\"frames\":6,\"broken\":0,\"isolated\":0,\"overlaps\":0,\"containment\":0,\"obstructed\":0,\"crossings\":1,\"estimatedLabelOverlaps\":4,\"details\":{\"labels\":[\""
+        },
+        {
+          "tool": "board_context",
+          "wallMs": 9.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 39,
+          "resBytes": 210,
+          "reqEstTok": 10,
+          "resEstTok": 53,
+          "outputPreview": "{\"project\":\"default\",\"active\":\"st-ux\",\"board\":\"st-ux\",\"revision\":5,\"mode\":\"review\",\"version\":0,\"pending\":1,\"total\":52,\"items\":[[\"sx-frame-root\",\"STRATA — 03 · Plan-Making UX & Collaboration Flows\",\"frame\"]]}"
+        }
+      ]
+    }
+  ]
+}
