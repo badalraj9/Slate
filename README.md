@@ -1,228 +1,261 @@
-# Slate
+<div align="center">
 
-## GRADE workspace
+<img src="docs/assets/slate-banner.png" alt="Slate — Local-first visual board for humans and AI agent swarms" width="100%" />
 
-Use Library to make a project or a board. Board IDs are stable lowercase slugs. Rename changes the display name. Open another board before archiving the current one. New tab opens a browser tab. Select objects before opening Library to copy, move or link them across boards in the same project. Transfers copy descendants and internal edges, assign new IDs and clear aliases. Moves block on external connections and unresolved proposals. The destination is saved first so a race can leave a copy in both places.
+<br />
 
-| Action | Shortcut |
-| --- | --- |
-| Commands, themes, layout audit and exports | Ctrl J |
-| Board search | Ctrl K |
-| Library | Ctrl Shift P |
-| Commit and browse | Ctrl S |
-| Toggle 12 px snap / temporarily bypass | Shift G / hold Ctrl |
-| Start presenting frames | Shift Enter |
-| Change slide / exit | Left or right / Escape |
-| Bold or italic selection while editing | Ctrl B / Ctrl I |
+[![MCP](https://img.shields.io/badge/MCP-Stdio%20Server-8961ed?style=flat-square)](src/server/mcp.ts)
+[![React Flow](https://img.shields.io/badge/Canvas-React%20Flow%2012-141318?style=flat-square)](src/ui/App.tsx)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.4-3178c6?style=flat-square)](tsconfig.json)
+[![Local-First](https://img.shields.io/badge/Storage-Local--First%20JSON-3b6e61?style=flat-square)](#architecture)
+[![Tests](https://img.shields.io/badge/Tests-Vitest-6e9f18?style=flat-square)](#project-structure--tests)
 
-Use Command on macOS. Commands can insert a table or three swimlanes. Double-click cells to edit. Select a frame to save a reusable template, then find its name in the shape library. Exports use a simplified diagram rendering and include descendants of selected frames. SVG keeps vector shapes. PNG and single-page PDF are rasterized up to 8192 pixels on the longest side and 24 megapixels total.
+**A local-first visual board shared between you and AI agents over MCP.**<br />
+One JSON graph is the source of truth: the browser draws it, agents inspect and propose diffs against it, and nothing runs as a remote service.
 
-Text is wrapped and fitted for display without saving changes to older drafts. Check layout reports visible overflow and estimated graph issues. Spacing repair and automatic routing show before and after counts before applying. Undo works on each batch. Crossing counts are estimates. Geometry is skipped above 1500 nodes, 400 cards or 250 edges.
+[Quick Start](#quick-start) · [Features](#features) · [MCP Tools](#mcp-tools) · [Swarm Benchmarks](#swarm-benchmarks) · [Architecture](#architecture) · [Roadmap](#roadmap)
 
-### Agent navigation
+</div>
 
-Restart the MCP connection after upgrading. Set BOARD_AGENT to label the agent. Recent activity is indicated for up to 45 seconds after a successful call. Listening indicates a waiting sync call. Follow tracks proposals and pointers. Replay reconstructs recorded proposals, excluding reverted items and manual drawing history.
+---
 
-- list_boards returns the active board and project board IDs, names, counts and revisions.
-- open_board takes id. create_board takes an unused id, creates a review board and switches to it.
-- board_context accepts optional id, frame and offset. Inspect a linked board without switching. Results are paged in groups of 16.
-- edit_plan supports board NODE_ID BOARD_ID to propose a board link. Use validate_board first for the current revision.
-- sketch_plan returns compact geometry checks on new diagrams. Text measurements in MCP are estimates. The browser uses canvas font metrics.
+## Showcase
 
-## Projects and versions
+### Live Slate Workspace
 
-Click the board name or use Ctrl+S to open version history. Press ? for shortcuts. Ctrl+Shift+P opens projects. Each project has separate boards, assets, history and agent signals. This is local organization, not an authentication boundary.
+<img src="docs/assets/app-live.png" alt="Live Slate UI showing the Studio / brand-dir board with embedded watch photography, floating dock, Draft version pill, and open Review drawer" width="100%" />
 
-The default project retains the existing board directory. Other projects live under BOARD_ROOT/projects/<project>. Web links use ?project=studio&sheet=flow. MCP starts on BOARD_NAME and stays within BOARD_PROJECT. Each stdio connection can open another board independently. For Codex, merge the following into the agent-board server configuration and reconnect.
+*Running Slate UI on `Studio / brand-dir` — light dot-grid canvas, embedded assets, floating tool dock, `Draft` version pill, and the open **Review** drawer with per-proposal `Accept ✓ / Revert ✗` controls.*
 
-    env = { BOARD_PROJECT = "studio", BOARD_NAME = "flow" }
+### Multi-Agent & Telemetry Renders
 
-Use slate_sync to confirm the target. Versions capture the whole graph including notes, messages and asset references. Resolve pending proposals first. Drafts autosave independently. Browse a version read-only, press V for node differences and Escape to return. Restore requires a clean draft and preserves the review log and all versions. Back up both the board directory and its project's assets.
+*Generated directly from the repository's live `.agent-board/` graphs, `.strata-bench/` telemetry, and `.conflict-bench/report.json` logs.*
 
-For existing objects, edit_plan takes revision, rationale and a multiline plan. Use validate_board for the revision. Set dryRun to true for a preview without a proposal. Otherwise the batch always awaits approval, even in Apply mode. The review panel opens a visual preview. Use node IDs or persistent aliases and edge IDs.
+| | |
+| :---: | :---: |
+| <img src="docs/assets/showcase-kinetic-board.png" alt="KINETIC single-board multi-agent showcase" width="100%" /> | <img src="docs/assets/showcase-multiboard-calder.png" alt="Multi-board project spread showing brand-dir and master hub" width="100%" /> |
+| **Single-board swarm (`idea/default`)** — 7 agents, 51 nodes, 4 real JPEGs, and a reviewer verdict strip in one graph. | **Multi-board isolation** — separate domain boards (`brand-dir`, `ui-design`, `data-api`, …) linked from a master hub via board portals. |
+| <img src="docs/assets/showcase-strata-ui.png" alt="STRATA st-ui board with design mockups and swarm metrics" width="100%" /> | <img src="docs/assets/showcase-conflict-safety.png" alt="Measured performance and T1-T6 concurrency audit dashboard" width="100%" /> |
+| **Design system + telemetry (`st-ui`)** — 35 nodes, 2 JPG + 2 SVG mockups, paired with `.strata-bench/` call metrics. | **Measured performance & safety** — `--lean` vs `full` schema bytes, warm call latencies, 8-way contention, and honest T1–T6 audit results. |
 
-    move @pay.checkout 40 0
-    rename @pay.checkout Review order
-    connect @pay.checkout @pay.authorize Confirm
-    remove @old.master cascade
+---
 
-Movement offsets are relative. A frame move includes its contents. Cascade uses the current geometric hierarchy, and deletion includes incident links. Inspect the preview before accepting.
+## Why Slate?
 
+Most diagram tools treat AI as a one-shot generator that overwrites the canvas. Most agent tools treat visuals as disposable chat attachments. Slate sits in between:
 
-A local-first visual storyboard shared between you and AI agents over MCP. One JSON graph is the source of truth; the browser draws it, agents read and propose against it, and nothing runs as a separate backend service.
+- **One durable graph, two interfaces.** Your browser reads and writes the exact `.agent-board/` JSON files that MCP agents read and propose against.
+- **Review-first by default.** Agents stage dashed ghost proposals with rationales and visual diffs (`Accept ✓` / `Revert ✗`). Even in **Apply** mode, changes are grouped under a scoped `changeId` for selective rollback.
+- **Built for multiple agents at once.** Separate boards per domain, per-agent `BOARD_AGENT` attribution, active/listening presence pills, compact paged reads, and atomic lock-serialized JSON writes keep swarms small in context and predictable on disk.
+- **Honest scope.** Slate is a local dev-server tool (`vite.config.ts` hosts `/api/*`), not a hosted multiplayer SaaS with auth or CRDTs. Trade-offs and open gaps are documented below in [Swarm Benchmarks](#swarm-benchmarks) and [Roadmap](#roadmap).
 
-## Quick start
+---
+
+## Features
+
+- **Multi-Project & Board Library** (`src/server/projects.ts`, `src/server/catalog.ts`, `Library.tsx`) — Organize work into lowercase project slugs with optional icon/color branding (`project.json`). Create, duplicate, rename, star, and archive boards with live thumbnails (`<=180` nodes). Copy, move, or link selected objects across boards within a project.
+- **Review vs Apply Modes** — Toggle modes from the UI. In **Review** mode, `propose_change` creates dashed ghost islands, edges, and staged image replacements. In **Apply** mode, changes apply optimistically under one `changeId` with conflict-checked revert. Note: `edit_plan` always stages a review-only proposal even in Apply mode.
+- **Manual Versions & Diff Overlay** (`src/server/versions.ts`, `Desk.tsx`) — Commit immutable graph snapshots to `versions/<uuid>.json` with SHA-256 digests and mini-thumbnails. Scrub history read-only, press `V` for a node diff overlay, and restore from a clean draft (requires zero pending proposals).
+- **Exports** (`src/ui/export.ts`) — Export the whole board or the current selection (plus descendants of selected frames, excluding folded frame children) as **SVG** (vector), **PNG** (raster), or **PDF** (single-page PDF-1.4 wrapping JPEG q=0.96). Raster output is capped at `8,192 px` longest side, `24 MP` total, max `2x` scale.
+- **Auto-Fit & Geometry Validation** (`src/shared/fit.ts`, `src/shared/validate.ts`) — Browser uses canvas font metrics; MCP uses heuristic estimates. `fitLabel` wraps/resizes cards and expands frames. `validate_board` checks broken links, overlaps, containment, text fit risks, obstructions, crossings, and estimated label overlaps. Includes **21 shapes** across 5 families (`Basic`, `Flow`, `Architecture`, `Planning`, `Wireframe`), **6 typefaces** (`Sans`, `Editorial`, `Book`, `Mono`, `Hand`, `Rounded`), **9 card symbols**, **4 route modes** (`auto`, `curve`, `straight`, `elbow`), and magnetic alignment/equal-gap guides (`src/shared/magnet.ts`).
+- **`BOARD_AGENT` Attribution & Presence** (`Pulse.tsx`, `Motion.tsx`) — Set `BOARD_AGENT` to label notes, changes, and animated `AgentCursor` pointers. Recent activity shows for `45 s` (`.active-*`, refreshed every `5 s`). Persisted participants are tracked in `.participant-*`. Includes **Follow** mode, **Jump to unread**, and **Replay proposals** (excluding reverted items and manual drawing history).
+- **Live SSE Sync & Conversations** (`/api/events`, `slate_sync`) — Filesystem changes stream to the browser over Server-Sent Events (`updated`, `presence`, `pointer`) with `250–500 ms` polling fallback. Keep per-node **Chats** and visual intent labels (`Keep`, `Change`, `Remove`, `Replace`, `Explore`); while an agent holds a `slate_sync` wait (`1–45 s`), the UI shows **Agent listening**.
+- **Compact DSLs** (`sketch_plan`, `edit_plan`) — Author multi-node diagrams with `layout` / `flow` / `grid` / `branch` / `mark` and cross-batch `@namespace.name` aliases, or stage relative batch edits (`move`, `resize`, `rename`, `paint`, `fill`, `board`, `remove`, `connect`, `unlink`, `rewire`, `label`, `route`) with `dryRun` previews.
+- **`--lean` MCP Mode** — Pass `--lean` to `src/server/mcp.ts` to expose **13** core tools instead of **21**, cutting the `tools/list` schema payload from `18,378 B` to `8,953 B` (**-51.3%**).
+- **One-Shot & Session Shell Client** (`scripts/board.mjs`) — Call any tool from a shell without an MCP client, or pass `--session` to keep an in-memory server process open across multiple JSON-array commands.
+- **Presentation, Themes & Quiet Mode** (`Commands.tsx`, `Appearance.tsx`) — Present frames (`Glide` / `Fly` / `Cut`), toggle 3 canvas themes (`midnight`, `light` Porcelain, `paper`), insert tables or 3-lane swimlanes, save frames as reusable shape-library templates, press `\` for quiet mode, and adjust button size (`75–115%`) and panel opacity (`0–100%`).
+
+---
+
+## Quick Start
+
+Requires Node.js (20+ recommended).
 
 ```bash
 npm install
-npm run dev      # UI + /api/board at http://localhost:5173
-npm run mcp      # stdio MCP server (manual terminal use)
-npm test         # store and MCP stdio tests
+npm run dev           # UI + /api/* middleware at http://localhost:5173
 ```
 
-`npm run dev` is required: the Vite dev middleware owns all filesystem access and streams file updates to the browser via /api/events. The production build is static only.
+Common commands:
 
-## Plan visually and talk in Codex
-
-1. Start the local canvas with `npm run dev`. Leave that terminal open.
-2. Add images, notes or shapes. Drag from a right dot to a left dot to connect ideas. Double-click the connection label to describe the relationship. Select an item and choose the sliders icon for details. Hover over the bottom dock to see tool names and shortcuts.
-3. Select up to 12 items and choose **Focus for Codex**. The focus stays on the local board across reloads. Clear it with the focus badge at the top left.
-4. Ping Codex in chat, for example “Look at my focus and sketch two alternatives.” The button itself does not contact a model.
-5. Open **Proposals and history** in the upper right to review suggestions. Changes stream to the canvas as they are saved. Accept keeps subsequent edits on a visible suggestion. Revert checks for conflicts first.
-
-### Editing shortcuts
-
-| Action | Keys or gesture |
-| --- | --- |
-| Sticky note, text, box, oval, frame, island | S, T, R, O, F, N |
-| Erase ink | E, then click or sweep across strokes. Escape exits. One sweep is one undo step. Locked, pending and connected strokes stay in place. |
-| Draw and annotate | P, then choose pen, arrow, ring or box. Escape exits |
-| Edit a title or link | Double-click the label. Enter saves, Shift+Enter inserts a line and Escape cancels |
-| Select multiple items | Ctrl-click or Cmd-click. Shift-drag to select an area |
-| Align, arrange or wrap | Select items and use the selection toolbar. Ctrl+G adds a frame |
-| Duplicate including internal links | Ctrl+D |
-| Undo or redo | Ctrl+Z and Ctrl+Shift+Z, or Ctrl+Y |
-| Search titles and notes | Ctrl+K, arrows, Enter |
-| Fit the board | 0 |
-| Remove selected items | Delete or Backspace |
-
-On macOS use Cmd in place of Ctrl. History covers the last 80 local canvas edits in this tab. Reloading clears it. Focus, mode and proposal decisions have separate controls. Undo preserves unrelated edits and stops if another edit changed the same item or added a dependent link.
-
-Frames contain items by center point. The smallest containing frame wins. Move the frame to move its contents. Removing the frame leaves those items in place.
-
-Paste, drop or choose images. The browser stores a PNG copy up to 1600 pixels on the longest side. Keep your originals. Marks whose centers fall on an image follow that image when moved or resized in the canvas. Drag a mark clear of the image to detach it. Copying an image card shares its asset slot. Removing cards leaves local image bytes available for undo.
-
-### Codex access
-
-From the project root, `npm run codex:board` starts an installed Codex CLI with a session-specific MCP configuration. It does not change global settings or attach tools to an existing chat. For a chat with shell access, use the local one-shot client instead. It reads the same board and supports text responses.
-
-```powershell
-node scripts/board.mjs
-'{"revision":20}' | node scripts/board.mjs get_changes_since -
-'{"id":"REPLACE_WITH_ITEM_ID","nearby":3}' | node scripts/board.mjs get_region -
+```bash
+npm test              # Full Vitest suite (includes loopback live test)
+npm run test:offline  # Vitest excluding tests/live.test.ts
+npm run build         # Type-check (tsc --noEmit) + static Vite build (dist-ui/)
+npm run benchmark     # Measure stdio MCP response bytes on a temp graph
+npm run codex:board   # Launch Codex CLI with full 21-tool session MCP config
+npm run codex:lean    # Launch Codex CLI with lean 13-tool session MCP config
 ```
 
-Replace 20 with the last revision you saw. With multiple boards, use the same BOARD_ROOT and BOARD_NAME for both processes. The default root is .agent-board under the project directory.
+Shell client (reads the same `.agent-board/` files, no separate MCP host needed):
 
-### Keeping context small
+```bash
+# Single call
+node scripts/board.mjs slate_sync '{"since":20,"wait":30}'
+npm run --silent sync
 
-- Start with `find_ideas`. It returns saved focus, counts and a page of top-level items. Use query for a text search or frame for its direct children.
-- `get_changes_since` returns net edits and deletions across the last 100 revisions. If expired, start again with `find_ideas`. For another page, keep the original revision and use the returned next value as offset. Restart if the result revision changed.
-- `get_region` reads one item, direct contents, connections, marks and optionally nearby items. Mark bounds are percentages from the top left in left, top, right, bottom order. Arrow tips have a separate percentage pair. Older images without dimension metadata use the card's image area as an approximation.
-- `inspect_reference` requests one raster image by node ID when the visual content matters.
-- `sketch_plan` adds labeled shapes and arrows under a single proposal. Use new IDs and board coordinates.
-- `npm run benchmark` generates a temporary graph, measures actual stdio response text and removes the graph. Optional Python tiktoken and the o200k_base vocabulary enable token counts. Counts exclude tool schemas, conversation, image tokens and protocol framing.
+# Persistent session (send one JSON array per line after "ready", "quit" to exit)
+node scripts/board.mjs --session
+["list_boards",{}]
+["board_context",{"frame":"hub"}]
+```
 
-Run `npm test` for all tests, including the loopback integration test. Use `npm run test:offline` in environments that prohibit loopback. Run `npm run build` to type-check and build the static UI.
+> **Note:** `npm run dev` is required for live reading, saving, uploads, and SSE streaming. `npm run build` outputs a static `dist-ui/` bundle with no backend API bundled.
 
-## MCP client config
+---
 
-Register the stdio server with your agent client. Use absolute paths and the direct Node + tsx entry point — **`npm run mcp` prints a lifecycle banner to stdout and will break MCP framing**. Env vars: `BOARD_ROOT` (defaults to `<repo>/.agent-board`) and `BOARD_NAME` (defaults to `default`).
+## Connect an MCP Client
 
-Find your Node executable with `Get-Command node` on Windows or `which node` on macOS/Linux.
+> **Do not use `npm run mcp` in MCP client configs.** It prints a lifecycle banner to `stdout`, which breaks MCP stdio JSON-RPC framing. Always invoke Node with `node_modules/tsx/dist/cli.mjs` and `src/server/mcp.ts` (or `node --import tsx src/server/mcp.ts`).
+
+### Antigravity / Claude / Generic MCP JSON
+
+Replace `/path/to/node` and `/path/to/slate` with your local paths (find Node with `which node` on macOS/Linux or `Get-Command node` on Windows). On Windows, escape backslashes in JSON strings.
 
 ```json
 {
   "mcpServers": {
     "agent-board": {
-      "command": "C:\\path\\to\\node.exe",
+      "command": "/path/to/node",
       "args": [
-        "D:\\projects\\board\\node_modules\\tsx\\dist\\cli.mjs",
-        "D:\\projects\\board\\src\\server\\mcp.ts"
+        "/path/to/slate/node_modules/tsx/dist/cli.mjs",
+        "/path/to/slate/src/server/mcp.ts"
       ],
-      "cwd": "D:\\projects\\board",
+      "cwd": "/path/to/slate",
       "env": {
-        "BOARD_ROOT": "D:\\projects\\board\\.agent-board",
-        "BOARD_NAME": "default"
+        "BOARD_ROOT": "/path/to/slate/.agent-board",
+        "BOARD_PROJECT": "default",
+        "BOARD_NAME": "default",
+        "BOARD_AGENT": "architect"
       }
     }
   }
 }
 ```
 
-On macOS/Linux, use `command: "/usr/local/bin/node"` and forward-slash paths. Multiple agents can point at the same `BOARD_ROOT`; writes serialize through `.history/.board.lock`.
+Append `"--lean"` to `args` to expose only the 13 core planning/review tools (`-51.3%` schema size).
 
-## Tools
+### Codex (`config.toml`)
 
-| Tool | What it does |
-| --- | --- |
-| `get_board_overview` | Compact topology: node IDs, titles, types, statuses, anchors, locks, labelled edges, `revision`, `mode`, pending changes. Use when full topology is needed. |
-| `get_node_details` | Full node: human notes, `agentNotes`, file anchors, asset metadata, connected edges, pending change. |
-| `get_path_context` | Directed shortest path between two node IDs. |
-| `add_agent_note` | Append a finding/question/warning; optionally set status on an unlocked node. |
-| `propose_change` | Ghost proposal in `review`, or grouped `changeId` apply in `apply`. |
-| `propose_asset_replacement` | Swap an existing slot from a local `sourcePath`; hashes and snapshots bytes. |
-| `import_asset` | Add a new asset node from a local `sourcePath`. |
-| `list_changes` | List changes with status, affected entities, rationale, rejection reason. |
+```toml
+[mcp_servers.agent-board]
+command = "/path/to/node"
+args = [
+  "/path/to/slate/node_modules/tsx/dist/cli.mjs",
+  "/path/to/slate/src/server/mcp.ts",
+  "--lean"
+]
+cwd = "/path/to/slate"
+env = { BOARD_ROOT = "/path/to/slate/.agent-board", BOARD_PROJECT = "default", BOARD_NAME = "default", BOARD_AGENT = "codex" }
+```
 
-Notes never overwrite human prose: agents append to `agentNotes`. Locked nodes and edges are read-only for rename, delete, rewire, relabel, and status changes — agents can still append notes.
+### OpenCode (`opencode.jsonc`)
 
-## Modes
+```jsonc
+{
+  "mcp": {
+    "agent-board": {
+      "type": "local",
+      "command": [
+        "/path/to/node",
+        "/path/to/slate/node_modules/tsx/dist/cli.mjs",
+        "/path/to/slate/src/server/mcp.ts"
+      ],
+      "environment": {
+        "BOARD_ROOT": "/path/to/slate/.agent-board",
+        "BOARD_PROJECT": "default",
+        "BOARD_NAME": "default",
+        "BOARD_AGENT": "opencode"
+      }
+    }
+  }
+}
+```
 
-- **Review** — `propose_change` creates a dashed ghost island/edge. Proposed additions are marked as ghosts and replacement images are staged until approval; the UI shows the rationale with **Accept ✓ / Revert ✗** on the ghost card.
-- **Apply** — the change is applied optimistically under one `changeId`, carries a `pending` badge, and is revertible. Revert restores only the touched nodes/edges/asset slots from the change record in `board.json`, so reverting one agent's change does not clobber another's. Conflicting edits block the revert until resolved.
+### Environment Variables
 
-Toggle mode from the tool dock. Agents read the current mode from `get_board_overview`.
+| Variable | Default | Purpose |
+| --- | --- | --- |
+| `BOARD_ROOT` | `<cwd>/.agent-board` | Base directory containing boards, assets, projects, and `.history/`. |
+| `BOARD_PROJECT` | `default` | Project slug (`[a-z0-9][a-z0-9_-]{0,39}`; Windows reserved names blocked). |
+| `BOARD_NAME` | `default` | Initial board slug opened when an MCP connection starts. |
+| `BOARD_AGENT` | MCP client `name`, then `agent` | Display name (≤48 chars) used for attribution, notes, and live presence. |
 
-## What lives in `.agent-board/`
+Each stdio MCP connection can switch boards inside its `BOARD_PROJECT` independently via `open_board`. Browser links select a project and board with `?project=<project>&sheet=<board>`.
+
+---
+
+## Architecture
+
+<img src="docs/assets/architecture.png" alt="Slate local-first architecture showing browser UI, Vite dev middleware, .agent-board JSON store, and MCP stdio server" width="100%" />
+
+Both the browser UI and MCP stdio servers share the same on-disk JSON graph. The Vite dev middleware (`vite.config.ts`) owns HTTP routes for the browser:
+
+- `GET/POST /api/board` — read/write board state (`12.5 MB` body cap; uploads validate PNG headers)
+- `GET/POST /api/workspace` — projects, library, presence, versions (`?manage`, `?presence`, `?library`, `?version=<id>`)
+- `GET /api/image` — asset bytes served with `Content-Security-Policy: default-src 'none'; sandbox` and `nosniff`
+- `GET /api/events` — SSE stream (`updated`, `presence`, `pointer`) using `fs.watch` + `250–500 ms` polling fallback
+
+### `.agent-board/` Storage Layout
 
 ```text
 .agent-board/
-├── boards/default/board.json   # graph, revision, mode, change records — source of truth
-├── assets/<slot>/<hash>.<ext>  # imported/replacement asset bytes
-└── .history/
-    ├── <changeId>.json         # scoped before/after snapshots + rejection reasons
-    ├── assets/<sha256>         # previous asset bytes for instant rollback
-    └── .board.lock             # transient Node-only lock file
+├── boards/<board>/
+│   ├── board.json              # Default project graph, revision, mode, change log
+│   └── versions/<uuid>.json    # Committed manual version snapshots (SHA-256)
+├── assets/<slot>/<hash>.<ext>  # Imported/replacement image bytes
+├── .history/
+│   ├── <changeId>.json         # Scoped before/after snapshots + rejection reasons
+│   ├── assets/<sha256>         # Previous asset bytes for instant rollback
+│   └── .board.lock             # Transient project-wide atomic write lock
+└── projects/<project>/         # Non-default projects (same layout + project.json)
+    ├── project.json
+    ├── boards/<board>/board.json
+    ├── assets/
+    └── .history/
 ```
 
-Commit `boards/**/board.json` and `assets/` if you want the board and its assets versioned with the repo. Add `.agent-board/.history/` to `.gitignore` — it is derived revert state and the lock file should never be committed.
+Commit `board.json`, `versions/`, and `assets/` if you want your boards versioned with the repository. Keep `.history/`, `.pointer`, `.waiting-*`, `.active-*`, `.participant-*`, and `*.tmp-*` ignored (already configured in [`.gitignore`](.gitignore)).
 
-### Visual instructions
+---
 
-Double-click a mark or item to open Details. Pick Keep, Change, Remove, Replace or Explore and write the instruction in its notes. Click the active intent again to clear it without deleting the notes. Intent labels describe requests and do not execute edits or enforce locks. For a precise target, end a new arrow inside the image. Existing arrows retain their previous links until moved.
+## MCP Tools
 
-Copy brief exports open instructions for the item and its attached marks. The review panel can copy all open instructions. Set status to Done to hide a request from open briefs, or choose Not started to reopen.
+`src/server/tools.ts` currently registers **21 tools** in full mode and **13 tools** in `--lean` mode (`8` tools are full-only).
 
-Agents can call `get_brief` with optional `ids` (marks or images), `since` (board revision), `offset`, `limit` and `includeDone`. Follow `next` before advancing the revision. A stale journal returns a full refresh. Use `get_changes_since` to track removals and cleared intents. Reply with `add_agent_note` on the item ID. Image coordinates are percentages measured from the top left. No image bytes are sent in the brief.
+| Tool | `--lean` | Purpose | Key Params |
+| --- | :---: | --- | --- |
+| `list_boards` | Yes | List non-archived boards in the project (`[id, name, count, revision]`) | — |
+| `open_board` | Yes | Switch **this connection only** to a board ID in the project | `id` |
+| `create_board` | Yes | Create a blank review board and switch this connection to it | `id` |
+| `board_context` | Yes | Compact paged summary of active or linked board (`16/page`) | `id?`, `frame?`, `offset?` |
+| `find_ideas` | Yes | Saved focus, counts, top-level/frame browse, title/note search | `query?`, `frame?`, `offset?`, `limit?` |
+| `get_region` | Yes | Item context: frame children, linked neighbors, ink `percentLTRB`, nearest | `id`, `nearby?`, `offset?`, `limit?` |
+| `get_node_details` | Yes | Full node metadata, connected edges, asset meta, pending change | `nodeId` |
+| `inspect_reference` | Yes | Load one raster image (`png`/`jpeg`/`webp`) as base64 content | `nodeId` |
+| `sketch_plan` | Yes | Propose items/shapes/frames/links, `layout`, `reuse` template, or numbered `marks` | `rationale`, `namespace?`, `color?`, `outline?`, `reuse?`, `plan?`, `target?`, `marks?`, `items?`, `links?` |
+| `edit_plan` | Yes | Stage one review-only batch edit (even in Apply mode) | `revision`, `plan` (≤16k chars), `rationale`, `dryRun?` |
+| `add_agent_note` | Yes | Append finding/question/warning (`compact:true` returns ~`14 B`) | `nodeId`, `text`, `kind?`, `status?`, `compact?`, `author?` |
+| `validate_board` | Yes | Integrity, overlaps, containment, text fit risks, crossings, routing | `limit?` (`0–10`, default `2`) |
+| `slate_sync` | Yes | Conversation inbox; live wait (`1–45 s`) or `6 s` canvas `point` highlight | `point?`, `since?`, `wait?`, `offset?` |
+| `get_brief` | No | Open visual instructions with image-relative regions and replies | `ids?`, `since?`, `includeDone?`, `offset?`, `limit?` |
+| `get_board_overview` | No | Full topology: nodes, edges, file anchors, locks, pending changes | — |
+| `get_path_context` | No | Directed shortest path between two nodes with labeled edges | `from`, `to` |
+| `get_changes_since` | No | Net edits/removals across the last `100` revisions (paged) | `revision`, `offset?`, `limit?` |
+| `propose_change` | No | Ghost proposal in `review`, grouped optimistic `changeId` in `apply` | `rationale`, `patch`, `kind?`, `author?` |
+| `propose_asset_replacement` | No | Replace asset slot from local `sourcePath` (SHA-256 + rollback snapshot) | `slot`, `sourcePath`, `rationale`, `mime?`, `width?`, `height?`, `kind?`, `author?` |
+| `import_asset` | No | Import new asset node from local `sourcePath` (SHA-256 into `assets/`) | `sourcePath`, `rationale`, `title?`, `humanNotes?`, `position?`, `mime?`, `width?`, `height?`, `kind?`, `author?` |
+| `list_changes` | No | List recorded changes with status, affected IDs, rationale, rejection | `status?` |
 
-### Short board conversations
+> Notes never overwrite human prose — agents append to `agentNotes`. Locked nodes and edges reject rename, delete, rewire, relabel, and status changes, while still allowing `add_agent_note`.
 
-Select an item and click **Discuss this item**. Enter posts a message, Shift+Enter adds a line. The conversation stays on that item. Open history to jump to conversations. New reply counts and unposted drafts last for the current page session. Messages are saved locally. Posting does not start an agent.
+---
 
-**Agent listening** appears while a client has an active wait on this board. During that window a message, focus change or instruction edit can reach the agent without another chat ping. Outside that window, tell the agent to check Slate. No background model runs in Slate.
+## Compact Planning & Editing DSLs
 
-- Use `npm run codex:lean` to start a Codex session with seven planning tools. For other MCP clients append `--lean` after `src/server/mcp.ts`. The full server remains available.
-- For a current chat with shell access, `node scripts/board.mjs slate_sync` reads the inbox. To wait once after revision 68, use `node scripts/board.mjs slate_sync '{"since":68,"wait":30}'`. The npm shortcut is `npm run --silent sync`.
-- In MCP start with `slate_sync`. Use the last **sync** revision as `since`, including after you post a reply. Read every page with the same starting revision and `offset=next`. Restart paging if the result revision changes. A reset returns the current inbox after a journal gap. Use `get_node_details` when `more` is true.
-- Reply via `add_agent_note` with `nodeId`, `text`, and `compact:true`. For a live exchange, pass `wait` between 1 and 45 seconds with `since`. Stop on idle unless the user requested continued monitoring. A revision-only result means no relevant human updates. Use the full server's `get_changes_since` for arbitrary board edits.
+### `sketch_plan` — Auto-Layout & Multi-Batch Diagrams
 
-### Fast dashboard feedback
-
-Use MCP `sketch_plan` with a rationale and marks to create one proposal containing numbered pins and matching notes. Coordinates are percentages from the top left of the displayed image, excluding its caption. Omit target for a single image or a single focused image. For multiple references, supply the target node ID. Pins and notes are placed at proposal time and do not track later image moves.
-
-```json
-{"rationale":"Review navigation","marks":[{"x":8,"y":24,"text":"Keep the logo at its current size."}]}
-```
-
-For repeated calls from a shell, keep `node scripts/board.mjs --session` running. After `ready`, send one JSON array per line such as `["slate_sync",{}]` or `["sketch_plan",{"rationale":"Review","marks":[{"x":50,"y":20,"text":"Simplify the heading"}]}]`. Send `quit` to close. The normal stdio MCP entry point remains unchanged.
-
-### Compact MCP commands
-
-Use the optional `plan` field of `sketch_plan` instead of the item, link and mark arrays. The rationale is still required. Each line is one typed command and text after the arguments is literal. No code is executed. A plan is one reviewable transaction.
-
-- `flow 20 100 Login|Verify email|Dashboard` creates connected rectangles, six per row. The numbers are the starting x and y. Use 2–60 titles separated by pipes.
-- `grid 20 100 3 Discover|Design|Build|Test` places 2–60 unconnected cards in 1–20 columns, starting at x=20 and y=100.
-- `branch 20 300 Paid?|Yes>Ship|No>Retry` places the decision at x=20 and y=300, with 2–12 labeled paths to the right. Separate each label from its outcome with `>`.
-- `box a 20 100 Login` creates a rectangle with ID a. Other shapes are sticky, text, frame and ellipse. Connect two IDs with `link a b Next`.
-- `mark 8 25 Collapse navigation` places a numbered annotation. Use only marks in this mode, with coordinates in percent from 0 to 100. The optional target applies to the whole request.
-- Keep using the arrays for explicit sizes, colors and multiline titles.
-
-Run `node scripts/bench-commands.mjs` with Python tiktoken available for an isolated comparison. Counts cover serialized tool names and arguments using o200k_base. The extra schema cost is reported separately. Times are medians of 11 warm MCP calls per format, including local storage and excluding model generation and rendering. The benchmark checks graph equivalence after normalizing generated IDs.
-
-### Automatic layouts for agents
-
-Start a sketch_plan plan with `layout` when the arrangement matters more than exact coordinates. This example builds one reversible proposal.
+Start `plan` with `layout` (`layout right` or `layout below`, optionally targeting `@id`) to let Slate compute non-overlapping placement across up to `200` objects (frames + links included). Nest `row` and `col` up to `8` levels and close each with `end`.
 
 ```text
 layout right
@@ -236,21 +269,138 @@ sticky tax:Confirm local tax|refund:Decide refund policy
 end
 ```
 
-- `layout right` or `layout below` positions the entire block beside the current focus, or beside the board if focus is empty. An optional existing board ID after the direction overrides focus. Placement skips occupied space at commit time. Existing items are left in place.
-- Each line adds a block to an implicit column. Nest `row` and `col` up to eight levels and close each with `end`. A title adds an automatically sized frame. Omit the title for spacing without a visible frame.
-- `box`, `text`, `sticky`, and `ellipse` accept pipe-separated name:Title pairs in a horizontal row. Names are local to the request. Reference a pre-existing node with @ followed by its board ID in a link.
-- `graph` takes the same pairs and calculates columns from links between cards on that line. `path a b d` adds two Next links. `link a b Approved` sets a custom label. References can cross groups. For cycles, use explicit rows or columns. Layout controls positions, not connector routing.
-- The limit is 200 objects including frames and links. Invalid references or groups reject the entire plan. Placement leaves other objects untouched and does not rearrange them later.
-
-### Multi-batch diagrams and verification
-
-In a fresh MCP session, set a unique namespace on each layout batch to export its local card names. A later plan can use @namespace.name as an anchor or link endpoint. Local names still work without a namespace. Duplicate exports fail before writing. Copies do not inherit aliases.
+Set a unique `namespace` on each batch to export aliases for later plans (`@pay.b`):
 
 ```json
 {"rationale":"Payment","namespace":"pay","color":"#96daba","outline":true,"plan":"layout\nbox a:Cart|b:Pay\nlink a b Total\npaint #f7b675 b"}
 {"rationale":"Fulfilment","namespace":"ship","plan":"layout below @pay.b\nbox c:Pack|d:Ship\nlink @pay.b c Paid\npath c d"}
 ```
 
-Call `validate_board` once after the last batch. Use `limit:0` for counts only, or up to 10 examples per issue. Edge numbers are one-based in the current revision. Isolated cards include legends. Counts are geometry estimates using stored dimensions. Crossings count pairs of paths with a proper intersection, excluding shared endpoints and coincident runs. Label widths are estimated. This does not test text clipping. The geometry pass is skipped above 1,500 nodes, 400 cards or 250 edges. Explicit straight, elbow and curved routes remain selectable. Unspecified paths use automatic routing on supported boards.
+Coordinate-mode commands are also supported inside `sketch_plan.plan` (one literal command per line):
 
-`node scripts/bench-delivery.mjs [path-to-delivery-board.json]` replays the specific 60-object demo on a temporary board and checks every labeled connection by endpoint title. Counts use o200k_base for serialized MCP names, arguments and response text only. Timings exclude startup and generation. The live board is never written.
+```text
+flow 20 100 Login|Verify email|Dashboard
+grid 20 260 3 Discover|Design|Build|Test
+branch 20 420 Paid?|Yes>Ship|No>Retry
+mark 8 25 Collapse navigation
+```
+
+For quick image annotations, pass `marks` (`0–100%` coordinates from the image top-left, excluding caption):
+
+```json
+{"rationale":"Review header","target":"asset-node-id","marks":[{"x":8,"y":24,"text":"Keep the logo at its current size."}]}
+```
+
+### `edit_plan` — Reviewable Batch Edits on Existing Objects
+
+Call `validate_board` first to read the current `revision`. Pass `dryRun: true` to preview without creating a proposal; otherwise `edit_plan` stages a single review-only proposal (even in Apply mode). Relative moves include geometric children, and `remove ... cascade` removes descendants and incident links.
+
+Supported verbs: `move`, `resize`, `rename`, `paint`, `fill on|off`, `board <slug>`, `remove [cascade]`, `connect`, `unlink`, `rewire`, `label`, `route auto|curve|straight|elbow`.
+
+```text
+move @pay.checkout 40 0
+resize @pay.checkout 240 120
+rename @pay.checkout Review order
+paint #96daba @pay.checkout
+connect @pay.checkout @pay.authorize Confirm
+route edge-12 elbow
+board @pay.hub billing
+remove @old.master cascade
+```
+
+---
+
+## Editing & Keyboard Shortcuts
+
+Use `Cmd` in place of `Ctrl` on macOS.
+
+| Action | Shortcut |
+| --- | --- |
+| Commands, themes, layout audit & exports | `Ctrl + J` |
+| Search board titles and notes | `Ctrl + K` |
+| Commit / open version history | `Ctrl + S` |
+| Library / projects | `Ctrl + Shift + P` |
+| Undo / Redo (`80`-step in-tab) | `Ctrl + Z` / `Ctrl + Shift + Z` (or `Ctrl + Y`) |
+| Duplicate / Frame selection / Select all | `Ctrl + D` / `Ctrl + G` / `Ctrl + A` |
+| Bold / Italic while editing a label | `Ctrl + B` / `Ctrl + I` (`Enter` save, `Shift + Enter` newline, `Esc` cancel) |
+| Present frames (`←`/`→`/`Space` slide, `Esc` exit) | `Shift + Enter` |
+| Toggle `12 px` snap / temporarily bypass snap | `Shift + G` / hold `Ctrl` or `Meta` |
+| Quiet mode (hide/restore controls) | `\` |
+| Pan / Select (clear or close) | `H` / `Esc` |
+| Sticky, Text, Box, Oval, Frame, Island | `S`, `T`, `R`, `O`, `F`, `N` |
+| Pen (hold `400 ms` to straighten) / Eraser | `P` / `E` |
+| Shape library / Quick radial wheel | `/` / hold `Q` |
+| Exploded view / Compare diff / Spotlight | `X` / `V` / `Space` |
+| Fit board / Delete selection / Shortcuts modal | `0` / `Delete` or `Backspace` / `?` |
+| Clone selection | `Alt + drag` |
+
+---
+
+## Swarm Benchmarks
+
+All numbers below come directly from the checked-in benchmark artifacts: `.strata-bench/`, `.idea-bench/`, and `.conflict-bench/report.json`. No estimates or cherry-picked runs.
+
+### Payload & Latency
+
+| Metric | Measured Value | Source |
+| --- | --- | --- |
+| `tools/list` schema (`full`, 21 tools) | `18,378 B` (`~4,595` est. tok) | `.strata-bench/` |
+| `tools/list` schema (`--lean`, 13 tools) | `8,953 B` (`~2,239` est. tok, **`-51.3%`**) | `.strata-bench/` |
+| `add_agent_note` (`compact: true` vs full echo) | `14–15 B` vs `1,003 B` (**`-98.6%`**) | `.strata-bench/` |
+| Cold MCP handshake | `1.19–1.65 s` (`.strata-bench/`), `1.09–2.41 s` (`.idea-bench/`), `2.51–2.65 s` (8-way boot) | `.strata-bench/`, `.idea-bench/`, `.conflict-bench/` |
+| Warm call avg (8 agents, 7 boards, 112 calls) | `22.4 ms/call` (`2,513.4 ms` total; 100 ok, 12 err) | `.strata-bench/` |
+| Warm call avg (7 agents, 1 board, 35 calls) | `37.2 ms/call` (`1,303.3 ms` total; 0 errors) | `.idea-bench/` |
+| Uncontended baseline write | `29.2 ms` | `.conflict-bench/` |
+| `validate_board` across 7 boards (256 nodes, 167 edges) | `64 ms` total `serverMs` | `.strata-bench/telemetry-st-qa.json` |
+
+*In `.strata-bench/`, the 12 errors came from caller mistakes (`import_asset` path-root mismatches, unknown node IDs, overlapping pending proposals on `edit_plan`, and an invalid enum case) rather than lost writes.*
+
+### Concurrency Audit (`.conflict-bench/report.json`, 8 agents, 218 calls)
+
+| Test | Status | What Happened |
+| --- | :---: | --- |
+| **T1** — 8-way optimistic race | **PASS** | `edit_plan` race: `1` ok, `7` `revision_mismatch` (`7/7` rebase retries ok). `propose_change`: `1` ok, `7` `change_conflict`. Contended `n=8`: med `160.8 ms`, p95 `276.7 ms`, max `319.6 ms`. |
+| **T2** — Stale `edit_plan` feedback | **FAIL** | Correctly rejected, but returns `internal_error` (`"Stale revision. Refresh first."`) without the latest revision or delta payload; manual retry succeeded. |
+| **T3** — Spatial zone/bbox leases | **FAIL** | No zone claim/release lease tool exists — only `.waiting-*` / `.active-*` presence markers. |
+| **T4** — Post-crash stale lock recovery | **FAIL** | Lock cleaned & `board.json` stayed valid (`0` leftover `.tmp`), but recovery waited `5,057.2 ms`: `5` writes ok, `2` hit `lock_timeout` (`5,040.7` / `5,041.3 ms`). |
+| **T5** — Review-mode race & amend | **FAIL** | Same new node: `1` ok / `3` `validation_error`; existing node: `0` ok / `4` `validation_error`; amending an agent's own pending proposal is blocked (`"Resolve overlapping proposals first"`). |
+| **T6** — 8-way stress (`80W + 80R`) | **PASS** | `0` anomalies, all `80` writes landed (`rev 38 → 118`). Writes: min `26.6` / med `139.8` / p95 `428.3` / max `502.2 ms`. Reads: min `9.3` / med `33.9` / p95 `53.1` / max `59.0 ms`. |
+
+---
+
+## Roadmap
+
+Known limitations verified in the current codebase:
+
+- **Per-project lock serialization** (`src/server/store.ts`) — One `.history/.board.lock` serializes writes across all boards in the same project (`5,000 ms` acquire timeout, `5,000 ms` stale sweep, `20 ms` poll). Splitting locks per board and adding faster dead-PID recovery would eliminate T4 timeouts.
+- **Typed conflict deltas & draft amend/withdraw** (`src/server/tools.ts`) — Stale `edit_plan` errors should include the latest revision and changed IDs (T2), `propose_change` lacks `expectedRevision`, and agents need a way to amend or withdraw their own pending ghost proposals (T5).
+- **Spatial zone leases** — No claim/TTL bounding-box lease tool exists yet (T3); multi-agent zoning is convention-only.
+- **`import_asset` path root** (`src/server/store.ts`) — `sourcePath` resolves relative to `BOARD_ROOT` (or `BOARD_ROOT/projects/<project>`), not the repository root; paths outside that root are rejected.
+- **Scale & geometry caps** — `App.tsx` enables `onlyRenderVisibleElements` above `200` nodes and skips auto-routing above `250` edges or `1,500` nodes. `validate_board` skips geometry checks above `1,500` nodes, `400` cards, or `250` edges.
+- **Cross-board move atomicity & in-tab undo** — Cross-board `move` writes the destination board first, so a concurrent race can leave a copy on both boards. Browser undo/redo keeps `80` steps in memory per tab (cleared on reload).
+- **Version restore preconditions & export fidelity** — Version commit/restore requires zero pending proposals, and restore requires a clean draft. PNG/PDF exports use simplified SVG-to-canvas rasterization capped at `8,192 px` / `24 MP`.
+- **Dev-only backend & no auth** — `/api/*` lives in Vite dev middleware (`dist-ui/` is static only), with a `12.5 MB` request body limit. Projects provide local organization, not an authentication boundary.
+
+---
+
+## Project Structure & Tests
+
+```text
+src/
+├── server/   # 11 files — mcp.ts, tools.ts, store.ts, projects.ts, catalog.ts,
+│             #   versions.ts, editPlan.ts, layoutPlan.ts, plan.ts, inbox.ts, callouts.ts
+├── shared/   # 16 files — schema, types, fit, validate, routes, shapes, magnet,
+│             #   lettering, symbols, brief, marks, paths, spatial, creative, labels, layout
+└── ui/       # 13 files + 25 components — App.tsx, api.ts, export.ts, history.ts,
+              #   routing.ts, stroke.ts, Library, Desk, Commands, Appearance, Motion, Pulse
+scripts/      # 7 files — board.mjs, benchmark.mjs, bench-commands.mjs, bench-delivery.mjs,
+              #   audit.mjs, audit-recovery.mjs, audit-ui.mjs
+tests/        # 8 files — creative, layoutPlan, live, mcp.e2e, plan, planning, store, validation
+docs/assets/  # README logo, banner, architecture diagram, live screenshot, showcase PNGs
+```
+
+Run `npm test` for all 8 Vitest suites (including the loopback integration test), or `npm run test:offline` when loopback sockets are restricted.
+
+### Contributing & License
+
+Keep changes focused, run `npm run test:offline && npm run build`, and add tests under `tests/` for server or geometry changes. This package is currently marked `"private": true` in [`package.json`](package.json) and does not include a `LICENSE` file.
