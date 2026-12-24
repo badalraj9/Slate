@@ -1,0 +1,109 @@
+{
+  "agent": "st-infra-w",
+  "board": "st-infra",
+  "runs": [
+    {
+      "at": "2026-12-22T11:49:19.956Z",
+      "mode": "full",
+      "toolCount": 21,
+      "handshakeMs": 1372.5,
+      "listToolsMs": 20.8,
+      "schemaBytes": 18378,
+      "schemaEstTok": 4595,
+      "callCount": 7,
+      "totalWallMs": 235.9,
+      "reqBytes": 18342,
+      "resBytes": 22371,
+      "reqEstTok": 4588,
+      "resEstTok": 5596,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "open_board",
+          "wallMs": 18,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 51,
+          "resBytes": 69,
+          "reqEstTok": 13,
+          "resEstTok": 18,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-infra\",\"revision\":1,\"mode\":\"review\"}"
+        },
+        {
+          "tool": "propose_change",
+          "wallMs": 37.8,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 17221,
+          "resBytes": 21991,
+          "reqEstTok": 4306,
+          "resEstTok": 5498,
+          "outputPreview": "{\"changeId\":\"chg-mxyn5dxs-q0agy\",\"kind\":\"ghost\",\"author\":\"st-infra-w\",\"createdAt\":\"2026-12-22T11:49:19.696Z\",\"revision\":1,\"status\":\"pending\",\"applied\":false,\"staged\":false,\"rationale\":\"Create STRATA cloud infrastructure & real-time sync blueprint (st-infra): 6"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 31.7,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 231,
+          "resBytes": 14,
+          "reqEstTok": 58,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":3}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 27,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 260,
+          "resBytes": 14,
+          "reqEstTok": 65,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":4}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 30.5,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 254,
+          "resBytes": 14,
+          "reqEstTok": 64,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":5}"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 21.5,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 275,
+          "resBytes": 14,
+          "reqEstTok": 69,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":6}"
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 65.6,
+          "serverMs": 63,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 255,
+          "reqEstTok": 13,
+          "resEstTok": 64,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-infra\",\"mode\":\"review\",\"versions\":0,\"textFitRisks\":0,\"revision\":6,\"nodes\":37,\"edges\":30,\"frames\":7,\"broken\":0,\"isolated\":0,\"overlaps\":0,\"containment\":0,\"obstructed\":0,\"crossings\":0,\"estimatedLabelOverlaps\":0,\"serverMs\":63}"
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,8 @@
+import {Motion,AgentCursor} from './components/Motion';
+import {magnet} from '../shared/magnet';
+import {Commands} from './components/Commands';
+import {Pulse} from './components/Pulse';
+import {fitLabel} from '../shared/fit';
 import {routeGraph} from '../shared/routes';
 import { ShapePicker, type Picker } from './components/ShapePicker';
 import { CanvasViews } from './components/CanvasViews';
@@ -7,9 +12,6 @@ import { Thread } from './components/Thread';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   MarkerType,
-  Background,
-  BackgroundVariant,
-  Controls,
   MiniMap,
   ReactFlow,
   ReactFlowProvider,
@@ -29,6 +31,7 @@ import { capture, restore, type Step } from './history';
 import { placeCreated, moveWithContents, arrange, type Arrangement } from '../shared/layout';
 import { WorkspaceTools } from './components/WorkspaceTools';
 import { size } from '../shared/spatial';
+import { Zoom } from './components/Chrome';
 import { Palette } from './components/Palette';
 import { Toolbar } from './components/Toolbar';
 import {Desk,type Preview} from './components/Desk';
@@ -60,6 +63,20 @@ function BoardApp() {
     window.addEventListener('resize', retainCenter);
     return () => window.removeEventListener('resize', retainCenter);
   }, [flow]);
+  const [slideId,setSlideId]=useState<string>();
+  const [present,setPresent]=useState(false);
+  const [tool,setTool]=useState('pointer');
+  const [map,toggleMap]=useState(false);
+  const [theme,themeState]=useState(()=>localStorage.getItem('slate.canvas.theme')||'paper');
+  const [bypass,bypassSnap]=useState(false);
+  useEffect(()=>{
+    const down=(e:KeyboardEvent)=>{if(e.key==='Control'||e.key==='Meta')bypassSnap(true)};
+    const reset=()=>bypassSnap(false);
+    window.addEventListener('keydown',down);window.addEventListener('keyup',reset);window.addEventListener('blur',reset);
+    return ()=>{window.removeEventListener('keydown',down);window.removeEventListener('keyup',reset);window.removeEventListener('blur',reset)};
+  },[]);
+  const [snap,setSnap]=useState(()=>localStorage.getItem('slate.snap')==='yes');
+  const [guides,guide]=useState<{x?:number;y?:number;distance?:string}>({});
   const [menu,setMenu]=useState<Picker|null>(null);
   const [spotlight,focus]=useState<string|null>(null);
   const previous=useRef<BoardState|null>(null);
@@ -70,17 +87,24 @@ function BoardApp() {
   const [preview,view]=useState<Preview|null>(null);
   const [compare,diff]=useState(false);
   const viewport=useRef<ReturnType<typeof flow.getViewport>>();
-  const board=preview?.state??draft;
+  const source=preview?.state??draft;
+  const board=useMemo(()=>source&&({...source,graph:{...source.graph,nodes:source.graph.nodes.map(n=>{
+    const copy={...n};return fitLabel(copy)?copy:n;
+  })}}),[source]);
   function show(p:Preview|null){
     if(p&&!preview)viewport.current=flow.getViewport();
-    focus(null);setPanel(null);setMenu(null);view(p);diff(!!p&&!p.id);
+    focus(null);setPanel(null);setMenu(null);view(p);diff(old=>preview?.id&&p?.id?old:!!p&&!p.play);
     requestAnimationFrame(()=>requestAnimationFrame(()=>{
-      if(p?.id)void flow.fitView({padding:.16,maxZoom:1.2});
+      if(p?.id&&!preview)void flow.fitView({padding:.16,maxZoom:1.2});
       else if(!p&&viewport.current)void flow.setViewport(viewport.current);
     }));
   }
   const drawings=useMemo(()=>{
-    if(!board || board.graph.edges.length>250 || board.graph.nodes.length>1500)return new Map();
+    if(!board)return new Map();
+    if(board.graph.edges.length>250||board.graph.nodes.length>1500){
+      const edges=board.graph.edges.filter(e=>e.bend);
+      return edges.length?routeGraph({...board.graph,edges}):new Map();
+    }
     return routeGraph(board.graph);
   },[board]);
   const paths=useMemo(()=>ancestors(board?.graph.nodes??[]),[board]);
@@ -173,7 +197,7 @@ function BoardApp() {
     (action: UiOp | 'undo' | 'redo') =>
       (queue.current = queue.current.then(async () => {
         const current = boardRef.current;
-        if (!current||preview) return;
+        if (!current||preview||present) return;
         try {
           const history = stacks.current;
           const direction = typeof action === 'string' ? action : null;
@@ -232,7 +256,7 @@ function BoardApp() {
           }
         }
       })),
-    [applyBoard, refresh, flow,preview],
+    [applyBoard, refresh, flow,preview,present],
   );
 
   useEffect(() => {
@@ -275,7 +299,7 @@ function BoardApp() {
               : 0,
         data: {
           ...item,
-          version:preview?.id,
+          depth:paths.get(item.id)?.length??0,version:preview?.id,
           childCount:children.get(item.id)?.length,
           portalTarget:item.portal?byNode.get(item.portal):undefined,
           portalSummary:item.portal?(children.get(item.portal)??[]).slice(0,4).map(id=>byNode.get(id)?.title).join(' · '):undefined,
@@ -283,12 +307,13 @@ function BoardApp() {
         } as IslandData,
         selected: clone ? clone===item.id : !hidden.has(item.id) && (byId.get(item.id)?.selected ?? false),
         className: [
-          pointer===item.id?'agent-pointer':'',
+
           item.ghost ? 'ghost-node' : '',
           board.focus?.includes(item.id) ? 'focused-idea' : '',
         ].join(' '),
       }));
     });
+    const outside=(id:string)=>present&&!!slideId&&id!==slideId&&!paths.get(id)?.includes(slideId);
     setEdges((previous) => {
       const byId = new Map(previous.map((item) => [item.id, item]));
       return board.graph.edges.map((item) => ({
@@ -296,15 +321,15 @@ function BoardApp() {
         source: item.source,
         target: item.target,
         type: 'capsule' as const,
-        hidden:hidden.has(item.source)||hidden.has(item.target),
+        hidden:hidden.has(item.source)||hidden.has(item.target)||outside(item.source)||outside(item.target),
         sourceHandle:item.sourcePort??'right',targetHandle:item.targetPort??'left',
         style:{opacity:lit.size && (!lit.has(item.source)||!lit.has(item.target)) ? .12 : 1},
-        markerStart:item.direction==='both'?{type:MarkerType.ArrowClosed,width:22,height:22,color:'#91bce4'}:undefined,
-        markerEnd: item.direction==='none'?undefined:{ type: MarkerType.ArrowClosed, width: 22, height: 22, color: '#91bce4' },
+        markerStart:item.direction==='both'?{type:item.tip==='open'?MarkerType.Arrow:MarkerType.ArrowClosed,width: 12, height: 12, color:'#393741'}:undefined,
+        markerEnd: item.direction==='none'?undefined:{ type:item.tip==='open'?MarkerType.Arrow:MarkerType.ArrowClosed, width: 12, height: 12, color: '#393741' },
         data: {
-          label: item.label,route:item.route,dashed:item.dashed,
-          drawing:drawings.get(item.id)?.svg ? drawings.get(item.id):undefined,
-          obstacles:item.route==='auto'?obstacles.filter(n=>n.id!==item.source&&n.id!==item.target):undefined,
+          edge:item,tip:item.tip,label: item.label,route:item.route,dashed:item.dashed,
+          drawing:drawings.get(item.id),
+          obstacles:item.route==='auto'&&!drawings.has(item.id)?obstacles.filter(n=>n.id!==item.source&&n.id!==item.target):undefined,
           protocol: item.protocol,
           note: item.note,
           locked: item.locked,
@@ -315,7 +340,7 @@ function BoardApp() {
         className: item.ghost ? 'ghost-edge' : undefined,
       }));
     });
-  }, [board, setNodes, setEdges,paths,spotlight,pointer,drawings,preview]);
+  }, [board, setNodes, setEdges,paths,spotlight,drawings,preview,present,slideId]);
 
   const onSelectionChange = useCallback<OnSelectionChangeFunc<BoardFlowNode, BoardFlowEdge>>(
     ({ nodes: selectedNodes, edges: selectedEdges }) => {
@@ -325,18 +350,38 @@ function BoardApp() {
     [],
   );
 
+  const align=(n:BoardFlowNode,position:BoardFlowNode['position'])=>{
+    if(bypass||cloneDrag.current||n.data.type==='ink'||n.data.type==='frame')return {position,guides:{} as typeof guides};
+    const parent=paths.get(n.id)?.at(-1);
+    const peers=nodes.filter(t=>!t.hidden&&!t.selected&&t.id!==n.id&&t.data.type!=='ink'&&t.data.type!=='frame'&&paths.get(t.id)?.at(-1)===parent);
+    return magnet({...position,...size(n.data)},peers.map(t=>({...t.position,...size(t.data)})),flow.getZoom());
+  };
+  const dragMembers=useRef<Map<string,{id:string;x:number;y:number}>>();
   const dragPreview = useCallback(
     (dragged: BoardFlowNode[]) => {
       if (!dragged.some((n) => n.data.type === 'frame' || n.data.type === 'asset')) return;
-      const moved = new Map(dragged.map((n) => [n.id, n.position]));
-      const positions = moveWithContents(boardRef.current!.graph.nodes, moved);
-      setNodes((ns) =>
-        ns.map((n) =>
-          !moved.has(n.id) && Object.hasOwn(positions, n.id) ? { ...n, position: positions[n.id] } : n,
-        ),
-      );
+      const moved=new Map(dragged.map(n=>[n.id,n.position]));
+      // Resolve membership once. Drag frames by translating their original child offsets.
+      if(!dragMembers.current){
+        const all=boardRef.current!.graph.nodes;
+        const byId=new Map(all.map(n=>[n.id,n]));
+        const members=new Map<string,{id:string;x:number;y:number}>();
+        for(const n of all){
+          if(moved.has(n.id))continue;
+          const parent=paths.get(n.id)?.slice().reverse().find(id=>moved.has(id));
+          const from=parent&&byId.get(parent);
+          if(from)members.set(n.id,{id:from.id,x:n.position.x-from.position.x,y:n.position.y-from.position.y});
+        }
+        dragMembers.current=members;
+      }
+      const members=dragMembers.current;
+      if(members.size)setNodes(ns=>ns.map(n=>{
+        const offset=members.get(n.id);
+        const p=offset&&moved.get(offset.id);
+        return p&&offset?{...n,position:{x:p.x+offset.x,y:p.y+offset.y}}:n;
+      }));
     },
-    [setNodes],
+    [setNodes,paths],
   );
 
   const onNodeDragStop = useCallback<OnNodeDrag<BoardFlowNode>>(
@@ -445,15 +490,38 @@ function BoardApp() {
 
   return (
     <BoardActionsContext.Provider value={actions}>
-      <div className={preview?"app-shell proofing":"app-shell"}>
+      <div data-tool={tool} data-theme={theme} className={preview||present?"app-shell proofing":"app-shell"}>
         <ReactFlow
-          nodesDraggable={!preview} nodesConnectable={!preview} elementsSelectable={!preview}
+          snapToGrid={snap&&!bypass} snapGrid={[12,12]}
+          nodesDraggable={!preview&&!present&&tool==='pointer'} nodesConnectable={!preview&&tool==='pointer'} elementsSelectable={!preview&&tool!=='hand'}
+          onNodeClick={(_,node)=>{
+            if(preview||present)return;
+            if(tool==='arrow'){setTool('from:'+node.id);setNotice('Choose the destination');}
+            else if(tool.startsWith('from:')){
+              const source=tool.slice(5);
+              if(source!==node.id)onConnect({source,target:node.id,sourceHandle:null,targetHandle:null});
+              setTool('pointer');
+            }
+          }}
           nodesFocusable={!preview} edgesFocusable={!preview}
           nodes={nodes}
           edges={edges}
           nodeTypes={nodeTypes}
           edgeTypes={edgeTypes}
-          onNodesChange={onNodesChange}
+          onNodesChange={changes=>{
+            const positions=changes.filter(c=>c.type==='position');
+            const move=positions[0];
+            if(positions.length===1&&move?.position&&move.dragging!==undefined){
+              const n=nodes.find(n=>n.id===move.id);
+              if(n&&!n.resizing){
+                const aligned=align(n,move.position);
+                if(move.dragging)guide(aligned.guides);
+                onNodesChange(changes.map(c=>c===move?{...move,position:aligned.position}:c));
+                return;
+              }
+            }
+            onNodesChange(changes);
+          }}
           onEdgesChange={onEdgesChange}
           onConnect={onConnect}
           onConnectEnd={(e,state)=>{
@@ -463,10 +531,15 @@ function BoardApp() {
             setMenu({point:{x:p.clientX,y:p.clientY},from:state.fromNode.id,reverse:state.fromHandle?.type==='target',
               vertical:['top','bottom'].includes(state.fromHandle?.id??'')});
           }}
-          onNodeDragStart={(e)=>{cloneDrag.current=e.altKey}}
+          onNodeDragStart={(e)=>{dragMembers.current=undefined;cloneDrag.current=e.altKey}}
+          panOnDrag={!present} zoomOnPinch={!present} zoomOnScroll={false}
           panActivationKeyCode={null}
-          onNodeDrag={(_, n, dragged) => dragPreview(dragged.length ? dragged : [n])}
-          onNodeDragStop={onNodeDragStop}
+          onNodeDrag={(_,n,dragged)=>dragPreview(dragged.length?dragged:[n])}
+          onNodeDragStop={(e,n,d)=>{
+            guide({});
+            onNodeDragStop(e,d.length>1?n:{...n,position:align(n,n.position).position},d);
+          }}
+          onSelectionDragStart={()=>{dragMembers.current=undefined}}
           onSelectionDrag={(_, dragged) => dragPreview(dragged)}
           onSelectionDragStop={(_, dragged) => {
             if (dragged.length)
@@ -480,7 +553,7 @@ function BoardApp() {
           }}
           onSelectionChange={onSelectionChange}
           fitView={!!board.graph.nodes.length && board.revision === initialRevision.current}
-          fitViewOptions={{ padding: 0.3, maxZoom: 1.1 }}
+          fitViewOptions={{ padding: 0.36, maxZoom: 1.1 }}
           onlyRenderVisibleElements={nodes.length > 200}
           minZoom={0.04}
           maxZoom={2}
@@ -500,11 +573,12 @@ function BoardApp() {
           deleteKeyCode={null}
           proOptions={{ hideAttribution: false }}
         >
-          {preview?(compare&&<Delta before={draft.graph} after={board.graph}/>):<CanvasViews board={board} previous={previous.current} paths={paths} selected={selectedNodeId}
-            open={setMenu} spotlight={spotlight} focus={focus} menu={!!menu}/>}
-          <Background variant={BackgroundVariant.Dots} gap={24} size={1.05} color="#464644" />
-          <Controls position="bottom-left" showInteractive={false} />
-          {nodes.length > 6 && !inspectorOpen && (
+          {!present&&(preview?(compare&&<Delta before={draft.graph} after={board.graph}/>):<CanvasViews board={board} previous={previous.current} paths={paths} selected={selectedNodeId}
+            open={setMenu} spotlight={spotlight} focus={focus} menu={!!menu}/>)}
+          {!present&&<Motion/>}
+          {!preview&&!present&&<AgentCursor board={board} pointer={pointer}/>}
+          <Zoom/>
+          {map && !present && !inspectorOpen && (
             <MiniMap
               position="bottom-right"
               bgColor="#171e27"
@@ -525,20 +599,27 @@ function BoardApp() {
           )}
         </ReactFlow>
 
-        <Desk draft={draft} preview={preview} compare={compare} toggle={()=>diff(!compare)} show={show}
+        {guides.x!==undefined&&<i className="guide-x" style={{left:flow.flowToScreenPosition({x:guides.x,y:0}).x}}/>}
+        {guides.y!==undefined&&<i className="guide-y" style={{top:flow.flowToScreenPosition({x:0,y:guides.y}).y}}/>}
+        {guides.distance&&<b className="gap-readout">Equal gap · {guides.distance}</b>}
+        <Pulse draft={draft} preview={preview} waiting={waiting} pointer={pointer} show={show}/>
+        {!preview&&<Commands setSlideId={setSlideId} board={draft} selection={selection} snap={snap} present={present} setPresent={setPresent} theme={theme}
+          setTheme={t=>{themeState(t);localStorage.setItem('slate.canvas.theme',t)}}
+          toggle={()=>{localStorage.setItem('slate.snap',snap?'no':'yes');setSnap(!snap);setNotice(snap?'Free movement':'Snap · 12 px')}}/>}
+        <Desk selection={selection} draft={draft} preview={preview} compare={compare} toggle={()=>diff(!compare)} show={show}
           live={live} waiting={live&&waiting} notice={notice} save={async action=>{
             await queue.current;
             const next=await workspace<BoardState>({action,revision:boardRef.current!.revision});
             if('restore' in action)stacks.current={undo:[],redo:[]};
             applyBoard(next);setNotice('restore' in action?'Draft restored':'Version committed');
           }}/>
-        {!preview&&<>
+        {!preview&&!present&&<>
         <WorkspaceTools
           board={board}
           selection={selection} count={selection.size}
           edgeSelected={!!selectedEdgeId}
           remove={() => void deleteSelected()}
-          hidden={inspectorOpen || nodes.some((n) => n.dragging)}
+          hidden={tool!=='pointer' || inspectorOpen || nodes.some((n) => n.dragging)}
           organize={organize}
           canUndo={!!stacks.current.undo.length}
           canRedo={!!stacks.current.redo.length}
@@ -548,24 +629,27 @@ function BoardApp() {
           chat={() => selectedNodeId && openThread(selectedNodeId)}
         />
         {menu&&<ShapePicker board={board} menu={menu} close={()=>setMenu(null)}/>}
-        <Palette library={()=>setMenu({point:{x:innerWidth/2,y:innerHeight/2},centered:true})} remove={() => void deleteSelected()} />
-        {!nodes.length && (
+        <Palette tool={tool} choose={setTool} map={map} toggleMap={()=>toggleMap(!map)} library={()=>setMenu({point:{x:innerWidth/2,y:innerHeight/2},centered:true})} remove={() => void deleteSelected()} />
+        {!board.graph.nodes.length && (
           <div className="welcome">
-            <strong>Start with an idea</strong>Drop an image or press S for a sticky note.
+            <span className="eyebrow">SLATE &nbsp; / &nbsp; OPEN CANVAS</span>
+            <strong>Room to <em>think.</em></strong>Drop a reference, or press S to start a note.
             <br />
-            Drag between dots to connect ideas. Press 0 to fit.
+            Press / for shapes or Ctrl J for commands.
           </div>
         )}
         <Toolbar
+          selection={selection.size>0}
+          exportFile={format=>void import('./export').then(({download})=>download(board,selection,format)).catch(e=>setNotice(e.message))}
           mode={board.mode}
           pendingCount={pendingCount}
           unread={unread.size}
-          open={panel === 'review'}
+          open={panel === 'review'||panel==='thread'}
           onToggleMode={toggleMode}
-          onToggleInspector={() => setPanel((p) => (p === 'review' ? null : 'review'))}
+          onToggleInspector={() => setPanel((p) => (p === 'review'||p==='thread' ? null : 'review'))}
         />
-        {thread && <Float details>
-          <Thread key={thread.id} node={thread} waiting={live && waiting} close={()=>setPanel(null)}
+        {thread && <Float details review>
+          <Thread back={()=>setPanel('review')} key={thread.id} node={thread} waiting={live && waiting} close={()=>setPanel(null)}
             draft={drafts[thread.id] ?? ''}
             edit={text=>setDrafts(d=>({...d,[thread.id]:text}))}
             send={async text=>{

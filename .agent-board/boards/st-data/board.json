@@ -1,0 +1,3632 @@
+{
+  "schemaVersion": 1,
+  "boardId": "st-data",
+  "name": "st-data",
+  "revision": 7,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "sd-frame-root",
+        "title": "STRATA · Plan Graph Schema, Lifecycle FSM & API Surface",
+        "type": "frame",
+        "outline": false,
+        "linkedBoard": "st-hub",
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "Canonical data architecture for STRATA (board st-data). Covers 14-entity Plan Graph ERD with bi-directional ProseBlock sync, 10-state Proposal & Decision FSM plus WITHDRAWN loop, 6 bounded-context API/MCP contracts, and 6 consistency/CRDT/permission rules.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "strata",
+          "data",
+          "schema"
+        ],
+        "width": 2460,
+        "height": 1720,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-masthead",
+        "title": "04 · Plan Graph Schema, Diffs & APIs\nSpatial + prose dual-view ERD · Review-first agent drafts · Token-budgeted MCP contracts",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 36,
+          "y": 66
+        },
+        "humanNotes": "STRATA board st-data: single source of truth for spatial graph entities, CRDT prose sync, proposal lineage, code-drift detection, and MCP surface.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1736,
+        "height": 72,
+        "color": "#ebe6db",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-legend",
+        "title": "DOMAIN TINTS\nCobalt: Hierarchy & Leases · Verdigris: Graph & Prose\nAmber: Governance & Audit · Terracotta: Presence & Drift",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1796,
+          "y": 66
+        },
+        "humanNotes": "Visual key matching STRATA master palette: Paper Linen #f7f5f0, Deep Ink #181a1f, Verdigris #2e6f65, Amber Ochre #c47f2b, Cobalt #2f5a8c, Terracotta #a84c3d, Rule #d9d4c9.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 628,
+        "height": 72,
+        "color": "#fcfbf8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-f-erd",
+        "title": "1 · Plan Graph Domain Model (ERD — 14 Entities)",
+        "type": "frame",
+        "outline": false,
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 36,
+          "y": 162
+        },
+        "humanNotes": "Normalized domain model uniting spatial canvas nodes, CRDT prose blocks, author-scoped proposals with parentProposalId lineage, immutable decision records, zone leases, and GitHub file-anchor drift tracking.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2388,
+        "height": 606,
+        "color": "#f1efe9",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-workspace",
+        "title": "Workspace\nPK id · slug · planTier\nretentionDays · createdAt",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 94,
+          "y": 228
+        },
+        "humanNotes": "SQL: workspaces(id UUID PK, slug TEXT UNIQUE NOT NULL, name TEXT, plan_tier ENUM(solo,team,enterprise), retention_days INT DEFAULT 90, e2ee_enabled BOOL DEFAULT false, created_at TIMESTAMPTZ). Top-level tenant boundary for RBAC and billing.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "hierarchy"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dce7f2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-project",
+        "title": "Project\nPK id · FK workspaceId\nkey · defaultBoardId",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 592,
+          "y": 228
+        },
+        "humanNotes": "SQL: projects(id UUID PK, workspace_id UUID FK->workspaces, key TEXT NOT NULL, name TEXT, default_board_id UUID NULL, repo_url TEXT NULL). UNIQUE(workspace_id, key). Powers the single Project Switcher Dropdown.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "hierarchy"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dce7f2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-board",
+        "title": "Board\nPK id · FK projectId\nslug · revision · mode",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1090,
+          "y": 228
+        },
+        "humanNotes": "SQL: boards(id UUID PK, project_id UUID FK->projects, slug TEXT NOT NULL, name TEXT, revision BIGINT NOT NULL DEFAULT 1, mode ENUM(review,apply), updated_at TIMESTAMPTZ). UNIQUE(project_id, slug). Isolation unit for multi-agent swarms.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "hierarchy"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dce7f2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-zonelease",
+        "title": "ZoneLease\nPK id · FK boardId\nownerAgentId · bbox · ttl",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1588,
+          "y": 228
+        },
+        "humanNotes": "SQL: zone_leases(id UUID PK, board_id UUID FK->boards, owner_agent_id TEXT NOT NULL, frame_id TEXT NULL, bbox JSONB NOT NULL, expires_at TIMESTAMPTZ NOT NULL). GiST index on bbox prevents concurrent agent layout clobbering.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "concurrency"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dce7f2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-presence",
+        "title": "ParticipantPresence\nPK id · FK boardId\ncursorXY · focusNodeId",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 2086,
+          "y": 228
+        },
+        "humanNotes": "Ephemeral/Redis-backed + persisted heartbeat: participant_presence(id UUID PK, board_id UUID FK->boards, actor_id TEXT, actor_kind ENUM(human,agent), lease_id UUID NULL FK->zone_leases, cursor_x FLOAT, cursor_y FLOAT, focus_node_id TEXT NULL, last_seen TIMESTAMPTZ). TTL 30s.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "presence"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#f0ded9",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-planedge",
+        "title": "PlanEdge\nPK id · sourceId · targetId\nlabel · route · dashed",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 592,
+          "y": 424
+        },
+        "humanNotes": "SQL: plan_edges(id TEXT PK, board_id UUID FK->boards, source_id TEXT FK->plan_nodes, target_id TEXT FK->plan_nodes, label TEXT, route ENUM(straight,elbow,curve,auto), direction ENUM(forward,both,none), dashed BOOL, locked BOOL). Indexed on (board_id, source_id) and (board_id, target_id).",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "graph"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-plannode",
+        "title": "PlanNode\nPK id · FK boardId · type\ngeom · locked · proseRef",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1090,
+          "y": 424
+        },
+        "humanNotes": "SQL: plan_nodes(id TEXT PK, board_id UUID FK->boards, parent_frame_id TEXT NULL, type TEXT, shape TEXT, title TEXT, x FLOAT, y FLOAT, w FLOAT, h FLOAT, color CHAR(7), prose_block_id UUID UNIQUE NULL FK->prose_blocks, linked_board_id UUID NULL, locked BOOL, hlc_ts TEXT). R-Tree indexed for 60fps viewport queries.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "graph"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-proseblock",
+        "title": "ProseBlock\nPK id · FK nodeId (1:1)\ncrdtDoc · orderKey",
+        "type": "rectangle",
+        "shape": "document",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1588,
+          "y": 424
+        },
+        "humanNotes": "Bi-directional link to PlanNode! SQL: prose_blocks(id UUID PK, board_id UUID FK->boards, node_id TEXT UNIQUE NOT NULL FK->plan_nodes, order_key TEXT NOT NULL, yjs_state BYTEA NOT NULL, markdown_cache TEXT, updated_at TIMESTAMPTZ). Editing prose updates PlanNode.title digest; moving/renaming node updates prose anchor.",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4bo1-ltb1",
+            "author": "st-data-w",
+            "createdAt": "2026-12-22T11:48:30.097Z",
+            "kind": "finding",
+            "text": "Bi-directional sync: PlanNode.prose_block_id <-> ProseBlock.node_id (1:1). Yjs merges text; HLC LWW merges canvas bounds.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "crdt"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-exporttarget",
+        "title": "ExportTarget\nPK id · FK boardId · kind\nremoteId · lastSyncAt",
+        "type": "rectangle",
+        "shape": "document",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 2086,
+          "y": 424
+        },
+        "humanNotes": "SQL: export_targets(id UUID PK, board_id UUID FK->boards, kind ENUM(markdown,linear,jira,github_issue,webhook), remote_url TEXT, remote_id TEXT, last_exported_rev BIGINT, last_sync_at TIMESTAMPTZ, hmac_secret_ref TEXT). Tracks compiled spec destinations.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "export"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#f0ded9",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-fileanchor",
+        "title": "FileAnchor\nPK id · FK decisionId\nrepoPath · sha256 · lines",
+        "type": "rectangle",
+        "shape": "document",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 94,
+          "y": 620
+        },
+        "humanNotes": "SQL: file_anchors(id UUID PK, decision_id UUID FK->decision_records, node_id TEXT FK->plan_nodes, repo_path TEXT NOT NULL, line_start INT, line_end INT, content_sha256 CHAR(64), ast_symbol TEXT NULL, last_checked_at TIMESTAMPTZ, drift_state ENUM(clean,drifted,missing)).",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "drift"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-decision",
+        "title": "DecisionRecord\nPK id · FK proposalId\nlockedBy · hash · rationale",
+        "type": "rectangle",
+        "shape": "document",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 592,
+          "y": 620
+        },
+        "humanNotes": "Immutable append-only table! SQL: decision_records(id UUID PK, proposal_id UUID UNIQUE FK->proposals, board_id UUID FK->boards, accepted_rev BIGINT NOT NULL, locked_by TEXT NOT NULL, rationale TEXT NOT NULL, prev_hash CHAR(64), record_hash CHAR(64) NOT NULL, created_at TIMESTAMPTZ). No UPDATE/DELETE grants.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "audit"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#f4e5d2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-proposal",
+        "title": "Proposal\nPK id · authorAgentId\nparentProposalId · status",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1090,
+          "y": 620
+        },
+        "humanNotes": "SQL: proposals(id UUID PK, board_id UUID FK->boards, target_node_id TEXT NULL FK->plan_nodes, author_agent_id TEXT NOT NULL, parent_proposal_id UUID NULL FK->proposals(id), state ENUM(11 FSM states), patch_json JSONB NOT NULL, base_rev BIGINT NOT NULL, rationale TEXT, created_at TIMESTAMPTZ, updated_at TIMESTAMPTZ). Self-FK supports draft forks & lineage.",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4bnc-fzmv",
+            "author": "st-data-w",
+            "createdAt": "2026-12-22T11:48:30.072Z",
+            "kind": "finding",
+            "text": "Self-amendment uses authorAgentId ownership + parentProposalId self-FK lineage so drafts evolve without duplicate ghost clutter.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "proposal"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#f4e5d2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-snapshot",
+        "title": "RevisionSnapshot\nPK id · FK boardId · rev\npatchHash · blobRef",
+        "type": "rectangle",
+        "shape": "database",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1588,
+          "y": 620
+        },
+        "humanNotes": "SQL: revision_snapshots(id UUID PK, board_id UUID FK->boards, revision BIGINT NOT NULL, proposal_id UUID NULL FK->proposals, patch_hash CHAR(64), blob_ref TEXT NOT NULL, byte_size INT, created_at TIMESTAMPTZ). UNIQUE(board_id, revision). Enables instant rollback and cursor-paged get_changes_since.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "snapshot"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#f4e5d2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-e-comment",
+        "title": "CommentThread\nPK id · targetNodeId\nstatus · resolvedBy",
+        "type": "rectangle",
+        "shape": "document",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 2086,
+          "y": 620
+        },
+        "humanNotes": "SQL: comment_threads(id UUID PK, board_id UUID FK->boards, target_node_id TEXT NULL FK->plan_nodes, snapshot_id UUID NULL FK->revision_snapshots, export_target_id UUID NULL FK->export_targets, status ENUM(open,resolved), messages JSONB, resolved_by TEXT NULL, created_at TIMESTAMPTZ).",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "erd",
+          "collab"
+        ],
+        "width": 274,
+        "height": 108,
+        "color": "#f0ded9",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-f-fsm",
+        "title": "2 · Proposal & Decision Lifecycle FSM (10 States + WITHDRAWN Loop)",
+        "type": "frame",
+        "outline": false,
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 36,
+          "y": 792
+        },
+        "humanNotes": "Deterministic governance state machine for every agent or human proposal. Supports author-scoped self-amendment and withdrawal pre-review, immutable lock + hash chaining post-approval, and automated GitHub SHA drift detection.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2388,
+        "height": 334,
+        "color": "#edf3f1",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-01",
+        "title": "01 · DRAFT\nAuthor sandbox",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 100,
+          "y": 852
+        },
+        "humanNotes": "Initial ghost proposal created by authorAgentId. Mutable exclusively by author. Does not alter accepted board revision.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#f4e5d2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-02",
+        "title": "02 · SELF_AMENDED\nIn-place revision",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 504,
+          "y": 852
+        },
+        "humanNotes": "Author iteratively updates patch_json before review via PATCH /proposals/:id/amend. Increments draft seq while keeping proposal ID.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#f4e5d2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-03",
+        "title": "03 · SUBMITTED\nReady for review",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 908,
+          "y": 852
+        },
+        "humanNotes": "Enters human Review Queue. Author can still withdraw prior to lock; reviewer assignment begins.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#dce7f2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-04",
+        "title": "04 · REVIEWING\nDiff & checks open",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1312,
+          "y": 852
+        },
+        "humanNotes": "Human or verifier inspects ghost diff overlay, validate_board geometry stats, and inline CommentThreads.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#dce7f2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-05",
+        "title": "05 · APPROVED\nMerge accepted",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1716,
+          "y": 852
+        },
+        "humanNotes": "Patch passes review and applies atomically under optimistic revision lock; creates new RevisionSnapshot.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-06",
+        "title": "06 · LOCKED\nDecisionRecord sealed",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 2120,
+          "y": 852
+        },
+        "humanNotes": "Writes immutable DecisionRecord with SHA-256 chain. Agents can no longer mutate target node without a new forked proposal.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-07",
+        "title": "07 · EXPORTED\nSynced to target",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 2120,
+          "y": 1004
+        },
+        "humanNotes": "Compiled to Markdown spec, Linear/Jira ticket, or GitHub Issue; FileAnchors registered for drift watching.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-08",
+        "title": "08 · DRIFT_DETECTED\nFile SHA mismatch",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1716,
+          "y": 1004
+        },
+        "humanNotes": "GitHub push/PR webhook detected repo file SHA or AST signature divergence from FileAnchor. Raises review alert; never auto-overwrites decision.",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4boo-0207",
+            "author": "st-data-w",
+            "createdAt": "2026-12-22T11:48:30.120Z",
+            "kind": "warning",
+            "text": "GitHub push/PR webhook checks FileAnchor SHA-256 + AST symbol; mismatch flags DRIFT_DETECTED without overwriting locked decisions.",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#f0ded9",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-09",
+        "title": "09 · SUPERSEDED\nReplaced by child",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1312,
+          "y": 1004
+        },
+        "humanNotes": "New approved proposal references this via parentProposalId. Retained read-only for full architectural lineage.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#e8e4dc",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-10",
+        "title": "10 · ARCHIVED\nCold retention",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 908,
+          "y": 1004
+        },
+        "humanNotes": "Board/proposal retired per workspace retention policy. Temp blobs swept; DecisionRecord hash remains queryable.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#e8e4dc",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-fsm-11",
+        "title": "WITHDRAWN\nAuthor pull / reopen",
+        "type": "rectangle",
+        "shape": "capsule",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "center",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 504,
+          "y": 1004
+        },
+        "humanNotes": "Author pulled back a DRAFT or SUBMITTED proposal before acceptance. Removed from Review Queue; author may reopen back to DRAFT or let GC sweep.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 240,
+        "height": 76,
+        "color": "#ebd9d5",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-f-api",
+        "title": "3 · API & MCP Tool Contract Surface (6 Bounded Contexts)",
+        "type": "frame",
+        "outline": false,
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 36,
+          "y": 1150
+        },
+        "humanNotes": "HTTP/WebSocket REST contracts paired 1:1 with low-token MCP tools (stdio local + Streamable HTTP remote).",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1176,
+        "height": 534,
+        "color": "#eef2f7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-api-graph",
+        "title": "Plan Graph API\nGET /boards/:id/overview · /region\nPOST /sketch · /edit · /validate\nMCP: get_board_overview, edit_plan",
+        "type": "rectangle",
+        "shape": "server",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 68,
+          "y": 1218
+        },
+        "humanNotes": "Core spatial CRUD & validation. Returns token-budgeted bounds and IDs by default; full humanNotes loaded lazily via get_node_details. Enforces If-Match revision header.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#fcfbf8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-api-prose",
+        "title": "Prose-Sync CRDT API\nWS /boards/:id/prose/ydoc\nPOST /blocks/:id/link-node\nMCP: sync_prose_block, get_path_context",
+        "type": "rectangle",
+        "shape": "server",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 454,
+          "y": 1218
+        },
+        "humanNotes": "Maintains Yjs binary state vectors for ProseBlock text and bi-directional mapping to PlanNode IDs. Supports shortest directed path tracing across linked nodes.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#fcfbf8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-api-proposal",
+        "title": "Proposal Amend/Withdraw API\nPOST /proposals · PATCH /:id/amend\nPOST /:id/withdraw · /:id/review\nMCP: propose_change, amend_proposal",
+        "type": "rectangle",
+        "shape": "server",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 840,
+          "y": 1218
+        },
+        "humanNotes": "Manages draft lifecycle with strict authorAgentId scope checks. Amend mutates own pending draft in place; third parties fork via parentProposalId. Review endpoint transitions APPROVED -> LOCKED.",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4bpf-idvu",
+            "author": "st-data-w",
+            "createdAt": "2026-12-22T11:48:30.147Z",
+            "kind": "finding",
+            "text": "PATCH /amend and POST /withdraw enforce authorAgentId === caller; non-authors must fork a child via parentProposalId.",
+            "revision": 5
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#fcfbf8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-api-presence",
+        "title": "Presence & Zone-Lease API\nWS /boards/:id/presence/cursors\nPOST /leases/claim · DELETE /:id\nMCP: claim_zone, get_changes_since",
+        "type": "rectangle",
+        "shape": "server",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 68,
+          "y": 1468
+        },
+        "humanNotes": "Coordinates multi-agent swarms and human cursors. Spatial ZoneLease bbox claims expire after TTL and reject overlapping edits. get_changes_since pages deltas from a starting revision.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#fcfbf8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-api-export",
+        "title": "Export / Webhook API\nPOST /exports (md | linear | jira)\nPOST /webhooks/subscribe (HMAC)\nMCP: export_plan, list_changes",
+        "type": "rectangle",
+        "shape": "server",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 454,
+          "y": 1468
+        },
+        "humanNotes": "Compiles locked boards and ProseBlocks into Markdown RFCs, Linear/Jira issues, or GitHub Issues. Delivers HMAC-SHA256 signed event webhooks on lock/export/drift.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#fcfbf8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-api-drift",
+        "title": "Drift-Check GitHub Integration\nPOST /github/webhook (push / PR)\nGET /boards/:id/anchors/drift\nMCP: check_drift, add_agent_note",
+        "type": "rectangle",
+        "shape": "server",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 840,
+          "y": 1468
+        },
+        "humanNotes": "Verifies FileAnchor content SHA-256 and AST symbol signatures on every push/PR webhook. Emits DRIFT_DETECTED status and appends compact drift notes to anchored nodes.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#fcfbf8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-f-rules",
+        "title": "4 · Consistency, CRDT & Permissions Rules (6 Invariants)",
+        "type": "frame",
+        "outline": false,
+        "face": "Editorial",
+        "typography": {
+          "bold": true,
+          "italic": false,
+          "align": "left",
+          "size": 15
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1248,
+          "y": 1150
+        },
+        "humanNotes": "Correctness guarantees separating spatial geometry LWW from collaborative prose CRDT, enforcing optimistic revision locking, author-scoped mutability, and low-token read projections.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1176,
+        "height": 534,
+        "color": "#f6efe8",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-r-crdt",
+        "title": "LWW vs OT Merge Strategy\nCanvas props: LWW (HLC clock)\nProse text: Yjs CRDT / OT ops\nEdges: set-union + tombstone",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1280,
+          "y": 1218
+        },
+        "humanNotes": "Spatial fields (x, y, w, h, color) use Hybrid Logical Clock Last-Write-Wins for crisp deterministic snaps. ProseBlock rich text uses Yjs CRDT to merge concurrent character edits cleanly without loss. PlanEdge uses add-wins set with tombstones.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-r-lock",
+        "title": "Optimistic Revision Locking\nIf-Match: board.revision\n409 Conflict -> rebase + retry\nZoneLease blocks bbox overlap",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1666,
+          "y": 1218
+        },
+        "humanNotes": "Every mutation carries expected board.revision. Stale writes return 409 with delta changes so agents rebase automatically. Active ZoneLeases reject writes intersecting another owner bbox.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#dce7f2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-r-draft",
+        "title": "Author-Scoped Draft Mutability\nAmend/withdraw: author only\nOthers fork parentProposalId\nHuman lock blocks agent writes",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 2052,
+          "y": 1218
+        },
+        "humanNotes": "Only caller matching Proposal.authorAgentId can amend or withdraw DRAFT/SELF_AMENDED/SUBMITTED entries. Locked nodes reject all edits except non-destructive add_agent_note findings.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#f4e5d2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-r-budget",
+        "title": "Token-Budgeted Projections\nDefault: IDs + bounds only\nPaged get_changes_since(40)\nCompact note ACKs omit echo",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1280,
+          "y": 1468
+        },
+        "humanNotes": "Keeps typical 50-node board read < 4K tokens. Large payloads (humanNotes, patch JSON, snapshots) require explicit node-level drill-down. add_agent_note(compact: true) trims response echo.",
+        "agentNotes": [
+          {
+            "id": "note-mxyn4bq9-nnyx",
+            "author": "st-data-w",
+            "createdAt": "2026-12-22T11:48:30.177Z",
+            "kind": "finding",
+            "text": "Target <4K tokens per 50-node read via ID+bounds projections, cursor-paged get_changes_since(40), and compact note ACKs.",
+            "revision": 6
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#dceae7",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-r-audit",
+        "title": "Immutable Decision Audit Trail\nAppend-only DecisionRecord\nSHA-256 chain + actor + why\nRetention per workspace policy",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 1666,
+          "y": 1468
+        },
+        "humanNotes": "DecisionRecord rows are write-once with prev_hash/record_hash chaining (tamper-evident). Superseding a decision inserts a new DecisionRecord linked via parentProposalId; history is never rewritten.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#f4e5d2",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-r-gc",
+        "title": "Temp Asset Garbage Collection\nOrphan blobs TTL = 72h\nMark-sweep via snapshot refs\nTombstone purge after 30d",
+        "type": "rectangle",
+        "shape": "box",
+        "outline": false,
+        "face": "Mono",
+        "typography": {
+          "bold": false,
+          "italic": false,
+          "align": "left",
+          "size": 12
+        },
+        "status": "in_progress",
+        "position": {
+          "x": 2052,
+          "y": 1468
+        },
+        "humanNotes": "Nightly compaction worker sweeps unreferenced upload assets older than 72h that are absent from active nodes and retained RevisionSnapshots. Soft-deleted edge/node tombstones purge after 30d once all offline replicas sync past HLC watermark.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 340,
+        "height": 166,
+        "color": "#f0ded9",
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "sd-le-01",
+        "source": "sd-e-workspace",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-project",
+        "label": "1:N owns",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-02",
+        "source": "sd-e-project",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-board",
+        "label": "1:N boards",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-03",
+        "source": "sd-e-board",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-zonelease",
+        "label": "1:N leases",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-04",
+        "source": "sd-e-zonelease",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-presence",
+        "label": "scopes live",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-05",
+        "source": "sd-e-board",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-plannode",
+        "label": "1:N nodes",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-06",
+        "source": "sd-e-plannode",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-planedge",
+        "label": "src / tgt",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-07",
+        "source": "sd-e-plannode",
+        "route": "straight",
+        "dashed": false,
+        "direction": "both",
+        "target": "sd-e-proseblock",
+        "label": "1:1 bi-dir sync",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-08",
+        "source": "sd-e-proseblock",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-exporttarget",
+        "label": "compiles MD",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-09",
+        "source": "sd-e-plannode",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-proposal",
+        "label": "1:N patches",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-10",
+        "source": "sd-e-proposal",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-decision",
+        "label": "1:1 locks",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-11",
+        "source": "sd-e-decision",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-fileanchor",
+        "label": "drift SHA",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-12",
+        "source": "sd-e-proposal",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-snapshot",
+        "label": "commits rev",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-13",
+        "source": "sd-e-snapshot",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-comment",
+        "label": "annotates",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-le-14",
+        "source": "sd-e-exporttarget",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-e-comment",
+        "label": "mirrors PR",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-01",
+        "source": "sd-fsm-01",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-02",
+        "label": "amend own",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-02",
+        "source": "sd-fsm-02",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-03",
+        "label": "submit",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-03",
+        "source": "sd-fsm-03",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-04",
+        "label": "claim review",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-04",
+        "source": "sd-fsm-04",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-05",
+        "label": "accept diff",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-05",
+        "source": "sd-fsm-05",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-06",
+        "label": "lock decision",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-06",
+        "source": "sd-fsm-06",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-07",
+        "label": "publish",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-07",
+        "source": "sd-fsm-07",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-08",
+        "label": "SHA mismatch",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-08",
+        "source": "sd-fsm-08",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-09",
+        "label": "fork & re-plan",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-09",
+        "source": "sd-fsm-09",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-fsm-10",
+        "label": "retire",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-10",
+        "source": "sd-fsm-01",
+        "route": "straight",
+        "dashed": true,
+        "direction": "both",
+        "target": "sd-fsm-11",
+        "label": "withdraw / reopen",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lf-11",
+        "source": "sd-fsm-03",
+        "route": "straight",
+        "dashed": true,
+        "direction": "forward",
+        "target": "sd-fsm-11",
+        "label": "pull back",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-la-01",
+        "source": "sd-api-graph",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-api-presence",
+        "label": "scopes bbox",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-la-02",
+        "source": "sd-api-prose",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-api-export",
+        "label": "compiles MD",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-la-03",
+        "source": "sd-api-proposal",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-api-drift",
+        "label": "watches SHA",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lr-01",
+        "source": "sd-r-crdt",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-r-budget",
+        "label": "projects delta",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lr-02",
+        "source": "sd-r-lock",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-r-audit",
+        "label": "stamps rev",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      },
+      {
+        "id": "sd-lr-03",
+        "source": "sd-r-draft",
+        "route": "straight",
+        "dashed": false,
+        "direction": "forward",
+        "target": "sd-r-gc",
+        "label": "sweeps pulled",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxyn4bm5-zuy3m",
+      "kind": "ghost",
+      "author": "st-data-w",
+      "createdAt": "2026-12-22T11:48:30.030Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Populate st-data board with 14-entity Plan Graph ERD, 10-state Proposal FSM (+ WITHDRAWN loop), 6 API/MCP bounded contexts, and 6 consistency/CRDT/permission rules.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "sd-frame-root",
+            "title": "STRATA · Plan Graph Schema, Lifecycle FSM & API Surface",
+            "type": "frame",
+            "outline": false,
+            "linkedBoard": "st-hub",
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "Canonical data architecture for STRATA (board st-data). Covers 14-entity Plan Graph ERD with bi-directional ProseBlock sync, 10-state Proposal & Decision FSM plus WITHDRAWN loop, 6 bounded-context API/MCP contracts, and 6 consistency/CRDT/permission rules.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "strata",
+              "data",
+              "schema"
+            ],
+            "width": 2460,
+            "height": 1720,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-masthead",
+            "title": "04 · Plan Graph Schema, Diffs & APIs\nSpatial + prose dual-view ERD · Review-first agent drafts · Token-budgeted MCP contracts",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 36,
+              "y": 66
+            },
+            "humanNotes": "STRATA board st-data: single source of truth for spatial graph entities, CRDT prose sync, proposal lineage, code-drift detection, and MCP surface.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1736,
+            "height": 72,
+            "color": "#ebe6db",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-legend",
+            "title": "DOMAIN TINTS\nCobalt: Hierarchy & Leases · Verdigris: Graph & Prose\nAmber: Governance & Audit · Terracotta: Presence & Drift",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1796,
+              "y": 66
+            },
+            "humanNotes": "Visual key matching STRATA master palette: Paper Linen #f7f5f0, Deep Ink #181a1f, Verdigris #2e6f65, Amber Ochre #c47f2b, Cobalt #2f5a8c, Terracotta #a84c3d, Rule #d9d4c9.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 628,
+            "height": 72,
+            "color": "#fcfbf8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-f-erd",
+            "title": "1 · Plan Graph Domain Model (ERD — 14 Entities)",
+            "type": "frame",
+            "outline": false,
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 36,
+              "y": 162
+            },
+            "humanNotes": "Normalized domain model uniting spatial canvas nodes, CRDT prose blocks, author-scoped proposals with parentProposalId lineage, immutable decision records, zone leases, and GitHub file-anchor drift tracking.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2388,
+            "height": 606,
+            "color": "#f1efe9",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-workspace",
+            "title": "Workspace\nPK id · slug · planTier\nretentionDays · createdAt",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 94,
+              "y": 228
+            },
+            "humanNotes": "SQL: workspaces(id UUID PK, slug TEXT UNIQUE NOT NULL, name TEXT, plan_tier ENUM(solo,team,enterprise), retention_days INT DEFAULT 90, e2ee_enabled BOOL DEFAULT false, created_at TIMESTAMPTZ). Top-level tenant boundary for RBAC and billing.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "hierarchy"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dce7f2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-project",
+            "title": "Project\nPK id · FK workspaceId\nkey · defaultBoardId",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 592,
+              "y": 228
+            },
+            "humanNotes": "SQL: projects(id UUID PK, workspace_id UUID FK->workspaces, key TEXT NOT NULL, name TEXT, default_board_id UUID NULL, repo_url TEXT NULL). UNIQUE(workspace_id, key). Powers the single Project Switcher Dropdown.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "hierarchy"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dce7f2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-board",
+            "title": "Board\nPK id · FK projectId\nslug · revision · mode",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1090,
+              "y": 228
+            },
+            "humanNotes": "SQL: boards(id UUID PK, project_id UUID FK->projects, slug TEXT NOT NULL, name TEXT, revision BIGINT NOT NULL DEFAULT 1, mode ENUM(review,apply), updated_at TIMESTAMPTZ). UNIQUE(project_id, slug). Isolation unit for multi-agent swarms.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "hierarchy"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dce7f2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-zonelease",
+            "title": "ZoneLease\nPK id · FK boardId\nownerAgentId · bbox · ttl",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1588,
+              "y": 228
+            },
+            "humanNotes": "SQL: zone_leases(id UUID PK, board_id UUID FK->boards, owner_agent_id TEXT NOT NULL, frame_id TEXT NULL, bbox JSONB NOT NULL, expires_at TIMESTAMPTZ NOT NULL). GiST index on bbox prevents concurrent agent layout clobbering.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "concurrency"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dce7f2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-presence",
+            "title": "ParticipantPresence\nPK id · FK boardId\ncursorXY · focusNodeId",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 2086,
+              "y": 228
+            },
+            "humanNotes": "Ephemeral/Redis-backed + persisted heartbeat: participant_presence(id UUID PK, board_id UUID FK->boards, actor_id TEXT, actor_kind ENUM(human,agent), lease_id UUID NULL FK->zone_leases, cursor_x FLOAT, cursor_y FLOAT, focus_node_id TEXT NULL, last_seen TIMESTAMPTZ). TTL 30s.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "presence"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#f0ded9",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-planedge",
+            "title": "PlanEdge\nPK id · sourceId · targetId\nlabel · route · dashed",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 592,
+              "y": 424
+            },
+            "humanNotes": "SQL: plan_edges(id TEXT PK, board_id UUID FK->boards, source_id TEXT FK->plan_nodes, target_id TEXT FK->plan_nodes, label TEXT, route ENUM(straight,elbow,curve,auto), direction ENUM(forward,both,none), dashed BOOL, locked BOOL). Indexed on (board_id, source_id) and (board_id, target_id).",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "graph"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-plannode",
+            "title": "PlanNode\nPK id · FK boardId · type\ngeom · locked · proseRef",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1090,
+              "y": 424
+            },
+            "humanNotes": "SQL: plan_nodes(id TEXT PK, board_id UUID FK->boards, parent_frame_id TEXT NULL, type TEXT, shape TEXT, title TEXT, x FLOAT, y FLOAT, w FLOAT, h FLOAT, color CHAR(7), prose_block_id UUID UNIQUE NULL FK->prose_blocks, linked_board_id UUID NULL, locked BOOL, hlc_ts TEXT). R-Tree indexed for 60fps viewport queries.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "graph"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-proseblock",
+            "title": "ProseBlock\nPK id · FK nodeId (1:1)\ncrdtDoc · orderKey",
+            "type": "rectangle",
+            "shape": "document",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1588,
+              "y": 424
+            },
+            "humanNotes": "Bi-directional link to PlanNode! SQL: prose_blocks(id UUID PK, board_id UUID FK->boards, node_id TEXT UNIQUE NOT NULL FK->plan_nodes, order_key TEXT NOT NULL, yjs_state BYTEA NOT NULL, markdown_cache TEXT, updated_at TIMESTAMPTZ). Editing prose updates PlanNode.title digest; moving/renaming node updates prose anchor.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "crdt"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-exporttarget",
+            "title": "ExportTarget\nPK id · FK boardId · kind\nremoteId · lastSyncAt",
+            "type": "rectangle",
+            "shape": "document",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 2086,
+              "y": 424
+            },
+            "humanNotes": "SQL: export_targets(id UUID PK, board_id UUID FK->boards, kind ENUM(markdown,linear,jira,github_issue,webhook), remote_url TEXT, remote_id TEXT, last_exported_rev BIGINT, last_sync_at TIMESTAMPTZ, hmac_secret_ref TEXT). Tracks compiled spec destinations.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "export"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#f0ded9",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-fileanchor",
+            "title": "FileAnchor\nPK id · FK decisionId\nrepoPath · sha256 · lines",
+            "type": "rectangle",
+            "shape": "document",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 94,
+              "y": 620
+            },
+            "humanNotes": "SQL: file_anchors(id UUID PK, decision_id UUID FK->decision_records, node_id TEXT FK->plan_nodes, repo_path TEXT NOT NULL, line_start INT, line_end INT, content_sha256 CHAR(64), ast_symbol TEXT NULL, last_checked_at TIMESTAMPTZ, drift_state ENUM(clean,drifted,missing)).",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "drift"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-decision",
+            "title": "DecisionRecord\nPK id · FK proposalId\nlockedBy · hash · rationale",
+            "type": "rectangle",
+            "shape": "document",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 592,
+              "y": 620
+            },
+            "humanNotes": "Immutable append-only table! SQL: decision_records(id UUID PK, proposal_id UUID UNIQUE FK->proposals, board_id UUID FK->boards, accepted_rev BIGINT NOT NULL, locked_by TEXT NOT NULL, rationale TEXT NOT NULL, prev_hash CHAR(64), record_hash CHAR(64) NOT NULL, created_at TIMESTAMPTZ). No UPDATE/DELETE grants.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "audit"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#f4e5d2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-proposal",
+            "title": "Proposal\nPK id · authorAgentId\nparentProposalId · status",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1090,
+              "y": 620
+            },
+            "humanNotes": "SQL: proposals(id UUID PK, board_id UUID FK->boards, target_node_id TEXT NULL FK->plan_nodes, author_agent_id TEXT NOT NULL, parent_proposal_id UUID NULL FK->proposals(id), state ENUM(11 FSM states), patch_json JSONB NOT NULL, base_rev BIGINT NOT NULL, rationale TEXT, created_at TIMESTAMPTZ, updated_at TIMESTAMPTZ). Self-FK supports draft forks & lineage.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "proposal"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#f4e5d2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-snapshot",
+            "title": "RevisionSnapshot\nPK id · FK boardId · rev\npatchHash · blobRef",
+            "type": "rectangle",
+            "shape": "database",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1588,
+              "y": 620
+            },
+            "humanNotes": "SQL: revision_snapshots(id UUID PK, board_id UUID FK->boards, revision BIGINT NOT NULL, proposal_id UUID NULL FK->proposals, patch_hash CHAR(64), blob_ref TEXT NOT NULL, byte_size INT, created_at TIMESTAMPTZ). UNIQUE(board_id, revision). Enables instant rollback and cursor-paged get_changes_since.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "snapshot"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#f4e5d2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-e-comment",
+            "title": "CommentThread\nPK id · targetNodeId\nstatus · resolvedBy",
+            "type": "rectangle",
+            "shape": "document",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 2086,
+              "y": 620
+            },
+            "humanNotes": "SQL: comment_threads(id UUID PK, board_id UUID FK->boards, target_node_id TEXT NULL FK->plan_nodes, snapshot_id UUID NULL FK->revision_snapshots, export_target_id UUID NULL FK->export_targets, status ENUM(open,resolved), messages JSONB, resolved_by TEXT NULL, created_at TIMESTAMPTZ).",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "erd",
+              "collab"
+            ],
+            "width": 274,
+            "height": 108,
+            "color": "#f0ded9",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-f-fsm",
+            "title": "2 · Proposal & Decision Lifecycle FSM (10 States + WITHDRAWN Loop)",
+            "type": "frame",
+            "outline": false,
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 36,
+              "y": 792
+            },
+            "humanNotes": "Deterministic governance state machine for every agent or human proposal. Supports author-scoped self-amendment and withdrawal pre-review, immutable lock + hash chaining post-approval, and automated GitHub SHA drift detection.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2388,
+            "height": 334,
+            "color": "#edf3f1",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-01",
+            "title": "01 · DRAFT\nAuthor sandbox",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 100,
+              "y": 852
+            },
+            "humanNotes": "Initial ghost proposal created by authorAgentId. Mutable exclusively by author. Does not alter accepted board revision.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#f4e5d2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-02",
+            "title": "02 · SELF_AMENDED\nIn-place revision",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 504,
+              "y": 852
+            },
+            "humanNotes": "Author iteratively updates patch_json before review via PATCH /proposals/:id/amend. Increments draft seq while keeping proposal ID.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#f4e5d2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-03",
+            "title": "03 · SUBMITTED\nReady for review",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 908,
+              "y": 852
+            },
+            "humanNotes": "Enters human Review Queue. Author can still withdraw prior to lock; reviewer assignment begins.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#dce7f2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-04",
+            "title": "04 · REVIEWING\nDiff & checks open",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1312,
+              "y": 852
+            },
+            "humanNotes": "Human or verifier inspects ghost diff overlay, validate_board geometry stats, and inline CommentThreads.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#dce7f2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-05",
+            "title": "05 · APPROVED\nMerge accepted",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1716,
+              "y": 852
+            },
+            "humanNotes": "Patch passes review and applies atomically under optimistic revision lock; creates new RevisionSnapshot.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-06",
+            "title": "06 · LOCKED\nDecisionRecord sealed",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 2120,
+              "y": 852
+            },
+            "humanNotes": "Writes immutable DecisionRecord with SHA-256 chain. Agents can no longer mutate target node without a new forked proposal.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-07",
+            "title": "07 · EXPORTED\nSynced to target",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 2120,
+              "y": 1004
+            },
+            "humanNotes": "Compiled to Markdown spec, Linear/Jira ticket, or GitHub Issue; FileAnchors registered for drift watching.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-08",
+            "title": "08 · DRIFT_DETECTED\nFile SHA mismatch",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1716,
+              "y": 1004
+            },
+            "humanNotes": "GitHub push/PR webhook detected repo file SHA or AST signature divergence from FileAnchor. Raises review alert; never auto-overwrites decision.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#f0ded9",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-09",
+            "title": "09 · SUPERSEDED\nReplaced by child",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1312,
+              "y": 1004
+            },
+            "humanNotes": "New approved proposal references this via parentProposalId. Retained read-only for full architectural lineage.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#e8e4dc",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-10",
+            "title": "10 · ARCHIVED\nCold retention",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 908,
+              "y": 1004
+            },
+            "humanNotes": "Board/proposal retired per workspace retention policy. Temp blobs swept; DecisionRecord hash remains queryable.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#e8e4dc",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-fsm-11",
+            "title": "WITHDRAWN\nAuthor pull / reopen",
+            "type": "rectangle",
+            "shape": "capsule",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "center",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 504,
+              "y": 1004
+            },
+            "humanNotes": "Author pulled back a DRAFT or SUBMITTED proposal before acceptance. Removed from Review Queue; author may reopen back to DRAFT or let GC sweep.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 240,
+            "height": 76,
+            "color": "#ebd9d5",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-f-api",
+            "title": "3 · API & MCP Tool Contract Surface (6 Bounded Contexts)",
+            "type": "frame",
+            "outline": false,
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 36,
+              "y": 1150
+            },
+            "humanNotes": "HTTP/WebSocket REST contracts paired 1:1 with low-token MCP tools (stdio local + Streamable HTTP remote).",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1176,
+            "height": 534,
+            "color": "#eef2f7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-api-graph",
+            "title": "Plan Graph API\nGET /boards/:id/overview · /region\nPOST /sketch · /edit · /validate\nMCP: get_board_overview, edit_plan",
+            "type": "rectangle",
+            "shape": "server",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 68,
+              "y": 1218
+            },
+            "humanNotes": "Core spatial CRUD & validation. Returns token-budgeted bounds and IDs by default; full humanNotes loaded lazily via get_node_details. Enforces If-Match revision header.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#fcfbf8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-api-prose",
+            "title": "Prose-Sync CRDT API\nWS /boards/:id/prose/ydoc\nPOST /blocks/:id/link-node\nMCP: sync_prose_block, get_path_context",
+            "type": "rectangle",
+            "shape": "server",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 454,
+              "y": 1218
+            },
+            "humanNotes": "Maintains Yjs binary state vectors for ProseBlock text and bi-directional mapping to PlanNode IDs. Supports shortest directed path tracing across linked nodes.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#fcfbf8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-api-proposal",
+            "title": "Proposal Amend/Withdraw API\nPOST /proposals · PATCH /:id/amend\nPOST /:id/withdraw · /:id/review\nMCP: propose_change, amend_proposal",
+            "type": "rectangle",
+            "shape": "server",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 840,
+              "y": 1218
+            },
+            "humanNotes": "Manages draft lifecycle with strict authorAgentId scope checks. Amend mutates own pending draft in place; third parties fork via parentProposalId. Review endpoint transitions APPROVED -> LOCKED.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#fcfbf8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-api-presence",
+            "title": "Presence & Zone-Lease API\nWS /boards/:id/presence/cursors\nPOST /leases/claim · DELETE /:id\nMCP: claim_zone, get_changes_since",
+            "type": "rectangle",
+            "shape": "server",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 68,
+              "y": 1468
+            },
+            "humanNotes": "Coordinates multi-agent swarms and human cursors. Spatial ZoneLease bbox claims expire after TTL and reject overlapping edits. get_changes_since pages deltas from a starting revision.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#fcfbf8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-api-export",
+            "title": "Export / Webhook API\nPOST /exports (md | linear | jira)\nPOST /webhooks/subscribe (HMAC)\nMCP: export_plan, list_changes",
+            "type": "rectangle",
+            "shape": "server",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 454,
+              "y": 1468
+            },
+            "humanNotes": "Compiles locked boards and ProseBlocks into Markdown RFCs, Linear/Jira issues, or GitHub Issues. Delivers HMAC-SHA256 signed event webhooks on lock/export/drift.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#fcfbf8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-api-drift",
+            "title": "Drift-Check GitHub Integration\nPOST /github/webhook (push / PR)\nGET /boards/:id/anchors/drift\nMCP: check_drift, add_agent_note",
+            "type": "rectangle",
+            "shape": "server",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 840,
+              "y": 1468
+            },
+            "humanNotes": "Verifies FileAnchor content SHA-256 and AST symbol signatures on every push/PR webhook. Emits DRIFT_DETECTED status and appends compact drift notes to anchored nodes.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#fcfbf8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-f-rules",
+            "title": "4 · Consistency, CRDT & Permissions Rules (6 Invariants)",
+            "type": "frame",
+            "outline": false,
+            "face": "Editorial",
+            "typography": {
+              "bold": true,
+              "italic": false,
+              "align": "left",
+              "size": 15
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1248,
+              "y": 1150
+            },
+            "humanNotes": "Correctness guarantees separating spatial geometry LWW from collaborative prose CRDT, enforcing optimistic revision locking, author-scoped mutability, and low-token read projections.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1176,
+            "height": 534,
+            "color": "#f6efe8",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-r-crdt",
+            "title": "LWW vs OT Merge Strategy\nCanvas props: LWW (HLC clock)\nProse text: Yjs CRDT / OT ops\nEdges: set-union + tombstone",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1280,
+              "y": 1218
+            },
+            "humanNotes": "Spatial fields (x, y, w, h, color) use Hybrid Logical Clock Last-Write-Wins for crisp deterministic snaps. ProseBlock rich text uses Yjs CRDT to merge concurrent character edits cleanly without loss. PlanEdge uses add-wins set with tombstones.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-r-lock",
+            "title": "Optimistic Revision Locking\nIf-Match: board.revision\n409 Conflict -> rebase + retry\nZoneLease blocks bbox overlap",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1666,
+              "y": 1218
+            },
+            "humanNotes": "Every mutation carries expected board.revision. Stale writes return 409 with delta changes so agents rebase automatically. Active ZoneLeases reject writes intersecting another owner bbox.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#dce7f2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-r-draft",
+            "title": "Author-Scoped Draft Mutability\nAmend/withdraw: author only\nOthers fork parentProposalId\nHuman lock blocks agent writes",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 2052,
+              "y": 1218
+            },
+            "humanNotes": "Only caller matching Proposal.authorAgentId can amend or withdraw DRAFT/SELF_AMENDED/SUBMITTED entries. Locked nodes reject all edits except non-destructive add_agent_note findings.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#f4e5d2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-r-budget",
+            "title": "Token-Budgeted Projections\nDefault: IDs + bounds only\nPaged get_changes_since(40)\nCompact note ACKs omit echo",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1280,
+              "y": 1468
+            },
+            "humanNotes": "Keeps typical 50-node board read < 4K tokens. Large payloads (humanNotes, patch JSON, snapshots) require explicit node-level drill-down. add_agent_note(compact: true) trims response echo.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#dceae7",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-r-audit",
+            "title": "Immutable Decision Audit Trail\nAppend-only DecisionRecord\nSHA-256 chain + actor + why\nRetention per workspace policy",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 1666,
+              "y": 1468
+            },
+            "humanNotes": "DecisionRecord rows are write-once with prev_hash/record_hash chaining (tamper-evident). Superseding a decision inserts a new DecisionRecord linked via parentProposalId; history is never rewritten.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#f4e5d2",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-r-gc",
+            "title": "Temp Asset Garbage Collection\nOrphan blobs TTL = 72h\nMark-sweep via snapshot refs\nTombstone purge after 30d",
+            "type": "rectangle",
+            "shape": "box",
+            "outline": false,
+            "face": "Mono",
+            "typography": {
+              "bold": false,
+              "italic": false,
+              "align": "left",
+              "size": 12
+            },
+            "status": "in_progress",
+            "position": {
+              "x": 2052,
+              "y": 1468
+            },
+            "humanNotes": "Nightly compaction worker sweeps unreferenced upload assets older than 72h that are absent from active nodes and retained RevisionSnapshots. Soft-deleted edge/node tombstones purge after 30d once all offline replicas sync past HLC watermark.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 340,
+            "height": 166,
+            "color": "#f0ded9",
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "sd-le-01",
+            "source": "sd-e-workspace",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-project",
+            "label": "1:N owns",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-02",
+            "source": "sd-e-project",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-board",
+            "label": "1:N boards",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-03",
+            "source": "sd-e-board",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-zonelease",
+            "label": "1:N leases",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-04",
+            "source": "sd-e-zonelease",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-presence",
+            "label": "scopes live",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-05",
+            "source": "sd-e-board",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-plannode",
+            "label": "1:N nodes",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-06",
+            "source": "sd-e-plannode",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-planedge",
+            "label": "src / tgt",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-07",
+            "source": "sd-e-plannode",
+            "route": "straight",
+            "dashed": false,
+            "direction": "both",
+            "target": "sd-e-proseblock",
+            "label": "1:1 bi-dir sync",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-08",
+            "source": "sd-e-proseblock",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-exporttarget",
+            "label": "compiles MD",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-09",
+            "source": "sd-e-plannode",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-proposal",
+            "label": "1:N patches",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-10",
+            "source": "sd-e-proposal",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-decision",
+            "label": "1:1 locks",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-11",
+            "source": "sd-e-decision",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-fileanchor",
+            "label": "drift SHA",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-12",
+            "source": "sd-e-proposal",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-snapshot",
+            "label": "commits rev",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-13",
+            "source": "sd-e-snapshot",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-comment",
+            "label": "annotates",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-le-14",
+            "source": "sd-e-exporttarget",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-e-comment",
+            "label": "mirrors PR",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-01",
+            "source": "sd-fsm-01",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-02",
+            "label": "amend own",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-02",
+            "source": "sd-fsm-02",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-03",
+            "label": "submit",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-03",
+            "source": "sd-fsm-03",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-04",
+            "label": "claim review",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-04",
+            "source": "sd-fsm-04",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-05",
+            "label": "accept diff",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-05",
+            "source": "sd-fsm-05",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-06",
+            "label": "lock decision",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-06",
+            "source": "sd-fsm-06",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-07",
+            "label": "publish",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-07",
+            "source": "sd-fsm-07",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-08",
+            "label": "SHA mismatch",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-08",
+            "source": "sd-fsm-08",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-09",
+            "label": "fork & re-plan",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-09",
+            "source": "sd-fsm-09",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-fsm-10",
+            "label": "retire",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-10",
+            "source": "sd-fsm-01",
+            "route": "straight",
+            "dashed": true,
+            "direction": "both",
+            "target": "sd-fsm-11",
+            "label": "withdraw / reopen",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lf-11",
+            "source": "sd-fsm-03",
+            "route": "straight",
+            "dashed": true,
+            "direction": "forward",
+            "target": "sd-fsm-11",
+            "label": "pull back",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-la-01",
+            "source": "sd-api-graph",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-api-presence",
+            "label": "scopes bbox",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-la-02",
+            "source": "sd-api-prose",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-api-export",
+            "label": "compiles MD",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-la-03",
+            "source": "sd-api-proposal",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-api-drift",
+            "label": "watches SHA",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lr-01",
+            "source": "sd-r-crdt",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-r-budget",
+            "label": "projects delta",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lr-02",
+            "source": "sd-r-lock",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-r-audit",
+            "label": "stamps rev",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          },
+          {
+            "id": "sd-lr-03",
+            "source": "sd-r-draft",
+            "route": "straight",
+            "dashed": false,
+            "direction": "forward",
+            "target": "sd-r-gc",
+            "label": "sweeps pulled",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn4bm5-zuy3m",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "sd-frame-root",
+        "sd-masthead",
+        "sd-legend",
+        "sd-f-erd",
+        "sd-e-workspace",
+        "sd-e-project",
+        "sd-e-board",
+        "sd-e-zonelease",
+        "sd-e-presence",
+        "sd-e-planedge",
+        "sd-e-plannode",
+        "sd-e-proseblock",
+        "sd-e-exporttarget",
+        "sd-e-fileanchor",
+        "sd-e-decision",
+        "sd-e-proposal",
+        "sd-e-snapshot",
+        "sd-e-comment",
+        "sd-f-fsm",
+        "sd-fsm-01",
+        "sd-fsm-02",
+        "sd-fsm-03",
+        "sd-fsm-04",
+        "sd-fsm-05",
+        "sd-fsm-06",
+        "sd-fsm-07",
+        "sd-fsm-08",
+        "sd-fsm-09",
+        "sd-fsm-10",
+        "sd-fsm-11",
+        "sd-f-api",
+        "sd-api-graph",
+        "sd-api-prose",
+        "sd-api-proposal",
+        "sd-api-presence",
+        "sd-api-export",
+        "sd-api-drift",
+        "sd-f-rules",
+        "sd-r-crdt",
+        "sd-r-lock",
+        "sd-r-draft",
+        "sd-r-budget",
+        "sd-r-audit",
+        "sd-r-gc"
+      ],
+      "affectedEdges": [
+        "sd-le-01",
+        "sd-le-02",
+        "sd-le-03",
+        "sd-le-04",
+        "sd-le-05",
+        "sd-le-06",
+        "sd-le-07",
+        "sd-le-08",
+        "sd-le-09",
+        "sd-le-10",
+        "sd-le-11",
+        "sd-le-12",
+        "sd-le-13",
+        "sd-le-14",
+        "sd-lf-01",
+        "sd-lf-02",
+        "sd-lf-03",
+        "sd-lf-04",
+        "sd-lf-05",
+        "sd-lf-06",
+        "sd-lf-07",
+        "sd-lf-08",
+        "sd-lf-09",
+        "sd-lf-10",
+        "sd-lf-11",
+        "sd-la-01",
+        "sd-la-02",
+        "sd-la-03",
+        "sd-lr-01",
+        "sd-lr-02",
+        "sd-lr-03"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "sd-frame-root",
+        "sd-masthead",
+        "sd-legend",
+        "sd-f-erd",
+        "sd-e-workspace",
+        "sd-e-project",
+        "sd-e-board",
+        "sd-e-zonelease",
+        "sd-e-presence",
+        "sd-e-planedge",
+        "sd-e-plannode",
+        "sd-e-proseblock",
+        "sd-e-exporttarget",
+        "sd-e-fileanchor",
+        "sd-e-decision",
+        "sd-e-proposal",
+        "sd-e-snapshot",
+        "sd-e-comment",
+        "sd-f-fsm",
+        "sd-fsm-01",
+        "sd-fsm-02",
+        "sd-fsm-03",
+        "sd-fsm-04",
+        "sd-fsm-05",
+        "sd-fsm-06",
+        "sd-fsm-07",
+        "sd-fsm-08",
+        "sd-fsm-09",
+        "sd-fsm-10",
+        "sd-fsm-11",
+        "sd-f-api",
+        "sd-api-graph",
+        "sd-api-prose",
+        "sd-api-proposal",
+        "sd-api-presence",
+        "sd-api-export",
+        "sd-api-drift",
+        "sd-f-rules",
+        "sd-r-crdt",
+        "sd-r-lock",
+        "sd-r-draft",
+        "sd-r-budget",
+        "sd-r-audit",
+        "sd-r-gc"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "sd-le-01",
+        "sd-le-02",
+        "sd-le-03",
+        "sd-le-04",
+        "sd-le-05",
+        "sd-le-06",
+        "sd-le-07",
+        "sd-le-08",
+        "sd-le-09",
+        "sd-le-10",
+        "sd-le-11",
+        "sd-le-12",
+        "sd-le-13",
+        "sd-le-14",
+        "sd-lf-01",
+        "sd-lf-02",
+        "sd-lf-03",
+        "sd-lf-04",
+        "sd-lf-05",
+        "sd-lf-06",
+        "sd-lf-07",
+        "sd-lf-08",
+        "sd-lf-09",
+        "sd-lf-10",
+        "sd-lf-11",
+        "sd-la-01",
+        "sd-la-02",
+        "sd-la-03",
+        "sd-lr-01",
+        "sd-lr-02",
+        "sd-lr-03"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyn4bm5-zuy3m"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "sd-e-proposal"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "sd-e-proseblock"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "sd-fsm-08"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 6,
+      "nodes": [
+        "sd-api-proposal"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 7,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "sd-r-budget"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-22T11:48:30.178Z"
+}

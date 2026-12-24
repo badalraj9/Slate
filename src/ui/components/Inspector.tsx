@@ -1,3 +1,4 @@
+import {useState} from 'react';
 import {scope} from '../api';
 import { ObjectTools, EdgeTools } from './ObjectTools';
 import { useBoardActions } from '../context';
@@ -18,6 +19,9 @@ export function Inspector({ preview,board, nodeId, edgeId, onClose, openThread, 
   const { commit } = useBoardActions();
   const node = board.graph.nodes.find((n) => n.id === nodeId);
   const edge = board.graph.edges.find((e) => e.id === edgeId);
+  const [messages,tab]=useState(true);
+  const [filter,search]=useState('');
+  const inbox=!node&&!edge;
   const pending = board.changes.filter((c) => c.status === 'pending');
   const recent = (n: typeof board.graph.nodes[number]) =>
     Math.max(n.messages?.at(-1)?.revision ?? -1, (n.agentNotes.at(-1)?.revision ?? -2) + 1);
@@ -25,30 +29,34 @@ export function Inspector({ preview,board, nodeId, edgeId, onClose, openThread, 
     .sort((a,b) => Number(unread.has(b.id)) - Number(unread.has(a.id)) || recent(b) - recent(a));
 
   return (
-    <section role="dialog" className="inspector" aria-label={node || edge ? 'Details' : 'Review changes'}>
+    <section role="dialog" className={inbox?'inspector inbox':'inspector'} aria-label={node || edge ? 'Details' : 'Review changes'}>
       <div className="inspector-head">
-        <span>{node ? 'Details' : edge ? 'Connection' : 'Proposals & history'}</span>
+        <span>{node ? 'Details' : edge ? 'Connection' : messages?'Messages':'Review'}</span>
         <button type="button" className="icon-btn" onClick={onClose} aria-label="Close">
           ×
         </button>
       </div>
 
-      <div className="inspector-scroll">
-        {!!threads.length && <section className="inspect-section thread-list">
-          <span className="field-label">Conversations</span>
+      {inbox&&<nav><button aria-pressed={messages} onClick={()=>tab(true)}>Chats</button><button aria-pressed={!messages} onClick={()=>tab(false)}>Proposals {pending.length||''} & history</button></nav>}
+      {inbox&&messages&&<input type="search" placeholder="Search conversations" aria-label="Search conversations" value={filter} onChange={e=>search(e.target.value)}/>}
+      <div className="inspector-scroll" key={String(messages)}>
+        {inbox&&messages&&!threads.length&&<p>Select an object and click its chat bubble to start a conversation.</p>}
+        {messages&&!!threads.length && <section className="inspect-section thread-list">
+
           {threads.map(n => {
             const mine = n.messages?.at(-1);
             const last = mine && mine.revision === recent(n) ? mine : n.agentNotes.at(-1);
+            if(!(n.title+' '+(last?.text??'')).toLowerCase().includes(filter.toLowerCase()))return null;
+            const author=last&&'author' in last?String(last.author):'You';
             return <button key={n.id} className={unread.has(n.id) ? 'unread' : ''} onClick={()=>openThread(n.id)}>
-              <span>{unread.has(n.id) && '● '}{n.title}</span>
-              <small>{last && 'author' in last ? String(last.author) : 'You'} · {last?.text}</small>
+              <i>{author.slice(0,1).toUpperCase()}</i><span><b>{n.title.split('\n')[0]}</b><small>{author} · {last?.text}</small></span>
             </button>;
           })}
         </section>}
         {node && <button className="btn" onClick={()=>openThread(node.id)}>Discuss this item</button>}
         {node && <ObjectTools node={node} graph={board.graph}/>}
         {edge && <EdgeTools edge={edge}/>}
-        {!edge && <Feedback key={node?.id ?? 'review'} board={board} node={node}/>}
+        {!edge && (!inbox||!messages) && <Feedback key={node?.id ?? 'review'} board={board} node={node}/>}
         {node && (
           <>
             <section className="inspect-section">
@@ -256,7 +264,7 @@ export function Inspector({ preview,board, nodeId, edgeId, onClose, openThread, 
           </>
         )}
 
-        {!node && !edge && (
+        {inbox && !messages && (
           <>
             {pending.map((change) => (
               <section key={change.changeId} className="inspect-section change-card">

@@ -1,0 +1,37 @@
+[
+  ["open_board", { "id": "st-hub" }],
+  ["list_boards", {}],
+  ["board_context", {}],
+  ["validate_board", { "limit": 10 }],
+  ["list_changes", {}],
+
+  ["open_board", { "id": "st-vision" }],
+  ["board_context", {}],
+  ["validate_board", { "limit": 10 }],
+  ["list_changes", {}],
+
+  ["open_board", { "id": "st-ui" }],
+  ["board_context", {}],
+  ["validate_board", { "limit": 10 }],
+  ["list_changes", {}],
+
+  ["open_board", { "id": "st-ux" }],
+  ["board_context", {}],
+  ["validate_board", { "limit": 10 }],
+  ["list_changes", {}],
+
+  ["open_board", { "id": "st-data" }],
+  ["board_context", {}],
+  ["validate_board", { "limit": 10 }],
+  ["list_changes", {}],
+
+  ["open_board", { "id": "st-infra" }],
+  ["board_context", {}],
+  ["validate_board", { "limit": 10 }],
+  ["list_changes", {}],
+
+  ["open_board", { "id": "st-ops" }],
+  ["board_context", {}],
+  ["validate_board", { "limit": 10 }],
+  ["list_changes", {}]
+]

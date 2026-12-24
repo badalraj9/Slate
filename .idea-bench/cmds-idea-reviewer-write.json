@@ -1,0 +1,127 @@
+[
+  [
+    "sketch_plan",
+    {
+      "rationale": "Add Band 4 Independent Reviewer Audit & Verdict strip (rev-frame + 4 verdict cards + 3 straight horizontal links) on KINETIC idea/default board.",
+      "items": [
+        {
+          "id": "rev-frame",
+          "type": "frame",
+          "outline": true,
+          "color": "#1a1d24",
+          "x": 40,
+          "y": 1480,
+          "width": 2360,
+          "height": 340,
+          "title": "06 · Independent Reviewer Audit & Verdict  (author: idea-reviewer)"
+        },
+        {
+          "id": "rev-score",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#3b6e61",
+          "x": 72,
+          "y": 1556,
+          "width": 540,
+          "height": 220,
+          "title": "VERDICT · CONDITIONAL PASS (8.3 / 10)\nBaseline rev 21: 46 nodes · 23 edges · 6 frames · 11 notes\nvalidate: broken 0 · overlaps 0 · contain 0 · textFit 0\nAssets: 4/4 JPEG SHA-256 OK · mojibake 0 · 6/6 authors\nFlags: 6 est. label overlaps · 0 cross-lane links"
+        },
+        {
+          "id": "rev-strengths",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#25528a",
+          "x": 652,
+          "y": 1556,
+          "width": 540,
+          "height": 220,
+          "title": "TOP 3 STRENGTHS\n1. Cohesive visual system: 4/4 crisp plates on exact\n   Stone/Graphite/Cobalt/Copper/Sage design palette\n2. Real concurrency rigor: conflict-lab 409, delta,\n   staleMs < deadline & author-scoped draft safety\n3. Clean geometry: 0 overlaps, 0 textFitRisks, 0 moji"
+        },
+        {
+          "id": "rev-gaps",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#b86b43",
+          "x": 1232,
+          "y": 1556,
+          "width": 540,
+          "height": 220,
+          "title": "TOP 3 REAL GAPS CAUGHT\n1. <400ms P95 has 0ms slack (180+140+80ms): omits\n   WAN RTT, LLM TTFT & JSON decode; fights rk-lat\n2. Arch drift: plate 03 shows CRDT + '+ADD/DIFF' bug;\n   Lanes B/C/E use single-writer CAS + lease (SPOF)\n3. Voice privacy: RAM buf skips cloud ASR egress/consent"
+        },
+        {
+          "id": "rev-next",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#1a1d24",
+          "x": 1812,
+          "y": 1556,
+          "width": 540,
+          "height": 220,
+          "title": "ORDERED NEXT BUILD STEPS (1 -> 2 -> 3)\n1. Split SLA: <200ms ink · <450ms partial ghost ·\n   <900ms P95 validated diff + WAN/TTFT benchmarks\n2. Align state & UI: pick CAS vs CRDT, add mobile\n   offline sync, fix plate 03 badges & link Lanes A-E\n3. Voice guardrails: mute pill, PII redaction, local ASR"
+        }
+      ],
+      "links": [
+        {
+          "source": "rev-score",
+          "target": "rev-strengths",
+          "label": "wins",
+          "route": "straight"
+        },
+        {
+          "source": "rev-strengths",
+          "target": "rev-gaps",
+          "label": "gaps",
+          "route": "straight"
+        },
+        {
+          "source": "rev-gaps",
+          "target": "rev-next",
+          "label": "next",
+          "route": "straight"
+        }
+      ]
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "arch-02",
+      "kind": "question",
+      "compact": true,
+      "text": "Reviewer audit: <180ms streaming target (40ms VAD + 110ms partial ASR + 30ms debounce) omits WebRTC WAN RTT (40–90ms), TLS handshake & keyframe vision upload. Also, where is the Local-First ASR/LLM path promised on idea-thesis?"
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "data-01",
+      "kind": "warning",
+      "compact": true,
+      "text": "Reviewer audit: 30s RAM ring buffer only protects KINETIC storage — it does not cover raw audio egress to cloud ASR/LLM vendors, third-party retention, NDA/PII redaction, or multi-speaker consent. Plate 04 also lacks a visible mic/mute/redaction indicator."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "ops-kpi-1",
+      "kind": "warning",
+      "compact": true,
+      "text": "Reviewer audit: 180ms ASR + 140ms LLM + 80ms layout/SSE = 400ms P95 leaves ZERO headroom for WAN jitter, cold LLM TTFT (>250ms), or JSON decode retries. Split into 3 honest SLAs: <200ms local ink, <450ms partial ghost, <900ms P95 validated multi-node diff."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "rk-halluc",
+      "kind": "finding",
+      "compact": true,
+      "text": "Reviewer audit: Ghost diffs stop silent overwrites but not review fatigue from noisy speech generating excess speculative drafts (needs confidence gating + rate limits). Also flagged drift in plate 03: '+ ADD | Defer Auto-Export' shows 'DIFF' badge and cites CRDT instead of CAS+lease."
+    }
+  ],
+  [
+    "validate_board",
+    {
+      "limit": 10
+    }
+  ]
+]

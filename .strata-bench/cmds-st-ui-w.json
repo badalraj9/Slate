@@ -1,0 +1,758 @@
+[
+  [
+    "propose_change",
+    {
+      "rationale": "Build STRATA st-ui Design System, Dropdown Navigator & Plan Canvas UI Spec under su-frame-root with top gallery reserved for 4 UI mockups (x:60..2380, y:120..560).",
+      "patch": {
+        "upsertNodes": [
+          {
+            "id": "su-frame-root",
+            "title": "STRATA · 02 · UI Mockups & Plan Canvas System",
+            "type": "frame",
+            "status": "in_progress",
+            "position": { "x": 0, "y": 0 },
+            "width": 2460,
+            "height": 1640,
+            "color": "#f7f5f0",
+            "linkedBoard": "st-hub",
+            "humanNotes": "Owner board for STRATA visual design system, dropdown navigator, spatial canvas primitives, breakpoints, shortcuts, and motion language.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-masthead",
+            "title": "STRATA — Design System, Dropdown Navigator & Plan Canvas UI",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 60, "y": 42 },
+            "width": 1760,
+            "height": 72,
+            "color": "#fcfbf8",
+            "face": "editorial",
+            "annotation": "Warm Paper Linen #f7f5f0 · Hairline #d9d4c9 · Sharp 4px elevation · Verdigris #2e6f65",
+            "humanNotes": "Top editorial masthead for the UI system board.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-back-hub",
+            "title": "← Return to Master Hub (st-hub)",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1880, "y": 42 },
+            "width": 500,
+            "height": 72,
+            "color": "#2e6f65",
+            "linkedBoard": "st-hub",
+            "annotation": "Live portal back to STRATA Master Hub",
+            "humanNotes": "Cross-board portal link back to st-hub.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-gal-header",
+            "title": "00 · UI Mockup Gallery — Canvas · Split Composer · Decision Review · Mobile PWA",
+            "type": "text",
+            "status": "done",
+            "position": { "x": 60, "y": 124 },
+            "width": 1100,
+            "height": 42,
+            "color": "#3a3f47",
+            "typography": { "bold": true, "italic": false, "align": "left", "size": 15 },
+            "humanNotes": "Gallery strip header holding y:120..560 for the 4 mockups.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-cap-canvas",
+            "title": "01 · Spatial Canvas & Switcher Dropdown (SVG 1440×810)",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 60, "y": 498 },
+            "width": 556,
+            "height": 54,
+            "color": "#fcfbf8",
+            "typography": { "bold": true, "italic": false, "align": "center", "size": 13 },
+            "humanNotes": "Caption for ui-canvas.svg mockup.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-cap-composer",
+            "title": "02 · Split Prose-to-Canvas Composer (JPG 1344×756)",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 648, "y": 498 },
+            "width": 556,
+            "height": 54,
+            "color": "#fcfbf8",
+            "typography": { "bold": true, "italic": false, "align": "center", "size": 13 },
+            "humanNotes": "Caption for ui-composer.jpg mockup.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-cap-review",
+            "title": "03 · Decision Review & Diff Mode (JPG 1344×756)",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1236, "y": 498 },
+            "width": 556,
+            "height": 54,
+            "color": "#fcfbf8",
+            "typography": { "bold": true, "italic": false, "align": "center", "size": 13 },
+            "humanNotes": "Caption for ui-review.jpg mockup.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-cap-mobile",
+            "title": "04 · Mobile PWA Companion (SVG 1440×810)",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1824, "y": 498 },
+            "width": 556,
+            "height": 54,
+            "color": "#fcfbf8",
+            "typography": { "bold": true, "italic": false, "align": "center", "size": 13 },
+            "humanNotes": "Caption for ui-mobile.svg mockup.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+
+          {
+            "id": "su-f-tokens",
+            "title": "01 · Layout & Surface Tokens",
+            "type": "frame",
+            "status": "done",
+            "position": { "x": 60, "y": 620 },
+            "width": 1120,
+            "height": 450,
+            "color": "#fcfbf8",
+            "humanNotes": "Core tactile paper-linen surface tokens and spatial grid rules.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-tok-paper",
+            "title": "Paper Linen · #f7f5f0",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 88, "y": 678 },
+            "width": 336,
+            "height": 152,
+            "color": "#f7f5f0",
+            "annotation": "Primary canvas ground. Low-glare matte surface for long sessions.",
+            "humanNotes": "Canvas base background token.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-tok-elev",
+            "title": "Elevated Card · #fcfbf8",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 452, "y": 678 },
+            "width": 336,
+            "height": 152,
+            "color": "#fcfbf8",
+            "annotation": "Sharp 4px radius, crisp topbar and panel cards over linen ground.",
+            "humanNotes": "Elevated surface token.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-tok-grid",
+            "title": "Dot Grid · 24px Pitch",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 816, "y": 678 },
+            "width": 336,
+            "height": 152,
+            "color": "#ebe7dd",
+            "annotation": "1.15px #cfc9bc dots guide spatial snap without visual noise.",
+            "humanNotes": "Background dot grid spec.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-tok-rule",
+            "title": "Hairline Rule · 1px #d9d4c9",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 88, "y": 878 },
+            "width": 336,
+            "height": 152,
+            "color": "#d9d4c9",
+            "annotation": "Crisp 1px borders for cards, split dividers, dropdowns and rails.",
+            "humanNotes": "Structural border token.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-tok-accent",
+            "title": "Semantic Accent Tokens",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 452, "y": 878 },
+            "width": 336,
+            "height": 152,
+            "color": "#2e6f65",
+            "annotation": "Verdigris Add · Amber #c47f2b Conflict · Cobalt #2f5a8c Focus · Terra #a84c3d Remove",
+            "humanNotes": "Restrained semantic status palette.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-tok-elevate",
+            "title": "Tactile Elevation & Type",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 816, "y": 878 },
+            "width": 336,
+            "height": 152,
+            "color": "#f4f1ea",
+            "annotation": "Shadow 0 2px 6px rgba(24,26,31,.05) · Serif + Grotesk + Tabular Mono",
+            "humanNotes": "Depth and typographic pairing rules.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+
+          {
+            "id": "su-f-comp",
+            "title": "02 · Core Planning Components (8 Primitives)",
+            "type": "frame",
+            "status": "done",
+            "position": { "x": 1220, "y": 620 },
+            "width": 1180,
+            "height": 450,
+            "color": "#fcfbf8",
+            "humanNotes": "Eight foundational UI primitives composing STRATA planning views.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-switcher",
+            "title": "Project / Board Switcher",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1244, "y": 678 },
+            "width": 268,
+            "height": 152,
+            "color": "#2e6f65",
+            "annotation": "Single dropdown navigator with live agent dots & Cmd+K jump.",
+            "humanNotes": "Replaces nested folder sidebars.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-split",
+            "title": "Outline-to-Canvas Split",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1532, "y": 678 },
+            "width": 268,
+            "height": 152,
+            "color": "#2f5a8c",
+            "annotation": "42/58 Yjs prose pane synced bidirectionally with canvas nodes.",
+            "humanNotes": "Core dual-representation composer.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-ghost",
+            "title": "Ghost Proposal Diff",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1820, "y": 678 },
+            "width": 268,
+            "height": 152,
+            "color": "#eff6f4",
+            "outline": true,
+            "annotation": "1.5px dashed Verdigris overlay with +ADD / -REMOVE pill.",
+            "humanNotes": "Review-first agent proposal card.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-chip",
+            "title": "Decision Chip",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 2108, "y": 678 },
+            "width": 268,
+            "height": 152,
+            "color": "#c47f2b",
+            "annotation": "Compact ADR status tag: Locked, Accepted, Conflict, Deferred.",
+            "humanNotes": "Architectural decision marker.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-presence",
+            "title": "Agent Presence Pill",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1244, "y": 878 },
+            "width": 268,
+            "height": 152,
+            "color": "#e7f0ee",
+            "annotation": "Live author dot + active TTL zone lease status in header.",
+            "humanNotes": "Multi-agent awareness indicator.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-edge",
+            "title": "Dependency Edge Label",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1532, "y": 878 },
+            "width": 268,
+            "height": 152,
+            "color": "#3a3f47",
+            "annotation": "Tabular mono pill centered on clean orthogonal elbow routes.",
+            "humanNotes": "Labeled relationship semantics.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-focus",
+            "title": "Focus Ring",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1820, "y": 878 },
+            "width": 268,
+            "height": 152,
+            "color": "#e8eff7",
+            "annotation": "4px soft teal/cobalt halo guiding human and agent attention.",
+            "humanNotes": "Non-destructive pointer highlight.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-c-queue",
+            "title": "Review Queue Drawer",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 2108, "y": 878 },
+            "width": 268,
+            "height": 152,
+            "color": "#a84c3d",
+            "annotation": "Right-hand diff queue with Accept (A) / Revert (R) controls.",
+            "humanNotes": "Batch review surface for drafts.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+
+          {
+            "id": "su-f-keys",
+            "title": "03 · Responsive Breakpoints & Keyboard Shortcuts",
+            "type": "frame",
+            "status": "done",
+            "position": { "x": 60, "y": 1130 },
+            "width": 1120,
+            "height": 450,
+            "color": "#fcfbf8",
+            "humanNotes": "Adaptive viewport breakpoints and global keyboard navigation map.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-bp-matrix",
+            "title": "Responsive Breakpoints Matrix",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 88, "y": 1188 },
+            "width": 524,
+            "height": 360,
+            "color": "#f7f5f0",
+            "matrix": [
+              ["Viewport", "Layout", "Nav / Rail", "Review UI"],
+              ["≥ 1440", "Canvas + Split", "Rail + Mini", "Side Drawer"],
+              ["1024–1439", "Toggle Split", "Slim Rail", "Slide Drawer"],
+              ["768–1023", "Tab Views", "Switcher", "Bottom Sheet"],
+              ["390–767", "Mobile PWA", "4-Tab Bar", "Swipe Cards"]
+            ],
+            "humanNotes": "Responsive behavior across desktop, tablet, and mobile PWA.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-kb-matrix",
+            "title": "Keyboard Shortcuts (Global & Review)",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 636, "y": 1188 },
+            "width": 516,
+            "height": 360,
+            "color": "#f7f5f0",
+            "matrix": [
+              ["Shortcut", "Action", "Scope"],
+              ["Cmd + K", "Jump to board or node", "Global"],
+              ["Space + Drag", "Smooth canvas pan", "Canvas"],
+              ["A / R", "Accept / Revert draft", "Review"],
+              ["F", "Focus node for agent", "Selected"],
+              ["0", "Fit board in viewport", "Canvas"]
+            ],
+            "humanNotes": "Primary keyboard bindings for fast spatial review.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+
+          {
+            "id": "su-f-motion",
+            "title": "04 · Motion & Micro-Interactions (Calm Physics)",
+            "type": "frame",
+            "status": "done",
+            "position": { "x": 1220, "y": 1130 },
+            "width": 1180,
+            "height": 450,
+            "color": "#fcfbf8",
+            "humanNotes": "Restrained motion tokens honoring prefers-reduced-motion.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-m-snap",
+            "title": "Snap-to-Rail Magnetic Align",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1248, "y": 1188 },
+            "width": 548,
+            "height": 156,
+            "color": "#e7f0ee",
+            "annotation": "120ms cubic-bezier(0.2,0.8,0.2,1) · 6px magnetic pull · 24px grid lock.",
+            "humanNotes": "Tactile alignment feel when arranging sibling cards.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-m-portal",
+            "title": "Silk Cross-Board Portal Zoom",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1824, "y": 1188 },
+            "width": 548,
+            "height": 156,
+            "color": "#e8eff7",
+            "annotation": "280ms ease-out scale transition into linkedBoard without white flash.",
+            "humanNotes": "Continuity between hub portals and sub-boards.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-m-shimmer",
+            "title": "Subtle Ghost Shimmer",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1248, "y": 1384 },
+            "width": 548,
+            "height": 156,
+            "color": "#f8eee0",
+            "annotation": "2.8s calm opacity pulse (0.86–1.0) on pending dashed proposals.",
+            "humanNotes": "Quiet signal differentiating unreviewed drafts from locked graph.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          },
+          {
+            "id": "su-m-cursor",
+            "title": "Calm Live Agent Cursor",
+            "type": "rectangle",
+            "status": "done",
+            "position": { "x": 1824, "y": 1384 },
+            "width": 548,
+            "height": 156,
+            "color": "#f4f1ea",
+            "annotation": "Spring lerp (k=180, d=26) · soft label fades cleanly after 4s idle.",
+            "humanNotes": "Presence without distracting jitter.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false
+          }
+        ],
+        "upsertEdges": [
+          {
+            "id": "su-e-top",
+            "source": "su-masthead",
+            "target": "su-back-hub",
+            "label": "hub",
+            "route": "straight",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "locked": false
+          },
+          {
+            "id": "su-e-c1",
+            "source": "su-cap-canvas",
+            "target": "su-f-tokens",
+            "label": "tokens",
+            "route": "elbow",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-c2",
+            "source": "su-cap-composer",
+            "target": "su-f-tokens",
+            "label": "split",
+            "route": "elbow",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-c3",
+            "source": "su-cap-review",
+            "target": "su-f-comp",
+            "label": "review",
+            "route": "elbow",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-c4",
+            "source": "su-cap-mobile",
+            "target": "su-f-comp",
+            "label": "PWA",
+            "route": "elbow",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-tf",
+            "source": "su-f-tokens",
+            "target": "su-f-keys",
+            "label": "grid",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-cm",
+            "source": "su-f-comp",
+            "target": "su-f-motion",
+            "label": "motion",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-t1",
+            "source": "su-tok-paper",
+            "target": "su-tok-rule",
+            "label": "hairline",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-t2",
+            "source": "su-tok-elev",
+            "target": "su-tok-accent",
+            "label": "semantic",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-t3",
+            "source": "su-tok-grid",
+            "target": "su-tok-elevate",
+            "label": "depth",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-p1",
+            "source": "su-c-switcher",
+            "target": "su-c-presence",
+            "label": "lease",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-p2",
+            "source": "su-c-split",
+            "target": "su-c-edge",
+            "label": "routes",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-p3",
+            "source": "su-c-ghost",
+            "target": "su-c-focus",
+            "label": "halo",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-p4",
+            "source": "su-c-chip",
+            "target": "su-c-queue",
+            "label": "triage",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-m1",
+            "source": "su-m-snap",
+            "target": "su-m-shimmer",
+            "label": "calm",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          },
+          {
+            "id": "su-e-m2",
+            "source": "su-m-portal",
+            "target": "su-m-cursor",
+            "label": "presence",
+            "route": "straight",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "locked": false
+          }
+        ]
+      }
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-ui/ui-canvas.svg",
+      "title": "UI 01 · Spatial Canvas & Switcher Dropdown",
+      "rationale": "Import crisp 1440x810 vector mockup showing STRATA main spatial canvas, open project/board switcher dropdown, presence pills, ghost proposal, and shortcut dock.",
+      "position": { "x": 60, "y": 176 },
+      "mime": "image/svg+xml",
+      "width": 556,
+      "height": 313
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-ui/ui-composer.jpg",
+      "title": "UI 02 · Split Prose-to-Canvas Composer",
+      "rationale": "Import 16:9 generated UI mockup showing STRATA split editorial document and synchronized spatial canvas.",
+      "position": { "x": 648, "y": 176 },
+      "mime": "image/jpeg",
+      "width": 556,
+      "height": 313
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-ui/ui-review.jpg",
+      "title": "UI 03 · Decision Review & Diff Mode",
+      "rationale": "Import 16:9 generated UI mockup showing STRATA ghost proposal diffs, conflict badges, and right-hand review queue.",
+      "position": { "x": 1236, "y": 176 },
+      "mime": "image/jpeg",
+      "width": 556,
+      "height": 313
+    }
+  ],
+  [
+    "import_asset",
+    {
+      "sourcePath": "_stage-st-ui/ui-mobile.svg",
+      "title": "UI 04 · Mobile PWA Companion",
+      "rationale": "Import crisp 1440x810 vector mockup showcasing 3 mobile companion screens: board switcher, spatial focus inspector, and touch review queue.",
+      "position": { "x": 1824, "y": 176 },
+      "mime": "image/svg+xml",
+      "width": 556,
+      "height": 313
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "su-c-switcher",
+      "kind": "finding",
+      "compact": true,
+      "text": "Single-dropdown switcher eliminates nested folder trees and surfaces active agent leases directly in the board header."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "su-c-ghost",
+      "kind": "finding",
+      "compact": true,
+      "text": "Ghost proposal cards stay legible on paper linen via #eff6f4 fill + 1.5px dashed Verdigris border without harsh neon."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "su-kb-matrix",
+      "kind": "question",
+      "compact": true,
+      "text": "Confirm Cmd+K vs Ctrl+K display token adaptation per OS in the bottom shortcut dock and switcher search box."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "su-m-portal",
+      "kind": "warning",
+      "compact": true,
+      "text": "Cross-board portal zoom must degrade to an instant crossfade when prefers-reduced-motion: reduce is active."
+    }
+  ],
+  [
+    "validate_board",
+    { "limit": 10 }
+  ]
+]

@@ -1,0 +1,11 @@
+[
+  [
+    "edit_plan",
+    {
+      "revision": 10,
+      "dryRun": true,
+      "rationale": "Test review-mode guard for resizing 5 tight text/tagline nodes and widening masthead-tagline gap.",
+      "plan": "resize sv-masthead 1360 72\nmove sv-tagline -80 0\nresize sv-tagline 680 78\nresize sv-hdr-palette 920 44\nresize sv-hdr-type 920 44\nresize sv-hdr-diff 920 44\nresize sv-hdr-voice 920 44"
+    }
+  ]
+]

@@ -1,0 +1,6 @@
+[
+  [
+    "validate_board",
+    { "limit": 10 }
+  ]
+]

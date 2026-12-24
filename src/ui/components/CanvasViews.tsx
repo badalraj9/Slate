@@ -38,7 +38,7 @@ export function CanvasViews({board,previous,paths,selected,open,spotlight,focus,
     {(trail.length>1||spotlight||diff)&&<nav className="canvas-crumbs">
       {diff&&previous&&<button onClick={()=>setDiff(false)}>Changes r{previous.revision} → r{board.revision} ×</button>}
       {spotlight&&<button onClick={()=>focus(null)}>Exit focus ×</button>}
-      {trail.length>1&&trail.map(id=><button key={id} onClick={()=>fit(id)}>{byId.get(id)?.title}</button>)}
+      {trail.length>1&&trail.map(id=><button key={id} title={byId.get(id)?.title} onClick={()=>fit(id)}>{byId.get(id)?.title.split('\n')[0]}</button>)}
     </nav>}
     {exploded&&selected&&byId.has(selected)&&<Exploded graph={board.graph} id={selected} paths={paths}
       close={()=>explode(false)} jump={id=>{explode(false);fit(id)}}/>}

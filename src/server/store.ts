@@ -1,3 +1,4 @@
+import {fitLabel} from '../shared/fit';
 import { growFrames } from '../shared/creative';
 import { attachMark, scaleMarks } from '../shared/marks';
 import { place } from '../shared/layout';
@@ -60,7 +61,7 @@ export const getBoardName = () => process.env.BOARD_NAME ?? 'default';
 const clone = <T>(value: T): T => structuredClone(value);
 const mapById = <T extends { id: string }>(items: T[]) => new Map(items.map((item) => [item.id, item]));
 
-async function withLock<T>(root: string, fn: () => Promise<T>): Promise<T> {
+export async function withLock<T>(root: string, fn: () => Promise<T>): Promise<T> {
   const lockPath = boardLockFile(root);
   await mkdir(dirname(lockPath), { recursive: true });
   const token = `${process.pid}-${Date.now()}-${Math.random().toString(36).slice(2)}`;
@@ -167,12 +168,14 @@ export async function mutateBoard<T>(
   board: string,
   expectedRevision: number | undefined,
   mutator: (draft: BoardState) => T | Promise<T>,
+  allowArchived=false,
 ): Promise<{ state: BoardState; result: T }> {
   return withLock(root, async () => {
     const current = await readBoard(root, board);
     if (expectedRevision !== undefined && current.revision !== expectedRevision) {
       throw new RevisionMismatch(expectedRevision, current.revision);
     }
+    if(current.archived && !allowArchived)throw new ValidationError('Unarchive the board before editing');
     const draft = clone(current);
     const result = await mutator(draft);
     draft.revision = current.revision + 1;
@@ -868,6 +871,7 @@ export function applyUiOp(draft: BoardState, op: UiOp) {
       if (!node) throw new ValidationError('Item missing');
       const previous = { ...node };
       Object.assign(node, op.fields);
+      fitLabel(node);
       if (node.type === 'asset') scaleMarks(previous, node, graph);
       if(op.fields.width||op.fields.height||op.fields.position)growFrames(graph.nodes,new Set([node.id]));
       return;
@@ -903,6 +907,7 @@ export function applyUiOp(draft: BoardState, op: UiOp) {
       const node = graph.nodes.find((n) => n.id === op.nodeId);
       if (!node) throw new ValidationError(`Unknown node ${op.nodeId}`);
       node.title = op.title;
+      if(fitLabel(node))growFrames(graph.nodes,new Set([node.id]));
       return { nodeId: node.id };
     }
     case 'setIntent': {

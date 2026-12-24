@@ -1,0 +1,2778 @@
+{
+  "schemaVersion": 1,
+  "boardId": "st-infra",
+  "name": "st-infra",
+  "revision": 6,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "si-frame-root",
+        "title": "STRATA · Real-Time Sync Engine & Cloud Infrastructure (st-infra)",
+        "type": "frame",
+        "opacity": 1,
+        "linkedBoard": "st-hub",
+        "annotation": "Local-first spatial AI workspace: Canvas/WebGL R-Tree · Dual-Mode MCP · Yjs CRDT · Multi-AZ DR",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "Master infrastructure blueprint for STRATA. Click portal badge to return to st-hub.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2800,
+        "height": 1760,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-f-edge",
+        "title": "01 · Edge & Local-First Client Layer",
+        "type": "frame",
+        "opacity": 0.78,
+        "annotation": "Sub-30ms local writes · 60fps @ 2k nodes · offline-first",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 68
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 206,
+        "color": "#f2f5f9",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-f-core",
+        "title": "02 · Core Sync & Agent Runtime Services",
+        "type": "frame",
+        "opacity": 0.78,
+        "annotation": "Realtime fanout, MCP tools, zone leases, diff/merge, layout, drift & exports",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 368
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1840,
+        "height": 470,
+        "color": "#eff5f4",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-f-ext",
+        "title": "03 · External Integrations",
+        "type": "frame",
+        "opacity": 0.78,
+        "annotation": "Source control, trackers, alerts, SSO, observability & BYOK LLMs",
+        "status": "todo",
+        "position": {
+          "x": 1960,
+          "y": 368
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 800,
+        "height": 470,
+        "color": "#faf5ec",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-f-data",
+        "title": "04 · Storage, Events & Persistence",
+        "type": "frame",
+        "opacity": 0.78,
+        "annotation": "Dual git-friendly local format + cloud Postgres/pgvector, Redis, R2 & event log",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 944
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 256,
+        "color": "#f2f0ec",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-f-sec",
+        "title": "05 · Security, Deployment & Scale Tiers",
+        "type": "frame",
+        "opacity": 0.78,
+        "annotation": "Per-board RBAC, E2EE, upload sandbox, share links, DR & pricing tiers",
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1308
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 308,
+        "color": "#f9f1ef",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-f-legend",
+        "title": "Legend: Solid = Sync / RPC / Write · Dashed = Async Events, Telemetry & Policy · Local-Only = 0 Egress · Team Cloud = Multi-AZ DR (RPO 5m / RTO 15m) · Portal → st-hub",
+        "type": "frame",
+        "opacity": 0.92,
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1650
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2720,
+        "height": 68,
+        "color": "#f7f5f0",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-edge-crdt",
+        "title": "Prose CRDT Editor (Yjs)",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Dual-view spec ↔ canvas sync · conflict-free text",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 120
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "edge",
+          "crdt"
+        ],
+        "width": 420,
+        "height": 124,
+        "color": "#eaf0f6",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-edge-web",
+        "title": "Desktop Web App",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "React + Canvas/WebGL · Viewport R-Tree spatial index",
+        "status": "todo",
+        "position": {
+          "x": 640,
+          "y": 120
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn5dyy-75lx",
+            "author": "st-infra-w",
+            "createdAt": "2026-12-22T11:49:19.738Z",
+            "kind": "finding",
+            "text": "Viewport R-Tree spatial index culls off-screen nodes and labels so Canvas/WebGL holds 60fps at 2,000+ nodes without DOM thrash.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "edge",
+          "canvas",
+          "rtree"
+        ],
+        "width": 420,
+        "height": 124,
+        "color": "#eaf0f6",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-edge-idb",
+        "title": "Local Offline Replica",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "SQLite WASM / IndexedDB · optimistic WAL queue",
+        "status": "todo",
+        "position": {
+          "x": 1190,
+          "y": 120
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "edge",
+          "local-first"
+        ],
+        "width": 420,
+        "height": 124,
+        "color": "#eaf0f6",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-edge-waf",
+        "title": "Edge CDN / WAF",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "TLS 1.3 · rate limits · Brotli assets · DDoS shield",
+        "status": "todo",
+        "position": {
+          "x": 1740,
+          "y": 120
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "edge",
+          "security"
+        ],
+        "width": 420,
+        "height": 124,
+        "color": "#eaf0f6",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-edge-pwa",
+        "title": "Mobile PWA Companion",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Review, comment & approve ghost drafts on iOS/Android",
+        "status": "todo",
+        "position": {
+          "x": 2290,
+          "y": 120
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "edge",
+          "mobile"
+        ],
+        "width": 420,
+        "height": 124,
+        "color": "#eaf0f6",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-core-mcp",
+        "title": "Dual-Mode MCP Gateway",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Stdio local + Streamable HTTP remote · --lean flag",
+        "status": "todo",
+        "position": {
+          "x": 80,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn5dzp-vc1a",
+            "author": "st-infra-w",
+            "createdAt": "2026-12-22T11:49:19.765Z",
+            "kind": "finding",
+            "text": "Dual-mode MCP gateway runs Stdio locally for zero-latency IDE agents and Streamable HTTP remotely for team swarms, sharing one tool schema with --lean mode.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "core",
+          "mcp"
+        ],
+        "width": 480,
+        "height": 120,
+        "color": "#e6f0ee",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-core-sync",
+        "title": "WebSocket / SSE Sync Hub",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Live delta fanout · reconnect · backpressure control",
+        "status": "todo",
+        "position": {
+          "x": 720,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "core",
+          "realtime"
+        ],
+        "width": 480,
+        "height": 120,
+        "color": "#e6f0ee",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-core-lease",
+        "title": "Zone-Lease & Presence Broker",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Named leases · TTL heartbeats · .active-* files",
+        "status": "todo",
+        "position": {
+          "x": 1360,
+          "y": 424
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "core",
+          "swarm"
+        ],
+        "width": 480,
+        "height": 120,
+        "color": "#e6f0ee",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-core-diff",
+        "title": "Proposal Diff / Merge Engine",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Ghost drafts · apply / revert · snapshot rollback",
+        "status": "todo",
+        "position": {
+          "x": 80,
+          "y": 674
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "core",
+          "diff"
+        ],
+        "width": 350,
+        "height": 120,
+        "color": "#e6f0ee",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-core-layout",
+        "title": "Auto-Packer & Text-Fit",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Refine pass · R-Tree overlaps · label bounds",
+        "status": "todo",
+        "position": {
+          "x": 550,
+          "y": 674
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "core",
+          "layout"
+        ],
+        "width": 350,
+        "height": 120,
+        "color": "#e6f0ee",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-core-drift",
+        "title": "Code-Drift Watcher",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "GitHub App · AST hash · file-anchor staleness",
+        "status": "todo",
+        "position": {
+          "x": 1020,
+          "y": 674
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "core",
+          "drift"
+        ],
+        "width": 350,
+        "height": 120,
+        "color": "#e6f0ee",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-core-export",
+        "title": "Export Compiler",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Markdown · Linear · GitHub Issues bundle",
+        "status": "todo",
+        "position": {
+          "x": 1490,
+          "y": 674
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "core",
+          "export"
+        ],
+        "width": 350,
+        "height": 120,
+        "color": "#e6f0ee",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-ext-sso",
+        "title": "SSO / OIDC (WorkOS)",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "SAML · SCIM · workspace role claims",
+        "status": "todo",
+        "position": {
+          "x": 2000,
+          "y": 418
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "external",
+          "auth"
+        ],
+        "width": 310,
+        "height": 116,
+        "color": "#f7efe1",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-ext-llm",
+        "title": "LLM BYOK Router",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "User API keys · OpenAI / Anthropic / Gemini",
+        "status": "todo",
+        "position": {
+          "x": 2410,
+          "y": 418
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "external",
+          "llm"
+        ],
+        "width": 310,
+        "height": 116,
+        "color": "#f7efe1",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-ext-otel",
+        "title": "OTel + Sentry",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Traces · latency metrics · crash capture",
+        "status": "todo",
+        "position": {
+          "x": 2000,
+          "y": 558
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "external",
+          "obs"
+        ],
+        "width": 310,
+        "height": 116,
+        "color": "#f7efe1",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-ext-slack",
+        "title": "Slack / Discord Alerts",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Proposal pings · review digests · drift alerts",
+        "status": "todo",
+        "position": {
+          "x": 2410,
+          "y": 558
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "external",
+          "notify"
+        ],
+        "width": 310,
+        "height": 116,
+        "color": "#f7efe1",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-ext-linear",
+        "title": "Linear / Jira Bridge",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Bidirectional issue sync · status webhooks",
+        "status": "todo",
+        "position": {
+          "x": 2000,
+          "y": 698
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "external",
+          "pm"
+        ],
+        "width": 310,
+        "height": 116,
+        "color": "#f7efe1",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-ext-gh",
+        "title": "GitHub PR / Issue Sync",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "PR links · AST commit hooks · check runs",
+        "status": "todo",
+        "position": {
+          "x": 2410,
+          "y": 698
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "external",
+          "git"
+        ],
+        "width": 310,
+        "height": 116,
+        "color": "#f7efe1",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-data-dual",
+        "title": "Local JSON / SQLite Format",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Git-friendly board.json + SQLite index · atomic writes",
+        "status": "todo",
+        "position": {
+          "x": 80,
+          "y": 1004
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn5e0g-47sf",
+            "author": "st-infra-w",
+            "createdAt": "2026-12-22T11:49:19.792Z",
+            "kind": "finding",
+            "text": "Git-friendly board.json stays human-diffable in PRs while SQLite mirrors indexes and offline WAL writes for sub-30ms mutations and zero cloud egress.",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "storage",
+          "local"
+        ],
+        "width": 360,
+        "height": 146,
+        "color": "#eceae5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-data-pg",
+        "title": "Cloud Postgres + pgvector",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Plans, revisions, RBAC & semantic node search",
+        "status": "todo",
+        "position": {
+          "x": 536,
+          "y": 1004
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "storage",
+          "db",
+          "vector"
+        ],
+        "width": 360,
+        "height": 146,
+        "color": "#eceae5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-data-redis",
+        "title": "Redis Streams",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Ephemeral presence, cursors & lease fanout",
+        "status": "todo",
+        "position": {
+          "x": 992,
+          "y": 1004
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "storage",
+          "cache"
+        ],
+        "width": 360,
+        "height": 146,
+        "color": "#eceae5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-data-s3",
+        "title": "S3 / R2 Encrypted Assets",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Content-addressed SHA-256 blobs · SSE-KMS",
+        "status": "todo",
+        "position": {
+          "x": 1448,
+          "y": 1004
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "storage",
+          "assets"
+        ],
+        "width": 360,
+        "height": 146,
+        "color": "#eceae5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-data-bus",
+        "title": "Immutable Event Log",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "NATS / SQS · append-only audit & replay bus",
+        "status": "todo",
+        "position": {
+          "x": 1904,
+          "y": 1004
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "storage",
+          "events"
+        ],
+        "width": 360,
+        "height": 146,
+        "color": "#eceae5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-data-compact",
+        "title": "Snapshot Compaction Worker",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Periodic checkpoints · delta pruning · GC",
+        "status": "todo",
+        "position": {
+          "x": 2360,
+          "y": 1004
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "storage",
+          "worker"
+        ],
+        "width": 360,
+        "height": 146,
+        "color": "#eceae5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-sec-rbac",
+        "title": "Zero-Trust Agent Tokens",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Per-board RBAC · scoped JWT · short TTL",
+        "status": "todo",
+        "position": {
+          "x": 80,
+          "y": 1380
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "security",
+          "rbac"
+        ],
+        "width": 360,
+        "height": 184,
+        "color": "#f5e8e5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-sec-e2ee",
+        "title": "E2E Encrypted Plans",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Client-held keys · zero-knowledge cloud mode",
+        "status": "todo",
+        "position": {
+          "x": 536,
+          "y": 1380
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "security",
+          "crypto"
+        ],
+        "width": 360,
+        "height": 184,
+        "color": "#f5e8e5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-sec-sandbox",
+        "title": "Sandbox Path Isolation",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Asset upload jail · MIME check · SHA-256 verify",
+        "status": "todo",
+        "position": {
+          "x": 992,
+          "y": 1380
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "security",
+          "sandbox"
+        ],
+        "width": 360,
+        "height": 184,
+        "color": "#f5e8e5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-sec-share",
+        "title": "Signed Share Links",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Read-only HMAC URLs · expiry & instant revoke",
+        "status": "todo",
+        "position": {
+          "x": 1448,
+          "y": 1380
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "security",
+          "share"
+        ],
+        "width": 360,
+        "height": 184,
+        "color": "#f5e8e5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-sec-deploy",
+        "title": "Local-Only vs Team Cloud",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Local: 0 egress · Cloud: Multi-AZ DR (RPO 5m / RTO 15m)",
+        "status": "todo",
+        "position": {
+          "x": 1904,
+          "y": 1380
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyn5e17-sz4l",
+            "author": "st-infra-w",
+            "createdAt": "2026-12-22T11:49:19.819Z",
+            "kind": "warning",
+            "text": "Local-Only mode enforces zero external egress (BYOK optional). Team Cloud spans Multi-AZ Postgres + R2 replication targeting RPO 5m / RTO 15m with scoped per-board RBAC.",
+            "revision": 5
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "deploy",
+          "dr"
+        ],
+        "width": 360,
+        "height": 184,
+        "color": "#f5e8e5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-sec-tiers",
+        "title": "Cost & Scale Tiers",
+        "type": "rectangle",
+        "shape": "box",
+        "annotation": "Solo Free · Team · Enterprise Swarm",
+        "status": "todo",
+        "position": {
+          "x": 2360,
+          "y": 1380
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "pricing",
+          "scale"
+        ],
+        "width": 360,
+        "height": 184,
+        "color": "#f5e8e5",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "si-e-crdt-web",
+        "source": "si-edge-crdt",
+        "route": "auto",
+        "direction": "both",
+        "target": "si-edge-web",
+        "label": "Yjs",
+        "locked": false,
+        "protocol": "CRDT",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-web-idb",
+        "source": "si-edge-web",
+        "route": "auto",
+        "direction": "both",
+        "target": "si-edge-idb",
+        "label": "WAL",
+        "locked": false,
+        "protocol": "IDB",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-idb-waf",
+        "source": "si-edge-idb",
+        "route": "auto",
+        "direction": "both",
+        "target": "si-edge-waf",
+        "label": "Sync",
+        "locked": false,
+        "protocol": "WSS",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-pwa-waf",
+        "source": "si-edge-pwa",
+        "route": "auto",
+        "direction": "both",
+        "target": "si-edge-waf",
+        "label": "PWA",
+        "locked": false,
+        "protocol": "TLS",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-web-mcp",
+        "source": "si-edge-web",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-core-mcp",
+        "label": "RPC",
+        "locked": false,
+        "protocol": "MCP",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-waf-sync",
+        "source": "si-edge-waf",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-core-sync",
+        "label": "Deltas",
+        "locked": false,
+        "protocol": "SSE/WS",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-waf-lease",
+        "source": "si-edge-waf",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-core-lease",
+        "label": "Cursor",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-mcp-sync",
+        "source": "si-core-mcp",
+        "route": "auto",
+        "direction": "both",
+        "target": "si-core-sync",
+        "label": "State",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-sync-lease",
+        "source": "si-core-sync",
+        "route": "auto",
+        "direction": "both",
+        "target": "si-core-lease",
+        "label": "Lease",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-mcp-diff",
+        "source": "si-core-mcp",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-core-diff",
+        "label": "Patch",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-diff-layout",
+        "source": "si-core-diff",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-core-layout",
+        "label": "Fit",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-sync-drift",
+        "source": "si-core-sync",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-core-drift",
+        "label": "SHA",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-drift-export",
+        "source": "si-core-drift",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-core-export",
+        "label": "Spec",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-lease-sso",
+        "source": "si-core-lease",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-ext-sso",
+        "label": "OIDC",
+        "locked": false,
+        "protocol": "JWT",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-export-linear",
+        "source": "si-core-export",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-ext-linear",
+        "label": "Issues",
+        "locked": false,
+        "protocol": "REST",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-ext-sso-llm",
+        "source": "si-ext-sso",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-ext-llm",
+        "label": "Keys",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-ext-otel-slack",
+        "source": "si-ext-otel",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-ext-slack",
+        "label": "Alerts",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-ext-linear-gh",
+        "source": "si-ext-linear",
+        "route": "auto",
+        "direction": "both",
+        "target": "si-ext-gh",
+        "label": "Links",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-diff-dual",
+        "source": "si-core-diff",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-data-dual",
+        "label": "Atomic",
+        "locked": false,
+        "protocol": "FS",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-layout-pg",
+        "source": "si-core-layout",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-data-pg",
+        "label": "Embed",
+        "locked": false,
+        "protocol": "SQL",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-drift-redis",
+        "source": "si-core-drift",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-data-redis",
+        "label": "Fanout",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-export-s3",
+        "source": "si-core-export",
+        "route": "auto",
+        "direction": "forward",
+        "target": "si-data-s3",
+        "label": "Blob",
+        "locked": false,
+        "protocol": "S3",
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-ext-gh-bus",
+        "source": "si-ext-gh",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-data-bus",
+        "label": "Hooks",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-bus-compact",
+        "source": "si-data-bus",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-data-compact",
+        "label": "Replay",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-dual-rbac",
+        "source": "si-data-dual",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-sec-rbac",
+        "label": "Scope",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-pg-e2ee",
+        "source": "si-data-pg",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-sec-e2ee",
+        "label": "KMS",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-redis-sandbox",
+        "source": "si-data-redis",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-sec-sandbox",
+        "label": "Gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-s3-share",
+        "source": "si-data-s3",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-sec-share",
+        "label": "HMAC",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-bus-deploy",
+        "source": "si-data-bus",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-sec-deploy",
+        "label": "DR",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      },
+      {
+        "id": "si-e-compact-tiers",
+        "source": "si-data-compact",
+        "route": "auto",
+        "dashed": true,
+        "direction": "forward",
+        "target": "si-sec-tiers",
+        "label": "Quota",
+        "locked": false,
+        "pendingChangeId": "chg-mxyn5dxs-q0agy",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxyn5dxs-q0agy",
+      "kind": "ghost",
+      "author": "st-infra-w",
+      "createdAt": "2026-12-22T11:49:19.696Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Create STRATA cloud infrastructure & real-time sync blueprint (st-infra): 6 frames + 30 service/integration/storage/security cards, 30 routed edges, live portal link to st-hub.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "si-frame-root",
+            "title": "STRATA · Real-Time Sync Engine & Cloud Infrastructure (st-infra)",
+            "type": "frame",
+            "opacity": 1,
+            "linkedBoard": "st-hub",
+            "annotation": "Local-first spatial AI workspace: Canvas/WebGL R-Tree · Dual-Mode MCP · Yjs CRDT · Multi-AZ DR",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "Master infrastructure blueprint for STRATA. Click portal badge to return to st-hub.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2800,
+            "height": 1760,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-f-edge",
+            "title": "01 · Edge & Local-First Client Layer",
+            "type": "frame",
+            "opacity": 0.78,
+            "annotation": "Sub-30ms local writes · 60fps @ 2k nodes · offline-first",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 68
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 206,
+            "color": "#f2f5f9",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-f-core",
+            "title": "02 · Core Sync & Agent Runtime Services",
+            "type": "frame",
+            "opacity": 0.78,
+            "annotation": "Realtime fanout, MCP tools, zone leases, diff/merge, layout, drift & exports",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 368
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1840,
+            "height": 470,
+            "color": "#eff5f4",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-f-ext",
+            "title": "03 · External Integrations",
+            "type": "frame",
+            "opacity": 0.78,
+            "annotation": "Source control, trackers, alerts, SSO, observability & BYOK LLMs",
+            "status": "todo",
+            "position": {
+              "x": 1960,
+              "y": 368
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 800,
+            "height": 470,
+            "color": "#faf5ec",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-f-data",
+            "title": "04 · Storage, Events & Persistence",
+            "type": "frame",
+            "opacity": 0.78,
+            "annotation": "Dual git-friendly local format + cloud Postgres/pgvector, Redis, R2 & event log",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 944
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 256,
+            "color": "#f2f0ec",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-f-sec",
+            "title": "05 · Security, Deployment & Scale Tiers",
+            "type": "frame",
+            "opacity": 0.78,
+            "annotation": "Per-board RBAC, E2EE, upload sandbox, share links, DR & pricing tiers",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1308
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 308,
+            "color": "#f9f1ef",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-f-legend",
+            "title": "Legend: Solid = Sync / RPC / Write · Dashed = Async Events, Telemetry & Policy · Local-Only = 0 Egress · Team Cloud = Multi-AZ DR (RPO 5m / RTO 15m) · Portal → st-hub",
+            "type": "frame",
+            "opacity": 0.92,
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1650
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2720,
+            "height": 68,
+            "color": "#f7f5f0",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-edge-crdt",
+            "title": "Prose CRDT Editor (Yjs)",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Dual-view spec ↔ canvas sync · conflict-free text",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 120
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "edge",
+              "crdt"
+            ],
+            "width": 420,
+            "height": 124,
+            "color": "#eaf0f6",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-edge-web",
+            "title": "Desktop Web App",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "React + Canvas/WebGL · Viewport R-Tree spatial index",
+            "status": "todo",
+            "position": {
+              "x": 640,
+              "y": 120
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "edge",
+              "canvas",
+              "rtree"
+            ],
+            "width": 420,
+            "height": 124,
+            "color": "#eaf0f6",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-edge-idb",
+            "title": "Local Offline Replica",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "SQLite WASM / IndexedDB · optimistic WAL queue",
+            "status": "todo",
+            "position": {
+              "x": 1190,
+              "y": 120
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "edge",
+              "local-first"
+            ],
+            "width": 420,
+            "height": 124,
+            "color": "#eaf0f6",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-edge-waf",
+            "title": "Edge CDN / WAF",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "TLS 1.3 · rate limits · Brotli assets · DDoS shield",
+            "status": "todo",
+            "position": {
+              "x": 1740,
+              "y": 120
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "edge",
+              "security"
+            ],
+            "width": 420,
+            "height": 124,
+            "color": "#eaf0f6",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-edge-pwa",
+            "title": "Mobile PWA Companion",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Review, comment & approve ghost drafts on iOS/Android",
+            "status": "todo",
+            "position": {
+              "x": 2290,
+              "y": 120
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "edge",
+              "mobile"
+            ],
+            "width": 420,
+            "height": 124,
+            "color": "#eaf0f6",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-core-mcp",
+            "title": "Dual-Mode MCP Gateway",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Stdio local + Streamable HTTP remote · --lean flag",
+            "status": "todo",
+            "position": {
+              "x": 80,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "core",
+              "mcp"
+            ],
+            "width": 480,
+            "height": 120,
+            "color": "#e6f0ee",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-core-sync",
+            "title": "WebSocket / SSE Sync Hub",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Live delta fanout · reconnect · backpressure control",
+            "status": "todo",
+            "position": {
+              "x": 720,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "core",
+              "realtime"
+            ],
+            "width": 480,
+            "height": 120,
+            "color": "#e6f0ee",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-core-lease",
+            "title": "Zone-Lease & Presence Broker",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Named leases · TTL heartbeats · .active-* files",
+            "status": "todo",
+            "position": {
+              "x": 1360,
+              "y": 424
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "core",
+              "swarm"
+            ],
+            "width": 480,
+            "height": 120,
+            "color": "#e6f0ee",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-core-diff",
+            "title": "Proposal Diff / Merge Engine",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Ghost drafts · apply / revert · snapshot rollback",
+            "status": "todo",
+            "position": {
+              "x": 80,
+              "y": 674
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "core",
+              "diff"
+            ],
+            "width": 350,
+            "height": 120,
+            "color": "#e6f0ee",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-core-layout",
+            "title": "Auto-Packer & Text-Fit",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Refine pass · R-Tree overlaps · label bounds",
+            "status": "todo",
+            "position": {
+              "x": 550,
+              "y": 674
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "core",
+              "layout"
+            ],
+            "width": 350,
+            "height": 120,
+            "color": "#e6f0ee",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-core-drift",
+            "title": "Code-Drift Watcher",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "GitHub App · AST hash · file-anchor staleness",
+            "status": "todo",
+            "position": {
+              "x": 1020,
+              "y": 674
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "core",
+              "drift"
+            ],
+            "width": 350,
+            "height": 120,
+            "color": "#e6f0ee",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-core-export",
+            "title": "Export Compiler",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Markdown · Linear · GitHub Issues bundle",
+            "status": "todo",
+            "position": {
+              "x": 1490,
+              "y": 674
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "core",
+              "export"
+            ],
+            "width": 350,
+            "height": 120,
+            "color": "#e6f0ee",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-ext-sso",
+            "title": "SSO / OIDC (WorkOS)",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "SAML · SCIM · workspace role claims",
+            "status": "todo",
+            "position": {
+              "x": 2000,
+              "y": 418
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "external",
+              "auth"
+            ],
+            "width": 310,
+            "height": 116,
+            "color": "#f7efe1",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-ext-llm",
+            "title": "LLM BYOK Router",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "User API keys · OpenAI / Anthropic / Gemini",
+            "status": "todo",
+            "position": {
+              "x": 2410,
+              "y": 418
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "external",
+              "llm"
+            ],
+            "width": 310,
+            "height": 116,
+            "color": "#f7efe1",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-ext-otel",
+            "title": "OTel + Sentry",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Traces · latency metrics · crash capture",
+            "status": "todo",
+            "position": {
+              "x": 2000,
+              "y": 558
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "external",
+              "obs"
+            ],
+            "width": 310,
+            "height": 116,
+            "color": "#f7efe1",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-ext-slack",
+            "title": "Slack / Discord Alerts",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Proposal pings · review digests · drift alerts",
+            "status": "todo",
+            "position": {
+              "x": 2410,
+              "y": 558
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "external",
+              "notify"
+            ],
+            "width": 310,
+            "height": 116,
+            "color": "#f7efe1",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-ext-linear",
+            "title": "Linear / Jira Bridge",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Bidirectional issue sync · status webhooks",
+            "status": "todo",
+            "position": {
+              "x": 2000,
+              "y": 698
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "external",
+              "pm"
+            ],
+            "width": 310,
+            "height": 116,
+            "color": "#f7efe1",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-ext-gh",
+            "title": "GitHub PR / Issue Sync",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "PR links · AST commit hooks · check runs",
+            "status": "todo",
+            "position": {
+              "x": 2410,
+              "y": 698
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "external",
+              "git"
+            ],
+            "width": 310,
+            "height": 116,
+            "color": "#f7efe1",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-data-dual",
+            "title": "Local JSON / SQLite Format",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Git-friendly board.json + SQLite index · atomic writes",
+            "status": "todo",
+            "position": {
+              "x": 80,
+              "y": 1004
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "storage",
+              "local"
+            ],
+            "width": 360,
+            "height": 146,
+            "color": "#eceae5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-data-pg",
+            "title": "Cloud Postgres + pgvector",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Plans, revisions, RBAC & semantic node search",
+            "status": "todo",
+            "position": {
+              "x": 536,
+              "y": 1004
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "storage",
+              "db",
+              "vector"
+            ],
+            "width": 360,
+            "height": 146,
+            "color": "#eceae5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-data-redis",
+            "title": "Redis Streams",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Ephemeral presence, cursors & lease fanout",
+            "status": "todo",
+            "position": {
+              "x": 992,
+              "y": 1004
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "storage",
+              "cache"
+            ],
+            "width": 360,
+            "height": 146,
+            "color": "#eceae5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-data-s3",
+            "title": "S3 / R2 Encrypted Assets",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Content-addressed SHA-256 blobs · SSE-KMS",
+            "status": "todo",
+            "position": {
+              "x": 1448,
+              "y": 1004
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "storage",
+              "assets"
+            ],
+            "width": 360,
+            "height": 146,
+            "color": "#eceae5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-data-bus",
+            "title": "Immutable Event Log",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "NATS / SQS · append-only audit & replay bus",
+            "status": "todo",
+            "position": {
+              "x": 1904,
+              "y": 1004
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "storage",
+              "events"
+            ],
+            "width": 360,
+            "height": 146,
+            "color": "#eceae5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-data-compact",
+            "title": "Snapshot Compaction Worker",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Periodic checkpoints · delta pruning · GC",
+            "status": "todo",
+            "position": {
+              "x": 2360,
+              "y": 1004
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "storage",
+              "worker"
+            ],
+            "width": 360,
+            "height": 146,
+            "color": "#eceae5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-sec-rbac",
+            "title": "Zero-Trust Agent Tokens",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Per-board RBAC · scoped JWT · short TTL",
+            "status": "todo",
+            "position": {
+              "x": 80,
+              "y": 1380
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "security",
+              "rbac"
+            ],
+            "width": 360,
+            "height": 184,
+            "color": "#f5e8e5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-sec-e2ee",
+            "title": "E2E Encrypted Plans",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Client-held keys · zero-knowledge cloud mode",
+            "status": "todo",
+            "position": {
+              "x": 536,
+              "y": 1380
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "security",
+              "crypto"
+            ],
+            "width": 360,
+            "height": 184,
+            "color": "#f5e8e5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-sec-sandbox",
+            "title": "Sandbox Path Isolation",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Asset upload jail · MIME check · SHA-256 verify",
+            "status": "todo",
+            "position": {
+              "x": 992,
+              "y": 1380
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "security",
+              "sandbox"
+            ],
+            "width": 360,
+            "height": 184,
+            "color": "#f5e8e5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-sec-share",
+            "title": "Signed Share Links",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Read-only HMAC URLs · expiry & instant revoke",
+            "status": "todo",
+            "position": {
+              "x": 1448,
+              "y": 1380
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "security",
+              "share"
+            ],
+            "width": 360,
+            "height": 184,
+            "color": "#f5e8e5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-sec-deploy",
+            "title": "Local-Only vs Team Cloud",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Local: 0 egress · Cloud: Multi-AZ DR (RPO 5m / RTO 15m)",
+            "status": "todo",
+            "position": {
+              "x": 1904,
+              "y": 1380
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "deploy",
+              "dr"
+            ],
+            "width": 360,
+            "height": 184,
+            "color": "#f5e8e5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-sec-tiers",
+            "title": "Cost & Scale Tiers",
+            "type": "rectangle",
+            "shape": "box",
+            "annotation": "Solo Free · Team · Enterprise Swarm",
+            "status": "todo",
+            "position": {
+              "x": 2360,
+              "y": 1380
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "pricing",
+              "scale"
+            ],
+            "width": 360,
+            "height": 184,
+            "color": "#f5e8e5",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "si-e-crdt-web",
+            "source": "si-edge-crdt",
+            "route": "auto",
+            "direction": "both",
+            "target": "si-edge-web",
+            "label": "Yjs",
+            "locked": false,
+            "protocol": "CRDT",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-web-idb",
+            "source": "si-edge-web",
+            "route": "auto",
+            "direction": "both",
+            "target": "si-edge-idb",
+            "label": "WAL",
+            "locked": false,
+            "protocol": "IDB",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-idb-waf",
+            "source": "si-edge-idb",
+            "route": "auto",
+            "direction": "both",
+            "target": "si-edge-waf",
+            "label": "Sync",
+            "locked": false,
+            "protocol": "WSS",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-pwa-waf",
+            "source": "si-edge-pwa",
+            "route": "auto",
+            "direction": "both",
+            "target": "si-edge-waf",
+            "label": "PWA",
+            "locked": false,
+            "protocol": "TLS",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-web-mcp",
+            "source": "si-edge-web",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-core-mcp",
+            "label": "RPC",
+            "locked": false,
+            "protocol": "MCP",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-waf-sync",
+            "source": "si-edge-waf",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-core-sync",
+            "label": "Deltas",
+            "locked": false,
+            "protocol": "SSE/WS",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-waf-lease",
+            "source": "si-edge-waf",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-core-lease",
+            "label": "Cursor",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-mcp-sync",
+            "source": "si-core-mcp",
+            "route": "auto",
+            "direction": "both",
+            "target": "si-core-sync",
+            "label": "State",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-sync-lease",
+            "source": "si-core-sync",
+            "route": "auto",
+            "direction": "both",
+            "target": "si-core-lease",
+            "label": "Lease",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-mcp-diff",
+            "source": "si-core-mcp",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-core-diff",
+            "label": "Patch",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-diff-layout",
+            "source": "si-core-diff",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-core-layout",
+            "label": "Fit",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-sync-drift",
+            "source": "si-core-sync",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-core-drift",
+            "label": "SHA",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-drift-export",
+            "source": "si-core-drift",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-core-export",
+            "label": "Spec",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-lease-sso",
+            "source": "si-core-lease",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-ext-sso",
+            "label": "OIDC",
+            "locked": false,
+            "protocol": "JWT",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-export-linear",
+            "source": "si-core-export",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-ext-linear",
+            "label": "Issues",
+            "locked": false,
+            "protocol": "REST",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-ext-sso-llm",
+            "source": "si-ext-sso",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-ext-llm",
+            "label": "Keys",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-ext-otel-slack",
+            "source": "si-ext-otel",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-ext-slack",
+            "label": "Alerts",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-ext-linear-gh",
+            "source": "si-ext-linear",
+            "route": "auto",
+            "direction": "both",
+            "target": "si-ext-gh",
+            "label": "Links",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-diff-dual",
+            "source": "si-core-diff",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-data-dual",
+            "label": "Atomic",
+            "locked": false,
+            "protocol": "FS",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-layout-pg",
+            "source": "si-core-layout",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-data-pg",
+            "label": "Embed",
+            "locked": false,
+            "protocol": "SQL",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-drift-redis",
+            "source": "si-core-drift",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-data-redis",
+            "label": "Fanout",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-export-s3",
+            "source": "si-core-export",
+            "route": "auto",
+            "direction": "forward",
+            "target": "si-data-s3",
+            "label": "Blob",
+            "locked": false,
+            "protocol": "S3",
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-ext-gh-bus",
+            "source": "si-ext-gh",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-data-bus",
+            "label": "Hooks",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-bus-compact",
+            "source": "si-data-bus",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-data-compact",
+            "label": "Replay",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-dual-rbac",
+            "source": "si-data-dual",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-sec-rbac",
+            "label": "Scope",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-pg-e2ee",
+            "source": "si-data-pg",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-sec-e2ee",
+            "label": "KMS",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-redis-sandbox",
+            "source": "si-data-redis",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-sec-sandbox",
+            "label": "Gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-s3-share",
+            "source": "si-data-s3",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-sec-share",
+            "label": "HMAC",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-bus-deploy",
+            "source": "si-data-bus",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-sec-deploy",
+            "label": "DR",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          },
+          {
+            "id": "si-e-compact-tiers",
+            "source": "si-data-compact",
+            "route": "auto",
+            "dashed": true,
+            "direction": "forward",
+            "target": "si-sec-tiers",
+            "label": "Quota",
+            "locked": false,
+            "pendingChangeId": "chg-mxyn5dxs-q0agy",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "si-frame-root",
+        "si-f-edge",
+        "si-f-core",
+        "si-f-ext",
+        "si-f-data",
+        "si-f-sec",
+        "si-f-legend",
+        "si-edge-crdt",
+        "si-edge-web",
+        "si-edge-idb",
+        "si-edge-waf",
+        "si-edge-pwa",
+        "si-core-mcp",
+        "si-core-sync",
+        "si-core-lease",
+        "si-core-diff",
+        "si-core-layout",
+        "si-core-drift",
+        "si-core-export",
+        "si-ext-sso",
+        "si-ext-llm",
+        "si-ext-otel",
+        "si-ext-slack",
+        "si-ext-linear",
+        "si-ext-gh",
+        "si-data-dual",
+        "si-data-pg",
+        "si-data-redis",
+        "si-data-s3",
+        "si-data-bus",
+        "si-data-compact",
+        "si-sec-rbac",
+        "si-sec-e2ee",
+        "si-sec-sandbox",
+        "si-sec-share",
+        "si-sec-deploy",
+        "si-sec-tiers"
+      ],
+      "affectedEdges": [
+        "si-e-crdt-web",
+        "si-e-web-idb",
+        "si-e-idb-waf",
+        "si-e-pwa-waf",
+        "si-e-web-mcp",
+        "si-e-waf-sync",
+        "si-e-waf-lease",
+        "si-e-mcp-sync",
+        "si-e-sync-lease",
+        "si-e-mcp-diff",
+        "si-e-diff-layout",
+        "si-e-sync-drift",
+        "si-e-drift-export",
+        "si-e-lease-sso",
+        "si-e-export-linear",
+        "si-e-ext-sso-llm",
+        "si-e-ext-otel-slack",
+        "si-e-ext-linear-gh",
+        "si-e-diff-dual",
+        "si-e-layout-pg",
+        "si-e-drift-redis",
+        "si-e-export-s3",
+        "si-e-ext-gh-bus",
+        "si-e-bus-compact",
+        "si-e-dual-rbac",
+        "si-e-pg-e2ee",
+        "si-e-redis-sandbox",
+        "si-e-s3-share",
+        "si-e-bus-deploy",
+        "si-e-compact-tiers"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "si-frame-root",
+        "si-f-edge",
+        "si-f-core",
+        "si-f-ext",
+        "si-f-data",
+        "si-f-sec",
+        "si-f-legend",
+        "si-edge-crdt",
+        "si-edge-web",
+        "si-edge-idb",
+        "si-edge-waf",
+        "si-edge-pwa",
+        "si-core-mcp",
+        "si-core-sync",
+        "si-core-lease",
+        "si-core-diff",
+        "si-core-layout",
+        "si-core-drift",
+        "si-core-export",
+        "si-ext-sso",
+        "si-ext-llm",
+        "si-ext-otel",
+        "si-ext-slack",
+        "si-ext-linear",
+        "si-ext-gh",
+        "si-data-dual",
+        "si-data-pg",
+        "si-data-redis",
+        "si-data-s3",
+        "si-data-bus",
+        "si-data-compact",
+        "si-sec-rbac",
+        "si-sec-e2ee",
+        "si-sec-sandbox",
+        "si-sec-share",
+        "si-sec-deploy",
+        "si-sec-tiers"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "si-e-crdt-web",
+        "si-e-web-idb",
+        "si-e-idb-waf",
+        "si-e-pwa-waf",
+        "si-e-web-mcp",
+        "si-e-waf-sync",
+        "si-e-waf-lease",
+        "si-e-mcp-sync",
+        "si-e-sync-lease",
+        "si-e-mcp-diff",
+        "si-e-diff-layout",
+        "si-e-sync-drift",
+        "si-e-drift-export",
+        "si-e-lease-sso",
+        "si-e-export-linear",
+        "si-e-ext-sso-llm",
+        "si-e-ext-otel-slack",
+        "si-e-ext-linear-gh",
+        "si-e-diff-dual",
+        "si-e-layout-pg",
+        "si-e-drift-redis",
+        "si-e-export-s3",
+        "si-e-ext-gh-bus",
+        "si-e-bus-compact",
+        "si-e-dual-rbac",
+        "si-e-pg-e2ee",
+        "si-e-redis-sandbox",
+        "si-e-s3-share",
+        "si-e-bus-deploy",
+        "si-e-compact-tiers"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyn5dxs-q0agy"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "si-edge-web"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "si-core-mcp"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "si-data-dual"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 6,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "si-sec-deploy"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-22T11:49:19.820Z"
+}

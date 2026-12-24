@@ -1,0 +1,153 @@
+[
+  [
+    "sketch_plan",
+    {
+      "rationale": "Lane D (04 · Latency Budget, KPIs & 12-Week Plan): 4 target KPI cards and 4 connected 12-week delivery milestones for KINETIC.",
+      "items": [
+        {
+          "id": "ops-frame",
+          "type": "frame",
+          "title": "04 · Latency Budget, KPIs & 12-Week Plan",
+          "x": 40,
+          "y": 1044,
+          "width": 1160,
+          "height": 408,
+          "outline": true,
+          "color": "#25528a"
+        },
+        {
+          "id": "ops-kpi-1",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "< 400ms\nVoice-to-Node P95",
+          "x": 72,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "color": "#1a1d24"
+        },
+        {
+          "id": "ops-kpi-2",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "60 fps\n@ 1,000 Canvas Nodes",
+          "x": 354,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "color": "#25528a"
+        },
+        {
+          "id": "ops-kpi-3",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "0 Lost\nSilent Overwrites",
+          "x": 636,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "color": "#3b6e61"
+        },
+        {
+          "id": "ops-kpi-4",
+          "type": "rectangle",
+          "shape": "box",
+          "title": ">= 80%\nFirst-Draft Accept",
+          "x": 918,
+          "y": 1114,
+          "width": 252,
+          "height": 112,
+          "color": "#b86b43"
+        },
+        {
+          "id": "ops-m1",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Weeks 1–3\nCanvas & R-Tree Core",
+          "x": 72,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "color": "#f4f1ea"
+        },
+        {
+          "id": "ops-m2",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Weeks 4–6\nLive Voice + Sketch",
+          "x": 354,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "color": "#f4f1ea"
+        },
+        {
+          "id": "ops-m3",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Weeks 7–9\nGhost Diffs & Leases",
+          "x": 636,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "color": "#f4f1ea"
+        },
+        {
+          "id": "ops-m4",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Weeks 10–12\nDesign-Partner Beta",
+          "x": 918,
+          "y": 1294,
+          "width": 252,
+          "height": 112,
+          "color": "#3b6e61"
+        }
+      ],
+      "links": [
+        {
+          "source": "ops-m1",
+          "target": "ops-m2",
+          "label": "ship",
+          "route": "straight"
+        },
+        {
+          "source": "ops-m2",
+          "target": "ops-m3",
+          "label": "harden",
+          "route": "straight"
+        },
+        {
+          "source": "ops-m3",
+          "target": "ops-m4",
+          "label": "beta",
+          "route": "straight"
+        }
+      ]
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "ops-kpi-1",
+      "kind": "finding",
+      "compact": true,
+      "text": "Latency budget split: ASR 180ms + LLM delta 140ms + layout/SSE 80ms = 400ms P95 end-to-end voice-to-node."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "ops-m3",
+      "kind": "finding",
+      "compact": true,
+      "text": "Exit gate: 0 lock_timeout under 8-way crash test with atomic revision CAS and stale-lease recovery."
+    }
+  ],
+  [
+    "validate_board",
+    {
+      "limit": 10
+    }
+  ]
+]

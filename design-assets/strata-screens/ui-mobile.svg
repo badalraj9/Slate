@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="810" viewBox="0 0 1440 810">
+  <defs>
+    <pattern id="dotsM" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1.2" cy="1.2" r="1.1" fill="#cdc6b8"/>
+    </pattern>
+    <pattern id="dotsS" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.95" fill="#cfc9bc"/>
+    </pattern>
+    <filter id="phoneSh" x="-16%" y="-8%" width="132%" height="122%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#181a1f" flood-opacity="0.16"/>
+    </filter>
+    <filter id="cardSh" x="-6%" y="-8%" width="112%" height="126%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#181a1f" flood-opacity="0.045"/>
+    </filter>
+    <style>
+      .sans { font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif; }
+      .mono { font-family: "JetBrains Mono", "Cascadia Mono", Consolas, monospace; }
+    </style>
+  </defs>
+
+  <!-- Stage background -->
+  <rect width="1440" height="810" fill="#f1eee7"/>
+  <rect width="1440" height="810" fill="url(#dotsM)"/>
+
+  <!-- Topbar -->
+  <rect width="1440" height="62" fill="#fcfbf8"/>
+  <line x1="0" y1="62" x2="1440" y2="62" stroke="#d9d4c9" stroke-width="1"/>
+  <text x="32" y="37" class="sans" font-size="16" font-weight="800" letter-spacing="2.8" fill="#181a1f">STRATA</text>
+  <line x1="128" y1="20" x2="128" y2="42" stroke="#d9d4c9"/>
+  <text x="148" y="37" class="sans" font-size="14" fill="#6e737b">Core Platform /</text>
+  <text x="255" y="37" class="sans" font-size="14" font-weight="600" fill="#181a1f">Mobile PWA Companion</text>
+
+  <text x="1116" y="36" class="mono" font-size="11" fill="#6e737b">390×844 viewport · Offline SQLite</text>
+  <rect x="1316" y="19" width="96" height="24" rx="12" fill="#e7f0ee" stroke="#c5ddd8"/>
+  <text x="1364" y="35" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2e6f65">Touch Review</text>
+
+  <!-- Phone 1: Board Switcher (x=180) -->
+  <g transform="translate(180,106)">
+    <g filter="url(#phoneSh)">
+      <rect width="300" height="616" rx="36" fill="#1d2026" stroke="#30353f" stroke-width="1.2"/>
+    </g>
+    <rect x="10" y="10" width="280" height="596" rx="27" fill="#f7f5f0"/>
+    <!-- Status & notch -->
+    <rect x="10" y="10" width="280" height="30" rx="27" fill="#fcfbf8"/>
+    <rect x="10" y="25" width="280" height="15" fill="#fcfbf8"/>
+    <text x="28" y="30" class="sans" font-size="10.5" font-weight="700" fill="#181a1f">9:41</text>
+    <rect x="117" y="18" width="66" height="15" rx="7.5" fill="#181a1f"/>
+    <text x="272" y="30" text-anchor="end" class="sans" font-size="10" font-weight="700" fill="#181a1f">5G</text>
+    <!-- App header -->
+    <rect x="10" y="40" width="280" height="50" fill="#fcfbf8"/>
+    <line x1="10" y1="90" x2="290" y2="90" stroke="#d9d4c9"/>
+    <text x="26" y="61" class="sans" font-size="12" font-weight="800" letter-spacing="1.8" fill="#181a1f">STRATA</text>
+    <text x="26" y="77" class="sans" font-size="10.5" fill="#6e737b">Core Platform · 7 boards</text>
+    <rect x="234" y="54" width="40" height="20" rx="10" fill="#e7f0ee"/>
+    <text x="254" y="68" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#2e6f65">Live</text>
+
+    <!-- Search -->
+    <rect x="24" y="106" width="252" height="34" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <text x="36" y="127" class="sans" font-size="11.5" fill="#6e737b">Jump to board or node…</text>
+    <text x="264" y="127" text-anchor="end" class="mono" font-size="10.5" fill="#6e737b">⌘</text>
+
+    <!-- Board list -->
+    <rect x="24" y="152" width="252" height="54" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <circle cx="40" cy="179" r="4" fill="#b5afa2"/>
+    <text x="53" y="175" class="sans" font-size="12.5" font-weight="700" fill="#181a1f">Master Hub</text>
+    <text x="53" y="191" class="mono" font-size="9.5" fill="#6e737b">st-hub · rev 18</text>
+    <rect x="238" y="170" width="26" height="18" rx="9" fill="#f7f5f0"/>
+    <text x="251" y="182.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#6e737b">6</text>
+
+    <rect x="24" y="216" width="252" height="54" rx="6" fill="#f2f7f6" stroke="#2e6f65" stroke-width="1.2"/>
+    <circle cx="40" cy="243" r="4" fill="#2e6f65"/>
+    <text x="53" y="239" class="sans" font-size="12.5" font-weight="700" fill="#181a1f">Spatial Canvas UI</text>
+    <text x="53" y="255" class="mono" font-size="9.5" fill="#6e737b">st-ui · rev 42</text>
+    <rect x="224" y="234" width="40" height="18" rx="9" fill="#2e6f65"/>
+    <text x="244" y="246.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#ffffff">3 new</text>
+
+    <rect x="24" y="280" width="252" height="54" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <circle cx="40" cy="307" r="4" fill="#2f5a8c"/>
+    <text x="53" y="303" class="sans" font-size="12.5" font-weight="700" fill="#181a1f">Collab UX Flows</text>
+    <text x="53" y="319" class="mono" font-size="9.5" fill="#6e737b">st-ux · rev 29</text>
+    <rect x="224" y="298" width="40" height="18" rx="9" fill="#f8eee0"/>
+    <text x="244" y="310.5" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#9c621d">1 diff</text>
+
+    <rect x="24" y="344" width="252" height="54" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <circle cx="40" cy="371" r="4" fill="#a84c3d"/>
+    <text x="53" y="367" class="sans" font-size="12.5" font-weight="700" fill="#181a1f">Graph Schema</text>
+    <text x="53" y="383" class="mono" font-size="9.5" fill="#6e737b">st-data · rev 31</text>
+    <text x="257" y="376" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2e6f65">✓</text>
+
+    <rect x="24" y="408" width="252" height="54" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <circle cx="40" cy="435" r="4" fill="#c47f2b"/>
+    <text x="53" y="431" class="sans" font-size="12.5" font-weight="700" fill="#181a1f">Sync &amp; Infra</text>
+    <text x="53" y="447" class="mono" font-size="9.5" fill="#6e737b">st-infra · rev 22</text>
+    <text x="257" y="440" text-anchor="middle" class="sans" font-size="11" font-weight="700" fill="#2e6f65">✓</text>
+
+    <!-- Live banner -->
+    <rect x="24" y="496" width="252" height="38" rx="6" fill="#e7f0ee" stroke="#bcd7d2"/>
+    <circle cx="38" cy="515" r="3.5" fill="#2e6f65"/>
+    <text x="49" y="519" class="sans" font-size="11" font-weight="600" fill="#2e6f65">Systems-02 staged 2 proposals</text>
+
+    <!-- Bottom tab bar -->
+    <line x1="10" y1="552" x2="290" y2="552" stroke="#d9d4c9"/>
+    <rect x="10" y="553" width="280" height="53" rx="26" fill="#fcfbf8"/>
+    <rect x="10" y="553" width="280" height="24" fill="#fcfbf8"/>
+    <text x="46" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#2e6f65">Boards</text>
+    <text x="115" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Focus</text>
+    <text x="185" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Review</text>
+    <text x="254" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Notes</text>
+    <rect x="36" y="560" width="20" height="4" rx="2" fill="#2e6f65"/>
+
+    <text x="150" y="644" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#3a3f47">01 · BOARD SWITCHER</text>
+  </g>
+
+  <!-- Phone 2: Spatial Focus View (x=570) -->
+  <g transform="translate(570,106)">
+    <g filter="url(#phoneSh)">
+      <rect width="300" height="616" rx="36" fill="#1d2026" stroke="#30353f" stroke-width="1.2"/>
+    </g>
+    <rect x="10" y="10" width="280" height="596" rx="27" fill="#f7f5f0"/>
+    <rect x="10" y="10" width="280" height="30" rx="27" fill="#fcfbf8"/>
+    <rect x="10" y="25" width="280" height="15" fill="#fcfbf8"/>
+    <text x="28" y="30" class="sans" font-size="10.5" font-weight="700" fill="#181a1f">9:41</text>
+    <rect x="117" y="18" width="66" height="15" rx="7.5" fill="#181a1f"/>
+    <text x="272" y="30" text-anchor="end" class="sans" font-size="10" font-weight="700" fill="#181a1f">5G</text>
+    <rect x="10" y="40" width="280" height="50" fill="#fcfbf8"/>
+    <line x1="10" y1="90" x2="290" y2="90" stroke="#d9d4c9"/>
+    <text x="26" y="62" class="sans" font-size="14" font-weight="700" fill="#181a1f">Focus Inspector</text>
+    <text x="26" y="78" class="sans" font-size="10.5" fill="#6e737b">st-ui · Frame: Core Sync</text>
+    <rect x="220" y="54" width="54" height="20" rx="10" fill="#e8eff7"/>
+    <text x="247" y="68" text-anchor="middle" class="mono" font-size="9" font-weight="700" fill="#2f5a8c">ADR-09</text>
+
+    <!-- Mini canvas -->
+    <rect x="24" y="106" width="252" height="156" rx="6" fill="#f7f5f0" stroke="#d9d4c9"/>
+    <rect x="25" y="107" width="250" height="154" rx="5" fill="url(#dotsS)"/>
+    <path d="M 110 154 L 128 154 L 128 182 L 144 182" fill="none" stroke="#7c786e" stroke-width="1.3"/>
+    <path d="M 192 204 L 192 232 L 214 232" fill="none" stroke="#2e6f65" stroke-width="1.3" stroke-dasharray="3 2"/>
+    <rect x="38" y="138" width="72" height="32" rx="3" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <text x="74" y="158" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#3a3f47">Sync Hub</text>
+    <rect x="140" y="156" width="104" height="52" rx="5" fill="#2e6f65" fill-opacity="0.12"/>
+    <rect x="144" y="160" width="96" height="44" rx="3" fill="#eff6f4" stroke="#2e6f65" stroke-width="1.5"/>
+    <text x="192" y="186" text-anchor="middle" class="sans" font-size="10" font-weight="700" fill="#2e6f65">Lease Broker</text>
+    <rect x="38" y="206" width="72" height="32" rx="3" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <text x="74" y="226" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#3a3f47">SQLite</text>
+    <rect x="214" y="220" width="48" height="24" rx="3" fill="#eff6f4" stroke="#2e6f65" stroke-dasharray="3 2"/>
+    <text x="238" y="236" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#2e6f65">+ADD</text>
+
+    <!-- Detail Card -->
+    <g filter="url(#cardSh)">
+      <rect x="24" y="278" width="252" height="148" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    </g>
+    <text x="40" y="302" class="mono" font-size="9.5" font-weight="700" fill="#2e6f65">● ACTIVE LEASE · 45S TTL</text>
+    <text x="40" y="328" class="sans" font-size="16" font-weight="700" fill="#181a1f">Zone-Lease Broker</text>
+    <text x="40" y="350" class="sans" font-size="11.5" fill="#3a3f47">Issues non-overlapping frame leases</text>
+    <text x="40" y="366" class="sans" font-size="11.5" fill="#3a3f47">so parallel agents never collide on</text>
+    <text x="40" y="382" class="sans" font-size="11.5" fill="#3a3f47">shared canvas layout passes.</text>
+    <rect x="40" y="394" width="66" height="19" rx="3" fill="#e7f0ee"/>
+    <text x="73" y="407" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#2e6f65">← Sync Hub</text>
+    <rect x="112" y="394" width="72" height="19" rx="3" fill="#e8eff7"/>
+    <text x="148" y="407" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#2f5a8c">→ Presence</text>
+    <rect x="190" y="394" width="68" height="19" rx="3" fill="#f8eee0"/>
+    <text x="224" y="407" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#9c621d">Err &lt; 1%</text>
+
+    <!-- Note box -->
+    <rect x="24" y="442" width="252" height="84" rx="6" fill="#faf6eb" stroke="#e2d8bd"/>
+    <text x="40" y="464" class="mono" font-size="9.5" font-weight="700" fill="#8c6a24">AGENT FINDING · SYSTEMS-02</text>
+    <text x="40" y="485" class="sans" font-size="11.5" fill="#3a3f47">Heartbeat jitter kept under 300ms;</text>
+    <text x="40" y="502" class="sans" font-size="11.5" fill="#3a3f47">expired leases drop cleanly into</text>
+    <text x="40" y="518" class="sans" font-size="11.5" fill="#3a3f47">read-only review state.</text>
+
+    <!-- Tab bar -->
+    <line x1="10" y1="552" x2="290" y2="552" stroke="#d9d4c9"/>
+    <rect x="10" y="553" width="280" height="53" rx="26" fill="#fcfbf8"/>
+    <rect x="10" y="553" width="280" height="24" fill="#fcfbf8"/>
+    <text x="46" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Boards</text>
+    <text x="115" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#2e6f65">Focus</text>
+    <text x="185" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Review</text>
+    <text x="254" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Notes</text>
+    <rect x="105" y="560" width="20" height="4" rx="2" fill="#2e6f65"/>
+
+    <text x="150" y="644" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#3a3f47">02 · SPATIAL FOCUS VIEW</text>
+  </g>
+
+  <!-- Phone 3: Touch Review Queue (x=960) -->
+  <g transform="translate(960,106)">
+    <g filter="url(#phoneSh)">
+      <rect width="300" height="616" rx="36" fill="#1d2026" stroke="#30353f" stroke-width="1.2"/>
+    </g>
+    <rect x="10" y="10" width="280" height="596" rx="27" fill="#f7f5f0"/>
+    <rect x="10" y="10" width="280" height="30" rx="27" fill="#fcfbf8"/>
+    <rect x="10" y="25" width="280" height="15" fill="#fcfbf8"/>
+    <text x="28" y="30" class="sans" font-size="10.5" font-weight="700" fill="#181a1f">9:41</text>
+    <rect x="117" y="18" width="66" height="15" rx="7.5" fill="#181a1f"/>
+    <text x="272" y="30" text-anchor="end" class="sans" font-size="10" font-weight="700" fill="#181a1f">5G</text>
+    <rect x="10" y="40" width="280" height="50" fill="#fcfbf8"/>
+    <line x1="10" y1="90" x2="290" y2="90" stroke="#d9d4c9"/>
+    <text x="26" y="62" class="sans" font-size="14" font-weight="700" fill="#181a1f">Review Queue</text>
+    <text x="26" y="78" class="sans" font-size="10.5" fill="#6e737b">Core Platform · 3 pending</text>
+    <rect x="234" y="54" width="40" height="20" rx="10" fill="#e7f0ee"/>
+    <text x="254" y="68" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#2e6f65">1 / 3</text>
+
+    <!-- Progress -->
+    <text x="24" y="118" class="sans" font-size="10.5" font-weight="600" fill="#6e737b">Decision progress</text>
+    <text x="276" y="118" text-anchor="end" class="mono" font-size="10.5" font-weight="600" fill="#2e6f65">34%</text>
+    <rect x="24" y="126" width="252" height="5" rx="2.5" fill="#e5e1d8"/>
+    <rect x="24" y="126" width="88" height="5" rx="2.5" fill="#2e6f65"/>
+
+    <!-- Active Proposal Card -->
+    <g filter="url(#cardSh)">
+      <rect x="24" y="148" width="252" height="218" rx="8" fill="#fcfbf8" stroke="#2e6f65" stroke-width="1.5" stroke-dasharray="6 4"/>
+    </g>
+    <rect x="40" y="164" width="48" height="19" rx="9.5" fill="#2e6f65"/>
+    <text x="64" y="177" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#ffffff">+ ADD</text>
+    <text x="260" y="177" text-anchor="end" class="mono" font-size="9.5" fill="#6e737b">Agent · Systems-02</text>
+
+    <text x="40" y="208" class="sans" font-size="16" font-weight="700" fill="#181a1f">Add Snapshot Compactor</text>
+    <text x="40" y="229" class="sans" font-size="11.5" fill="#3a3f47">Squashes idle revision deltas every</text>
+    <text x="40" y="245" class="sans" font-size="11.5" fill="#3a3f47">200 edits to keep cold board boot</text>
+    <text x="40" y="261" class="sans" font-size="11.5" fill="#3a3f47">under 400ms on mobile.</text>
+
+    <rect x="40" y="278" width="220" height="68" rx="5" fill="#eff6f4" stroke="#c3dbd6"/>
+    <text x="52" y="298" class="mono" font-size="10" fill="#2e6f65">+ node: compactor (212×108)</text>
+    <text x="52" y="316" class="mono" font-size="10" fill="#2e6f65">+ edge: mcp-gw → compactor</text>
+    <text x="52" y="334" class="mono" font-size="10" fill="#2e6f65">~ overlaps: 0 · fitRisk: 0</text>
+
+    <!-- Action Pair -->
+    <rect x="24" y="382" width="121" height="42" rx="6" fill="#2e6f65"/>
+    <text x="84.5" y="408" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#ffffff">Accept</text>
+    <rect x="155" y="382" width="121" height="42" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <text x="215.5" y="408" text-anchor="middle" class="sans" font-size="13" font-weight="700" fill="#181a1f">Revert</text>
+
+    <!-- Queued items -->
+    <rect x="24" y="442" width="252" height="42" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <text x="38" y="467" class="sans" font-size="11.5" font-weight="700" fill="#181a1f">Defer SMS Fallback</text>
+    <rect x="206" y="454" width="56" height="18" rx="9" fill="#f7eae8"/>
+    <text x="234" y="466.5" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#a84c3d">REMOVE</text>
+
+    <rect x="24" y="494" width="252" height="42" rx="6" fill="#fcfbf8" stroke="#d9d4c9"/>
+    <text x="38" y="519" class="sans" font-size="11.5" font-weight="700" fill="#181a1f">Split Auth Schema</text>
+    <rect x="202" y="506" width="60" height="18" rx="9" fill="#f8eee0"/>
+    <text x="232" y="518.5" text-anchor="middle" class="sans" font-size="9" font-weight="700" fill="#9c621d">CONFLICT</text>
+
+    <!-- Tab bar -->
+    <line x1="10" y1="552" x2="290" y2="552" stroke="#d9d4c9"/>
+    <rect x="10" y="553" width="280" height="53" rx="26" fill="#fcfbf8"/>
+    <rect x="10" y="553" width="280" height="24" fill="#fcfbf8"/>
+    <text x="46" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Boards</text>
+    <text x="115" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Focus</text>
+    <text x="185" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="700" fill="#2e6f65">Review</text>
+    <text x="254" y="582" text-anchor="middle" class="sans" font-size="9.5" font-weight="600" fill="#6e737b">Notes</text>
+    <rect x="175" y="560" width="20" height="4" rx="2" fill="#2e6f65"/>
+
+    <text x="150" y="644" text-anchor="middle" class="mono" font-size="11" font-weight="600" letter-spacing="0.8" fill="#3a3f47">03 · TOUCH REVIEW QUEUE</text>
+  </g>
+</svg>

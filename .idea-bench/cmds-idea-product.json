@@ -1,0 +1,116 @@
+[
+  [
+    "sketch_plan",
+    {
+      "rationale": "Author Lane A (01 · Product Vision & Core UX): 6-step serpentine flow from Voice+Sketch capture to CAD/Spec export with route='auto' so right-to-left and vertical serpentine edges and 1-word labels never clip cards.",
+      "items": [
+        {
+          "id": "prod-frame",
+          "type": "frame",
+          "outline": true,
+          "color": "#25528a",
+          "title": "01 · Product Vision & Core UX",
+          "x": 40,
+          "y": 608,
+          "width": 760,
+          "height": 408
+        },
+        {
+          "id": "prod-01",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#f4f1ea",
+          "title": "1 · Voice + Sketch\nSpeak & Draw Live",
+          "x": 72,
+          "y": 682,
+          "width": 208,
+          "height": 108
+        },
+        {
+          "id": "prod-02",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#25528a",
+          "title": "2 · Intent Parse\nExtract Entities",
+          "x": 316,
+          "y": 682,
+          "width": 208,
+          "height": 108
+        },
+        {
+          "id": "prod-03",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#b86b43",
+          "title": "3 · Ghost Draft\nPreview Spatial Diff",
+          "x": 560,
+          "y": 682,
+          "width": 208,
+          "height": 108
+        },
+        {
+          "id": "prod-04",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#25528a",
+          "title": "4 · Pin & Steer\nScope Agent Focus",
+          "x": 560,
+          "y": 858,
+          "width": 208,
+          "height": 108
+        },
+        {
+          "id": "prod-05",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#3b6e61",
+          "title": "5 · Accept & Lock\nCommit Spec Node",
+          "x": 316,
+          "y": 858,
+          "width": 208,
+          "height": 108
+        },
+        {
+          "id": "prod-06",
+          "type": "rectangle",
+          "shape": "box",
+          "color": "#1a1d24",
+          "title": "6 · Export Spec\nBrief / CAD / Issues",
+          "x": 72,
+          "y": 858,
+          "width": 208,
+          "height": 108
+        }
+      ],
+      "links": [
+        { "source": "prod-01", "target": "prod-02", "label": "parse", "route": "auto" },
+        { "source": "prod-02", "target": "prod-03", "label": "draft", "route": "auto" },
+        { "source": "prod-03", "target": "prod-04", "label": "steer", "route": "auto" },
+        { "source": "prod-04", "target": "prod-05", "label": "lock", "route": "auto" },
+        { "source": "prod-05", "target": "prod-06", "label": "export", "route": "auto" }
+      ]
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "prod-03",
+      "kind": "finding",
+      "compact": true,
+      "text": "Ghost-first builds architect trust: unverified AI geometry lands as dashed, translucent proposals separated from locked spec nodes, so users steer structure openly with zero silent overwrites."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "prod-04",
+      "kind": "finding",
+      "compact": true,
+      "text": "Pin & steer beats full-canvas context dumps: scoping each turn to user-pinned nodes + 1-hop neighbors cuts prompt tokens, lowers P95 latency, and keeps edits localized away from untouched zones."
+    }
+  ],
+  [
+    "validate_board",
+    { "limit": 10 }
+  ]
+]

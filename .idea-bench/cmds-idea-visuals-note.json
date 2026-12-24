@@ -1,0 +1,17 @@
+[
+  [
+    "add_agent_note",
+    {
+      "nodeId": "asset-node-4e25c9e4-cd98",
+      "kind": "finding",
+      "compact": true,
+      "text": "Voice-to-node loop: streaming ASR emits intent tokens (<180ms) while ink strokes anchor target coordinates. Spoken command ('split the auth queue') never mutates locked cobalt nodes; it projects dashed copper ghost proposals (Fast Path / Retry) with inline Accept/Dismiss controls so spatial review stays continuous under <400ms P95."
+    }
+  ],
+  [
+    "validate_board",
+    {
+      "limit": 10
+    }
+  ]
+]

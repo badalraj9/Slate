@@ -1,3 +1,7 @@
+import {faces} from '../../shared/lettering';
+import {displayLabel} from '../../shared/labels';
+import {symbolsArt} from '../../shared/symbols';
+import {cardFont,symbolSize} from '../../shared/fit';
 import {scope} from '../api';
 import {ShapeArt} from './ShapeArt';
 import {useReactFlow} from '@xyflow/react';
@@ -6,7 +10,7 @@ import { markPath } from '../stroke';
 import { EditableLabel } from './EditableLabel';
 import { size } from '../../shared/spatial';
 import { NodeResizer, Handle, Position, type NodeProps } from '@xyflow/react';
-import type { MouseEvent } from 'react';
+
 import { useBoardActions } from '../context';
 import type { BoardFlowNode } from '../types';
 
@@ -20,28 +24,34 @@ const STATUS_LABEL: Record<string, string> = {
 export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
   const flow=useReactFlow();
   const { commit, getChange } = useBoardActions();
-  const title = (
+  const linked=data.linkedBoard;
+  const title = (<>
+    {linked&&<a className="board-link nodrag" href={'?'+new URLSearchParams({...Object.fromEntries(new URLSearchParams(scope)),sheet:linked})}>↗ {linked}</a>}
     <EditableLabel
       value={data.title}
       onSave={(value) => void commit({ type: 'renameNode', nodeId: data.id, title: value })}
-    />
+    /></>
   );
   const [showNote, setShowNote] = useState(false);
   const latest = data.agentNotes.at(-1);
   const badge = data.intent && <div className="intent-badge" data-state={data.status}
     title={data.humanNotes}>{data.status === 'done' ? '✓ ' : ''}{data.intent}</div>;
   const change = getChange(data.pendingChangeId);
-  const stop = (event: MouseEvent) => event.stopPropagation();
+
 
   if (['sticky', 'frame', 'ellipse', 'rectangle', 'text', 'ink'].includes(data.type) || data.assetSlot) {
     const { width, height } = data.folded ? {width:222,height:76} : size(data);
     const art=data.shape && data.shape!=='box' ? data.shape : undefined;
     const target=data.portalTarget as import('../../shared/types').BoardNode|undefined;
-    const color = data.color ?? (data.type === 'sticky' ? '#ffe399' : data.type==='rectangle'?'#a1c5d3':'#86dbff');
+    const color = data.color ?? (data.type === 'sticky' ? '#ffe399' : data.type==='rectangle'?'#b39ee9':'#93bbec');
+
+    const icon=symbolSize(data);
+    const wide=!data.typography&&!art&&!data.matrix&&data.type==='rectangle'&&width>=300;
+    const font=cardFont(data);
     const ink = data.type === 'ink';
     return (
       <div
-        data-shape={art} data-folded={data.folded||undefined} data-outline={data.outline||undefined}
+        data-depth={data.depth as number} data-shape={art} data-image={!!data.assetSlot||undefined} data-wide={wide||undefined} data-folded={data.folded||undefined} data-outline={data.outline||undefined}
         className={'visual ' + data.type + (selected ? ' chosen' : '') + (data.ghost ? ' proposed' : '')}
         style={{ width, height, opacity:data.opacity, '--accent': color } as React.CSSProperties}
       >
@@ -53,7 +63,7 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
           isVisible={!!selected && !ink && !data.folded}
           minWidth={90}
           minHeight={48}
-          color="#86dbff"
+          color="#6344e5"
           onResizeEnd={(_, p) =>
             void commit({
               type: 'style',
@@ -84,20 +94,27 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
                 src={'/api/image?'+scope+(data.version?'&version='+data.version:'')+'&slot=' + encodeURIComponent(data.assetSlot) + '&v=' + data.imageHash}
               />
             )}
+            {!!icon&&data.symbol&&<svg aria-hidden="true" className={'card-icon '+data.symbol} width={icon} height={icon} viewBox="0 0 64 64" fill="none" stroke="currentColor" strokeWidth="3.4" strokeLinecap="round" strokeLinejoin="round">
+              <path d={symbolsArt[data.symbol]}/>
+            </svg>}
             {data.portal?<button className="portal-link nodrag" disabled={!target} onClick={()=>{
               if(target)void flow.fitView({nodes:[{id:target.id}],duration:300,maxZoom:1.2,padding:.35});
             }}><small>↗ Portal · {target?.type}</small>{target?.title??'Target removed'}<em>{target?.humanNotes||String(data.portalSummary||target?.status||'')}</em></button>:
-            <strong>{title}</strong>}
+            <strong style={{fontFamily:data.face?faces[data.face]:undefined,fontSize:font,textAlign:data.typography?.align,fontWeight:data.typography?(data.typography.bold?700:400):undefined,fontStyle:data.typography?.italic?'italic':undefined}}>{!data.assetSlot&&!data.matrix&&data.type!=='sticky'&&data.type!=='text'&&<span className="map-title" aria-hidden="true">{displayLabel(data.title.split('\n')[0])}</span>}{title}</strong>}
+            {data.annotation&&<div className="annotation">{data.annotation}</div>}
+            {data.matrix&&<table className="matrix"><tbody>{data.matrix.map((row,i)=><tr key={i}>{row.map((cell,j)=><td key={j}>
+              <EditableLabel value={cell} onSave={value=>{const matrix=structuredClone(data.matrix!);matrix[i][j]=value;void commit({type:'style',id:data.id,fields:{matrix}})}}/>
+            </td>)}</tr>)}</tbody></table>}
             {data.type==='frame'&&<button className="fold-toggle nodrag" aria-label={data.folded?'Expand frame':'Collapse frame'}
               onClick={e=>{e.stopPropagation();void commit({type:'style',id:data.id,fields:{folded:!data.folded}})}}>
               {data.folded?'＋':'−'} {Number(data.childCount??0)} items</button>}
-            {data.type === 'sticky' && <span>{data.humanNotes}</span>}
+            {data.type === 'sticky' && <span>{displayLabel(data.humanNotes)}</span>}
           </>
         )}
         {(data.pendingChangeId || data.locked || latest) && (
           <small>
             {data.locked ? 'Locked ' : ''}
-            {data.pendingChangeId ? 'Proposal ' : ''}
+            {data.pendingChangeId && <b className="byline">✦ {change?.author||'Proposal'}</b>}
             {latest && (
               <button
                 className="note-toggle nodrag nopan"
@@ -112,6 +129,7 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
             )}
           </small>
         )}
+
         {showNote && latest && (
           <div className="pinned-note nodrag nopan nowheel">
             <b>
@@ -131,7 +149,7 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
   return (
     <div
       className={`island${data.ghost ? ' island--ghost' : ''}${selected ? ' island--selected' : ''}`}
-      data-type={data.type}
+      style={{...size(data),fontFamily:data.face?faces[data.face]:undefined}} data-type={data.type}
     >
       <Handle type="target" id="top" position={Position.Top} className="island-handle" />
         <Handle type="target" id="left" position={Position.Left} className="island-handle" />
@@ -140,7 +158,7 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
       {badge}
       <div className="island-body">
         <div className="island-head">
-          <span className="island-title">{title}</span>
+          <span className="island-title" style={data.typography?{fontWeight:data.typography.bold?700:400,fontStyle:data.typography.italic?'italic':undefined,fontSize:data.typography.size,textAlign:data.typography.align}:undefined}>{title}</span>
           {data.locked && (
             <span
               className="lock-mark"
@@ -163,37 +181,6 @@ export function IslandNode({ data, selected }: NodeProps<BoardFlowNode>) {
           {data.pendingChangeId && <span className="pending-tag">Pending</span>}
         </div>
         {data.humanNotes && <p className="idea-preview">{data.humanNotes}</p>}
-        {change && (
-          <div className="island-proposal nodrag">
-            <p className="proposal-rationale">{change.rationale}</p>
-            <div className="proposal-actions">
-              <button
-                type="button"
-                className="btn btn--accept"
-                onClick={(event) => {
-                  stop(event);
-                  void commit({ type: 'acceptChange', changeId: change.changeId });
-                }}
-              >
-                Accept ✓
-              </button>
-              <button
-                type="button"
-                className="btn btn--revert"
-                onClick={(event) => {
-                  stop(event);
-                  void commit({
-                    type: 'revertChange',
-                    changeId: change.changeId,
-                    reason: 'Rejected on the board',
-                  });
-                }}
-              >
-                Revert ✗
-              </button>
-            </div>
-          </div>
-        )}
       </div>
 
       <Handle type="source" id="bottom" position={Position.Bottom} className="island-handle" />

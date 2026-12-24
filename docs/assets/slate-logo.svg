@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="Slate logo">
+  <rect x="8.00" y="8.00" width="112.00" height="112.00" rx="28.00" fill="#fffefd" stroke="#d5d3dc" stroke-width="1.5"/>
+  <g transform="translate(19.200 19.200) scale(2.80000)">
+    <path d="M23 2H11a9 9 0 0 0 0 18h9a2 2 0 0 1 0 4H5l-4 6h19a9 9 0 0 0 0-18h-9a2 2 0 0 1 0-4h8Z" fill="#141318"/>
+    <circle cx="27" cy="5" r="3.5" fill="#8961ed"/>
+  </g>
+</svg>

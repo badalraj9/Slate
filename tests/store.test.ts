@@ -1,3 +1,6 @@
+import {displayLabel} from '../src/shared/labels';
+import {manage,catalog,createBoard} from '../src/server/catalog';
+import {refine,fitLabel} from '../src/shared/fit';
 import {version,snapshot} from '../src/server/versions';
 import {editPlan} from '../src/server/editPlan';
 import {projectRoot} from '../src/server/projects';
@@ -362,4 +365,39 @@ it('stages a frame deletion, detects dependencies and allows safe rejection',asy
   const final=await acceptChange(root,BOARD,next.result.changeId);
   expect(final.state.graph.nodes.map(n=>n.id)).toEqual(['c']);
   expect(final.state.graph.edges).toHaveLength(0);
+});
+
+it('creates independent boards, archives and transfers reviewed selections',async()=>{
+  const root=await tempRoot();
+  await seed(root,[node('a','Payment'),node('b','Confirm')],[edge('ab','a','b','ready')]);
+  await createBoard(root,'copy',BOARD);
+  await createBoard(root,'next');
+  await expect(createBoard(root,'copy')).rejects.toThrow();
+  const op={op:'transfer' as const,id:BOARD,revision:1,ids:['a'],target:'next',move:true};
+  await expect(manage(root,op)).rejects.toThrow(/connected/);
+  await manage(root,{...op,ids:['a','b']});
+  expect((await current(root)).graph.nodes).toHaveLength(0);
+  const next=await readBoard(root,'next');
+  expect(next.graph.nodes.map(n=>n.id)).toContain(next.graph.edges[0].source);
+  expect(next.graph.nodes[0].id).not.toBe('a');
+  await manage(root,{op:'update',id:'next',revision:2,fields:{archived:true,favorite:true,name:'Collection'}});
+  await expect(mutateBoard(root,'next',3,()=>{})).rejects.toThrow(/Unarchive/);
+  expect((await catalog(root,true)).find(b=>b.id==='next')).toMatchObject({name:'Collection',favorite:true,archived:true,count:2});
+  expect((await readBoard(root,'copy')).graph.nodes).toHaveLength(2);
+});
+it('fits long text, separates cards and protects locked items',()=>{
+  const a:BoardNode={...node('a','A long title '.repeat(15)),type:'rectangle',width:150,height:55};
+  const b:BoardNode={...node('b','Anchor',true),type:'rectangle',height:80};
+  const before=structuredClone(b);
+  const fixed=refine([a,b],new Set(['a','b']));
+  expect(fixed.size).toBe(1);
+  expect(a.position.y).toBeGreaterThan(80);
+  expect(a.height).toBeGreaterThan(55);
+  expect(fitLabel(a)).toBe(false);
+  expect(b).toEqual(before);
+});
+
+it('repairs legacy punctuation only during display',()=>{
+  expect(displayLabel('Atelier Â· History â€” Plan')).toBe('Atelier · History — Plan');
+  expect(displayLabel('Édition · 東京 — â')).toBe('Édition · 東京 — â');
 });

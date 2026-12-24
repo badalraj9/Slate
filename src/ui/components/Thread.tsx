@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import type { BoardNode } from '../../shared/types';
 
-export function Thread({ node, close, send, draft, edit, waiting }: {
+export function Thread({ node, back, close, send, draft, edit, waiting }: {
+  back:()=>void;
   waiting: boolean;
   node: BoardNode;
   close: () => void;
@@ -32,7 +33,7 @@ export function Thread({ node, close, send, draft, edit, waiting }: {
   }
   return <section className="inspector thread" role="dialog" aria-label="Board conversation">
     <div className="inspector-head">
-      <strong>{node.title}</strong>
+      <button className="icon-btn" aria-label="Back to messages" onClick={back}>‹</button><strong title={node.title}>{node.title.split('\n')[0]}</strong>
       <button className="icon-btn" aria-label="Close conversation" onClick={close}>×</button>
     </div>
     <div className="thread-log" role="log" ref={list}>
@@ -43,7 +44,7 @@ export function Thread({ node, close, send, draft, edit, waiting }: {
       </article>)}
     </div>
     <div className="thread-write">
-      <textarea ref={input} value={draft} rows={2} maxLength={2000} autoFocus readOnly={posting}
+      <textarea ref={input} value={draft} rows={1} maxLength={2000} autoFocus readOnly={posting}
         aria-label="Message about selection" placeholder="Ask about this…"
         onChange={e=>edit(e.target.value)}
         onKeyDown={e=>{

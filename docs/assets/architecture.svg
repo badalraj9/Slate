@@ -1,0 +1,816 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-label="Slate local-first architecture diagram">
+  <defs>
+    <clipPath id="arch-clip">
+      <rect x="1" y="1" width="1198" height="458" rx="18"/>
+    </clipPath>
+    <linearGradient id="arch-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4cc9b0" stop-opacity="0.55"/>
+      <stop offset="50%" stop-color="#e0b354" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#8961ed" stop-opacity="0.65"/>
+    </linearGradient>
+  </defs>
+
+  <g clip-path="url(#arch-clip)">
+    <rect x="0" y="0" width="1200" height="460" fill="#111216"/>
+  <g fill="#262a35" opacity="0.52">
+    <circle cx="22" cy="22" r="0.85"/>
+    <circle cx="50" cy="22" r="0.85"/>
+    <circle cx="78" cy="22" r="0.85"/>
+    <circle cx="106" cy="22" r="0.85"/>
+    <circle cx="134" cy="22" r="0.85"/>
+    <circle cx="162" cy="22" r="0.85"/>
+    <circle cx="190" cy="22" r="0.85"/>
+    <circle cx="218" cy="22" r="0.85"/>
+    <circle cx="246" cy="22" r="0.85"/>
+    <circle cx="274" cy="22" r="0.85"/>
+    <circle cx="302" cy="22" r="0.85"/>
+    <circle cx="330" cy="22" r="0.85"/>
+    <circle cx="358" cy="22" r="0.85"/>
+    <circle cx="386" cy="22" r="0.85"/>
+    <circle cx="414" cy="22" r="0.85"/>
+    <circle cx="442" cy="22" r="0.85"/>
+    <circle cx="470" cy="22" r="0.85"/>
+    <circle cx="498" cy="22" r="0.85"/>
+    <circle cx="526" cy="22" r="0.85"/>
+    <circle cx="554" cy="22" r="0.85"/>
+    <circle cx="582" cy="22" r="0.85"/>
+    <circle cx="610" cy="22" r="0.85"/>
+    <circle cx="638" cy="22" r="0.85"/>
+    <circle cx="666" cy="22" r="0.85"/>
+    <circle cx="694" cy="22" r="0.85"/>
+    <circle cx="722" cy="22" r="0.85"/>
+    <circle cx="750" cy="22" r="0.85"/>
+    <circle cx="778" cy="22" r="0.85"/>
+    <circle cx="806" cy="22" r="0.85"/>
+    <circle cx="834" cy="22" r="0.85"/>
+    <circle cx="862" cy="22" r="0.85"/>
+    <circle cx="890" cy="22" r="0.85"/>
+    <circle cx="918" cy="22" r="0.85"/>
+    <circle cx="946" cy="22" r="0.85"/>
+    <circle cx="974" cy="22" r="0.85"/>
+    <circle cx="1002" cy="22" r="0.85"/>
+    <circle cx="1030" cy="22" r="0.85"/>
+    <circle cx="1058" cy="22" r="0.85"/>
+    <circle cx="1086" cy="22" r="0.85"/>
+    <circle cx="1114" cy="22" r="0.85"/>
+    <circle cx="1142" cy="22" r="0.85"/>
+    <circle cx="1170" cy="22" r="0.85"/>
+    <circle cx="22" cy="50" r="0.85"/>
+    <circle cx="50" cy="50" r="0.85"/>
+    <circle cx="78" cy="50" r="0.85"/>
+    <circle cx="106" cy="50" r="0.85"/>
+    <circle cx="134" cy="50" r="0.85"/>
+    <circle cx="162" cy="50" r="0.85"/>
+    <circle cx="190" cy="50" r="0.85"/>
+    <circle cx="218" cy="50" r="0.85"/>
+    <circle cx="246" cy="50" r="0.85"/>
+    <circle cx="274" cy="50" r="0.85"/>
+    <circle cx="302" cy="50" r="0.85"/>
+    <circle cx="330" cy="50" r="0.85"/>
+    <circle cx="358" cy="50" r="0.85"/>
+    <circle cx="386" cy="50" r="0.85"/>
+    <circle cx="414" cy="50" r="0.85"/>
+    <circle cx="442" cy="50" r="0.85"/>
+    <circle cx="470" cy="50" r="0.85"/>
+    <circle cx="498" cy="50" r="0.85"/>
+    <circle cx="526" cy="50" r="0.85"/>
+    <circle cx="554" cy="50" r="0.85"/>
+    <circle cx="582" cy="50" r="0.85"/>
+    <circle cx="610" cy="50" r="0.85"/>
+    <circle cx="638" cy="50" r="0.85"/>
+    <circle cx="666" cy="50" r="0.85"/>
+    <circle cx="694" cy="50" r="0.85"/>
+    <circle cx="722" cy="50" r="0.85"/>
+    <circle cx="750" cy="50" r="0.85"/>
+    <circle cx="778" cy="50" r="0.85"/>
+    <circle cx="806" cy="50" r="0.85"/>
+    <circle cx="834" cy="50" r="0.85"/>
+    <circle cx="862" cy="50" r="0.85"/>
+    <circle cx="890" cy="50" r="0.85"/>
+    <circle cx="918" cy="50" r="0.85"/>
+    <circle cx="946" cy="50" r="0.85"/>
+    <circle cx="974" cy="50" r="0.85"/>
+    <circle cx="1002" cy="50" r="0.85"/>
+    <circle cx="1030" cy="50" r="0.85"/>
+    <circle cx="1058" cy="50" r="0.85"/>
+    <circle cx="1086" cy="50" r="0.85"/>
+    <circle cx="1114" cy="50" r="0.85"/>
+    <circle cx="1142" cy="50" r="0.85"/>
+    <circle cx="1170" cy="50" r="0.85"/>
+    <circle cx="22" cy="78" r="0.85"/>
+    <circle cx="50" cy="78" r="0.85"/>
+    <circle cx="78" cy="78" r="0.85"/>
+    <circle cx="106" cy="78" r="0.85"/>
+    <circle cx="134" cy="78" r="0.85"/>
+    <circle cx="162" cy="78" r="0.85"/>
+    <circle cx="190" cy="78" r="0.85"/>
+    <circle cx="218" cy="78" r="0.85"/>
+    <circle cx="246" cy="78" r="0.85"/>
+    <circle cx="274" cy="78" r="0.85"/>
+    <circle cx="302" cy="78" r="0.85"/>
+    <circle cx="330" cy="78" r="0.85"/>
+    <circle cx="358" cy="78" r="0.85"/>
+    <circle cx="386" cy="78" r="0.85"/>
+    <circle cx="414" cy="78" r="0.85"/>
+    <circle cx="442" cy="78" r="0.85"/>
+    <circle cx="470" cy="78" r="0.85"/>
+    <circle cx="498" cy="78" r="0.85"/>
+    <circle cx="526" cy="78" r="0.85"/>
+    <circle cx="554" cy="78" r="0.85"/>
+    <circle cx="582" cy="78" r="0.85"/>
+    <circle cx="610" cy="78" r="0.85"/>
+    <circle cx="638" cy="78" r="0.85"/>
+    <circle cx="666" cy="78" r="0.85"/>
+    <circle cx="694" cy="78" r="0.85"/>
+    <circle cx="722" cy="78" r="0.85"/>
+    <circle cx="750" cy="78" r="0.85"/>
+    <circle cx="778" cy="78" r="0.85"/>
+    <circle cx="806" cy="78" r="0.85"/>
+    <circle cx="834" cy="78" r="0.85"/>
+    <circle cx="862" cy="78" r="0.85"/>
+    <circle cx="890" cy="78" r="0.85"/>
+    <circle cx="918" cy="78" r="0.85"/>
+    <circle cx="946" cy="78" r="0.85"/>
+    <circle cx="974" cy="78" r="0.85"/>
+    <circle cx="1002" cy="78" r="0.85"/>
+    <circle cx="1030" cy="78" r="0.85"/>
+    <circle cx="1058" cy="78" r="0.85"/>
+    <circle cx="1086" cy="78" r="0.85"/>
+    <circle cx="1114" cy="78" r="0.85"/>
+    <circle cx="1142" cy="78" r="0.85"/>
+    <circle cx="1170" cy="78" r="0.85"/>
+    <circle cx="22" cy="106" r="0.85"/>
+    <circle cx="50" cy="106" r="0.85"/>
+    <circle cx="78" cy="106" r="0.85"/>
+    <circle cx="106" cy="106" r="0.85"/>
+    <circle cx="134" cy="106" r="0.85"/>
+    <circle cx="162" cy="106" r="0.85"/>
+    <circle cx="190" cy="106" r="0.85"/>
+    <circle cx="218" cy="106" r="0.85"/>
+    <circle cx="246" cy="106" r="0.85"/>
+    <circle cx="274" cy="106" r="0.85"/>
+    <circle cx="302" cy="106" r="0.85"/>
+    <circle cx="330" cy="106" r="0.85"/>
+    <circle cx="358" cy="106" r="0.85"/>
+    <circle cx="386" cy="106" r="0.85"/>
+    <circle cx="414" cy="106" r="0.85"/>
+    <circle cx="442" cy="106" r="0.85"/>
+    <circle cx="470" cy="106" r="0.85"/>
+    <circle cx="498" cy="106" r="0.85"/>
+    <circle cx="526" cy="106" r="0.85"/>
+    <circle cx="554" cy="106" r="0.85"/>
+    <circle cx="582" cy="106" r="0.85"/>
+    <circle cx="610" cy="106" r="0.85"/>
+    <circle cx="638" cy="106" r="0.85"/>
+    <circle cx="666" cy="106" r="0.85"/>
+    <circle cx="694" cy="106" r="0.85"/>
+    <circle cx="722" cy="106" r="0.85"/>
+    <circle cx="750" cy="106" r="0.85"/>
+    <circle cx="778" cy="106" r="0.85"/>
+    <circle cx="806" cy="106" r="0.85"/>
+    <circle cx="834" cy="106" r="0.85"/>
+    <circle cx="862" cy="106" r="0.85"/>
+    <circle cx="890" cy="106" r="0.85"/>
+    <circle cx="918" cy="106" r="0.85"/>
+    <circle cx="946" cy="106" r="0.85"/>
+    <circle cx="974" cy="106" r="0.85"/>
+    <circle cx="1002" cy="106" r="0.85"/>
+    <circle cx="1030" cy="106" r="0.85"/>
+    <circle cx="1058" cy="106" r="0.85"/>
+    <circle cx="1086" cy="106" r="0.85"/>
+    <circle cx="1114" cy="106" r="0.85"/>
+    <circle cx="1142" cy="106" r="0.85"/>
+    <circle cx="1170" cy="106" r="0.85"/>
+    <circle cx="22" cy="134" r="0.85"/>
+    <circle cx="50" cy="134" r="0.85"/>
+    <circle cx="78" cy="134" r="0.85"/>
+    <circle cx="106" cy="134" r="0.85"/>
+    <circle cx="134" cy="134" r="0.85"/>
+    <circle cx="162" cy="134" r="0.85"/>
+    <circle cx="190" cy="134" r="0.85"/>
+    <circle cx="218" cy="134" r="0.85"/>
+    <circle cx="246" cy="134" r="0.85"/>
+    <circle cx="274" cy="134" r="0.85"/>
+    <circle cx="302" cy="134" r="0.85"/>
+    <circle cx="330" cy="134" r="0.85"/>
+    <circle cx="358" cy="134" r="0.85"/>
+    <circle cx="386" cy="134" r="0.85"/>
+    <circle cx="414" cy="134" r="0.85"/>
+    <circle cx="442" cy="134" r="0.85"/>
+    <circle cx="470" cy="134" r="0.85"/>
+    <circle cx="498" cy="134" r="0.85"/>
+    <circle cx="526" cy="134" r="0.85"/>
+    <circle cx="554" cy="134" r="0.85"/>
+    <circle cx="582" cy="134" r="0.85"/>
+    <circle cx="610" cy="134" r="0.85"/>
+    <circle cx="638" cy="134" r="0.85"/>
+    <circle cx="666" cy="134" r="0.85"/>
+    <circle cx="694" cy="134" r="0.85"/>
+    <circle cx="722" cy="134" r="0.85"/>
+    <circle cx="750" cy="134" r="0.85"/>
+    <circle cx="778" cy="134" r="0.85"/>
+    <circle cx="806" cy="134" r="0.85"/>
+    <circle cx="834" cy="134" r="0.85"/>
+    <circle cx="862" cy="134" r="0.85"/>
+    <circle cx="890" cy="134" r="0.85"/>
+    <circle cx="918" cy="134" r="0.85"/>
+    <circle cx="946" cy="134" r="0.85"/>
+    <circle cx="974" cy="134" r="0.85"/>
+    <circle cx="1002" cy="134" r="0.85"/>
+    <circle cx="1030" cy="134" r="0.85"/>
+    <circle cx="1058" cy="134" r="0.85"/>
+    <circle cx="1086" cy="134" r="0.85"/>
+    <circle cx="1114" cy="134" r="0.85"/>
+    <circle cx="1142" cy="134" r="0.85"/>
+    <circle cx="1170" cy="134" r="0.85"/>
+    <circle cx="22" cy="162" r="0.85"/>
+    <circle cx="50" cy="162" r="0.85"/>
+    <circle cx="78" cy="162" r="0.85"/>
+    <circle cx="106" cy="162" r="0.85"/>
+    <circle cx="134" cy="162" r="0.85"/>
+    <circle cx="162" cy="162" r="0.85"/>
+    <circle cx="190" cy="162" r="0.85"/>
+    <circle cx="218" cy="162" r="0.85"/>
+    <circle cx="246" cy="162" r="0.85"/>
+    <circle cx="274" cy="162" r="0.85"/>
+    <circle cx="302" cy="162" r="0.85"/>
+    <circle cx="330" cy="162" r="0.85"/>
+    <circle cx="358" cy="162" r="0.85"/>
+    <circle cx="386" cy="162" r="0.85"/>
+    <circle cx="414" cy="162" r="0.85"/>
+    <circle cx="442" cy="162" r="0.85"/>
+    <circle cx="470" cy="162" r="0.85"/>
+    <circle cx="498" cy="162" r="0.85"/>
+    <circle cx="526" cy="162" r="0.85"/>
+    <circle cx="554" cy="162" r="0.85"/>
+    <circle cx="582" cy="162" r="0.85"/>
+    <circle cx="610" cy="162" r="0.85"/>
+    <circle cx="638" cy="162" r="0.85"/>
+    <circle cx="666" cy="162" r="0.85"/>
+    <circle cx="694" cy="162" r="0.85"/>
+    <circle cx="722" cy="162" r="0.85"/>
+    <circle cx="750" cy="162" r="0.85"/>
+    <circle cx="778" cy="162" r="0.85"/>
+    <circle cx="806" cy="162" r="0.85"/>
+    <circle cx="834" cy="162" r="0.85"/>
+    <circle cx="862" cy="162" r="0.85"/>
+    <circle cx="890" cy="162" r="0.85"/>
+    <circle cx="918" cy="162" r="0.85"/>
+    <circle cx="946" cy="162" r="0.85"/>
+    <circle cx="974" cy="162" r="0.85"/>
+    <circle cx="1002" cy="162" r="0.85"/>
+    <circle cx="1030" cy="162" r="0.85"/>
+    <circle cx="1058" cy="162" r="0.85"/>
+    <circle cx="1086" cy="162" r="0.85"/>
+    <circle cx="1114" cy="162" r="0.85"/>
+    <circle cx="1142" cy="162" r="0.85"/>
+    <circle cx="1170" cy="162" r="0.85"/>
+    <circle cx="22" cy="190" r="0.85"/>
+    <circle cx="50" cy="190" r="0.85"/>
+    <circle cx="78" cy="190" r="0.85"/>
+    <circle cx="106" cy="190" r="0.85"/>
+    <circle cx="134" cy="190" r="0.85"/>
+    <circle cx="162" cy="190" r="0.85"/>
+    <circle cx="190" cy="190" r="0.85"/>
+    <circle cx="218" cy="190" r="0.85"/>
+    <circle cx="246" cy="190" r="0.85"/>
+    <circle cx="274" cy="190" r="0.85"/>
+    <circle cx="302" cy="190" r="0.85"/>
+    <circle cx="330" cy="190" r="0.85"/>
+    <circle cx="358" cy="190" r="0.85"/>
+    <circle cx="386" cy="190" r="0.85"/>
+    <circle cx="414" cy="190" r="0.85"/>
+    <circle cx="442" cy="190" r="0.85"/>
+    <circle cx="470" cy="190" r="0.85"/>
+    <circle cx="498" cy="190" r="0.85"/>
+    <circle cx="526" cy="190" r="0.85"/>
+    <circle cx="554" cy="190" r="0.85"/>
+    <circle cx="582" cy="190" r="0.85"/>
+    <circle cx="610" cy="190" r="0.85"/>
+    <circle cx="638" cy="190" r="0.85"/>
+    <circle cx="666" cy="190" r="0.85"/>
+    <circle cx="694" cy="190" r="0.85"/>
+    <circle cx="722" cy="190" r="0.85"/>
+    <circle cx="750" cy="190" r="0.85"/>
+    <circle cx="778" cy="190" r="0.85"/>
+    <circle cx="806" cy="190" r="0.85"/>
+    <circle cx="834" cy="190" r="0.85"/>
+    <circle cx="862" cy="190" r="0.85"/>
+    <circle cx="890" cy="190" r="0.85"/>
+    <circle cx="918" cy="190" r="0.85"/>
+    <circle cx="946" cy="190" r="0.85"/>
+    <circle cx="974" cy="190" r="0.85"/>
+    <circle cx="1002" cy="190" r="0.85"/>
+    <circle cx="1030" cy="190" r="0.85"/>
+    <circle cx="1058" cy="190" r="0.85"/>
+    <circle cx="1086" cy="190" r="0.85"/>
+    <circle cx="1114" cy="190" r="0.85"/>
+    <circle cx="1142" cy="190" r="0.85"/>
+    <circle cx="1170" cy="190" r="0.85"/>
+    <circle cx="22" cy="218" r="0.85"/>
+    <circle cx="50" cy="218" r="0.85"/>
+    <circle cx="78" cy="218" r="0.85"/>
+    <circle cx="106" cy="218" r="0.85"/>
+    <circle cx="134" cy="218" r="0.85"/>
+    <circle cx="162" cy="218" r="0.85"/>
+    <circle cx="190" cy="218" r="0.85"/>
+    <circle cx="218" cy="218" r="0.85"/>
+    <circle cx="246" cy="218" r="0.85"/>
+    <circle cx="274" cy="218" r="0.85"/>
+    <circle cx="302" cy="218" r="0.85"/>
+    <circle cx="330" cy="218" r="0.85"/>
+    <circle cx="358" cy="218" r="0.85"/>
+    <circle cx="386" cy="218" r="0.85"/>
+    <circle cx="414" cy="218" r="0.85"/>
+    <circle cx="442" cy="218" r="0.85"/>
+    <circle cx="470" cy="218" r="0.85"/>
+    <circle cx="498" cy="218" r="0.85"/>
+    <circle cx="526" cy="218" r="0.85"/>
+    <circle cx="554" cy="218" r="0.85"/>
+    <circle cx="582" cy="218" r="0.85"/>
+    <circle cx="610" cy="218" r="0.85"/>
+    <circle cx="638" cy="218" r="0.85"/>
+    <circle cx="666" cy="218" r="0.85"/>
+    <circle cx="694" cy="218" r="0.85"/>
+    <circle cx="722" cy="218" r="0.85"/>
+    <circle cx="750" cy="218" r="0.85"/>
+    <circle cx="778" cy="218" r="0.85"/>
+    <circle cx="806" cy="218" r="0.85"/>
+    <circle cx="834" cy="218" r="0.85"/>
+    <circle cx="862" cy="218" r="0.85"/>
+    <circle cx="890" cy="218" r="0.85"/>
+    <circle cx="918" cy="218" r="0.85"/>
+    <circle cx="946" cy="218" r="0.85"/>
+    <circle cx="974" cy="218" r="0.85"/>
+    <circle cx="1002" cy="218" r="0.85"/>
+    <circle cx="1030" cy="218" r="0.85"/>
+    <circle cx="1058" cy="218" r="0.85"/>
+    <circle cx="1086" cy="218" r="0.85"/>
+    <circle cx="1114" cy="218" r="0.85"/>
+    <circle cx="1142" cy="218" r="0.85"/>
+    <circle cx="1170" cy="218" r="0.85"/>
+    <circle cx="22" cy="246" r="0.85"/>
+    <circle cx="50" cy="246" r="0.85"/>
+    <circle cx="78" cy="246" r="0.85"/>
+    <circle cx="106" cy="246" r="0.85"/>
+    <circle cx="134" cy="246" r="0.85"/>
+    <circle cx="162" cy="246" r="0.85"/>
+    <circle cx="190" cy="246" r="0.85"/>
+    <circle cx="218" cy="246" r="0.85"/>
+    <circle cx="246" cy="246" r="0.85"/>
+    <circle cx="274" cy="246" r="0.85"/>
+    <circle cx="302" cy="246" r="0.85"/>
+    <circle cx="330" cy="246" r="0.85"/>
+    <circle cx="358" cy="246" r="0.85"/>
+    <circle cx="386" cy="246" r="0.85"/>
+    <circle cx="414" cy="246" r="0.85"/>
+    <circle cx="442" cy="246" r="0.85"/>
+    <circle cx="470" cy="246" r="0.85"/>
+    <circle cx="498" cy="246" r="0.85"/>
+    <circle cx="526" cy="246" r="0.85"/>
+    <circle cx="554" cy="246" r="0.85"/>
+    <circle cx="582" cy="246" r="0.85"/>
+    <circle cx="610" cy="246" r="0.85"/>
+    <circle cx="638" cy="246" r="0.85"/>
+    <circle cx="666" cy="246" r="0.85"/>
+    <circle cx="694" cy="246" r="0.85"/>
+    <circle cx="722" cy="246" r="0.85"/>
+    <circle cx="750" cy="246" r="0.85"/>
+    <circle cx="778" cy="246" r="0.85"/>
+    <circle cx="806" cy="246" r="0.85"/>
+    <circle cx="834" cy="246" r="0.85"/>
+    <circle cx="862" cy="246" r="0.85"/>
+    <circle cx="890" cy="246" r="0.85"/>
+    <circle cx="918" cy="246" r="0.85"/>
+    <circle cx="946" cy="246" r="0.85"/>
+    <circle cx="974" cy="246" r="0.85"/>
+    <circle cx="1002" cy="246" r="0.85"/>
+    <circle cx="1030" cy="246" r="0.85"/>
+    <circle cx="1058" cy="246" r="0.85"/>
+    <circle cx="1086" cy="246" r="0.85"/>
+    <circle cx="1114" cy="246" r="0.85"/>
+    <circle cx="1142" cy="246" r="0.85"/>
+    <circle cx="1170" cy="246" r="0.85"/>
+    <circle cx="22" cy="274" r="0.85"/>
+    <circle cx="50" cy="274" r="0.85"/>
+    <circle cx="78" cy="274" r="0.85"/>
+    <circle cx="106" cy="274" r="0.85"/>
+    <circle cx="134" cy="274" r="0.85"/>
+    <circle cx="162" cy="274" r="0.85"/>
+    <circle cx="190" cy="274" r="0.85"/>
+    <circle cx="218" cy="274" r="0.85"/>
+    <circle cx="246" cy="274" r="0.85"/>
+    <circle cx="274" cy="274" r="0.85"/>
+    <circle cx="302" cy="274" r="0.85"/>
+    <circle cx="330" cy="274" r="0.85"/>
+    <circle cx="358" cy="274" r="0.85"/>
+    <circle cx="386" cy="274" r="0.85"/>
+    <circle cx="414" cy="274" r="0.85"/>
+    <circle cx="442" cy="274" r="0.85"/>
+    <circle cx="470" cy="274" r="0.85"/>
+    <circle cx="498" cy="274" r="0.85"/>
+    <circle cx="526" cy="274" r="0.85"/>
+    <circle cx="554" cy="274" r="0.85"/>
+    <circle cx="582" cy="274" r="0.85"/>
+    <circle cx="610" cy="274" r="0.85"/>
+    <circle cx="638" cy="274" r="0.85"/>
+    <circle cx="666" cy="274" r="0.85"/>
+    <circle cx="694" cy="274" r="0.85"/>
+    <circle cx="722" cy="274" r="0.85"/>
+    <circle cx="750" cy="274" r="0.85"/>
+    <circle cx="778" cy="274" r="0.85"/>
+    <circle cx="806" cy="274" r="0.85"/>
+    <circle cx="834" cy="274" r="0.85"/>
+    <circle cx="862" cy="274" r="0.85"/>
+    <circle cx="890" cy="274" r="0.85"/>
+    <circle cx="918" cy="274" r="0.85"/>
+    <circle cx="946" cy="274" r="0.85"/>
+    <circle cx="974" cy="274" r="0.85"/>
+    <circle cx="1002" cy="274" r="0.85"/>
+    <circle cx="1030" cy="274" r="0.85"/>
+    <circle cx="1058" cy="274" r="0.85"/>
+    <circle cx="1086" cy="274" r="0.85"/>
+    <circle cx="1114" cy="274" r="0.85"/>
+    <circle cx="1142" cy="274" r="0.85"/>
+    <circle cx="1170" cy="274" r="0.85"/>
+    <circle cx="22" cy="302" r="0.85"/>
+    <circle cx="50" cy="302" r="0.85"/>
+    <circle cx="78" cy="302" r="0.85"/>
+    <circle cx="106" cy="302" r="0.85"/>
+    <circle cx="134" cy="302" r="0.85"/>
+    <circle cx="162" cy="302" r="0.85"/>
+    <circle cx="190" cy="302" r="0.85"/>
+    <circle cx="218" cy="302" r="0.85"/>
+    <circle cx="246" cy="302" r="0.85"/>
+    <circle cx="274" cy="302" r="0.85"/>
+    <circle cx="302" cy="302" r="0.85"/>
+    <circle cx="330" cy="302" r="0.85"/>
+    <circle cx="358" cy="302" r="0.85"/>
+    <circle cx="386" cy="302" r="0.85"/>
+    <circle cx="414" cy="302" r="0.85"/>
+    <circle cx="442" cy="302" r="0.85"/>
+    <circle cx="470" cy="302" r="0.85"/>
+    <circle cx="498" cy="302" r="0.85"/>
+    <circle cx="526" cy="302" r="0.85"/>
+    <circle cx="554" cy="302" r="0.85"/>
+    <circle cx="582" cy="302" r="0.85"/>
+    <circle cx="610" cy="302" r="0.85"/>
+    <circle cx="638" cy="302" r="0.85"/>
+    <circle cx="666" cy="302" r="0.85"/>
+    <circle cx="694" cy="302" r="0.85"/>
+    <circle cx="722" cy="302" r="0.85"/>
+    <circle cx="750" cy="302" r="0.85"/>
+    <circle cx="778" cy="302" r="0.85"/>
+    <circle cx="806" cy="302" r="0.85"/>
+    <circle cx="834" cy="302" r="0.85"/>
+    <circle cx="862" cy="302" r="0.85"/>
+    <circle cx="890" cy="302" r="0.85"/>
+    <circle cx="918" cy="302" r="0.85"/>
+    <circle cx="946" cy="302" r="0.85"/>
+    <circle cx="974" cy="302" r="0.85"/>
+    <circle cx="1002" cy="302" r="0.85"/>
+    <circle cx="1030" cy="302" r="0.85"/>
+    <circle cx="1058" cy="302" r="0.85"/>
+    <circle cx="1086" cy="302" r="0.85"/>
+    <circle cx="1114" cy="302" r="0.85"/>
+    <circle cx="1142" cy="302" r="0.85"/>
+    <circle cx="1170" cy="302" r="0.85"/>
+    <circle cx="22" cy="330" r="0.85"/>
+    <circle cx="50" cy="330" r="0.85"/>
+    <circle cx="78" cy="330" r="0.85"/>
+    <circle cx="106" cy="330" r="0.85"/>
+    <circle cx="134" cy="330" r="0.85"/>
+    <circle cx="162" cy="330" r="0.85"/>
+    <circle cx="190" cy="330" r="0.85"/>
+    <circle cx="218" cy="330" r="0.85"/>
+    <circle cx="246" cy="330" r="0.85"/>
+    <circle cx="274" cy="330" r="0.85"/>
+    <circle cx="302" cy="330" r="0.85"/>
+    <circle cx="330" cy="330" r="0.85"/>
+    <circle cx="358" cy="330" r="0.85"/>
+    <circle cx="386" cy="330" r="0.85"/>
+    <circle cx="414" cy="330" r="0.85"/>
+    <circle cx="442" cy="330" r="0.85"/>
+    <circle cx="470" cy="330" r="0.85"/>
+    <circle cx="498" cy="330" r="0.85"/>
+    <circle cx="526" cy="330" r="0.85"/>
+    <circle cx="554" cy="330" r="0.85"/>
+    <circle cx="582" cy="330" r="0.85"/>
+    <circle cx="610" cy="330" r="0.85"/>
+    <circle cx="638" cy="330" r="0.85"/>
+    <circle cx="666" cy="330" r="0.85"/>
+    <circle cx="694" cy="330" r="0.85"/>
+    <circle cx="722" cy="330" r="0.85"/>
+    <circle cx="750" cy="330" r="0.85"/>
+    <circle cx="778" cy="330" r="0.85"/>
+    <circle cx="806" cy="330" r="0.85"/>
+    <circle cx="834" cy="330" r="0.85"/>
+    <circle cx="862" cy="330" r="0.85"/>
+    <circle cx="890" cy="330" r="0.85"/>
+    <circle cx="918" cy="330" r="0.85"/>
+    <circle cx="946" cy="330" r="0.85"/>
+    <circle cx="974" cy="330" r="0.85"/>
+    <circle cx="1002" cy="330" r="0.85"/>
+    <circle cx="1030" cy="330" r="0.85"/>
+    <circle cx="1058" cy="330" r="0.85"/>
+    <circle cx="1086" cy="330" r="0.85"/>
+    <circle cx="1114" cy="330" r="0.85"/>
+    <circle cx="1142" cy="330" r="0.85"/>
+    <circle cx="1170" cy="330" r="0.85"/>
+    <circle cx="22" cy="358" r="0.85"/>
+    <circle cx="50" cy="358" r="0.85"/>
+    <circle cx="78" cy="358" r="0.85"/>
+    <circle cx="106" cy="358" r="0.85"/>
+    <circle cx="134" cy="358" r="0.85"/>
+    <circle cx="162" cy="358" r="0.85"/>
+    <circle cx="190" cy="358" r="0.85"/>
+    <circle cx="218" cy="358" r="0.85"/>
+    <circle cx="246" cy="358" r="0.85"/>
+    <circle cx="274" cy="358" r="0.85"/>
+    <circle cx="302" cy="358" r="0.85"/>
+    <circle cx="330" cy="358" r="0.85"/>
+    <circle cx="358" cy="358" r="0.85"/>
+    <circle cx="386" cy="358" r="0.85"/>
+    <circle cx="414" cy="358" r="0.85"/>
+    <circle cx="442" cy="358" r="0.85"/>
+    <circle cx="470" cy="358" r="0.85"/>
+    <circle cx="498" cy="358" r="0.85"/>
+    <circle cx="526" cy="358" r="0.85"/>
+    <circle cx="554" cy="358" r="0.85"/>
+    <circle cx="582" cy="358" r="0.85"/>
+    <circle cx="610" cy="358" r="0.85"/>
+    <circle cx="638" cy="358" r="0.85"/>
+    <circle cx="666" cy="358" r="0.85"/>
+    <circle cx="694" cy="358" r="0.85"/>
+    <circle cx="722" cy="358" r="0.85"/>
+    <circle cx="750" cy="358" r="0.85"/>
+    <circle cx="778" cy="358" r="0.85"/>
+    <circle cx="806" cy="358" r="0.85"/>
+    <circle cx="834" cy="358" r="0.85"/>
+    <circle cx="862" cy="358" r="0.85"/>
+    <circle cx="890" cy="358" r="0.85"/>
+    <circle cx="918" cy="358" r="0.85"/>
+    <circle cx="946" cy="358" r="0.85"/>
+    <circle cx="974" cy="358" r="0.85"/>
+    <circle cx="1002" cy="358" r="0.85"/>
+    <circle cx="1030" cy="358" r="0.85"/>
+    <circle cx="1058" cy="358" r="0.85"/>
+    <circle cx="1086" cy="358" r="0.85"/>
+    <circle cx="1114" cy="358" r="0.85"/>
+    <circle cx="1142" cy="358" r="0.85"/>
+    <circle cx="1170" cy="358" r="0.85"/>
+    <circle cx="22" cy="386" r="0.85"/>
+    <circle cx="50" cy="386" r="0.85"/>
+    <circle cx="78" cy="386" r="0.85"/>
+    <circle cx="106" cy="386" r="0.85"/>
+    <circle cx="134" cy="386" r="0.85"/>
+    <circle cx="162" cy="386" r="0.85"/>
+    <circle cx="190" cy="386" r="0.85"/>
+    <circle cx="218" cy="386" r="0.85"/>
+    <circle cx="246" cy="386" r="0.85"/>
+    <circle cx="274" cy="386" r="0.85"/>
+    <circle cx="302" cy="386" r="0.85"/>
+    <circle cx="330" cy="386" r="0.85"/>
+    <circle cx="358" cy="386" r="0.85"/>
+    <circle cx="386" cy="386" r="0.85"/>
+    <circle cx="414" cy="386" r="0.85"/>
+    <circle cx="442" cy="386" r="0.85"/>
+    <circle cx="470" cy="386" r="0.85"/>
+    <circle cx="498" cy="386" r="0.85"/>
+    <circle cx="526" cy="386" r="0.85"/>
+    <circle cx="554" cy="386" r="0.85"/>
+    <circle cx="582" cy="386" r="0.85"/>
+    <circle cx="610" cy="386" r="0.85"/>
+    <circle cx="638" cy="386" r="0.85"/>
+    <circle cx="666" cy="386" r="0.85"/>
+    <circle cx="694" cy="386" r="0.85"/>
+    <circle cx="722" cy="386" r="0.85"/>
+    <circle cx="750" cy="386" r="0.85"/>
+    <circle cx="778" cy="386" r="0.85"/>
+    <circle cx="806" cy="386" r="0.85"/>
+    <circle cx="834" cy="386" r="0.85"/>
+    <circle cx="862" cy="386" r="0.85"/>
+    <circle cx="890" cy="386" r="0.85"/>
+    <circle cx="918" cy="386" r="0.85"/>
+    <circle cx="946" cy="386" r="0.85"/>
+    <circle cx="974" cy="386" r="0.85"/>
+    <circle cx="1002" cy="386" r="0.85"/>
+    <circle cx="1030" cy="386" r="0.85"/>
+    <circle cx="1058" cy="386" r="0.85"/>
+    <circle cx="1086" cy="386" r="0.85"/>
+    <circle cx="1114" cy="386" r="0.85"/>
+    <circle cx="1142" cy="386" r="0.85"/>
+    <circle cx="1170" cy="386" r="0.85"/>
+    <circle cx="22" cy="414" r="0.85"/>
+    <circle cx="50" cy="414" r="0.85"/>
+    <circle cx="78" cy="414" r="0.85"/>
+    <circle cx="106" cy="414" r="0.85"/>
+    <circle cx="134" cy="414" r="0.85"/>
+    <circle cx="162" cy="414" r="0.85"/>
+    <circle cx="190" cy="414" r="0.85"/>
+    <circle cx="218" cy="414" r="0.85"/>
+    <circle cx="246" cy="414" r="0.85"/>
+    <circle cx="274" cy="414" r="0.85"/>
+    <circle cx="302" cy="414" r="0.85"/>
+    <circle cx="330" cy="414" r="0.85"/>
+    <circle cx="358" cy="414" r="0.85"/>
+    <circle cx="386" cy="414" r="0.85"/>
+    <circle cx="414" cy="414" r="0.85"/>
+    <circle cx="442" cy="414" r="0.85"/>
+    <circle cx="470" cy="414" r="0.85"/>
+    <circle cx="498" cy="414" r="0.85"/>
+    <circle cx="526" cy="414" r="0.85"/>
+    <circle cx="554" cy="414" r="0.85"/>
+    <circle cx="582" cy="414" r="0.85"/>
+    <circle cx="610" cy="414" r="0.85"/>
+    <circle cx="638" cy="414" r="0.85"/>
+    <circle cx="666" cy="414" r="0.85"/>
+    <circle cx="694" cy="414" r="0.85"/>
+    <circle cx="722" cy="414" r="0.85"/>
+    <circle cx="750" cy="414" r="0.85"/>
+    <circle cx="778" cy="414" r="0.85"/>
+    <circle cx="806" cy="414" r="0.85"/>
+    <circle cx="834" cy="414" r="0.85"/>
+    <circle cx="862" cy="414" r="0.85"/>
+    <circle cx="890" cy="414" r="0.85"/>
+    <circle cx="918" cy="414" r="0.85"/>
+    <circle cx="946" cy="414" r="0.85"/>
+    <circle cx="974" cy="414" r="0.85"/>
+    <circle cx="1002" cy="414" r="0.85"/>
+    <circle cx="1030" cy="414" r="0.85"/>
+    <circle cx="1058" cy="414" r="0.85"/>
+    <circle cx="1086" cy="414" r="0.85"/>
+    <circle cx="1114" cy="414" r="0.85"/>
+    <circle cx="1142" cy="414" r="0.85"/>
+    <circle cx="1170" cy="414" r="0.85"/>
+  </g>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#arch-top)"/>
+
+    <!-- Header bar -->
+    <rect x="36.00" y="23.00" width="28.00" height="28.00" rx="7.00" fill="#fffefd" stroke="#2f3445" stroke-width="1"/>
+  <g transform="translate(38.800 25.800) scale(0.70000)">
+    <path d="M23 2H11a9 9 0 0 0 0 18h9a2 2 0 0 1 0 4H5l-4 6h19a9 9 0 0 0 0-18h-9a2 2 0 0 1 0-4h8Z" fill="#141318"/>
+    <circle cx="27" cy="5" r="3.5" fill="#8961ed"/>
+  </g>
+    <text x="76" y="42" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="700" fill="#f3f4f8">Slate Local-First Architecture</text>
+    <text x="318" y="42" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#848ca0">One disk-backed JSON board shared live by browser UI and MCP agents</text>
+
+    <!-- Header legend pills -->
+    <rect x="878.0" y="25.0" width="86.0" height="24.0" rx="6" fill="#142222" stroke="#284240" stroke-width="1"/>
+    <circle cx="889.0" cy="37.0" r="2.8" fill="#4cc9b0"/>
+    <text x="928.0" y="40.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#95e2d2">Live SSE</text>
+    <rect x="972.0" y="25.0" width="90.0" height="24.0" rx="6" fill="#211c13" stroke="#443922" stroke-width="1"/>
+    <circle cx="983.0" cy="37.0" r="2.8" fill="#e0b354"/>
+    <text x="1024.0" y="40.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#f0cf84">Disk Lock</text>
+    <rect x="1070.0" y="25.0" width="94.0" height="24.0" rx="6" fill="#1c1630" stroke="#3b2f61" stroke-width="1"/>
+    <circle cx="1081.0" cy="37.0" r="2.8" fill="#8961ed"/>
+    <text x="1124.0" y="40.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#c6b5f8">MCP Stdio</text>
+
+    <line x1="36" y1="68" x2="1164" y2="68" stroke="#232734" stroke-width="1"/>
+
+    <!-- ==================== LEFT COLUMN: HUMAN / BROWSER UI ==================== -->
+    <g>
+      <rect x="36" y="88" width="292" height="320" rx="14" fill="#151720" stroke="#28313f" stroke-width="1.2"/>
+      <rect x="52" y="88" width="90" height="2.5" rx="1" fill="#4cc9b0"/>
+      <text x="54" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#4cc9b0">YOU  ·  BROWSER UI</text>
+
+      <!-- Main UI Card -->
+      <rect x="52" y="128" width="260" height="174" rx="10" fill="#1a1d27" stroke="#2d3444" stroke-width="1.1"/>
+      <text x="68" y="153" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#f2f3f7">React Flow Canvas</text>
+      <text x="68" y="170" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10" fill="#828a9e">src/ui/App.tsx</text>
+
+    <rect x="68.0" y="183.0" width="72.0" height="23.0" rx="6" fill="#141821" stroke="#2d3847" stroke-width="1"/>
+    <text x="104.0" y="198.4" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#cfd6e6">Canvas</text>
+    <rect x="147.0" y="183.0" width="86.0" height="23.0" rx="6" fill="#141821" stroke="#2d3847" stroke-width="1"/>
+    <text x="190.0" y="198.4" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#cfd6e6">Library</text>
+    <rect x="240.0" y="183.0" width="56.0" height="23.0" rx="6" fill="#141821" stroke="#2d3847" stroke-width="1"/>
+    <text x="268.0" y="198.4" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#cfd6e6">Export</text>
+
+      <line x1="68" y1="218" x2="296" y2="218" stroke="#262b38" stroke-width="1"/>
+      <circle cx="73" cy="235" r="2.3" fill="#4cc9b0"/>
+      <text x="83" y="238.5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#c3c9d9">Review / Apply &amp; Undo history</text>
+      <circle cx="73" cy="257" r="2.3" fill="#4cc9b0"/>
+      <text x="83" y="260.5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#c3c9d9">Live SSE sync &amp; agent pointers</text>
+      <circle cx="73" cy="279" r="2.3" fill="#4cc9b0"/>
+      <text x="83" y="282.5" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11.5" fill="#c3c9d9">Manual versions, SVG / PNG / PDF</text>
+
+      <!-- Bottom compact card -->
+      <rect x="52" y="318" width="260" height="72" rx="10" fill="#181b24" stroke="#262c3a" stroke-width="1"/>
+      <text x="68" y="342" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#e2e6f0">Same-Origin Local App</text>
+      <text x="68" y="361" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#9299ad">No direct browser filesystem access.</text>
+      <text x="68" y="377" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#9299ad">All reads &amp; writes go through Vite.</text>
+    </g>
+
+    <!-- ==================== MIDDLE COLUMN: VITE + .agent-board ==================== -->
+    <g>
+      <rect x="416" y="88" width="368" height="320" rx="14" fill="#151720" stroke="#343330" stroke-width="1.2"/>
+      <rect x="432" y="88" width="128" height="2.5" rx="1" fill="#e0b354"/>
+      <text x="434" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#e0b354">LOCAL AUTHORITY  ·  SINGLE SOURCE OF TRUTH</text>
+
+      <!-- Vite Dev Middleware Card -->
+      <rect x="432" y="128" width="336" height="106" rx="10" fill="#1a1d27" stroke="#2e3343" stroke-width="1.1"/>
+      <text x="448" y="152" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#f2f3f7">Vite Dev Middleware</text>
+      <text x="752" y="151" text-anchor="end" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.8" fill="#828a9e">vite.config.ts · dev-only</text>
+
+    <rect x="448.0" y="166.0" width="148.0" height="24.0" rx="6" fill="#141720" stroke="#33384a" stroke-width="1"/>
+    <text x="522.0" y="181.9" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.5" font-weight="500" fill="#e0e5f2">/api/board</text>
+    <rect x="604.0" y="166.0" width="148.0" height="24.0" rx="6" fill="#141720" stroke="#33384a" stroke-width="1"/>
+    <text x="678.0" y="181.9" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.5" font-weight="500" fill="#e0e5f2">/api/image</text>
+    <rect x="448.0" y="196.0" width="148.0" height="24.0" rx="6" fill="#131e1e" stroke="#2a403f" stroke-width="1"/>
+    <text x="522.0" y="211.9" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.5" font-weight="500" fill="#9be4d5">/api/events</text>
+    <rect x="604.0" y="196.0" width="148.0" height="24.0" rx="6" fill="#141720" stroke="#33384a" stroke-width="1"/>
+    <text x="678.0" y="211.9" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.5" font-weight="500" fill="#e0e5f2">/api/workspace</text>
+
+      <!-- Vertical connector Vite <-> Store -->
+    <line x1="520.0" y1="236.0" x2="520.0" y2="260.0" stroke="#e0b354" stroke-width="1.5"/>
+    <path d="M 516.2 254.5 L 520.0 260.0 L 523.8 254.5" fill="none" stroke="#e0b354" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 516.2 241.5 L 520.0 236.0 L 523.8 241.5" fill="none" stroke="#e0b354" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="530.0" y="251.5" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.5" fill="#8f97ab">src/server/store.ts · atomic</text>
+
+      <!-- .agent-board Filesystem Card -->
+      <rect x="432" y="262" width="336" height="128" rx="10" fill="#181922" stroke="#453b25" stroke-width="1.2"/>
+      <text x="448" y="285" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="12.5" font-weight="700" fill="#f2cf84">.agent-board/</text>
+      <text x="752" y="285" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" fill="#8f97ab">disk storage</text>
+
+      <line x1="448" y1="295" x2="752" y2="295" stroke="#2c2b2f" stroke-width="1"/>
+      <text x="450" y="313" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.2" fill="#e5e9f4">projects/&lt;project&gt;/boards/&lt;board&gt;/board.json</text>
+      <text x="450" y="331" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.2" fill="#b7bfd2">.history/</text>
+      <text x="526" y="331" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.2" fill="#8d95aa">snapshots · versions · <tspan font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" fill="#f0cf84">.board.lock</tspan></text>
+      <text x="450" y="349" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.2" fill="#b7bfd2">assets/</text>
+      <text x="526" y="349" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.1" fill="#8d95aa">&lt;slot&gt;/&lt;sha256&gt;.&lt;ext&gt;</text>
+      <text x="450" y="367" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10.1" fill="#9ea6ba">.active-*  .waiting-*  *.pointer</text>
+    </g>
+
+    <!-- ==================== RIGHT COLUMN: MCP + AI AGENTS ==================== -->
+    <g>
+      <rect x="872" y="88" width="292" height="320" rx="14" fill="#151720" stroke="#302b47" stroke-width="1.2"/>
+      <rect x="888" y="88" width="96" height="2.5" rx="1" fill="#8961ed"/>
+      <text x="890" y="114" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.9" fill="#a78bfa">AI AGENTS  ·  MCP SWARMS</text>
+
+      <!-- MCP Server Card -->
+      <rect x="888" y="128" width="260" height="106" rx="10" fill="#1a1828" stroke="#3b3060" stroke-width="1.15"/>
+      <text x="904" y="152" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700" fill="#f3f1ff">MCP Stdio Server</text>
+      <text x="904" y="169" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="10" fill="#a297c7">src/server/mcp.ts</text>
+
+    <rect x="904.0" y="182.0" width="108.0" height="24.0" rx="6" fill="#221b3b" stroke="#4d3d82" stroke-width="1"/>
+    <circle cx="915.0" cy="194.0" r="2.8" fill="#8961ed"/>
+    <text x="965.0" y="197.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.3" font-weight="500" fill="#dfd6ff">full · 21 tools</text>
+    <rect x="1019.0" y="182.0" width="113.0" height="24.0" rx="6" fill="#171525" stroke="#383254" stroke-width="1"/>
+    <text x="1075.5" y="197.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.3" font-weight="500" fill="#c6bddf">--lean · 13 tools</text>
+
+      <text x="904" y="223" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.8" fill="#9a93b6">BOARD_AGENT · JSON-RPC stdio</text>
+
+      <!-- Vertical connector MCP <-> Clients -->
+    <line x1="972.0" y1="236.0" x2="972.0" y2="260.0" stroke="#8961ed" stroke-width="1.5"/>
+    <path d="M 968.2 254.5 L 972.0 260.0 L 975.8 254.5" fill="none" stroke="#8961ed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 968.2 241.5 L 972.0 236.0 L 975.8 241.5" fill="none" stroke="#8961ed" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="982.0" y="251.5" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.5" fill="#8f97ab">stdin / stdout</text>
+
+      <!-- Clients Card -->
+      <rect x="888" y="262" width="260" height="128" rx="10" fill="#181a24" stroke="#2c3042" stroke-width="1"/>
+      <text x="904" y="285" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#ebe9f6">Swarm Clients &amp; Tools</text>
+
+    <rect x="904.0" y="297.0" width="88.0" height="24.0" rx="6" fill="#141620" stroke="#31364c" stroke-width="1"/>
+    <text x="948.0" y="312.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#d4d8e8">Antigravity</text>
+    <rect x="998.0" y="297.0" width="62.0" height="24.0" rx="6" fill="#141620" stroke="#31364c" stroke-width="1"/>
+    <text x="1029.0" y="312.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#d4d8e8">Codex</text>
+    <rect x="1066.0" y="297.0" width="66.0" height="24.0" rx="6" fill="#141620" stroke="#31364c" stroke-width="1"/>
+    <text x="1099.0" y="312.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#d4d8e8">Claude</text>
+    <rect x="904.0" y="327.0" width="88.0" height="24.0" rx="6" fill="#141620" stroke="#31364c" stroke-width="1"/>
+    <text x="948.0" y="342.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#d4d8e8">OpenCode</text>
+    <rect x="998.0" y="327.0" width="84.0" height="24.0" rx="6" fill="#141620" stroke="#31364c" stroke-width="1"/>
+    <text x="1040.0" y="342.9" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" font-weight="500" fill="#d4d8e8">Shell CLI</text>
+
+      <text x="904" y="375" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="10.8" fill="#8f97ab">Isolated active board per connection</text>
+    </g>
+
+    <!-- ==================== CONNECTORS ==================== -->
+    <!-- Left <-> Middle -->
+    <line x1="328.0" y1="174.0" x2="416.0" y2="174.0" stroke="#7ea3f5" stroke-width="1.6"/>
+    <path d="M 410.0 170.0 L 416.0 174.0 L 410.0 178.0" fill="none" stroke="#7ea3f5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 334.0 170.0 L 328.0 174.0 L 334.0 178.0" fill="none" stroke="#7ea3f5" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="372.0" y="165.0" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#dfe3ee">HTTP JSON</text>
+    <text x="372.0" y="189.0" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.5" fill="#8f97ab">/api/board</text>
+    <line x1="328.0" y1="232.0" x2="416.0" y2="232.0" stroke="#4cc9b0" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <path d="M 334.0 228.0 L 328.0 232.0 L 334.0 236.0" fill="none" stroke="#4cc9b0" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="372.0" y="223.0" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#dfe3ee">SSE Stream</text>
+    <text x="372.0" y="247.0" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.5" fill="#8f97ab">/api/events</text>
+
+    <!-- Middle <-> Right -->
+    <line x1="784.0" y1="174.0" x2="872.0" y2="174.0" stroke="#8961ed" stroke-width="1.6"/>
+    <path d="M 866.0 170.0 L 872.0 174.0 L 866.0 178.0" fill="none" stroke="#8961ed" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M 790.0 170.0 L 784.0 174.0 L 790.0 178.0" fill="none" stroke="#8961ed" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="828.0" y="165.0" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#dfe3ee">Shared Store</text>
+    <text x="828.0" y="189.0" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.5" fill="#8f97ab">lock + rev</text>
+    <line x1="784.0" y1="232.0" x2="872.0" y2="232.0" stroke="#a78bfa" stroke-width="1.6" stroke-dasharray="4 3"/>
+    <path d="M 790.0 228.0 L 784.0 232.0 L 790.0 236.0" fill="none" stroke="#a78bfa" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="828.0" y="223.0" text-anchor="middle" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" font-weight="600" fill="#dfe3ee">Presence</text>
+    <text x="828.0" y="247.0" text-anchor="middle" font-family="Cascadia Code, Consolas, SFMono-Regular, Menlo, Monaco, monospace" font-size="9.5" fill="#8f97ab">45s TTL</text>
+
+    <!-- ==================== FOOTER STRIP ==================== -->
+    <line x1="36" y1="426" x2="1164" y2="426" stroke="#222633" stroke-width="1"/>
+    <text x="36" y="445" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#838b9f">No cloud database  ·  No telemetry  ·  Revision-checked atomic JSON writes</text>
+    <text x="1164" y="445" text-anchor="end" font-family="Segoe UI, -apple-system, BlinkMacSystemFont, Helvetica Neue, Arial, sans-serif" font-size="11" fill="#838b9f">Default project omits projects/&lt;project&gt;/  ·  Both servers import src/server/store.ts</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="458" rx="18" fill="none" stroke="#282c38" stroke-width="1.5"/>
+</svg>

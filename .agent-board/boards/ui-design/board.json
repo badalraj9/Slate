@@ -1,0 +1,2107 @@
+{
+  "schemaVersion": 1,
+  "boardId": "ui-design",
+  "name": "ui-design",
+  "revision": 14,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "ui-frame-root",
+        "title": "Maison Calder — UI Mockups, Design System & Horological Motion Spec",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": -2
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2460,
+        "height": 1642,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-masthead",
+        "title": "MAISON CALDER · UI Design Board — \"Measured in centuries.\"   |   Palette: Midnight Slate #12151a · Warm Alabaster #f4f1ea · Brushed Rose Gold #c29572 · Blued Steel #253c59 · Titanium #9da4ad · Smoked Walnut #2e2520   |   Portal → default",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 30
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixhj-92vg",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:06.919Z",
+            "kind": "finding",
+            "text": "Maison Calder UI Design board (isolated domain). Gallery row y:120..580 holds 4 crisp 16:9 UI mockups (1344×756). Lower region y:640..1580 specifies Design Tokens, Core Components, Responsive Breakpoints, and Horological Micro-Interactions. Intended portal backlink: default master hub.",
+            "revision": 6
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2340,
+        "height": 86,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-frame-tokens",
+        "title": "01 · Design Tokens & Horological Grid",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 640
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 520,
+        "height": 930,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-tok-grid",
+        "title": "12-Col Grid · Max 1440px\n24px gutters · 80px desktop margins",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 700
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 112,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-tok-space",
+        "title": "Spacing Scale · 4px Base Unit\n4 / 8 / 16 / 32 / 64 / 128 rhythm",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 834
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 112,
+        "color": "#e6dfd4",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-tok-radius",
+        "title": "Sharp Geometry · 0–1px Radius\nArchitectural watch-case bevels",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 968
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 112,
+        "color": "#cfd5dc",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-tok-border",
+        "title": "1px Hairline Borders & Dividers\n#d8d2c6 light · #2c313b dark",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 1102
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 112,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-tok-accent",
+        "title": "Rose-Gold Active Indicators\n#c29572 hairline, dot & ring states",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 1236
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixiy-nlhl",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:06.970Z",
+            "kind": "finding",
+            "text": "Brushed Rose Gold #c29572 is reserved strictly for active states, 1px focus hairlines, selected swatch double-frames, COSC sparkline traces, and allocation stepper progress nodes — never large background fills. Pair text labels on dark slate (#12151a) or alabaster (#f4f1ea) for ≥ 4.5:1 AA contrast.",
+            "revision": 8
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 112,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-tok-motion",
+        "title": "Sweep-Second Easing Curve\ncubic-bezier(0.22, 1, 0.36, 1)",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 90,
+          "y": 1370
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixi6-qt3u",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:06.942Z",
+            "kind": "finding",
+            "text": "Primary easing: cubic-bezier(0.22, 1, 0.36, 1) — fast initial release with long mechanical settle mimicking a 28,800 vph sweeping seconds hand. Durations: 180ms detent micro-snap, 420ms drawer/panel, 900ms caseback flip & curtain unveil. Respect prefers-reduced-motion: collapse transforms to 120ms opacity crossfade.",
+            "revision": 7
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 460,
+        "height": 112,
+        "color": "#b8c4d1",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-frame-components",
+        "title": "02 · Core Horological Components",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 660,
+          "y": 640
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 560,
+        "height": 930,
+        "color": "#253c59",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-nav",
+        "title": "Editorial Nav · Sticky 64px\nCentered serif mark · rose-gold rule",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 696
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-swatch",
+        "title": "Metal & Dial Swatch Picker\nTitanium · Rose Gold · Platinum · Dials",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 801
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixjt-brfe",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:07.001Z",
+            "kind": "finding",
+            "text": "Accessibility & state contract: radiogroup semantics, Arrow-key roving tabindex, live price/lead-time announcement via aria-live=\"polite\". Selected state combines double 1px rose-gold frame + subtle checkmark (never color alone). Supports Titanium, 18k Rose Gold, Platinum × Midnight Slate, Ivory Enamel, Blued Steel.",
+            "revision": 9
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#e8d7ca",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-accordion",
+        "title": "Spec Sheet Accordion\nCaliber · jewels · beat rate · reserve",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 906
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#e6dfd4",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-passport",
+        "title": "Digital Passport Card\nSerialized #014/050 · custody trail",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 1011
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#cfd5dc",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-sparkline",
+        "title": "COSC Deviation Sparkline\n−4/+6 s/day band · +0.4 s/day trace",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 1116
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixkk-fqkb",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:07.028Z",
+            "kind": "finding",
+            "text": "Tabular numerals (font-variant-numeric: tabular-nums) mandatory for COSC rates (+0.4 s/day) and tolerance bounds (−4/+6 s/day). Render vector SVG path at 1.5px stroke in #c29572 over shaded acceptance band with 1px midline marker.",
+            "revision": 10
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-stepper",
+        "title": "Allocation Dossier Stepper\n5-stage build & COSC progress rail",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 1221
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#b8c4d1",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-drawer",
+        "title": "Private Salon Drawer\nGeneva · Kyoto · Video Concierge slots",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 1326
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#d7ccc2",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-cmp-rotor",
+        "title": "Rotor Engraving Preview\nLive serif preview · 18-char limit",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 690,
+          "y": 1431
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixlb-7vjy",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:07.055Z",
+            "kind": "finding",
+            "text": "Live engraving preview mirrors rotor arc curvature using Cormorant Garamond italic, capped at 18 characters (uppercase/numerals/em-dash/middle-dot). Validates forbidden glyphs before Allocation Dossier submission.",
+            "revision": 11
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 88,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-frame-breakpoints",
+        "title": "03 · Responsive Breakpoints",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1310,
+          "y": 640
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 930,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-bp-mobile",
+        "title": "390px · Mobile Handset\n4-col · 20px margin · bottom sheets",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1340,
+          "y": 700
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 130,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-bp-tablet",
+        "title": "768px · Tablet Portrait\n8-col · 40px margin · stacked stage",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1340,
+          "y": 858
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 130,
+        "color": "#e6dfd4",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-bp-desktop",
+        "title": "1280px · Desktop Laptop\n12-col · 64px margin · 55/45 split",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1340,
+          "y": 1016
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 130,
+        "color": "#cfd5dc",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-bp-wide",
+        "title": "1440px · Wide Editorial\n12-col max · 80px margin · full loupe",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1340,
+          "y": 1174
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 130,
+        "color": "#b8c4d1",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-bp-studio",
+        "title": "1920px · Studio Display\nFluid slate flanks · 1440px stage",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1340,
+          "y": 1332
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 130,
+        "color": "#9da4ad",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-frame-motion",
+        "title": "04 · Horological Micro-Interactions",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1900,
+          "y": 640
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 500,
+        "height": 930,
+        "color": "#2e2520",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-fx-loupe",
+        "title": "20× Watchmaker Loupe Zoom\nCursor-tracked optical lens on dial",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1930,
+          "y": 700
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixlv-2veb",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:07.075Z",
+            "kind": "finding",
+            "text": "Desktop: pointer-tracked circular optical lens (200px Ø, 20× virtual zoom into 4K macro plate, subtle 1px rose-gold bezel + chromatic glass rim). Touch devices (390/768): tap-and-hold pinch zoom with haptic detent on engage/release.",
+            "revision": 12
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 168,
+        "color": "#e8d7ca",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-fx-flip",
+        "title": "Caseback 3D Flip Reveal\nExhibition sapphire rotation · 900ms",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1930,
+          "y": 900
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxjixmh-hcfb",
+            "author": "horo-ui",
+            "createdAt": "2026-12-21T17:20:07.097Z",
+            "kind": "finding",
+            "text": "3D CSS perspective(1400px) rotateY(180deg) transition over 900ms using sweep-second easing to flip between dial face and sapphire exhibition caseback. Preloads reverse macro frame on hover/idle to guarantee zero flash.",
+            "revision": 13
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 168,
+        "color": "#c29572",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-fx-detent",
+        "title": "Crown-Detent Click Haptics\nTactile tick · 12ms micro-impulse",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1930,
+          "y": 1100
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 168,
+        "color": "#d7ccc2",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "ui-fx-curtain",
+        "title": "Slow Curtain Reveal Transitions\nClip-path unveil · sweep-second ease",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1930,
+          "y": 1300
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 440,
+        "height": 168,
+        "color": "#b8c4d1",
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-a56a1fd1-cp62",
+        "title": "01 · Homepage — Editorial Hero & Caliber Trio",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 60,
+          "y": 210
+        },
+        "humanNotes": "LAYOUT: Full-bleed dark editorial hero (#12151a Midnight Slate) over 3-column Warm Alabaster (#f4f1ea) caliber shelf separated by 1px hairline dividers.\nNAV: Sticky 64px bar — left links (TIMEPIECES, CALIBERS, CONFIGURE), centered spaced-serif MAISON CALDER wordmark, right links (ALLOCATIONS, SALON), rose-gold (#c29572) bottom hairline.\nHERO: Left-aligned serif headline \"Measured in centuries.\" with crisp 0-1px radius outlined CTA button \"REQUEST ALLOCATION\" (rose-gold border hover). Right side: macro rose-gold openworked tourbillon watch.\nSHELF: Equal thirds showcasing Calibre 01 Automatic, Calibre 02 Tourbillon, and Calibre 03 Worldtime with serif title and tracked uppercase GENÈVE origin label.\nINTERACTION: Parallax depth on tourbillon balance wheel on scroll; slow curtain reveal on hero copy using sweep-second easing cubic-bezier(0.22, 1, 0.36, 1).",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "assetSlot": "asset-screen-homepage-a56a1fd1",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixca-b677r",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-c8a2da61-4od8",
+        "title": "02 · Bespoke Timepiece Configurator",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 645,
+          "y": 210
+        },
+        "humanNotes": "LAYOUT: Split 55/45 viewport — Midnight Slate (#12151a) interactive watch stage on left, Warm Alabaster (#f4f1ea) SPECIFICATION control rail on right.\nSTAGE CALLOUTS: Numbered circular hairline leader pins (01 Dial, 02 Bezel, 03 Crown) linking directly to active swatch rows. Bottom view pills: Dial / Caseback / Profile (active pill shows rose-gold dot + ring).\nCONTROLS: Case Metal swatches (Titanium, Rose Gold selected with double rose-gold frame + check, Platinum), Dial Finish swatches (Midnight Slate active, Ivory Enamel, Blued Steel), Hand-Stitched Strap picker (Matte Alligator — Obsidian, Cognac Calfskin).\nENGRAVING & SUMMARY: Live Rotor Engraving text input (e.g., \"J.M.C. — 2026\") rendered in serif italic. Tabular summary rows: Allocation Lead Time (14–18 Months) and Estimated Valuation ($94,500).\nPRIMARY CTA: Full-width sharp-corner Midnight Slate button \"Submit Allocation Dossier →\" with rose-gold hairline focus ring. Crown-detent haptic tick on every swatch toggle.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "assetSlot": "asset-screen-configurator-c8a2da61",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixdq-ss4rw",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-b61e0fa2-tvvx",
+        "title": "03 · Collector Vault & Digital Passport",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 1230,
+          "y": 210
+        },
+        "humanNotes": "LAYOUT: 3-column architectural dashboard in Warm Alabaster (#f4f1ea) with 1px hairline column dividers. Top bar shows collector registry identity, active allocation status dot, and Collector ID (MC-8042 · GENEVA / KYOTO) + last verified date.\nLEFT RAIL: Owned Timepieces list (MC-01 · #014/050 active with 1px dark frame, MC-02 · Pending), Services (Atelier Servicing \"Up to date\" badge, Allocation Ledger, Archival Extracts, Vault Insurance & Storage), Maison Concierge links.\nCENTER STAGE: \"Calibre MC-01 · Digital Passport\" with full-bleed exhibition caseback movement macro, COSC Chronometer Performance card (+0.4 s/day tabular figure vs -4/+6 s/day band sparkline), and 3-node Provenance & Custody Timeline (Atelier Assembly → COSC Certification → Vault Delivery).\nRIGHT RAIL: Private Salon Viewing scheduler with segmented toggle (Geneva / Kyoto / Video Concierge), minimal monospaced date calendar (selected day highlighted in brushed rose gold circle), time slot pills (10:30 / 14:00 / 16:30 CET), and \"Book Private Viewing →\" CTA.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "assetSlot": "asset-screen-vault-b61e0fa2",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixfe-vi4ca",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-389e45e9-ccus",
+        "title": "04 · Mobile Experience — Detail & Allocation Tracker",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 1815,
+          "y": 210
+        },
+        "humanNotes": "LAYOUT: Paired 390px frameless mobile surfaces displayed over soft Warm Alabaster backdrop (#f4f1ea).\nLEFT SCREEN — PRODUCT DETAIL: Centered wordmark header, crisp dark-slate watch card (Calibre MC-02 Tourbillon, titanium openworked), serif title, 2-column hairline spec strip (39mm Titanium | 72h Power Reserve), and sharp full-width Midnight Slate CTA \"Configure Piece\".\nRIGHT SCREEN — ALLOCATION TRACKER: Header \"Allocation #MC-0042\" above 5-stage vertical rose-gold stepper: Bridges Cut (done), Hand Anglage (done), 15-Day COSC Lab (active pulsing rose-gold halo), Casing & Pressure Test (pending), Armored Delivery (pending).\nFOOTER LINK: Subtle hairline-separated \"Watchmaker Concierge Note →\" trigger opening a bottom-sheet note authored by the assigned master horologist.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "assetSlot": "asset-screen-mobile-389e45e9",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixgs-8o7wc",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-28efcde2-a1dc-4a03-84b3-d8ecff7ed2e2",
+        "source": "ui-tok-grid",
+        "route": "straight",
+        "target": "ui-cmp-nav",
+        "label": "12-col",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-c8c1cc9d-2c6e-44f7-a993-fb791473f801",
+        "source": "ui-tok-space",
+        "route": "straight",
+        "target": "ui-cmp-swatch",
+        "label": "rhythm",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-3db30d52-bc36-4ff3-ae6d-fddc1d477059",
+        "source": "ui-tok-radius",
+        "route": "straight",
+        "target": "ui-cmp-accordion",
+        "label": "bevel",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-3-22b6ac23-3461-45c9-83cc-eb81929295b4",
+        "source": "ui-tok-border",
+        "route": "straight",
+        "target": "ui-cmp-passport",
+        "label": "1px rule",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-4-358ab950-1118-4695-ba78-7d394566d41a",
+        "source": "ui-tok-accent",
+        "route": "straight",
+        "target": "ui-cmp-sparkline",
+        "label": "active",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-5-3c499419-02de-4d95-9cdf-62edca4a4b34",
+        "source": "ui-tok-motion",
+        "route": "straight",
+        "target": "ui-cmp-stepper",
+        "label": "sweep",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-6-d959ff37-ecfd-4ef7-ba30-9785493b0bfc",
+        "source": "ui-cmp-nav",
+        "route": "straight",
+        "target": "ui-bp-mobile",
+        "label": "collapse",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-7-d5e9606c-bc8c-4908-97d3-ad5420970c41",
+        "source": "ui-cmp-accordion",
+        "route": "straight",
+        "target": "ui-bp-tablet",
+        "label": "reflow",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-8-8e03d02d-348f-4fb0-a9f4-c06a5acab927",
+        "source": "ui-cmp-passport",
+        "route": "straight",
+        "target": "ui-bp-desktop",
+        "label": "split",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-9-40e9954b-f229-4046-ace8-5bfe341924ee",
+        "source": "ui-cmp-drawer",
+        "route": "straight",
+        "target": "ui-bp-wide",
+        "label": "drawer",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-10-7804372b-8f16-4662-b08e-0586119e0c24",
+        "source": "ui-cmp-rotor",
+        "route": "straight",
+        "target": "ui-bp-studio",
+        "label": "stage",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-11-5a1aaf8d-7282-45cb-8f26-a721b068c5b2",
+        "source": "ui-bp-mobile",
+        "route": "straight",
+        "target": "ui-fx-loupe",
+        "label": "loupe",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-12-9578537a-15a2-48f2-bf96-af825eae8641",
+        "source": "ui-bp-tablet",
+        "route": "straight",
+        "target": "ui-fx-flip",
+        "label": "3D flip",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-13-13017d69-8af4-432b-b6bb-c305683f3f51",
+        "source": "ui-bp-wide",
+        "route": "straight",
+        "target": "ui-fx-detent",
+        "label": "haptics",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      },
+      {
+        "id": "link-1-14-53f10fc2-e8be-4c0c-b66d-e36c945d91f9",
+        "source": "ui-bp-studio",
+        "route": "straight",
+        "target": "ui-fx-curtain",
+        "label": "curtain",
+        "locked": false,
+        "pendingChangeId": "chg-mxxjixam-0pnle",
+        "ghost": true
+      }
+    ],
+    "assets": {
+      "asset-screen-homepage-a56a1fd1": {
+        "slot": "asset-screen-homepage-a56a1fd1",
+        "path": "assets/asset-screen-homepage-a56a1fd1/a56a1fd1f06a127a7fe949bda160a553d874c9cb2f305e403dd01e2215b8eced.jpg",
+        "mime": "image/jpeg",
+        "size": 483772,
+        "width": 1344,
+        "height": 756,
+        "hash": "a56a1fd1f06a127a7fe949bda160a553d874c9cb2f305e403dd01e2215b8eced",
+        "rationale": "Import Maison Calder desktop homepage mockup (16:9, 1344x756) into top gallery row."
+      },
+      "asset-screen-configurator-c8a2da61": {
+        "slot": "asset-screen-configurator-c8a2da61",
+        "path": "assets/asset-screen-configurator-c8a2da61/c8a2da613e4068883a96041875f10a2d378603ef9b1296949ff49ff5f7542f25.jpg",
+        "mime": "image/jpeg",
+        "size": 475327,
+        "width": 1344,
+        "height": 756,
+        "hash": "c8a2da613e4068883a96041875f10a2d378603ef9b1296949ff49ff5f7542f25",
+        "rationale": "Import Maison Calder desktop bespoke configurator mockup (16:9, 1344x756) into top gallery row."
+      },
+      "asset-screen-vault-b61e0fa2": {
+        "slot": "asset-screen-vault-b61e0fa2",
+        "path": "assets/asset-screen-vault-b61e0fa2/b61e0fa234f922c48c6e4d6fb19280899bc41a5be551c5567350311514d3bdda.jpg",
+        "mime": "image/jpeg",
+        "size": 595974,
+        "width": 1344,
+        "height": 756,
+        "hash": "b61e0fa234f922c48c6e4d6fb19280899bc41a5be551c5567350311514d3bdda",
+        "rationale": "Import Maison Calder desktop Collector Vault & Digital Passport mockup (16:9, 1344x756) into top gallery row."
+      },
+      "asset-screen-mobile-389e45e9": {
+        "slot": "asset-screen-mobile-389e45e9",
+        "path": "assets/asset-screen-mobile-389e45e9/389e45e96c9b239a4fb37874495e312e64b9bccdee433bb1b809897de2cb77a6.jpg",
+        "mime": "image/jpeg",
+        "size": 483578,
+        "width": 1344,
+        "height": 756,
+        "hash": "389e45e96c9b239a4fb37874495e312e64b9bccdee433bb1b809897de2cb77a6",
+        "rationale": "Import Maison Calder paired mobile UI mockup (16:9, 1344x756) into top gallery row."
+      }
+    }
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxxjixam-0pnle",
+      "kind": "ghost",
+      "author": "horo-ui",
+      "createdAt": "2026-12-21T17:20:06.670Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build Maison Calder Design System, Responsive Breakpoints, and Horological Motion Spec on ui-design (y:640..1580) plus root frame and masthead above gallery row.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "ui-frame-root",
+            "title": "Maison Calder — UI Mockups, Design System & Horological Motion Spec",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": -2
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2460,
+            "height": 1642,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-masthead",
+            "title": "MAISON CALDER · UI Design Board — \"Measured in centuries.\"   |   Palette: Midnight Slate #12151a · Warm Alabaster #f4f1ea · Brushed Rose Gold #c29572 · Blued Steel #253c59 · Titanium #9da4ad · Smoked Walnut #2e2520   |   Portal → default",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 30
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2340,
+            "height": 86,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-frame-tokens",
+            "title": "01 · Design Tokens & Horological Grid",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 640
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 520,
+            "height": 930,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-tok-grid",
+            "title": "12-Col Grid · Max 1440px\n24px gutters · 80px desktop margins",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 700
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 112,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-tok-space",
+            "title": "Spacing Scale · 4px Base Unit\n4 / 8 / 16 / 32 / 64 / 128 rhythm",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 834
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 112,
+            "color": "#e6dfd4",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-tok-radius",
+            "title": "Sharp Geometry · 0–1px Radius\nArchitectural watch-case bevels",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 968
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 112,
+            "color": "#cfd5dc",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-tok-border",
+            "title": "1px Hairline Borders & Dividers\n#d8d2c6 light · #2c313b dark",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 1102
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 112,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-tok-accent",
+            "title": "Rose-Gold Active Indicators\n#c29572 hairline, dot & ring states",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 1236
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 112,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-tok-motion",
+            "title": "Sweep-Second Easing Curve\ncubic-bezier(0.22, 1, 0.36, 1)",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 90,
+              "y": 1370
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 460,
+            "height": 112,
+            "color": "#b8c4d1",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-frame-components",
+            "title": "02 · Core Horological Components",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 660,
+              "y": 640
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 560,
+            "height": 930,
+            "color": "#253c59",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-nav",
+            "title": "Editorial Nav · Sticky 64px\nCentered serif mark · rose-gold rule",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 696
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-swatch",
+            "title": "Metal & Dial Swatch Picker\nTitanium · Rose Gold · Platinum · Dials",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 801
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#e8d7ca",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-accordion",
+            "title": "Spec Sheet Accordion\nCaliber · jewels · beat rate · reserve",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 906
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#e6dfd4",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-passport",
+            "title": "Digital Passport Card\nSerialized #014/050 · custody trail",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 1011
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#cfd5dc",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-sparkline",
+            "title": "COSC Deviation Sparkline\n−4/+6 s/day band · +0.4 s/day trace",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 1116
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-stepper",
+            "title": "Allocation Dossier Stepper\n5-stage build & COSC progress rail",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 1221
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#b8c4d1",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-drawer",
+            "title": "Private Salon Drawer\nGeneva · Kyoto · Video Concierge slots",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 1326
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#d7ccc2",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-cmp-rotor",
+            "title": "Rotor Engraving Preview\nLive serif preview · 18-char limit",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 690,
+              "y": 1431
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 88,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-frame-breakpoints",
+            "title": "03 · Responsive Breakpoints",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1310,
+              "y": 640
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 930,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-bp-mobile",
+            "title": "390px · Mobile Handset\n4-col · 20px margin · bottom sheets",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1340,
+              "y": 700
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 130,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-bp-tablet",
+            "title": "768px · Tablet Portrait\n8-col · 40px margin · stacked stage",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1340,
+              "y": 858
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 130,
+            "color": "#e6dfd4",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-bp-desktop",
+            "title": "1280px · Desktop Laptop\n12-col · 64px margin · 55/45 split",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1340,
+              "y": 1016
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 130,
+            "color": "#cfd5dc",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-bp-wide",
+            "title": "1440px · Wide Editorial\n12-col max · 80px margin · full loupe",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1340,
+              "y": 1174
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 130,
+            "color": "#b8c4d1",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-bp-studio",
+            "title": "1920px · Studio Display\nFluid slate flanks · 1440px stage",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1340,
+              "y": 1332
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 130,
+            "color": "#9da4ad",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-frame-motion",
+            "title": "04 · Horological Micro-Interactions",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1900,
+              "y": 640
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 500,
+            "height": 930,
+            "color": "#2e2520",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-fx-loupe",
+            "title": "20× Watchmaker Loupe Zoom\nCursor-tracked optical lens on dial",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1930,
+              "y": 700
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 168,
+            "color": "#e8d7ca",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-fx-flip",
+            "title": "Caseback 3D Flip Reveal\nExhibition sapphire rotation · 900ms",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1930,
+              "y": 900
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 168,
+            "color": "#c29572",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-fx-detent",
+            "title": "Crown-Detent Click Haptics\nTactile tick · 12ms micro-impulse",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1930,
+              "y": 1100
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 168,
+            "color": "#d7ccc2",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "ui-fx-curtain",
+            "title": "Slow Curtain Reveal Transitions\nClip-path unveil · sweep-second ease",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1930,
+              "y": 1300
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 440,
+            "height": 168,
+            "color": "#b8c4d1",
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-28efcde2-a1dc-4a03-84b3-d8ecff7ed2e2",
+            "source": "ui-tok-grid",
+            "route": "straight",
+            "target": "ui-cmp-nav",
+            "label": "12-col",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-c8c1cc9d-2c6e-44f7-a993-fb791473f801",
+            "source": "ui-tok-space",
+            "route": "straight",
+            "target": "ui-cmp-swatch",
+            "label": "rhythm",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-3db30d52-bc36-4ff3-ae6d-fddc1d477059",
+            "source": "ui-tok-radius",
+            "route": "straight",
+            "target": "ui-cmp-accordion",
+            "label": "bevel",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-3-22b6ac23-3461-45c9-83cc-eb81929295b4",
+            "source": "ui-tok-border",
+            "route": "straight",
+            "target": "ui-cmp-passport",
+            "label": "1px rule",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-4-358ab950-1118-4695-ba78-7d394566d41a",
+            "source": "ui-tok-accent",
+            "route": "straight",
+            "target": "ui-cmp-sparkline",
+            "label": "active",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-5-3c499419-02de-4d95-9cdf-62edca4a4b34",
+            "source": "ui-tok-motion",
+            "route": "straight",
+            "target": "ui-cmp-stepper",
+            "label": "sweep",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-6-d959ff37-ecfd-4ef7-ba30-9785493b0bfc",
+            "source": "ui-cmp-nav",
+            "route": "straight",
+            "target": "ui-bp-mobile",
+            "label": "collapse",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-7-d5e9606c-bc8c-4908-97d3-ad5420970c41",
+            "source": "ui-cmp-accordion",
+            "route": "straight",
+            "target": "ui-bp-tablet",
+            "label": "reflow",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-8-8e03d02d-348f-4fb0-a9f4-c06a5acab927",
+            "source": "ui-cmp-passport",
+            "route": "straight",
+            "target": "ui-bp-desktop",
+            "label": "split",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-9-40e9954b-f229-4046-ace8-5bfe341924ee",
+            "source": "ui-cmp-drawer",
+            "route": "straight",
+            "target": "ui-bp-wide",
+            "label": "drawer",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-10-7804372b-8f16-4662-b08e-0586119e0c24",
+            "source": "ui-cmp-rotor",
+            "route": "straight",
+            "target": "ui-bp-studio",
+            "label": "stage",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-11-5a1aaf8d-7282-45cb-8f26-a721b068c5b2",
+            "source": "ui-bp-mobile",
+            "route": "straight",
+            "target": "ui-fx-loupe",
+            "label": "loupe",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-12-9578537a-15a2-48f2-bf96-af825eae8641",
+            "source": "ui-bp-tablet",
+            "route": "straight",
+            "target": "ui-fx-flip",
+            "label": "3D flip",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-13-13017d69-8af4-432b-b6bb-c305683f3f51",
+            "source": "ui-bp-wide",
+            "route": "straight",
+            "target": "ui-fx-detent",
+            "label": "haptics",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          },
+          {
+            "id": "link-1-14-53f10fc2-e8be-4c0c-b66d-e36c945d91f9",
+            "source": "ui-bp-studio",
+            "route": "straight",
+            "target": "ui-fx-curtain",
+            "label": "curtain",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixam-0pnle",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "ui-frame-root",
+        "ui-masthead",
+        "ui-frame-tokens",
+        "ui-tok-grid",
+        "ui-tok-space",
+        "ui-tok-radius",
+        "ui-tok-border",
+        "ui-tok-accent",
+        "ui-tok-motion",
+        "ui-frame-components",
+        "ui-cmp-nav",
+        "ui-cmp-swatch",
+        "ui-cmp-accordion",
+        "ui-cmp-passport",
+        "ui-cmp-sparkline",
+        "ui-cmp-stepper",
+        "ui-cmp-drawer",
+        "ui-cmp-rotor",
+        "ui-frame-breakpoints",
+        "ui-bp-mobile",
+        "ui-bp-tablet",
+        "ui-bp-desktop",
+        "ui-bp-wide",
+        "ui-bp-studio",
+        "ui-frame-motion",
+        "ui-fx-loupe",
+        "ui-fx-flip",
+        "ui-fx-detent",
+        "ui-fx-curtain"
+      ],
+      "affectedEdges": [
+        "link-1-0-28efcde2-a1dc-4a03-84b3-d8ecff7ed2e2",
+        "link-1-1-c8c1cc9d-2c6e-44f7-a993-fb791473f801",
+        "link-1-2-3db30d52-bc36-4ff3-ae6d-fddc1d477059",
+        "link-1-3-22b6ac23-3461-45c9-83cc-eb81929295b4",
+        "link-1-4-358ab950-1118-4695-ba78-7d394566d41a",
+        "link-1-5-3c499419-02de-4d95-9cdf-62edca4a4b34",
+        "link-1-6-d959ff37-ecfd-4ef7-ba30-9785493b0bfc",
+        "link-1-7-d5e9606c-bc8c-4908-97d3-ad5420970c41",
+        "link-1-8-8e03d02d-348f-4fb0-a9f4-c06a5acab927",
+        "link-1-9-40e9954b-f229-4046-ace8-5bfe341924ee",
+        "link-1-10-7804372b-8f16-4662-b08e-0586119e0c24",
+        "link-1-11-5a1aaf8d-7282-45cb-8f26-a721b068c5b2",
+        "link-1-12-9578537a-15a2-48f2-bf96-af825eae8641",
+        "link-1-13-13017d69-8af4-432b-b6bb-c305683f3f51",
+        "link-1-14-53f10fc2-e8be-4c0c-b66d-e36c945d91f9"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxxjixca-b677r",
+      "kind": "ghost",
+      "author": "horo-ui",
+      "createdAt": "2026-12-21T17:20:06.730Z",
+      "revision": 2,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Maison Calder desktop homepage mockup (16:9, 1344x756) into top gallery row.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-a56a1fd1-cp62",
+            "title": "01 · Homepage — Editorial Hero & Caliber Trio",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 60,
+              "y": 210
+            },
+            "humanNotes": "LAYOUT: Full-bleed dark editorial hero (#12151a Midnight Slate) over 3-column Warm Alabaster (#f4f1ea) caliber shelf separated by 1px hairline dividers.\nNAV: Sticky 64px bar — left links (TIMEPIECES, CALIBERS, CONFIGURE), centered spaced-serif MAISON CALDER wordmark, right links (ALLOCATIONS, SALON), rose-gold (#c29572) bottom hairline.\nHERO: Left-aligned serif headline \"Measured in centuries.\" with crisp 0-1px radius outlined CTA button \"REQUEST ALLOCATION\" (rose-gold border hover). Right side: macro rose-gold openworked tourbillon watch.\nSHELF: Equal thirds showcasing Calibre 01 Automatic, Calibre 02 Tourbillon, and Calibre 03 Worldtime with serif title and tracked uppercase GENÈVE origin label.\nINTERACTION: Parallax depth on tourbillon balance wheel on scroll; slow curtain reveal on hero copy using sweep-second easing cubic-bezier(0.22, 1, 0.36, 1).",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-screen-homepage-a56a1fd1",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixca-b677r",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-screen-homepage-a56a1fd1": {
+            "slot": "asset-screen-homepage-a56a1fd1",
+            "path": "assets/asset-screen-homepage-a56a1fd1/a56a1fd1f06a127a7fe949bda160a553d874c9cb2f305e403dd01e2215b8eced.jpg",
+            "mime": "image/jpeg",
+            "size": 483772,
+            "width": 1344,
+            "height": 756,
+            "hash": "a56a1fd1f06a127a7fe949bda160a553d874c9cb2f305e403dd01e2215b8eced",
+            "rationale": "Import Maison Calder desktop homepage mockup (16:9, 1344x756) into top gallery row."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-a56a1fd1-cp62"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-screen-homepage-a56a1fd1"
+      ]
+    },
+    {
+      "changeId": "chg-mxxjixdq-ss4rw",
+      "kind": "ghost",
+      "author": "horo-ui",
+      "createdAt": "2026-12-21T17:20:06.782Z",
+      "revision": 3,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Maison Calder desktop bespoke configurator mockup (16:9, 1344x756) into top gallery row.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-c8a2da61-4od8",
+            "title": "02 · Bespoke Timepiece Configurator",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 645,
+              "y": 210
+            },
+            "humanNotes": "LAYOUT: Split 55/45 viewport — Midnight Slate (#12151a) interactive watch stage on left, Warm Alabaster (#f4f1ea) SPECIFICATION control rail on right.\nSTAGE CALLOUTS: Numbered circular hairline leader pins (01 Dial, 02 Bezel, 03 Crown) linking directly to active swatch rows. Bottom view pills: Dial / Caseback / Profile (active pill shows rose-gold dot + ring).\nCONTROLS: Case Metal swatches (Titanium, Rose Gold selected with double rose-gold frame + check, Platinum), Dial Finish swatches (Midnight Slate active, Ivory Enamel, Blued Steel), Hand-Stitched Strap picker (Matte Alligator — Obsidian, Cognac Calfskin).\nENGRAVING & SUMMARY: Live Rotor Engraving text input (e.g., \"J.M.C. — 2026\") rendered in serif italic. Tabular summary rows: Allocation Lead Time (14–18 Months) and Estimated Valuation ($94,500).\nPRIMARY CTA: Full-width sharp-corner Midnight Slate button \"Submit Allocation Dossier →\" with rose-gold hairline focus ring. Crown-detent haptic tick on every swatch toggle.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-screen-configurator-c8a2da61",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixdq-ss4rw",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-screen-configurator-c8a2da61": {
+            "slot": "asset-screen-configurator-c8a2da61",
+            "path": "assets/asset-screen-configurator-c8a2da61/c8a2da613e4068883a96041875f10a2d378603ef9b1296949ff49ff5f7542f25.jpg",
+            "mime": "image/jpeg",
+            "size": 475327,
+            "width": 1344,
+            "height": 756,
+            "hash": "c8a2da613e4068883a96041875f10a2d378603ef9b1296949ff49ff5f7542f25",
+            "rationale": "Import Maison Calder desktop bespoke configurator mockup (16:9, 1344x756) into top gallery row."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-c8a2da61-4od8"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-screen-configurator-c8a2da61"
+      ]
+    },
+    {
+      "changeId": "chg-mxxjixfe-vi4ca",
+      "kind": "ghost",
+      "author": "horo-ui",
+      "createdAt": "2026-12-21T17:20:06.842Z",
+      "revision": 4,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Maison Calder desktop Collector Vault & Digital Passport mockup (16:9, 1344x756) into top gallery row.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-b61e0fa2-tvvx",
+            "title": "03 · Collector Vault & Digital Passport",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 1230,
+              "y": 210
+            },
+            "humanNotes": "LAYOUT: 3-column architectural dashboard in Warm Alabaster (#f4f1ea) with 1px hairline column dividers. Top bar shows collector registry identity, active allocation status dot, and Collector ID (MC-8042 · GENEVA / KYOTO) + last verified date.\nLEFT RAIL: Owned Timepieces list (MC-01 · #014/050 active with 1px dark frame, MC-02 · Pending), Services (Atelier Servicing \"Up to date\" badge, Allocation Ledger, Archival Extracts, Vault Insurance & Storage), Maison Concierge links.\nCENTER STAGE: \"Calibre MC-01 · Digital Passport\" with full-bleed exhibition caseback movement macro, COSC Chronometer Performance card (+0.4 s/day tabular figure vs -4/+6 s/day band sparkline), and 3-node Provenance & Custody Timeline (Atelier Assembly → COSC Certification → Vault Delivery).\nRIGHT RAIL: Private Salon Viewing scheduler with segmented toggle (Geneva / Kyoto / Video Concierge), minimal monospaced date calendar (selected day highlighted in brushed rose gold circle), time slot pills (10:30 / 14:00 / 16:30 CET), and \"Book Private Viewing →\" CTA.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-screen-vault-b61e0fa2",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixfe-vi4ca",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-screen-vault-b61e0fa2": {
+            "slot": "asset-screen-vault-b61e0fa2",
+            "path": "assets/asset-screen-vault-b61e0fa2/b61e0fa234f922c48c6e4d6fb19280899bc41a5be551c5567350311514d3bdda.jpg",
+            "mime": "image/jpeg",
+            "size": 595974,
+            "width": 1344,
+            "height": 756,
+            "hash": "b61e0fa234f922c48c6e4d6fb19280899bc41a5be551c5567350311514d3bdda",
+            "rationale": "Import Maison Calder desktop Collector Vault & Digital Passport mockup (16:9, 1344x756) into top gallery row."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-b61e0fa2-tvvx"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-screen-vault-b61e0fa2"
+      ]
+    },
+    {
+      "changeId": "chg-mxxjixgs-8o7wc",
+      "kind": "ghost",
+      "author": "horo-ui",
+      "createdAt": "2026-12-21T17:20:06.892Z",
+      "revision": 5,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Maison Calder paired mobile UI mockup (16:9, 1344x756) into top gallery row.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-389e45e9-ccus",
+            "title": "04 · Mobile Experience — Detail & Allocation Tracker",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 1815,
+              "y": 210
+            },
+            "humanNotes": "LAYOUT: Paired 390px frameless mobile surfaces displayed over soft Warm Alabaster backdrop (#f4f1ea).\nLEFT SCREEN — PRODUCT DETAIL: Centered wordmark header, crisp dark-slate watch card (Calibre MC-02 Tourbillon, titanium openworked), serif title, 2-column hairline spec strip (39mm Titanium | 72h Power Reserve), and sharp full-width Midnight Slate CTA \"Configure Piece\".\nRIGHT SCREEN — ALLOCATION TRACKER: Header \"Allocation #MC-0042\" above 5-stage vertical rose-gold stepper: Bridges Cut (done), Hand Anglage (done), 15-Day COSC Lab (active pulsing rose-gold halo), Casing & Pressure Test (pending), Armored Delivery (pending).\nFOOTER LINK: Subtle hairline-separated \"Watchmaker Concierge Note →\" trigger opening a bottom-sheet note authored by the assigned master horologist.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-screen-mobile-389e45e9",
+            "locked": false,
+            "pendingChangeId": "chg-mxxjixgs-8o7wc",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-screen-mobile-389e45e9": {
+            "slot": "asset-screen-mobile-389e45e9",
+            "path": "assets/asset-screen-mobile-389e45e9/389e45e96c9b239a4fb37874495e312e64b9bccdee433bb1b809897de2cb77a6.jpg",
+            "mime": "image/jpeg",
+            "size": 483578,
+            "width": 1344,
+            "height": 756,
+            "hash": "389e45e96c9b239a4fb37874495e312e64b9bccdee433bb1b809897de2cb77a6",
+            "rationale": "Import Maison Calder paired mobile UI mockup (16:9, 1344x756) into top gallery row."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-389e45e9-ccus"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-screen-mobile-389e45e9"
+      ]
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "ui-frame-root",
+        "ui-masthead",
+        "ui-frame-tokens",
+        "ui-tok-grid",
+        "ui-tok-space",
+        "ui-tok-radius",
+        "ui-tok-border",
+        "ui-tok-accent",
+        "ui-tok-motion",
+        "ui-frame-components",
+        "ui-cmp-nav",
+        "ui-cmp-swatch",
+        "ui-cmp-accordion",
+        "ui-cmp-passport",
+        "ui-cmp-sparkline",
+        "ui-cmp-stepper",
+        "ui-cmp-drawer",
+        "ui-cmp-rotor",
+        "ui-frame-breakpoints",
+        "ui-bp-mobile",
+        "ui-bp-tablet",
+        "ui-bp-desktop",
+        "ui-bp-wide",
+        "ui-bp-studio",
+        "ui-frame-motion",
+        "ui-fx-loupe",
+        "ui-fx-flip",
+        "ui-fx-detent",
+        "ui-fx-curtain"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-28efcde2-a1dc-4a03-84b3-d8ecff7ed2e2",
+        "link-1-1-c8c1cc9d-2c6e-44f7-a993-fb791473f801",
+        "link-1-2-3db30d52-bc36-4ff3-ae6d-fddc1d477059",
+        "link-1-3-22b6ac23-3461-45c9-83cc-eb81929295b4",
+        "link-1-4-358ab950-1118-4695-ba78-7d394566d41a",
+        "link-1-5-3c499419-02de-4d95-9cdf-62edca4a4b34",
+        "link-1-6-d959ff37-ecfd-4ef7-ba30-9785493b0bfc",
+        "link-1-7-d5e9606c-bc8c-4908-97d3-ad5420970c41",
+        "link-1-8-8e03d02d-348f-4fb0-a9f4-c06a5acab927",
+        "link-1-9-40e9954b-f229-4046-ace8-5bfe341924ee",
+        "link-1-10-7804372b-8f16-4662-b08e-0586119e0c24",
+        "link-1-11-5a1aaf8d-7282-45cb-8f26-a721b068c5b2",
+        "link-1-12-9578537a-15a2-48f2-bf96-af825eae8641",
+        "link-1-13-13017d69-8af4-432b-b6bb-c305683f3f51",
+        "link-1-14-53f10fc2-e8be-4c0c-b66d-e36c945d91f9"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxxjixam-0pnle"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "asset-node-a56a1fd1-cp62"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-screen-homepage-a56a1fd1"
+      ],
+      "changes": [
+        "chg-mxxjixca-b677r"
+      ]
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "asset-node-c8a2da61-4od8"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-screen-configurator-c8a2da61"
+      ],
+      "changes": [
+        "chg-mxxjixdq-ss4rw"
+      ]
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "asset-node-b61e0fa2-tvvx"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-screen-vault-b61e0fa2"
+      ],
+      "changes": [
+        "chg-mxxjixfe-vi4ca"
+      ]
+    },
+    {
+      "revision": 6,
+      "nodes": [
+        "asset-node-389e45e9-ccus"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-screen-mobile-389e45e9"
+      ],
+      "changes": [
+        "chg-mxxjixgs-8o7wc"
+      ]
+    },
+    {
+      "revision": 7,
+      "nodes": [
+        "ui-masthead"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 8,
+      "nodes": [
+        "ui-tok-motion"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 9,
+      "nodes": [
+        "ui-tok-accent"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 10,
+      "nodes": [
+        "ui-cmp-swatch"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 11,
+      "nodes": [
+        "ui-cmp-sparkline"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 12,
+      "nodes": [
+        "ui-cmp-rotor"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 13,
+      "nodes": [
+        "ui-fx-loupe"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 14,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "ui-fx-flip"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-21T17:20:07.098Z"
+}

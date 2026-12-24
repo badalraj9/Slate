@@ -1,0 +1,513 @@
+[
+  [
+    "sketch_plan",
+    {
+      "rationale": "Create STRATA st-ops operations board with 10-station Plan-to-Ship loop, SLAs & KPIs, 20-week roadmap, and 5-risk register inside so-frame-root (2200x1720).",
+      "items": [
+        {
+          "id": "so-frame-root",
+          "type": "frame",
+          "title": "STRATA — Operations, SLAs, Roadmap & Risk Register (st-ops)",
+          "x": 0,
+          "y": 0,
+          "width": 2200,
+          "height": 1720,
+          "color": "#f7f5f0"
+        },
+        {
+          "id": "so-hdr-frame",
+          "type": "frame",
+          "title": "STRATA — Plan-to-Ship Operations & Delivery Command Center",
+          "x": 32,
+          "y": 44,
+          "width": 2136,
+          "height": 120,
+          "color": "#eeeae0"
+        },
+        {
+          "id": "so-hdr-banner",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Plan-to-Ship Loop  •  60fps @ 2,000 Nodes  •  MCP <5ms Read / <30ms Write  •  20-Week Public Beta",
+          "x": 64,
+          "y": 82,
+          "width": 1410,
+          "height": 64,
+          "color": "#e2ecea"
+        },
+        {
+          "id": "so-hdr-badge",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Owner: st-ops-w  |  Mode: --lean (13 tools)  |  Review",
+          "x": 1606,
+          "y": 82,
+          "width": 528,
+          "height": 64,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-frame-loop",
+          "type": "frame",
+          "title": "1. Plan-to-Ship Operational Loop (10-Station End-to-End Flow)",
+          "x": 32,
+          "y": 188,
+          "width": 2136,
+          "height": 388,
+          "color": "#faf8f3"
+        },
+        {
+          "id": "so-loop-01",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "1. Idea Spark\nCapture goal, scope & constraints",
+          "x": 90,
+          "y": 236,
+          "width": 324,
+          "height": 116,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-loop-02",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "2. Spatial Draft\nsketch_plan zones, nodes & links",
+          "x": 514,
+          "y": 236,
+          "width": 324,
+          "height": 116,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-loop-03",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "3. Swarm Critique\nPeer findings via add_agent_note",
+          "x": 938,
+          "y": 236,
+          "width": 324,
+          "height": 116,
+          "color": "#e2ecea"
+        },
+        {
+          "id": "so-loop-04",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "4. Text / Geometry Check\nvalidate_board + refine() gate",
+          "x": 1362,
+          "y": 236,
+          "width": 324,
+          "height": 116,
+          "color": "#e2ecea"
+        },
+        {
+          "id": "so-loop-05",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "5. Human Review\nInspect ghost proposals & diff",
+          "x": 1786,
+          "y": 236,
+          "width": 324,
+          "height": 116,
+          "color": "#f6ebd9"
+        },
+        {
+          "id": "so-loop-06",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "6. Decision Lock\nFreeze accepted frame & owners",
+          "x": 1786,
+          "y": 424,
+          "width": 324,
+          "height": 116,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-loop-07",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "7. Ticket Export\nCompile MD / Linear / GH Issues",
+          "x": 1362,
+          "y": 424,
+          "width": 324,
+          "height": 116,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-loop-08",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "8. Code Implementation\nLink PRs & file anchors",
+          "x": 938,
+          "y": 424,
+          "width": 324,
+          "height": 116,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-loop-09",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "9. Drift Check\nAnchor SHA diff vs plan graph",
+          "x": 514,
+          "y": 424,
+          "width": 324,
+          "height": 116,
+          "color": "#f4e1de"
+        },
+        {
+          "id": "so-loop-10",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "10. Retrospective Archive\nSnapshot KPIs; feed next Spark",
+          "x": 90,
+          "y": 424,
+          "width": 324,
+          "height": 116,
+          "color": "#eae6f0"
+        },
+        {
+          "id": "so-frame-sla",
+          "type": "frame",
+          "title": "2. SLAs, Benchmarks & North-Star KPIs",
+          "x": 32,
+          "y": 600,
+          "width": 2136,
+          "height": 358,
+          "color": "#faf8f3"
+        },
+        {
+          "id": "so-sla-canvas",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Canvas Frame Rate (SLA)\n60 fps @ 2,000 nodes\nR-Tree spatial viewport index",
+          "x": 104,
+          "y": 648,
+          "width": 420,
+          "height": 108,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-sla-read",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "MCP Read Latency (SLA)\n< 5 ms target\nfind_ideas / board_context",
+          "x": 628,
+          "y": 648,
+          "width": 420,
+          "height": 108,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-sla-write",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "MCP Write Latency (SLA)\n< 30 ms target\nAtomic write + revision bump",
+          "x": 1152,
+          "y": 648,
+          "width": 420,
+          "height": 108,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-sla-cold",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Cold Start Time (SLA)\n< 400 ms target\nLocal-first boot & hydrate",
+          "x": 1676,
+          "y": 648,
+          "width": 420,
+          "height": 108,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-kpi-wamp",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Weekly Active Multi-Agent Plans\nNorth-Star Adoption KPI\nBoards with >=2 active agents",
+          "x": 104,
+          "y": 824,
+          "width": 420,
+          "height": 108,
+          "color": "#f6ebd9"
+        },
+        {
+          "id": "so-kpi-tokens",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Tokens / 50-Node Board (KPI)\n< 4K tokens target\n--lean MCP + progressive paging",
+          "x": 628,
+          "y": 824,
+          "width": 420,
+          "height": 108,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-kpi-conflict",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Swarm Conflict Rate (KPI)\n< 1% colliding edits\nZone leases + board isolation",
+          "x": 1152,
+          "y": 824,
+          "width": 420,
+          "height": 108,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-kpi-cycle",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Draft-to-Accept Cycle Time\nNorth-Star Velocity KPI\nSpark -> Human Lock duration",
+          "x": 1676,
+          "y": 824,
+          "width": 420,
+          "height": 108,
+          "color": "#f6ebd9"
+        },
+        {
+          "id": "so-frame-roadmap",
+          "type": "frame",
+          "title": "3. 20-Week Build & Beta Roadmap (5 Phases × 4 Weeks)",
+          "x": 32,
+          "y": 984,
+          "width": 2136,
+          "height": 296,
+          "color": "#faf8f3"
+        },
+        {
+          "id": "so-rm-p1",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Phase 1  •  Wk 1–4\nLocal-First Core &\nR-Tree Canvas\n\n• 60fps @ 2K nodes\n• Stdio MCP + JSON store",
+          "x": 90,
+          "y": 1038,
+          "width": 332,
+          "height": 196,
+          "color": "#e5edf5"
+        },
+        {
+          "id": "so-rm-p2",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Phase 2  •  Wk 5–8\nProject Dropdown,\nZone Leases & Presence\n\n• Active & participant dots\n• Named zone lease locks",
+          "x": 512,
+          "y": 1038,
+          "width": 332,
+          "height": 196,
+          "color": "#e2ecea"
+        },
+        {
+          "id": "so-rm-p3",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Phase 3  •  Wk 9–12\nSplit Prose-to-Canvas\n+ CRDT Sync\n\n• Yjs live co-editing\n• Bidirectional anchors",
+          "x": 934,
+          "y": 1038,
+          "width": 332,
+          "height": 196,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-rm-p4",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Phase 4  •  Wk 13–16\nDraft Amend / Withdraw,\nBatch Notes & HTTP MCP\n\n• Streamable HTTP MCP\n• Batched agent notes",
+          "x": 1356,
+          "y": 1038,
+          "width": 332,
+          "height": 196,
+          "color": "#f6ebd9"
+        },
+        {
+          "id": "so-rm-p5",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "Phase 5  •  Wk 17–20\nTeam Cloud, Code-Drift\n& Public Beta\n\n• SHA drift watcher\n• Multi-AZ DR + launch",
+          "x": 1778,
+          "y": 1038,
+          "width": 332,
+          "height": 196,
+          "color": "#dcebe4"
+        },
+        {
+          "id": "so-frame-risks",
+          "type": "frame",
+          "title": "4. Risk Register & Mitigations (Top 5 Operational Risks)",
+          "x": 32,
+          "y": 1308,
+          "width": 2136,
+          "height": 380,
+          "color": "#faf8f3"
+        },
+        {
+          "id": "so-risk-01",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "RISK 1  [HIGH]\nContext-Window Bloat\nFull schemas & board dumps\nexhaust agent tokens",
+          "x": 86,
+          "y": 1360,
+          "width": 356,
+          "height": 122,
+          "color": "#f4e1de"
+        },
+        {
+          "id": "so-risk-02",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "RISK 2  [HIGH]\nAgent Layout Clobbering\nConcurrent writers overlap\ncards or corrupt layout",
+          "x": 504,
+          "y": 1360,
+          "width": 356,
+          "height": 122,
+          "color": "#f4e1de"
+        },
+        {
+          "id": "so-risk-03",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "RISK 3  [MED]\nStale Plans vs Code\nDiagrams drift silently\nafter PRs merge",
+          "x": 922,
+          "y": 1360,
+          "width": 356,
+          "height": 122,
+          "color": "#f6ebd9"
+        },
+        {
+          "id": "so-risk-04",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "RISK 4  [HIGH]\nAccidental Destructive Edits\nUnreviewed mutations wipe\nlocked decisions",
+          "x": 1340,
+          "y": 1360,
+          "width": 356,
+          "height": 122,
+          "color": "#f4e1de"
+        },
+        {
+          "id": "so-risk-05",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "RISK 5  [MED]\nWindows Encoding / Locking\nPowerShell UTF-8 mojibake\n& transient file locks",
+          "x": 1758,
+          "y": 1360,
+          "width": 356,
+          "height": 122,
+          "color": "#f6ebd9"
+        },
+        {
+          "id": "so-mit-01",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "MITIGATION 1\nLean MCP (--lean 13 tools)\n+ progressive paging &\ncompact batched writes",
+          "x": 86,
+          "y": 1546,
+          "width": 356,
+          "height": 122,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-mit-02",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "MITIGATION 2\nNamed zone leases +\nstrict per-board isolation\n(.agent-board/boards/*)",
+          "x": 504,
+          "y": 1546,
+          "width": 356,
+          "height": 122,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-mit-03",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "MITIGATION 3\nFile-anchor SHA drift checks\nflag modified source files\nfor re-review",
+          "x": 922,
+          "y": 1546,
+          "width": 356,
+          "height": 122,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-mit-04",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "MITIGATION 4\nAuthor-scoped ghost drafts\n+ human review lock before\naccepting edits",
+          "x": 1340,
+          "y": 1546,
+          "width": 356,
+          "height": 122,
+          "color": "#dfece6"
+        },
+        {
+          "id": "so-mit-05",
+          "type": "rectangle",
+          "shape": "box",
+          "title": "MITIGATION 5\nUTF-8 JSON file arguments\n(no shell escaping) +\natomic write retries",
+          "x": 1758,
+          "y": 1546,
+          "width": 356,
+          "height": 122,
+          "color": "#dfece6"
+        }
+      ],
+      "links": [
+        { "source": "so-hdr-banner", "target": "so-hdr-badge", "label": "spec", "route": "straight" },
+        { "source": "so-loop-01", "target": "so-loop-02", "label": "draft", "route": "straight" },
+        { "source": "so-loop-02", "target": "so-loop-03", "label": "review", "route": "straight" },
+        { "source": "so-loop-03", "target": "so-loop-04", "label": "audit", "route": "straight" },
+        { "source": "so-loop-04", "target": "so-loop-05", "label": "gate", "route": "straight" },
+        { "source": "so-loop-05", "target": "so-loop-06", "label": "lock", "route": "straight" },
+        { "source": "so-loop-06", "target": "so-loop-07", "label": "export", "route": "straight" },
+        { "source": "so-loop-07", "target": "so-loop-08", "label": "build", "route": "straight" },
+        { "source": "so-loop-08", "target": "so-loop-09", "label": "verify", "route": "straight" },
+        { "source": "so-loop-09", "target": "so-loop-10", "label": "learn", "route": "straight" },
+        { "source": "so-sla-canvas", "target": "so-kpi-wamp", "label": "enables", "route": "straight" },
+        { "source": "so-sla-read", "target": "so-kpi-tokens", "label": "lean", "route": "straight" },
+        { "source": "so-sla-write", "target": "so-kpi-conflict", "label": "atomic", "route": "straight" },
+        { "source": "so-sla-cold", "target": "so-kpi-cycle", "label": "speed", "route": "straight" },
+        { "source": "so-rm-p1", "target": "so-rm-p2", "label": "Wk 5", "route": "straight" },
+        { "source": "so-rm-p2", "target": "so-rm-p3", "label": "Wk 9", "route": "straight" },
+        { "source": "so-rm-p3", "target": "so-rm-p4", "label": "Wk 13", "route": "straight" },
+        { "source": "so-rm-p4", "target": "so-rm-p5", "label": "Wk 17", "route": "straight" },
+        { "source": "so-risk-01", "target": "so-mit-01", "label": "mitigate", "route": "straight" },
+        { "source": "so-risk-02", "target": "so-mit-02", "label": "mitigate", "route": "straight" },
+        { "source": "so-risk-03", "target": "so-mit-03", "label": "mitigate", "route": "straight" },
+        { "source": "so-risk-04", "target": "so-mit-04", "label": "mitigate", "route": "straight" },
+        { "source": "so-risk-05", "target": "so-mit-05", "label": "mitigate", "route": "straight" }
+      ]
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "so-loop-04",
+      "kind": "finding",
+      "compact": true,
+      "text": "Pre-sizing cards with fit.ts math keeps autoFixed=0 and validate_board clean (0 overlaps, 0 containment, 0 textFitRisks, 0 label collisions) on the first pass."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "so-kpi-tokens",
+      "kind": "finding",
+      "compact": true,
+      "text": "Running --lean (13 tools) vs full (21 tools) omits get_board_overview, propose_change, list_changes, get_changes_since, get_brief, get_path_context, import_asset, and propose_asset_replacement — saving schema tokens with zero friction for authoring boards."
+    }
+  ],
+  [
+    "add_agent_note",
+    {
+      "nodeId": "so-risk-05",
+      "kind": "warning",
+      "compact": true,
+      "text": "On Windows PowerShell 5.1, inline CLI JSON args can introduce UTF-8 mojibake. Passing UTF-8 JSON command files via slate-run.mjs guarantees clean Unicode (•, –, ×)."
+    }
+  ],
+  [
+    "validate_board",
+    {
+      "limit": 10
+    }
+  ]
+]

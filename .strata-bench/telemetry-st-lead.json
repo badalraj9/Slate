@@ -1,0 +1,195 @@
+{
+  "agent": "st-lead",
+  "board": "st-hub",
+  "runs": [
+    {
+      "at": "2026-12-22T11:48:15.470Z",
+      "mode": "full",
+      "toolCount": 21,
+      "handshakeMs": 1638.8,
+      "listToolsMs": 20.4,
+      "schemaBytes": 18378,
+      "schemaEstTok": 4595,
+      "callCount": 3,
+      "totalWallMs": 131.7,
+      "reqBytes": 136,
+      "resBytes": 770,
+      "reqEstTok": 36,
+      "resEstTok": 194,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "open_board",
+          "wallMs": 14.6,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 49,
+          "resBytes": 67,
+          "reqEstTok": 13,
+          "resEstTok": 17,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-hub\",\"revision\":1,\"mode\":\"review\"}"
+        },
+        {
+          "tool": "list_boards",
+          "wallMs": 106.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 37,
+          "resBytes": 453,
+          "reqEstTok": 10,
+          "resEstTok": 114,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-hub\",\"boards\":[[\"st-ops\",\"st-ops\",0,1],[\"st-infra\",\"st-infra\",0,1],[\"st-data\",\"st-data\",0,1],[\"st-ux\",\"st-ux\",0,1],[\"st-ui\",\"st-ui\",0,1],[\"st-vision\",\"st-vision\",0,1],[\"st-hub\",\"st-hub\",0,1],[\"default\",\"Default board\",16,205],["
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 8.6,
+          "serverMs": 3,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 250,
+          "reqEstTok": 13,
+          "resEstTok": 63,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-hub\",\"mode\":\"review\",\"versions\":0,\"textFitRisks\":0,\"revision\":1,\"nodes\":0,\"edges\":0,\"frames\":0,\"broken\":0,\"isolated\":0,\"overlaps\":0,\"containment\":0,\"obstructed\":0,\"crossings\":0,\"estimatedLabelOverlaps\":0,\"serverMs\":3}"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T11:49:14.384Z",
+      "mode": "full",
+      "toolCount": 21,
+      "handshakeMs": 1652.6,
+      "listToolsMs": 20.1,
+      "schemaBytes": 18378,
+      "schemaEstTok": 4595,
+      "callCount": 5,
+      "totalWallMs": 111.9,
+      "reqBytes": 14223,
+      "resBytes": 17388,
+      "reqEstTok": 3559,
+      "resEstTok": 4349,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "open_board",
+          "wallMs": 15.7,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 49,
+          "resBytes": 67,
+          "reqEstTok": 13,
+          "resEstTok": 17,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-hub\",\"revision\":1,\"mode\":\"review\"}"
+        },
+        {
+          "tool": "propose_change",
+          "wallMs": 37.5,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 13593,
+          "resBytes": 15803,
+          "reqEstTok": 3399,
+          "resEstTok": 3951,
+          "outputPreview": "{\"changeId\":\"chg-mxyn59r0-gs1ki\",\"kind\":\"ghost\",\"author\":\"st-lead\",\"createdAt\":\"2026-12-22T11:49:14.268Z\",\"revision\":1,\"status\":\"pending\",\"applied\":false,\"staged\":false,\"rationale\":\"Build STRATA Master Hub (st-hub) with editorial masthead, mineral paper palett"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 21.9,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 297,
+          "resBytes": 1003,
+          "reqEstTok": 75,
+          "resEstTok": 251,
+          "outputPreview": "{\"id\":\"sh-root\",\"title\":\"STRATA — Master Architecture Hub\",\"type\":\"frame\",\"outline\":true,\"face\":\"Editorial\",\"typography\":{\"bold\":true,\"italic\":false,\"align\":\"left\",\"size\":22},\"status\":\"in_progress\",\"position\":{\"x\":0,\"y\":0},\"humanNotes\":\"Root frame for the STRA"
+        },
+        {
+          "tool": "add_agent_note",
+          "wallMs": 15.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 234,
+          "resBytes": 14,
+          "reqEstTok": 59,
+          "resEstTok": 4,
+          "outputPreview": "{\"revision\":4}"
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 17.8,
+          "serverMs": 16,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 501,
+          "reqEstTok": 13,
+          "resEstTok": 126,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-hub\",\"mode\":\"review\",\"versions\":0,\"textFitRisks\":2,\"revision\":4,\"nodes\":16,\"edges\":14,\"frames\":1,\"broken\":0,\"isolated\":2,\"overlaps\":0,\"containment\":0,\"obstructed\":0,\"crossings\":0,\"estimatedLabelOverlaps\":2,\"details\":{\"isolated\""
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T11:49:30.672Z",
+      "mode": "full",
+      "toolCount": 21,
+      "handshakeMs": 1447.9,
+      "listToolsMs": 21.8,
+      "schemaBytes": 18378,
+      "schemaEstTok": 4595,
+      "callCount": 3,
+      "totalWallMs": 74.8,
+      "reqBytes": 365,
+      "resBytes": 642,
+      "reqEstTok": 93,
+      "resEstTok": 162,
+      "autoFixed": 0,
+      "errorCount": 1,
+      "calls": [
+        {
+          "tool": "open_board",
+          "wallMs": 30.7,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 49,
+          "resBytes": 67,
+          "reqEstTok": 13,
+          "resEstTok": 17,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-hub\",\"revision\":4,\"mode\":\"review\"}"
+        },
+        {
+          "tool": "edit_plan",
+          "wallMs": 20.9,
+          "serverMs": null,
+          "isError": true,
+          "autoFixed": 0,
+          "reqBytes": 266,
+          "resBytes": 74,
+          "reqEstTok": 67,
+          "resEstTok": 19,
+          "outputPreview": "{\"error\":\"internal_error\",\"message\":\"Resolve overlapping proposals first\"}"
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 21.2,
+          "serverMs": 18,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 501,
+          "reqEstTok": 13,
+          "resEstTok": 126,
+          "outputPreview": "{\"project\":\"default\",\"board\":\"st-hub\",\"mode\":\"review\",\"versions\":0,\"textFitRisks\":2,\"revision\":4,\"nodes\":16,\"edges\":14,\"frames\":1,\"broken\":0,\"isolated\":2,\"overlaps\":0,\"containment\":0,\"obstructed\":0,\"crossings\":0,\"estimatedLabelOverlaps\":2,\"details\":{\"isolated\""
+        }
+      ]
+    }
+  ]
+}

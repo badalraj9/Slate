@@ -1,0 +1,4222 @@
+{
+  "schemaVersion": 1,
+  "boardId": "default",
+  "name": "default",
+  "revision": 37,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "ops-frame",
+        "title": "04 · Latency Budget, KPIs & 12-Week Plan",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": -1114.3717491401553,
+          "y": -9.045540445976258
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1160,
+        "height": 408,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-kpi-1",
+        "title": "< 400ms\nVoice-to-Node P95",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -1082.3717491401553,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy97pd-zy81",
+            "author": "idea-ops",
+            "createdAt": "2026-12-22T17:00:14.017Z",
+            "kind": "finding",
+            "text": "Latency budget split: ASR 180ms + LLM delta 140ms + layout/SSE 80ms = 400ms P95 end-to-end voice-to-node.",
+            "revision": 2
+          },
+          {
+            "id": "note-mxyydqfb-d59d",
+            "author": "idea-reviewer",
+            "createdAt": "2026-12-22T17:03:44.903Z",
+            "kind": "warning",
+            "text": "Reviewer audit: 180ms ASR + 140ms LLM + 80ms layout/SSE = 400ms P95 leaves ZERO headroom for WAN jitter, cold LLM TTFT (>250ms), or JSON decode retries. Split into 3 honest SLAs: <200ms local ink, <450ms partial ghost, <900ms P95 validated multi-node diff.",
+            "revision": 33
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-kpi-2",
+        "title": "60 fps\n@ 1,000 Canvas Nodes",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -800.3717491401551,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-kpi-3",
+        "title": "0 Lost\nSilent Overwrites",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -518.3717491401551,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-kpi-4",
+        "title": ">= 80%\nFirst-Draft Accept",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -236.3717491401551,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-m1",
+        "title": "Weeks 1–3\nCanvas & R-Tree Core",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -1082.3717491401553,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-m2",
+        "title": "Weeks 4–6\nLive Voice + Sketch",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -800.3717491401551,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-m3",
+        "title": "Weeks 7–9\nGhost Diffs & Leases",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -518.3717491401551,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy97pv-xndk",
+            "author": "idea-ops",
+            "createdAt": "2026-12-22T17:00:14.035Z",
+            "kind": "finding",
+            "text": "Exit gate: 0 lock_timeout under 8-way crash test with atomic revision CAS and stale-lease recovery.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "ops-m4",
+        "title": "Weeks 10–12\nDesign-Partner Beta",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -236.3717491401551,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "idea-root",
+        "title": "KINETIC — Spatial Voice & Sketch Copilot  |  Live Multi-Agent Swarm Board",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": -1154.371749140155,
+          "y": -1053.045540445976
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2440,
+        "height": 1860,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "idea-masthead",
+        "title": "KINETIC  ·  \"Think out loud. Watch structure appear.\"\nReal-Time Spatial Voice & Sketch Copilot for Architects and Engineers  ·  Single-Board Swarm Showcase",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -1114.3717491401553,
+          "y": -997.0455404459765
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy97sl-kz9w",
+            "author": "idea-director",
+            "createdAt": "2026-12-22T17:00:14.133Z",
+            "kind": "finding",
+            "text": "Header & Lane E authored by idea-director on project 'idea'. Palette: Stone #f4f1ea, Graphite #1a1d24, Cobalt #25528a, Copper #b86b43, Sage #3b6e61. Master frame spans 2440×1860 for Lanes A–E + Reviewer Audit.",
+            "revision": 5
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1580,
+        "height": 112,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "idea-thesis",
+        "title": "Core Guarantees\n<400ms Voice-to-Node  ·  Review-First Diffs\nZero Silent Overwrites  ·  Local-First Option",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 505.6282508598449,
+          "y": -997.0455404459765
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 740,
+        "height": 112,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "idea-lane-risks",
+        "title": "05 · Trade-offs, Risks & Mitigations",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": 85.62825085984468,
+          "y": -9.045540445976258
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1160,
+        "height": 408,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "rk-halluc",
+        "title": "Risk: Hallucination\nInvented nodes from\nambiguous speech",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 117.62825085984468,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyydqfx-qzr8",
+            "author": "idea-reviewer",
+            "createdAt": "2026-12-22T17:03:44.925Z",
+            "kind": "finding",
+            "text": "Reviewer audit: Ghost diffs stop silent overwrites but not review fatigue from noisy speech generating excess speculative drafts (needs confidence gating + rate limits). Also flagged drift in plate 03: '+ ADD | Defer Auto-Export' shows 'DIFF' badge and cites CRDT instead of CAS+lease.",
+            "revision": 34
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "mit-halluc",
+        "title": "Mitigation\nGhost Diffs Only\nApprove or discard",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 117.62825085984468,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "rk-lat",
+        "title": "Risk: Latency Spike\nASR / LLM jitter\nbreaks flow >400ms",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 399.6282508598449,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "mit-lat",
+        "title": "Mitigation\nOptimistic Local Ink\nReconcile on stream",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 399.6282508598449,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "rk-race",
+        "title": "Risk: Write Races\nSame-node collisions\n& silent overwrites",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 681.6282508598449,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy97td-1ktv",
+            "author": "idea-director",
+            "createdAt": "2026-12-22T17:00:14.161Z",
+            "kind": "warning",
+            "text": "conflict-lab lesson (8-way race): edit_plan caught 7/8 stale writes via revision_mismatch (7/7 rebase OK), but propose_change lacks expectedRevision, stale errors omit delta/latestRev, T4 hit 2/7 lock_timeout (~5.04s), and T5 deadlocked with no amend/withdraw tool for pending drafts.",
+            "revision": 6
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "mit-race",
+        "title": "Mitigation\nRev Check + Delta\nRetry on typed 409",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 681.6282508598449,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "rk-clutter",
+        "title": "Risk: Canvas Clutter\nDense sketches hide\ncore dependencies",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 963.6282508598449,
+          "y": 60.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "mit-clutter",
+        "title": "Mitigation\nAuto-Pack + Folded\nClean lane frames",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 963.6282508598449,
+          "y": 240.95445955402374
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 252,
+        "height": 112,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "data-frame",
+        "title": "03 · Data Contracts & Safety",
+        "type": "frame",
+        "outline": true,
+        "status": "done",
+        "position": {
+          "x": 485.6282508598449,
+          "y": -445.04554044597603
+        },
+        "humanNotes": "Lane C: KINETIC data contracts, optimistic concurrency, author-scoped draft safety, immutable provenance, and KMS-backed blob vault.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "lane-c",
+          "data"
+        ],
+        "width": 760,
+        "height": 408,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "data-01",
+        "title": "01 · Ephemeral\nAudio Buf",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "done",
+        "position": {
+          "x": 517.6282508598449,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "Ring buffer for live 16kHz PCM voice + ink strokes. Zero disk persistence by default; TTL <= 30s in volatile memory, wiped on session close or mute. Raw audio is redacted before downstream graph commit.",
+        "agentNotes": [
+          {
+            "id": "note-mxyydqev-boxo",
+            "author": "idea-reviewer",
+            "createdAt": "2026-12-22T17:03:44.887Z",
+            "kind": "warning",
+            "text": "Reviewer audit: 30s RAM ring buffer only protects KINETIC storage — it does not cover raw audio egress to cloud ASR/LLM vendors, third-party retention, NDA/PII redaction, or multi-speaker consent. Plate 04 also lacks a visible mic/mute/redaction indicator.",
+            "revision": 32
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "lane-c",
+          "data",
+          "privacy"
+        ],
+        "width": 208,
+        "height": 108,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "data-02",
+        "title": "02 · Typed\nGraph Delta",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "done",
+        "position": {
+          "x": 761.6282508598449,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "Schema-validated atomic patch envelope: { baseRev, actorId, opId, upsertNodes, upsertEdges, removeIds }. Rejects unknown fields, invalid geometry, and locked-node mutations before storage.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "lane-c",
+          "data",
+          "schema"
+        ],
+        "width": 208,
+        "height": 108,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "data-03",
+        "title": "03 · Revision\n& Lease",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "done",
+        "position": {
+          "x": 1005.6282508598449,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "Monotonic board revision with CAS write lock and bounded lease TTL. Stale writers get typed 409 Conflict with server revision + delta patch; lock takeover requires staleMs < deadline.",
+        "agentNotes": [
+          {
+            "id": "note-mxyy9heq-lkkn",
+            "author": "idea-data",
+            "createdAt": "2026-12-22T17:00:26.594Z",
+            "kind": "warning",
+            "text": "CAS lease contract: stale revisions return typed 409 + current revision + delta patch (never silent overwrite). Enforce staleMs < deadline before stale-lock takeover; abort with typed lock_timeout if exceeded.",
+            "revision": 8
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "lane-c",
+          "data",
+          "concurrency"
+        ],
+        "width": 208,
+        "height": 108,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "data-04",
+        "title": "04 · Scoped\nSnapshots",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "done",
+        "position": {
+          "x": 1005.6282508598449,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "Per-change scoped before/after entity snapshots (only touched nodes/edges/assets) for non-clobbering undo/revert. Pending ghost drafts are author-scoped: only creator may amend or withdraw pre-accept.",
+        "agentNotes": [
+          {
+            "id": "note-mxyy9hfc-kx52",
+            "author": "idea-data",
+            "createdAt": "2026-12-22T17:00:26.616Z",
+            "kind": "finding",
+            "text": "Author-scoped draft rule: only the creating authorId may amend or withdraw pending ghost snapshots before accept. Other actors receive 403 and can only post review notes or file a separate proposal.",
+            "revision": 9
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "lane-c",
+          "data",
+          "safety"
+        ],
+        "width": 208,
+        "height": 108,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "data-05",
+        "title": "05 · Provenance\nLog",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "done",
+        "position": {
+          "x": 761.6282508598449,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "Append-only hash-chained audit trail recording { changeId, actorId, authScope, sourceTurn, baseRev, nextRev, ts }. Tracks human vs agent attribution and enables deterministic replay.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "lane-c",
+          "data",
+          "audit"
+        ],
+        "width": 208,
+        "height": 108,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "data-06",
+        "title": "06 · KMS\nBlob Vault",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "done",
+        "position": {
+          "x": 517.6282508598449,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "Content-addressed (sha256) encrypted store for CAD/PDF/sketch exports and approved artifacts. Per-tenant envelope encryption (AES-256-GCM) via KMS-rotated DEKs with signed short-TTL URLs.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "lane-c",
+          "data",
+          "security"
+        ],
+        "width": 208,
+        "height": 108,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "arch-frame",
+        "title": "02 · System Architecture & AI Pipeline",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": -314.3717491401551,
+          "y": -445.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 760,
+        "height": 408,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "arch-01",
+        "title": "WebRTC Audio\n& Ink",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -282.3717491401551,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "arch-02",
+        "title": "Streaming ASR\n+ Vision",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -38.37174914015509,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy9it0-n2t3",
+            "author": "idea-arch",
+            "createdAt": "2026-12-22T17:00:28.404Z",
+            "kind": "finding",
+            "text": "Streaming latency target: <180ms P95 (VAD frame chunk 40ms + partial ASR/keyframe diff 110ms + intent debounce 30ms). Emits incremental tokens without stalling 60fps ink.",
+            "revision": 11
+          },
+          {
+            "id": "note-mxyydqee-tm7l",
+            "author": "idea-reviewer",
+            "createdAt": "2026-12-22T17:03:44.870Z",
+            "kind": "question",
+            "text": "Reviewer audit: <180ms streaming target (40ms VAD + 110ms partial ASR + 30ms debounce) omits WebRTC WAN RTT (40–90ms), TLS handshake & keyframe vision upload. Also, where is the Local-First ASR/LLM path promised on idea-thesis?",
+            "revision": 31
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "arch-03",
+        "title": "Graph Delta\nAgent",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 205.6282508598449,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "arch-04",
+        "title": "Auto-Layout\n& Fit",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 205.6282508598449,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "arch-05",
+        "title": "Atomic Store\n+ SSE",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -38.37174914015509,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy9itm-6kkb",
+            "author": "idea-arch",
+            "createdAt": "2026-12-22T17:00:28.426Z",
+            "kind": "finding",
+            "text": "Atomic store uses revision-checked CAS + expiring writer lease (staleMs cleanup before lock timeout). Committed revisions push ordered SSE deltas; reconnects replay from lastEventId.",
+            "revision": 12
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "arch-06",
+        "title": "Spec / Issue\nExport",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -282.3717491401551,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "prod-frame",
+        "title": "01 · Product Vision & Core UX",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": -1114.3717491401553,
+          "y": -445.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 760,
+        "height": 408,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "prod-01",
+        "title": "1 · Voice + Sketch\nSpeak & Draw Live",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -1082.3717491401553,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#f4f1ea",
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "prod-02",
+        "title": "2 · Intent Parse\nExtract Entities",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -838.3717491401553,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "prod-03",
+        "title": "3 · Ghost Draft\nPreview Spatial Diff",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -594.3717491401551,
+          "y": -371.04554044597603
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy9rfx-boss",
+            "author": "idea-product",
+            "createdAt": "2026-12-22T17:00:39.597Z",
+            "kind": "finding",
+            "text": "Ghost-first builds architect trust: unverified AI geometry lands as dashed, translucent proposals separated from locked spec nodes, so users steer structure openly with zero silent overwrites.",
+            "revision": 14
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "prod-04",
+        "title": "4 · Pin & Steer\nScope Agent Focus",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -594.3717491401551,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxyy9rgg-i8cx",
+            "author": "idea-product",
+            "createdAt": "2026-12-22T17:00:39.616Z",
+            "kind": "finding",
+            "text": "Pin & steer beats full-canvas context dumps: scoping each turn to user-pinned nodes + 1-hop neighbors cuts prompt tokens, lowers P95 latency, and keeps edits localized away from untouched zones.",
+            "revision": 15
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "prod-05",
+        "title": "5 · Accept & Lock\nCommit Spec Node",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -838.3717491401553,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "prod-06",
+        "title": "6 · Export Spec\nBrief / CAD / Issues",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": -1082.3717491401553,
+          "y": -195.0455404459758
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 208,
+        "height": 108,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-cd9b4128-lmtn",
+        "title": "01 · Hero Studio Desk — Hardware & Paper Anchor",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": -1114.3717491401553,
+          "y": -849.045540445976
+        },
+        "humanNotes": "ART DIRECTION — Hero Studio Desk (Band 1, x:40 y:204, 550x350). Photography establishes the physical-to-digital thesis: warm walnut drafting table lit by raking daylight, matte ceramic espresso cup, hand-drawn graphite elevation studies on deckle-edge archival paper (#f4f1ea), and a slim tablet rendering a luminous Blueprint Cobalt (#25528a) geometric node-graph lattice beside an Oxidized Copper (#b86b43) active stylus. Use as the landing hero and investor deck cover: crop conservatively to preserve the triangle formed by tablet graph, copper stylus, and elevation sheets. Overlay copy only in quiet dark-wood corners using Deep Graphite (#1a1d24) or Warm Archival Stone (#f4f1ea) with >=7:1 contrast; keep the center lattice unobstructed.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "assetSlot": "asset-01-hero-desk-cd9b4128",
+        "locked": false,
+        "pendingChangeId": "chg-mxyyal2l-6lusu",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-4e25c9e4-cd98",
+        "title": "02 · Live Spatial Canvas — Voice & Sketch to Ghost Graph",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": -524.3717491401551,
+          "y": -849.045540445976
+        },
+        "humanNotes": "UI SPEC — Live Spatial Canvas (Band 1, x:630 y:204, 550x350). Primary desktop workspace on Warm Archival Stone (#f4f1ea) dot-grid. Header bar carries the KINETIC mark, single board switcher dropdown (Auth Pipeline v2.4 / Edge Gateway Mesh / Telemetry Core), mode indicator (Spatial Canvas · Voice & Sketch), tool icons (Select, Ink, Pan), zoom (100%), and profile avatar. Core interaction: hand-sketched graphite box ('Auth Queue') transitions through drafting construction arcs into locked Blueprint Cobalt (#25528a) nodes ('API Gateway', 'Token Validator', 'Session Store') carrying Sage (#3b6e61) Approved/Locked pills. AI-suggested fan-out ('Auth Queue A — Fast Path', 'Auth Queue B — Retry') renders strictly as dashed Oxidized Copper (#b86b43) ghost cards with inline Accept/Dismiss controls above the floating bottom voice pill ('Listening... \"split the auth queue\"'). Target <400ms P95 voice-to-ghost appearance.",
+        "agentNotes": [
+          {
+            "id": "note-mxyybcdq-s888",
+            "author": "idea-visuals",
+            "createdAt": "2026-12-22T17:01:53.390Z",
+            "kind": "finding",
+            "text": "Voice-to-node loop: streaming ASR emits intent tokens (<180ms) while ink strokes anchor target coordinates. Spoken command ('split the auth queue') never mutates locked cobalt nodes; it projects dashed copper ghost proposals (Fast Path / Retry) with inline Accept/Dismiss controls so spatial review stays continuous under <400ms P95.",
+            "revision": 20
+          }
+        ],
+        "fileAnchors": [],
+        "assetSlot": "asset-02-ui-live-canvas-4e25c9e4",
+        "locked": false,
+        "pendingChangeId": "chg-mxyyal47-hl66k",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-527f9388-e1va",
+        "title": "03 · Branch Review & Diff Drawer — Review-First Governance",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 65.62825085984468,
+          "y": -849.045540445976
+        },
+        "humanNotes": "UI SPEC — Branch Review & Diff Drawer (Band 1, x:1220 y:204, 550x350). Desktop governance screen comparing main -> feature/audio-sync-v2 (3 Proposed Changes) with Graph View / Diff List segmented toggle in the top bar. Left dot-grid canvas anchors 4 solid cobalt-outlined baseline nodes (Client Ingress, CRDT Sync Engine, State Snapshot, Edge Routing) and attaches 3 dashed Oxidized Copper (#b86b43) proposal cards (+ ADD Edge Audio Buffer, ~ SPLIT CRDT Delta Log, + ADD Defer Auto-Export) with explicit author handles (@architect, @reviewer). Right Review Rationale drawer mirrors each diff with concise engineering justification, attribution, and binary Accept/Revert buttons above a sticky progress bar ('Review Progress: 0 of 3 resolved') and Apply Selected Changes primary action. Enforces zero silent overwrites.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "assetSlot": "asset-03-ui-diff-review-527f9388",
+        "locked": false,
+        "pendingChangeId": "chg-mxyyal5j-df2d4",
+        "ghost": true
+      },
+      {
+        "id": "asset-node-b6ec18a9-o469",
+        "title": "04 · Mobile Field Capture & Plan Digest — Async Companion",
+        "type": "asset",
+        "status": "todo",
+        "position": {
+          "x": 655.6282508598449,
+          "y": -849.045540445976
+        },
+        "humanNotes": "UI SPEC — Mobile Field Capture & Plan Digest (Band 1, x:1810 y:204, 550x350). Dual frameless iOS screens photographed over warm travertine stone to reinforce KINETIC's calm architectural materiality on-site. Left screen (Quick Voice Capture): minimal KINETIC wordmark with live recording dot, concentric harmonic Oxidized Copper (#b86b43) waveform ring, crisp streaming transcript ('Shift the courtyard glazing east to soften late afternoon glare'), and quick-attach architectural sketch thumbnails. Right screen (Plan Digest): filterable daily feed ('3 Decisions · Today') using disciplined semantic badges — Decided in Blueprint Cobalt (#25528a), Proposed in Oxidized Copper (#b86b43), Verified in Sage (#3b6e61) — with collaborator initials (J.M. · A.K.) and a pinned 'Add decision or note...' composer at the bottom. Offline audio queues locally and reconciles on reconnect.",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "assetSlot": "asset-04-ui-mobile-capture-b6ec18a9",
+        "locked": false,
+        "pendingChangeId": "chg-mxyyal6w-ool89",
+        "ghost": true
+      },
+      {
+        "id": "rev-frame",
+        "title": "06 · Independent Reviewer Audit & Verdict  (author: idea-reviewer)",
+        "type": "frame",
+        "outline": true,
+        "status": "todo",
+        "position": {
+          "x": 40,
+          "y": 1480
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2360,
+        "height": 340,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      },
+      {
+        "id": "rev-score",
+        "title": "VERDICT · CONDITIONAL PASS (8.3 / 10)\nBaseline rev 21: 46 nodes · 23 edges · 6 frames · 11 notes\nvalidate: broken 0 · overlaps 0 · contain 0 · textFit 0\nAssets: 4/4 JPEG SHA-256 OK · mojibake 0 · 6/6 authors\nFlags: 6 est. label overlaps · 0 cross-lane links",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 72,
+          "y": 1556
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 540,
+        "height": 220,
+        "color": "#3b6e61",
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      },
+      {
+        "id": "rev-strengths",
+        "title": "TOP 3 STRENGTHS\n1. Cohesive visual system: 4/4 crisp plates on exact\n   Stone/Graphite/Cobalt/Copper/Sage design palette\n2. Real concurrency rigor: conflict-lab 409, delta,\n   staleMs < deadline & author-scoped draft safety\n3. Clean geometry: 0 overlaps, 0 textFitRisks, 0 moji",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 652,
+          "y": 1556
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 540,
+        "height": 220,
+        "color": "#25528a",
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      },
+      {
+        "id": "rev-gaps",
+        "title": "TOP 3 REAL GAPS CAUGHT\n1. <400ms P95 has 0ms slack (180+140+80ms): omits\n   WAN RTT, LLM TTFT & JSON decode; fights rk-lat\n2. Arch drift: plate 03 shows CRDT + '+ADD/DIFF' bug;\n   Lanes B/C/E use single-writer CAS + lease (SPOF)\n3. Voice privacy: RAM buf skips cloud ASR egress/consent",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1232,
+          "y": 1556
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 540,
+        "height": 220,
+        "color": "#b86b43",
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      },
+      {
+        "id": "rev-next",
+        "title": "ORDERED NEXT BUILD STEPS (1 -> 2 -> 3)\n1. Split SLA: <200ms ink · <450ms partial ghost ·\n   <900ms P95 validated diff + WAN/TTFT benchmarks\n2. Align state & UI: pick CAS vs CRDT, add mobile\n   offline sync, fix plate 03 badges & link Lanes A-E\n3. Voice guardrails: mute pill, PII redaction, local ASR",
+        "type": "rectangle",
+        "shape": "box",
+        "status": "todo",
+        "position": {
+          "x": 1812,
+          "y": 1556
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 540,
+        "height": 220,
+        "color": "#1a1d24",
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "link-1-0-c53910fd-2d90-45b7-81f9-2f5c572f8567",
+        "source": "ops-m1",
+        "route": "straight",
+        "target": "ops-m2",
+        "label": "ship",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "link-1-1-71c94630-bed9-4aea-85a5-eb49b2512f67",
+        "source": "ops-m2",
+        "route": "straight",
+        "target": "ops-m3",
+        "label": "harden",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "link-1-2-5f10ed79-6ab5-4516-9529-e39fa234e389",
+        "source": "ops-m3",
+        "route": "straight",
+        "target": "ops-m4",
+        "label": "beta",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97ob-i6b75",
+        "ghost": true
+      },
+      {
+        "id": "link-4-0-14a6e845-9292-4345-b7a5-a6eb7422d6e6",
+        "source": "idea-masthead",
+        "route": "straight",
+        "target": "idea-thesis",
+        "label": "promise",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "link-4-1-1953d60b-bd2e-4cdd-b53e-819d76b15287",
+        "source": "rk-halluc",
+        "route": "straight",
+        "target": "mit-halluc",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "link-4-2-5caaee8f-40af-4717-a476-3ba570b2e87b",
+        "source": "rk-lat",
+        "route": "straight",
+        "target": "mit-lat",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "link-4-3-98b667b3-3743-4b32-9ab7-5386a588fb34",
+        "source": "rk-race",
+        "route": "straight",
+        "target": "mit-race",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "link-4-4-c4a4f983-58c0-4433-a5e7-6de8c48e71e8",
+        "source": "rk-clutter",
+        "route": "straight",
+        "target": "mit-clutter",
+        "label": "mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy97re-2e2m8",
+        "ghost": true
+      },
+      {
+        "id": "edge-data-12",
+        "source": "data-01",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "direction": "forward",
+        "target": "data-02",
+        "label": "parse",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "edge-data-23",
+        "source": "data-02",
+        "sourcePort": "right",
+        "targetPort": "left",
+        "route": "straight",
+        "direction": "forward",
+        "target": "data-03",
+        "label": "CAS",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "edge-data-34",
+        "source": "data-03",
+        "sourcePort": "bottom",
+        "targetPort": "top",
+        "route": "straight",
+        "direction": "forward",
+        "target": "data-04",
+        "label": "snap",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "edge-data-45",
+        "source": "data-04",
+        "route": "auto",
+        "direction": "forward",
+        "target": "data-05",
+        "label": "audit",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "edge-data-56",
+        "source": "data-05",
+        "route": "auto",
+        "direction": "forward",
+        "target": "data-06",
+        "label": "seal",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+        "ghost": true
+      },
+      {
+        "id": "link-10-0-39bc3965-f4b0-4dbc-9da0-329619311d2c",
+        "source": "arch-01",
+        "route": "auto",
+        "direction": "forward",
+        "target": "arch-02",
+        "label": "rtc",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "link-10-1-3ab4f507-d9b4-4dbe-bd69-f11e9c968587",
+        "source": "arch-02",
+        "route": "auto",
+        "direction": "forward",
+        "target": "arch-03",
+        "label": "tok",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "link-10-2-c6d0bd98-0808-477e-94de-798dace65de2",
+        "source": "arch-03",
+        "route": "auto",
+        "direction": "forward",
+        "target": "arch-04",
+        "label": "ops",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "link-10-3-656a0e6f-5236-420a-a40f-938f516a450d",
+        "source": "arch-04",
+        "route": "auto",
+        "direction": "forward",
+        "target": "arch-05",
+        "label": "fit",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "link-10-4-bcc36115-cfde-4d4b-ac3c-2a9ac189acb9",
+        "source": "arch-05",
+        "route": "auto",
+        "direction": "forward",
+        "target": "arch-06",
+        "label": "sse",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9is0-jgnz5",
+        "ghost": true
+      },
+      {
+        "id": "link-13-0-176f77b4-d019-485d-8750-d93b65d660ef",
+        "source": "prod-01",
+        "route": "auto",
+        "target": "prod-02",
+        "label": "parse",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "link-13-1-b96fa3d8-7247-4167-a511-28bb07779446",
+        "source": "prod-02",
+        "route": "auto",
+        "target": "prod-03",
+        "label": "draft",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "link-13-2-2f38884a-e4b0-4dc1-be6c-0b9d2e187ff8",
+        "source": "prod-03",
+        "route": "auto",
+        "target": "prod-04",
+        "label": "steer",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "link-13-3-f9f7c5fb-ef24-4f75-a236-c4b88d8ea6e1",
+        "source": "prod-04",
+        "route": "auto",
+        "target": "prod-05",
+        "label": "lock",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "link-13-4-3b1eeb2e-e2bf-45c5-9b46-706782f1a0e6",
+        "source": "prod-05",
+        "route": "auto",
+        "target": "prod-06",
+        "label": "export",
+        "locked": false,
+        "pendingChangeId": "chg-mxyy9reu-mfb5q",
+        "ghost": true
+      },
+      {
+        "id": "link-30-0-afd877dd-bc03-4cbb-9d6a-a048b5337a16",
+        "source": "rev-score",
+        "route": "straight",
+        "target": "rev-strengths",
+        "label": "wins",
+        "locked": false,
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      },
+      {
+        "id": "link-30-1-80af525b-0fcf-4876-b4ee-5b0c06209474",
+        "source": "rev-strengths",
+        "route": "straight",
+        "target": "rev-gaps",
+        "label": "gaps",
+        "locked": false,
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      },
+      {
+        "id": "link-30-2-3e4b86c2-8358-4f5d-be85-b5232d13bd9c",
+        "source": "rev-gaps",
+        "route": "straight",
+        "target": "rev-next",
+        "label": "next",
+        "locked": false,
+        "pendingChangeId": "chg-mxyydqdi-eqy6g",
+        "ghost": true
+      }
+    ],
+    "assets": {
+      "asset-01-hero-desk-cd9b4128": {
+        "slot": "asset-01-hero-desk-cd9b4128",
+        "path": "assets/asset-01-hero-desk-cd9b4128/cd9b4128e2219ba08438caee3f8ec8825afadc3e9007244e7661198038d0ed1c.jpg",
+        "mime": "image/jpeg",
+        "size": 693444,
+        "width": 550,
+        "height": 350,
+        "hash": "cd9b4128e2219ba08438caee3f8ec8825afadc3e9007244e7661198038d0ed1c",
+        "rationale": "Import Band 1 plate 1 establishing KINETIC's tactile drafting-table aesthetic, cobalt spatial graph glow, and copper stylus hardware anchor."
+      },
+      "asset-02-ui-live-canvas-4e25c9e4": {
+        "slot": "asset-02-ui-live-canvas-4e25c9e4",
+        "path": "assets/asset-02-ui-live-canvas-4e25c9e4/4e25c9e4eaf9d08369ecbb6ee37da03c2cb61624ac70e88ecb48079298d77cd0.jpg",
+        "mime": "image/jpeg",
+        "size": 456382,
+        "width": 550,
+        "height": 350,
+        "hash": "4e25c9e4eaf9d08369ecbb6ee37da03c2cb61624ac70e88ecb48079298d77cd0",
+        "rationale": "Import Band 1 plate 2 showing the core live voice-to-node interaction: rough ink sketch morphing into approved cobalt nodes and dashed copper AI proposals."
+      },
+      "asset-03-ui-diff-review-527f9388": {
+        "slot": "asset-03-ui-diff-review-527f9388",
+        "path": "assets/asset-03-ui-diff-review-527f9388/527f9388282916317b77b9a76239d5db61bb01291f18f79cf799cb78810603e1.jpg",
+        "mime": "image/jpeg",
+        "size": 573155,
+        "width": 550,
+        "height": 350,
+        "hash": "527f9388282916317b77b9a76239d5db61bb01291f18f79cf799cb78810603e1",
+        "rationale": "Import Band 1 plate 3 showing KINETIC's review-first diff governance: dashed copper ghost changes paired with rationale drawer and Accept/Revert actions."
+      },
+      "asset-04-ui-mobile-capture-b6ec18a9": {
+        "slot": "asset-04-ui-mobile-capture-b6ec18a9",
+        "path": "assets/asset-04-ui-mobile-capture-b6ec18a9/b6ec18a91938e22d128b4cf548b4750d6c2f1e11b0321d68c1917aa8a169f7b2.jpg",
+        "mime": "image/jpeg",
+        "size": 636186,
+        "width": 550,
+        "height": 350,
+        "hash": "b6ec18a91938e22d128b4cf548b4750d6c2f1e11b0321d68c1917aa8a169f7b2",
+        "rationale": "Import Band 1 plate 4 showing the mobile companion pair: voice-first field capture with waveform ring and structured Plan Digest status feed."
+      }
+    }
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxyy97ob-i6b75",
+      "kind": "ghost",
+      "author": "idea-ops",
+      "createdAt": "2026-12-22T17:00:13.979Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Lane D (04 · Latency Budget, KPIs & 12-Week Plan): 4 target KPI cards and 4 connected 12-week delivery milestones for KINETIC.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "ops-frame",
+            "title": "04 · Latency Budget, KPIs & 12-Week Plan",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1044
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1160,
+            "height": 408,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-kpi-1",
+            "title": "< 400ms\nVoice-to-Node P95",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 72,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-kpi-2",
+            "title": "60 fps\n@ 1,000 Canvas Nodes",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 354,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-kpi-3",
+            "title": "0 Lost\nSilent Overwrites",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 636,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-kpi-4",
+            "title": ">= 80%\nFirst-Draft Accept",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 918,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-m1",
+            "title": "Weeks 1–3\nCanvas & R-Tree Core",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 72,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-m2",
+            "title": "Weeks 4–6\nLive Voice + Sketch",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 354,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-m3",
+            "title": "Weeks 7–9\nGhost Diffs & Leases",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 636,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "ops-m4",
+            "title": "Weeks 10–12\nDesign-Partner Beta",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 918,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-1-0-c53910fd-2d90-45b7-81f9-2f5c572f8567",
+            "source": "ops-m1",
+            "route": "straight",
+            "target": "ops-m2",
+            "label": "ship",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "link-1-1-71c94630-bed9-4aea-85a5-eb49b2512f67",
+            "source": "ops-m2",
+            "route": "straight",
+            "target": "ops-m3",
+            "label": "harden",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          },
+          {
+            "id": "link-1-2-5f10ed79-6ab5-4516-9529-e39fa234e389",
+            "source": "ops-m3",
+            "route": "straight",
+            "target": "ops-m4",
+            "label": "beta",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97ob-i6b75",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4"
+      ],
+      "affectedEdges": [
+        "link-1-0-c53910fd-2d90-45b7-81f9-2f5c572f8567",
+        "link-1-1-71c94630-bed9-4aea-85a5-eb49b2512f67",
+        "link-1-2-5f10ed79-6ab5-4516-9529-e39fa234e389"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxyy97re-2e2m8",
+      "kind": "ghost",
+      "author": "idea-director",
+      "createdAt": "2026-12-22T17:00:14.091Z",
+      "revision": 4,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Create outer master frame, Header Band (masthead + core guarantees), and Lane E (05 · Trade-offs, Risks & Mitigations) with 4 risk-to-mitigation pairs.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "idea-root",
+            "title": "KINETIC — Spatial Voice & Sketch Copilot  |  Live Multi-Agent Swarm Board",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2440,
+            "height": 1860,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "idea-masthead",
+            "title": "KINETIC  ·  \"Think out loud. Watch structure appear.\"\nReal-Time Spatial Voice & Sketch Copilot for Architects and Engineers  ·  Single-Board Swarm Showcase",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 56
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1580,
+            "height": 112,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "idea-thesis",
+            "title": "Core Guarantees\n<400ms Voice-to-Node  ·  Review-First Diffs\nZero Silent Overwrites  ·  Local-First Option",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1660,
+              "y": 56
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 740,
+            "height": 112,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "idea-lane-risks",
+            "title": "05 · Trade-offs, Risks & Mitigations",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 1240,
+              "y": 1044
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1160,
+            "height": 408,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "rk-halluc",
+            "title": "Risk: Hallucination\nInvented nodes from\nambiguous speech",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1272,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "mit-halluc",
+            "title": "Mitigation\nGhost Diffs Only\nApprove or discard",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1272,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "rk-lat",
+            "title": "Risk: Latency Spike\nASR / LLM jitter\nbreaks flow >400ms",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1554,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "mit-lat",
+            "title": "Mitigation\nOptimistic Local Ink\nReconcile on stream",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1554,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "rk-race",
+            "title": "Risk: Write Races\nSame-node collisions\n& silent overwrites",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1836,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "mit-race",
+            "title": "Mitigation\nRev Check + Delta\nRetry on typed 409",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1836,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "rk-clutter",
+            "title": "Risk: Canvas Clutter\nDense sketches hide\ncore dependencies",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2118,
+              "y": 1114
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "mit-clutter",
+            "title": "Mitigation\nAuto-Pack + Folded\nClean lane frames",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 2118,
+              "y": 1294
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 252,
+            "height": 112,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-4-0-14a6e845-9292-4345-b7a5-a6eb7422d6e6",
+            "source": "idea-masthead",
+            "route": "straight",
+            "target": "idea-thesis",
+            "label": "promise",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "link-4-1-1953d60b-bd2e-4cdd-b53e-819d76b15287",
+            "source": "rk-halluc",
+            "route": "straight",
+            "target": "mit-halluc",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "link-4-2-5caaee8f-40af-4717-a476-3ba570b2e87b",
+            "source": "rk-lat",
+            "route": "straight",
+            "target": "mit-lat",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "link-4-3-98b667b3-3743-4b32-9ab7-5386a588fb34",
+            "source": "rk-race",
+            "route": "straight",
+            "target": "mit-race",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          },
+          {
+            "id": "link-4-4-c4a4f983-58c0-4433-a5e7-6de8c48e71e8",
+            "source": "rk-clutter",
+            "route": "straight",
+            "target": "mit-clutter",
+            "label": "mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy97re-2e2m8",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter"
+      ],
+      "affectedEdges": [
+        "link-4-0-14a6e845-9292-4345-b7a5-a6eb7422d6e6",
+        "link-4-1-1953d60b-bd2e-4cdd-b53e-819d76b15287",
+        "link-4-2-5caaee8f-40af-4717-a476-3ba570b2e87b",
+        "link-4-3-98b667b3-3743-4b32-9ab7-5386a588fb34",
+        "link-4-4-c4a4f983-58c0-4433-a5e7-6de8c48e71e8"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxyy9hdu-x7lo8",
+      "kind": "ghost",
+      "author": "idea-data",
+      "createdAt": "2026-12-22T17:00:26.562Z",
+      "revision": 7,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build Lane C (03 · Data Contracts & Safety): frame, 6 serpentine contract cards, and 5 labeled links for KINETIC.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "data-frame",
+            "title": "03 · Data Contracts & Safety",
+            "type": "frame",
+            "outline": true,
+            "status": "done",
+            "position": {
+              "x": 1640,
+              "y": 608
+            },
+            "humanNotes": "Lane C: KINETIC data contracts, optimistic concurrency, author-scoped draft safety, immutable provenance, and KMS-backed blob vault.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "lane-c",
+              "data"
+            ],
+            "width": 760,
+            "height": 408,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "data-01",
+            "title": "01 · Ephemeral\nAudio Buf",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "done",
+            "position": {
+              "x": 1672,
+              "y": 682
+            },
+            "humanNotes": "Ring buffer for live 16kHz PCM voice + ink strokes. Zero disk persistence by default; TTL <= 30s in volatile memory, wiped on session close or mute. Raw audio is redacted before downstream graph commit.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "lane-c",
+              "data",
+              "privacy"
+            ],
+            "width": 208,
+            "height": 108,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "data-02",
+            "title": "02 · Typed\nGraph Delta",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "done",
+            "position": {
+              "x": 1916,
+              "y": 682
+            },
+            "humanNotes": "Schema-validated atomic patch envelope: { baseRev, actorId, opId, upsertNodes, upsertEdges, removeIds }. Rejects unknown fields, invalid geometry, and locked-node mutations before storage.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "lane-c",
+              "data",
+              "schema"
+            ],
+            "width": 208,
+            "height": 108,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "data-03",
+            "title": "03 · Revision\n& Lease",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "done",
+            "position": {
+              "x": 2160,
+              "y": 682
+            },
+            "humanNotes": "Monotonic board revision with CAS write lock and bounded lease TTL. Stale writers get typed 409 Conflict with server revision + delta patch; lock takeover requires staleMs < deadline.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "lane-c",
+              "data",
+              "concurrency"
+            ],
+            "width": 208,
+            "height": 108,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "data-04",
+            "title": "04 · Scoped\nSnapshots",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "done",
+            "position": {
+              "x": 2160,
+              "y": 858
+            },
+            "humanNotes": "Per-change scoped before/after entity snapshots (only touched nodes/edges/assets) for non-clobbering undo/revert. Pending ghost drafts are author-scoped: only creator may amend or withdraw pre-accept.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "lane-c",
+              "data",
+              "safety"
+            ],
+            "width": 208,
+            "height": 108,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "data-05",
+            "title": "05 · Provenance\nLog",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "done",
+            "position": {
+              "x": 1916,
+              "y": 858
+            },
+            "humanNotes": "Append-only hash-chained audit trail recording { changeId, actorId, authScope, sourceTurn, baseRev, nextRev, ts }. Tracks human vs agent attribution and enables deterministic replay.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "lane-c",
+              "data",
+              "audit"
+            ],
+            "width": 208,
+            "height": 108,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "data-06",
+            "title": "06 · KMS\nBlob Vault",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "done",
+            "position": {
+              "x": 1672,
+              "y": 858
+            },
+            "humanNotes": "Content-addressed (sha256) encrypted store for CAD/PDF/sketch exports and approved artifacts. Per-tenant envelope encryption (AES-256-GCM) via KMS-rotated DEKs with signed short-TTL URLs.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "lane-c",
+              "data",
+              "security"
+            ],
+            "width": 208,
+            "height": 108,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "edge-data-12",
+            "source": "data-01",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "direction": "forward",
+            "target": "data-02",
+            "label": "parse",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "edge-data-23",
+            "source": "data-02",
+            "sourcePort": "right",
+            "targetPort": "left",
+            "route": "straight",
+            "direction": "forward",
+            "target": "data-03",
+            "label": "CAS",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "edge-data-34",
+            "source": "data-03",
+            "sourcePort": "bottom",
+            "targetPort": "top",
+            "route": "straight",
+            "direction": "forward",
+            "target": "data-04",
+            "label": "snap",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "edge-data-45",
+            "source": "data-04",
+            "route": "auto",
+            "direction": "forward",
+            "target": "data-05",
+            "label": "audit",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          },
+          {
+            "id": "edge-data-56",
+            "source": "data-05",
+            "route": "auto",
+            "direction": "forward",
+            "target": "data-06",
+            "label": "seal",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9hdu-x7lo8",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06"
+      ],
+      "affectedEdges": [
+        "edge-data-12",
+        "edge-data-23",
+        "edge-data-34",
+        "edge-data-45",
+        "edge-data-56"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxyy9is0-jgnz5",
+      "kind": "ghost",
+      "author": "idea-arch",
+      "createdAt": "2026-12-22T17:00:28.368Z",
+      "revision": 10,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build Lane B (02 · System Architecture & AI Pipeline) for KINETIC: 6-node serpentine pipeline from WebRTC Audio & Ink capture through streaming ASR/Vision, Graph Delta Agent, Auto-Layout & Fit, Atomic Store + SSE, and Spec/Issue Export.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "arch-frame",
+            "title": "02 · System Architecture & AI Pipeline",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 840,
+              "y": 608
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 760,
+            "height": 408,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "arch-01",
+            "title": "WebRTC Audio\n& Ink",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 872,
+              "y": 682
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "arch-02",
+            "title": "Streaming ASR\n+ Vision",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1116,
+              "y": 682
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "arch-03",
+            "title": "Graph Delta\nAgent",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1360,
+              "y": 682
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "arch-04",
+            "title": "Auto-Layout\n& Fit",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1360,
+              "y": 858
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "arch-05",
+            "title": "Atomic Store\n+ SSE",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1116,
+              "y": 858
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "arch-06",
+            "title": "Spec / Issue\nExport",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 872,
+              "y": 858
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-10-0-39bc3965-f4b0-4dbc-9da0-329619311d2c",
+            "source": "arch-01",
+            "route": "auto",
+            "direction": "forward",
+            "target": "arch-02",
+            "label": "rtc",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "link-10-1-3ab4f507-d9b4-4dbe-bd69-f11e9c968587",
+            "source": "arch-02",
+            "route": "auto",
+            "direction": "forward",
+            "target": "arch-03",
+            "label": "tok",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "link-10-2-c6d0bd98-0808-477e-94de-798dace65de2",
+            "source": "arch-03",
+            "route": "auto",
+            "direction": "forward",
+            "target": "arch-04",
+            "label": "ops",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "link-10-3-656a0e6f-5236-420a-a40f-938f516a450d",
+            "source": "arch-04",
+            "route": "auto",
+            "direction": "forward",
+            "target": "arch-05",
+            "label": "fit",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          },
+          {
+            "id": "link-10-4-bcc36115-cfde-4d4b-ac3c-2a9ac189acb9",
+            "source": "arch-05",
+            "route": "auto",
+            "direction": "forward",
+            "target": "arch-06",
+            "label": "sse",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9is0-jgnz5",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06"
+      ],
+      "affectedEdges": [
+        "link-10-0-39bc3965-f4b0-4dbc-9da0-329619311d2c",
+        "link-10-1-3ab4f507-d9b4-4dbe-bd69-f11e9c968587",
+        "link-10-2-c6d0bd98-0808-477e-94de-798dace65de2",
+        "link-10-3-656a0e6f-5236-420a-a40f-938f516a450d",
+        "link-10-4-bcc36115-cfde-4d4b-ac3c-2a9ac189acb9"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxyy9reu-mfb5q",
+      "kind": "ghost",
+      "author": "idea-product",
+      "createdAt": "2026-12-22T17:00:39.558Z",
+      "revision": 13,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Author Lane A (01 · Product Vision & Core UX): 6-step serpentine flow from Voice+Sketch capture to CAD/Spec export with route='auto' so right-to-left and vertical serpentine edges and 1-word labels never clip cards.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "prod-frame",
+            "title": "01 · Product Vision & Core UX",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 608
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 760,
+            "height": 408,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "prod-01",
+            "title": "1 · Voice + Sketch\nSpeak & Draw Live",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 72,
+              "y": 682
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#f4f1ea",
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "prod-02",
+            "title": "2 · Intent Parse\nExtract Entities",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 316,
+              "y": 682
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "prod-03",
+            "title": "3 · Ghost Draft\nPreview Spatial Diff",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 560,
+              "y": 682
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "prod-04",
+            "title": "4 · Pin & Steer\nScope Agent Focus",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 560,
+              "y": 858
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "prod-05",
+            "title": "5 · Accept & Lock\nCommit Spec Node",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 316,
+              "y": 858
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "prod-06",
+            "title": "6 · Export Spec\nBrief / CAD / Issues",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 72,
+              "y": 858
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 208,
+            "height": 108,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-13-0-176f77b4-d019-485d-8750-d93b65d660ef",
+            "source": "prod-01",
+            "route": "auto",
+            "target": "prod-02",
+            "label": "parse",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "link-13-1-b96fa3d8-7247-4167-a511-28bb07779446",
+            "source": "prod-02",
+            "route": "auto",
+            "target": "prod-03",
+            "label": "draft",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "link-13-2-2f38884a-e4b0-4dc1-be6c-0b9d2e187ff8",
+            "source": "prod-03",
+            "route": "auto",
+            "target": "prod-04",
+            "label": "steer",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "link-13-3-f9f7c5fb-ef24-4f75-a236-c4b88d8ea6e1",
+            "source": "prod-04",
+            "route": "auto",
+            "target": "prod-05",
+            "label": "lock",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          },
+          {
+            "id": "link-13-4-3b1eeb2e-e2bf-45c5-9b46-706782f1a0e6",
+            "source": "prod-05",
+            "route": "auto",
+            "target": "prod-06",
+            "label": "export",
+            "locked": false,
+            "pendingChangeId": "chg-mxyy9reu-mfb5q",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06"
+      ],
+      "affectedEdges": [
+        "link-13-0-176f77b4-d019-485d-8750-d93b65d660ef",
+        "link-13-1-b96fa3d8-7247-4167-a511-28bb07779446",
+        "link-13-2-2f38884a-e4b0-4dc1-be6c-0b9d2e187ff8",
+        "link-13-3-f9f7c5fb-ef24-4f75-a236-c4b88d8ea6e1",
+        "link-13-4-3b1eeb2e-e2bf-45c5-9b46-706782f1a0e6"
+      ],
+      "affectedAssetSlots": []
+    },
+    {
+      "changeId": "chg-mxyyal2l-6lusu",
+      "kind": "ghost",
+      "author": "idea-visuals",
+      "createdAt": "2026-12-22T17:01:17.997Z",
+      "revision": 16,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Band 1 plate 1 establishing KINETIC's tactile drafting-table aesthetic, cobalt spatial graph glow, and copper stylus hardware anchor.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-cd9b4128-lmtn",
+            "title": "01 · Hero Studio Desk — Hardware & Paper Anchor",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 204
+            },
+            "humanNotes": "ART DIRECTION — Hero Studio Desk (Band 1, x:40 y:204, 550x350). Photography establishes the physical-to-digital thesis: warm walnut drafting table lit by raking daylight, matte ceramic espresso cup, hand-drawn graphite elevation studies on deckle-edge archival paper (#f4f1ea), and a slim tablet rendering a luminous Blueprint Cobalt (#25528a) geometric node-graph lattice beside an Oxidized Copper (#b86b43) active stylus. Use as the landing hero and investor deck cover: crop conservatively to preserve the triangle formed by tablet graph, copper stylus, and elevation sheets. Overlay copy only in quiet dark-wood corners using Deep Graphite (#1a1d24) or Warm Archival Stone (#f4f1ea) with >=7:1 contrast; keep the center lattice unobstructed.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-01-hero-desk-cd9b4128",
+            "locked": false,
+            "pendingChangeId": "chg-mxyyal2l-6lusu",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-01-hero-desk-cd9b4128": {
+            "slot": "asset-01-hero-desk-cd9b4128",
+            "path": "assets/asset-01-hero-desk-cd9b4128/cd9b4128e2219ba08438caee3f8ec8825afadc3e9007244e7661198038d0ed1c.jpg",
+            "mime": "image/jpeg",
+            "size": 693444,
+            "width": 550,
+            "height": 350,
+            "hash": "cd9b4128e2219ba08438caee3f8ec8825afadc3e9007244e7661198038d0ed1c",
+            "rationale": "Import Band 1 plate 1 establishing KINETIC's tactile drafting-table aesthetic, cobalt spatial graph glow, and copper stylus hardware anchor."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-cd9b4128-lmtn"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-01-hero-desk-cd9b4128"
+      ]
+    },
+    {
+      "changeId": "chg-mxyyal47-hl66k",
+      "kind": "ghost",
+      "author": "idea-visuals",
+      "createdAt": "2026-12-22T17:01:18.055Z",
+      "revision": 17,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Band 1 plate 2 showing the core live voice-to-node interaction: rough ink sketch morphing into approved cobalt nodes and dashed copper AI proposals.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-4e25c9e4-cd98",
+            "title": "02 · Live Spatial Canvas — Voice & Sketch to Ghost Graph",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 630,
+              "y": 204
+            },
+            "humanNotes": "UI SPEC — Live Spatial Canvas (Band 1, x:630 y:204, 550x350). Primary desktop workspace on Warm Archival Stone (#f4f1ea) dot-grid. Header bar carries the KINETIC mark, single board switcher dropdown (Auth Pipeline v2.4 / Edge Gateway Mesh / Telemetry Core), mode indicator (Spatial Canvas · Voice & Sketch), tool icons (Select, Ink, Pan), zoom (100%), and profile avatar. Core interaction: hand-sketched graphite box ('Auth Queue') transitions through drafting construction arcs into locked Blueprint Cobalt (#25528a) nodes ('API Gateway', 'Token Validator', 'Session Store') carrying Sage (#3b6e61) Approved/Locked pills. AI-suggested fan-out ('Auth Queue A — Fast Path', 'Auth Queue B — Retry') renders strictly as dashed Oxidized Copper (#b86b43) ghost cards with inline Accept/Dismiss controls above the floating bottom voice pill ('Listening... \"split the auth queue\"'). Target <400ms P95 voice-to-ghost appearance.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-02-ui-live-canvas-4e25c9e4",
+            "locked": false,
+            "pendingChangeId": "chg-mxyyal47-hl66k",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-02-ui-live-canvas-4e25c9e4": {
+            "slot": "asset-02-ui-live-canvas-4e25c9e4",
+            "path": "assets/asset-02-ui-live-canvas-4e25c9e4/4e25c9e4eaf9d08369ecbb6ee37da03c2cb61624ac70e88ecb48079298d77cd0.jpg",
+            "mime": "image/jpeg",
+            "size": 456382,
+            "width": 550,
+            "height": 350,
+            "hash": "4e25c9e4eaf9d08369ecbb6ee37da03c2cb61624ac70e88ecb48079298d77cd0",
+            "rationale": "Import Band 1 plate 2 showing the core live voice-to-node interaction: rough ink sketch morphing into approved cobalt nodes and dashed copper AI proposals."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-4e25c9e4-cd98"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-02-ui-live-canvas-4e25c9e4"
+      ]
+    },
+    {
+      "changeId": "chg-mxyyal5j-df2d4",
+      "kind": "ghost",
+      "author": "idea-visuals",
+      "createdAt": "2026-12-22T17:01:18.103Z",
+      "revision": 18,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Band 1 plate 3 showing KINETIC's review-first diff governance: dashed copper ghost changes paired with rationale drawer and Accept/Revert actions.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-527f9388-e1va",
+            "title": "03 · Branch Review & Diff Drawer — Review-First Governance",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 1220,
+              "y": 204
+            },
+            "humanNotes": "UI SPEC — Branch Review & Diff Drawer (Band 1, x:1220 y:204, 550x350). Desktop governance screen comparing main -> feature/audio-sync-v2 (3 Proposed Changes) with Graph View / Diff List segmented toggle in the top bar. Left dot-grid canvas anchors 4 solid cobalt-outlined baseline nodes (Client Ingress, CRDT Sync Engine, State Snapshot, Edge Routing) and attaches 3 dashed Oxidized Copper (#b86b43) proposal cards (+ ADD Edge Audio Buffer, ~ SPLIT CRDT Delta Log, + ADD Defer Auto-Export) with explicit author handles (@architect, @reviewer). Right Review Rationale drawer mirrors each diff with concise engineering justification, attribution, and binary Accept/Revert buttons above a sticky progress bar ('Review Progress: 0 of 3 resolved') and Apply Selected Changes primary action. Enforces zero silent overwrites.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-03-ui-diff-review-527f9388",
+            "locked": false,
+            "pendingChangeId": "chg-mxyyal5j-df2d4",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-03-ui-diff-review-527f9388": {
+            "slot": "asset-03-ui-diff-review-527f9388",
+            "path": "assets/asset-03-ui-diff-review-527f9388/527f9388282916317b77b9a76239d5db61bb01291f18f79cf799cb78810603e1.jpg",
+            "mime": "image/jpeg",
+            "size": 573155,
+            "width": 550,
+            "height": 350,
+            "hash": "527f9388282916317b77b9a76239d5db61bb01291f18f79cf799cb78810603e1",
+            "rationale": "Import Band 1 plate 3 showing KINETIC's review-first diff governance: dashed copper ghost changes paired with rationale drawer and Accept/Revert actions."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-527f9388-e1va"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-03-ui-diff-review-527f9388"
+      ]
+    },
+    {
+      "changeId": "chg-mxyyal6w-ool89",
+      "kind": "ghost",
+      "author": "idea-visuals",
+      "createdAt": "2026-12-22T17:01:18.152Z",
+      "revision": 19,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Import Band 1 plate 4 showing the mobile companion pair: voice-first field capture with waveform ring and structured Plan Digest status feed.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "asset-node-b6ec18a9-o469",
+            "title": "04 · Mobile Field Capture & Plan Digest — Async Companion",
+            "type": "asset",
+            "status": "todo",
+            "position": {
+              "x": 1810,
+              "y": 204
+            },
+            "humanNotes": "UI SPEC — Mobile Field Capture & Plan Digest (Band 1, x:1810 y:204, 550x350). Dual frameless iOS screens photographed over warm travertine stone to reinforce KINETIC's calm architectural materiality on-site. Left screen (Quick Voice Capture): minimal KINETIC wordmark with live recording dot, concentric harmonic Oxidized Copper (#b86b43) waveform ring, crisp streaming transcript ('Shift the courtyard glazing east to soften late afternoon glare'), and quick-attach architectural sketch thumbnails. Right screen (Plan Digest): filterable daily feed ('3 Decisions · Today') using disciplined semantic badges — Decided in Blueprint Cobalt (#25528a), Proposed in Oxidized Copper (#b86b43), Verified in Sage (#3b6e61) — with collaborator initials (J.M. · A.K.) and a pinned 'Add decision or note...' composer at the bottom. Offline audio queues locally and reconciles on reconnect.",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "assetSlot": "asset-04-ui-mobile-capture-b6ec18a9",
+            "locked": false,
+            "pendingChangeId": "chg-mxyyal6w-ool89",
+            "ghost": true
+          }
+        ],
+        "edges": [],
+        "assets": {
+          "asset-04-ui-mobile-capture-b6ec18a9": {
+            "slot": "asset-04-ui-mobile-capture-b6ec18a9",
+            "path": "assets/asset-04-ui-mobile-capture-b6ec18a9/b6ec18a91938e22d128b4cf548b4750d6c2f1e11b0321d68c1917aa8a169f7b2.jpg",
+            "mime": "image/jpeg",
+            "size": 636186,
+            "width": 550,
+            "height": 350,
+            "hash": "b6ec18a91938e22d128b4cf548b4750d6c2f1e11b0321d68c1917aa8a169f7b2",
+            "rationale": "Import Band 1 plate 4 showing the mobile companion pair: voice-first field capture with waveform ring and structured Plan Digest status feed."
+          }
+        }
+      },
+      "affectedNodes": [
+        "asset-node-b6ec18a9-o469"
+      ],
+      "affectedEdges": [],
+      "affectedAssetSlots": [
+        "asset-04-ui-mobile-capture-b6ec18a9"
+      ]
+    },
+    {
+      "changeId": "chg-mxyydqdi-eqy6g",
+      "kind": "ghost",
+      "author": "idea-reviewer",
+      "createdAt": "2026-12-22T17:03:44.838Z",
+      "revision": 30,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Add Band 4 Independent Reviewer Audit & Verdict strip (rev-frame + 4 verdict cards + 3 straight horizontal links) on KINETIC idea/default board.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "rev-frame",
+            "title": "06 · Independent Reviewer Audit & Verdict  (author: idea-reviewer)",
+            "type": "frame",
+            "outline": true,
+            "status": "todo",
+            "position": {
+              "x": 40,
+              "y": 1480
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2360,
+            "height": 340,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          },
+          {
+            "id": "rev-score",
+            "title": "VERDICT · CONDITIONAL PASS (8.3 / 10)\nBaseline rev 21: 46 nodes · 23 edges · 6 frames · 11 notes\nvalidate: broken 0 · overlaps 0 · contain 0 · textFit 0\nAssets: 4/4 JPEG SHA-256 OK · mojibake 0 · 6/6 authors\nFlags: 6 est. label overlaps · 0 cross-lane links",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 72,
+              "y": 1556
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 540,
+            "height": 220,
+            "color": "#3b6e61",
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          },
+          {
+            "id": "rev-strengths",
+            "title": "TOP 3 STRENGTHS\n1. Cohesive visual system: 4/4 crisp plates on exact\n   Stone/Graphite/Cobalt/Copper/Sage design palette\n2. Real concurrency rigor: conflict-lab 409, delta,\n   staleMs < deadline & author-scoped draft safety\n3. Clean geometry: 0 overlaps, 0 textFitRisks, 0 moji",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 652,
+              "y": 1556
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 540,
+            "height": 220,
+            "color": "#25528a",
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          },
+          {
+            "id": "rev-gaps",
+            "title": "TOP 3 REAL GAPS CAUGHT\n1. <400ms P95 has 0ms slack (180+140+80ms): omits\n   WAN RTT, LLM TTFT & JSON decode; fights rk-lat\n2. Arch drift: plate 03 shows CRDT + '+ADD/DIFF' bug;\n   Lanes B/C/E use single-writer CAS + lease (SPOF)\n3. Voice privacy: RAM buf skips cloud ASR egress/consent",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1232,
+              "y": 1556
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 540,
+            "height": 220,
+            "color": "#b86b43",
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          },
+          {
+            "id": "rev-next",
+            "title": "ORDERED NEXT BUILD STEPS (1 -> 2 -> 3)\n1. Split SLA: <200ms ink · <450ms partial ghost ·\n   <900ms P95 validated diff + WAN/TTFT benchmarks\n2. Align state & UI: pick CAS vs CRDT, add mobile\n   offline sync, fix plate 03 badges & link Lanes A-E\n3. Voice guardrails: mute pill, PII redaction, local ASR",
+            "type": "rectangle",
+            "shape": "box",
+            "status": "todo",
+            "position": {
+              "x": 1812,
+              "y": 1556
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 540,
+            "height": 220,
+            "color": "#1a1d24",
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "link-30-0-afd877dd-bc03-4cbb-9d6a-a048b5337a16",
+            "source": "rev-score",
+            "route": "straight",
+            "target": "rev-strengths",
+            "label": "wins",
+            "locked": false,
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          },
+          {
+            "id": "link-30-1-80af525b-0fcf-4876-b4ee-5b0c06209474",
+            "source": "rev-strengths",
+            "route": "straight",
+            "target": "rev-gaps",
+            "label": "gaps",
+            "locked": false,
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          },
+          {
+            "id": "link-30-2-3e4b86c2-8358-4f5d-be85-b5232d13bd9c",
+            "source": "rev-gaps",
+            "route": "straight",
+            "target": "rev-next",
+            "label": "next",
+            "locked": false,
+            "pendingChangeId": "chg-mxyydqdi-eqy6g",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "rev-frame",
+        "rev-score",
+        "rev-strengths",
+        "rev-gaps",
+        "rev-next"
+      ],
+      "affectedEdges": [
+        "link-30-0-afd877dd-bc03-4cbb-9d6a-a048b5337a16",
+        "link-30-1-80af525b-0fcf-4876-b4ee-5b0c06209474",
+        "link-30-2-3e4b86c2-8358-4f5d-be85-b5232d13bd9c"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-1-0-c53910fd-2d90-45b7-81f9-2f5c572f8567",
+        "link-1-1-71c94630-bed9-4aea-85a5-eb49b2512f67",
+        "link-1-2-5f10ed79-6ab5-4516-9529-e39fa234e389"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyy97ob-i6b75"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "ops-kpi-1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "ops-m3"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "nodes": [
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-4-0-14a6e845-9292-4345-b7a5-a6eb7422d6e6",
+        "link-4-1-1953d60b-bd2e-4cdd-b53e-819d76b15287",
+        "link-4-2-5caaee8f-40af-4717-a476-3ba570b2e87b",
+        "link-4-3-98b667b3-3743-4b32-9ab7-5386a588fb34",
+        "link-4-4-c4a4f983-58c0-4433-a5e7-6de8c48e71e8"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyy97re-2e2m8"
+      ]
+    },
+    {
+      "revision": 6,
+      "nodes": [
+        "idea-masthead"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 7,
+      "nodes": [
+        "rk-race"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 8,
+      "nodes": [
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "edge-data-12",
+        "edge-data-23",
+        "edge-data-34",
+        "edge-data-45",
+        "edge-data-56"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyy9hdu-x7lo8"
+      ]
+    },
+    {
+      "revision": 9,
+      "nodes": [
+        "data-03"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 10,
+      "nodes": [
+        "data-04"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 11,
+      "nodes": [
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-10-0-39bc3965-f4b0-4dbc-9da0-329619311d2c",
+        "link-10-1-3ab4f507-d9b4-4dbe-bd69-f11e9c968587",
+        "link-10-2-c6d0bd98-0808-477e-94de-798dace65de2",
+        "link-10-3-656a0e6f-5236-420a-a40f-938f516a450d",
+        "link-10-4-bcc36115-cfde-4d4b-ac3c-2a9ac189acb9"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyy9is0-jgnz5"
+      ]
+    },
+    {
+      "revision": 12,
+      "nodes": [
+        "arch-02"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 13,
+      "nodes": [
+        "arch-05"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 14,
+      "nodes": [
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-13-0-176f77b4-d019-485d-8750-d93b65d660ef",
+        "link-13-1-b96fa3d8-7247-4167-a511-28bb07779446",
+        "link-13-2-2f38884a-e4b0-4dc1-be6c-0b9d2e187ff8",
+        "link-13-3-f9f7c5fb-ef24-4f75-a236-c4b88d8ea6e1",
+        "link-13-4-3b1eeb2e-e2bf-45c5-9b46-706782f1a0e6"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyy9reu-mfb5q"
+      ]
+    },
+    {
+      "revision": 15,
+      "nodes": [
+        "prod-03"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 16,
+      "nodes": [
+        "prod-04"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 17,
+      "nodes": [
+        "asset-node-cd9b4128-lmtn"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-01-hero-desk-cd9b4128"
+      ],
+      "changes": [
+        "chg-mxyyal2l-6lusu"
+      ]
+    },
+    {
+      "revision": 18,
+      "nodes": [
+        "asset-node-4e25c9e4-cd98"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-02-ui-live-canvas-4e25c9e4"
+      ],
+      "changes": [
+        "chg-mxyyal47-hl66k"
+      ]
+    },
+    {
+      "revision": 19,
+      "nodes": [
+        "asset-node-527f9388-e1va"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-03-ui-diff-review-527f9388"
+      ],
+      "changes": [
+        "chg-mxyyal5j-df2d4"
+      ]
+    },
+    {
+      "revision": 20,
+      "nodes": [
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [
+        "asset-04-ui-mobile-capture-b6ec18a9"
+      ],
+      "changes": [
+        "chg-mxyyal6w-ool89"
+      ]
+    },
+    {
+      "revision": 21,
+      "nodes": [
+        "asset-node-4e25c9e4-cd98"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 22,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 23,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 24,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 25,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 26,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 27,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 28,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 29,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 30,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 31,
+      "nodes": [
+        "rev-frame",
+        "rev-score",
+        "rev-strengths",
+        "rev-gaps",
+        "rev-next"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "link-30-0-afd877dd-bc03-4cbb-9d6a-a048b5337a16",
+        "link-30-1-80af525b-0fcf-4876-b4ee-5b0c06209474",
+        "link-30-2-3e4b86c2-8358-4f5d-be85-b5232d13bd9c"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxyydqdi-eqy6g"
+      ]
+    },
+    {
+      "revision": 32,
+      "nodes": [
+        "arch-02"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 33,
+      "nodes": [
+        "data-01"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 34,
+      "nodes": [
+        "ops-kpi-1"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 35,
+      "nodes": [
+        "rk-halluc"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 36,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 37,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "ops-frame",
+        "ops-kpi-1",
+        "ops-kpi-2",
+        "ops-kpi-3",
+        "ops-kpi-4",
+        "ops-m1",
+        "ops-m2",
+        "ops-m3",
+        "ops-m4",
+        "idea-root",
+        "idea-masthead",
+        "idea-thesis",
+        "idea-lane-risks",
+        "rk-halluc",
+        "mit-halluc",
+        "rk-lat",
+        "mit-lat",
+        "rk-race",
+        "mit-race",
+        "rk-clutter",
+        "mit-clutter",
+        "data-frame",
+        "data-01",
+        "data-02",
+        "data-03",
+        "data-04",
+        "data-05",
+        "data-06",
+        "arch-frame",
+        "arch-01",
+        "arch-02",
+        "arch-03",
+        "arch-04",
+        "arch-05",
+        "arch-06",
+        "prod-frame",
+        "prod-01",
+        "prod-02",
+        "prod-03",
+        "prod-04",
+        "prod-05",
+        "prod-06",
+        "asset-node-cd9b4128-lmtn",
+        "asset-node-4e25c9e4-cd98",
+        "asset-node-527f9388-e1va",
+        "asset-node-b6ec18a9-o469"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-22T17:03:47.353Z"
+}

@@ -1,3 +1,4 @@
+import {labelSize,fitLabel} from './fit';
 import type {BoardState} from './types';
 import {membership} from './layout';
 import {box,routeGraph,crosses,hits} from './routes';
@@ -20,7 +21,9 @@ export function validateBoard(board:BoardState,limit=3,legacy=false) {
   const cards=nodes.filter(n=>n.type!=='frame'&&n.type!=='ink');
   const isolated=cards.filter(n=>!degree.has(n.id));
   for(const n of isolated.slice(0,limit))issue('isolated',n.title.slice(0,40));
-  const stats={revision,nodes:nodes.length,edges:edges.length,frames,broken,isolated:isolated.length};
+  const risk=cards.filter(n=>fitLabel({...n}));
+  for(const n of risk.slice(0,limit))issue('text',n.title.slice(0,40));
+  const stats={textFitRisks:risk.length,revision,nodes:nodes.length,edges:edges.length,frames,broken,isolated:isolated.length};
   if(nodes.length>1500||edges.length>250||cards.length>400)
     return {...stats,geometry:'skipped: limit 1500 nodes, 400 cards or 250 edges',details};
   const parents=membership(nodes);
@@ -50,8 +53,8 @@ export function validateBoard(board:BoardState,limit=3,legacy=false) {
     const hit=obstacles.find(r=>r.id!==e.source&&r.id!==e.target&&d.segments.some(l=>hits(l,r)));
     const key='#'+(i+1)+' '+e.label.slice(0,28);
     if(hit){obstructed++;issue('obstructed',key+' / '+name(hit.id));}
-    const {x,y}=d.label,h=Math.min(110,e.label.length*3.6+12);
-    const label={id:e.id,x:x-h,r:x+h,y:y-13,b:y+13};
+    const {x,y}=d.label,{half:h,h:height}=labelSize(e);
+    const label={id:e.id,x:x-h,r:x+h,y:y-height,b:y+height};
     if(labels.some(r=>intersects(label,r))||obstacles.some(r=>intersects(label,r))){
       labelOverlaps++;issue('labels',key);
     }

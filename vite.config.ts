@@ -1,3 +1,4 @@
+import {manage,manageSchema,brand,catalog,presence as activeAgents} from './src/server/catalog';
 import {projectRoot,slug} from './src/server/projects';
 import {snapshot,version} from './src/server/versions';
 import { watch, watchFile, unwatchFile } from 'node:fs';
@@ -86,6 +87,11 @@ function boardStorePlugin(): Plugin {
       server.middlewares.use('/api/workspace',async(req,res)=>{
         try{
           const {root,board,query}=scope(req);
+          if(req.method==='POST'&&query.has('manage')){
+            return sendJson(res,200,await manage(root,manageSchema.parse(JSON.parse(await readBody(req)))));
+          }
+          if(query.has('presence'))return sendJson(res,200,await activeAgents(root,board,query.get('presence')==='saved'));
+          if(query.has('library'))return sendJson(res,200,{boards:await catalog(root,query.get('library')!=='compact'),brand:await brand(root)});
           if(req.method==='POST'){
             const {revision,action}=z.object({revision:z.number().int(),action:z.union([
               z.object({message:z.string()}),z.object({restore:z.string().uuid()})
@@ -290,6 +296,8 @@ export default defineConfig({
   root: '.',
   plugins: [boardStorePlugin()],
   server: { port: 5173 },
-  build: { outDir: 'dist-ui' },
+  build: { outDir: 'dist-ui',rollupOptions:{output:{manualChunks(id){
+    if(id.includes('/node_modules/'))return 'canvas-vendor';
+  }}} },
 });
 

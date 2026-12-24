@@ -1,0 +1,618 @@
+{
+  "node": "v20.19.2",
+  "boards": {
+    "100": {
+      "edges": 90,
+      "wireBytes": 26060,
+      "revision": 1,
+      "quality": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 100,
+        "edges": 90,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "overlaps": 0,
+        "containment": 0,
+        "obstructed": 0,
+        "crossings": 0,
+        "estimatedLabelOverlaps": 0
+      },
+      "read": [
+        5.4,
+        14.6
+      ],
+      "renderPlan": [
+        5.2,
+        8.5
+      ],
+      "validate": [
+        13.8,
+        17.1
+      ],
+      "sync": [
+        3.1,
+        5.2
+      ],
+      "context": [
+        3,
+        3.6
+      ],
+      "editDry": [
+        11,
+        13.3
+      ],
+      "fixed": 0,
+      "after": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 100,
+        "edges": 90,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "overlaps": 0,
+        "containment": 0,
+        "obstructed": 0,
+        "crossings": 0,
+        "estimatedLabelOverlaps": 0
+      },
+      "edit": [
+        17.9,
+        28.5
+      ]
+    },
+    "246": {
+      "edges": 168,
+      "wireBytes": 445179,
+      "revision": 193,
+      "quality": {
+        "textFitRisks": 118,
+        "revision": 193,
+        "nodes": 246,
+        "edges": 168,
+        "frames": 32,
+        "broken": 0,
+        "isolated": 20,
+        "overlaps": 0,
+        "containment": 0,
+        "obstructed": 2,
+        "crossings": 13,
+        "estimatedLabelOverlaps": 23
+      },
+      "read": [
+        9.7,
+        12
+      ],
+      "renderPlan": [
+        156.9,
+        174.4
+      ],
+      "validate": [
+        135.6,
+        148.6
+      ],
+      "sync": [
+        11.6,
+        15.8
+      ],
+      "context": [
+        12.4,
+        14.4
+      ],
+      "editDry": [
+        151.4,
+        154.1
+      ],
+      "fixed": 179,
+      "after": {
+        "textFitRisks": 0,
+        "revision": 193,
+        "nodes": 246,
+        "edges": 168,
+        "frames": 32,
+        "broken": 0,
+        "isolated": 20,
+        "overlaps": 0,
+        "containment": 0,
+        "obstructed": 5,
+        "crossings": 31,
+        "estimatedLabelOverlaps": 34
+      },
+      "edit": [
+        49.3,
+        59.7
+      ]
+    },
+    "250": {
+      "edges": 225,
+      "wireBytes": 65780,
+      "revision": 1,
+      "quality": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 250,
+        "edges": 225,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "overlaps": 0,
+        "containment": 0,
+        "obstructed": 0,
+        "crossings": 0,
+        "estimatedLabelOverlaps": 0
+      },
+      "read": [
+        3.4,
+        4.2
+      ],
+      "renderPlan": [
+        4.3,
+        4.7
+      ],
+      "validate": [
+        18.8,
+        22.2
+      ],
+      "sync": [
+        3.9,
+        4.2
+      ],
+      "context": [
+        3.6,
+        5.1
+      ],
+      "editDry": [
+        21.8,
+        32.8
+      ],
+      "fixed": 0,
+      "after": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 250,
+        "edges": 225,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "overlaps": 0,
+        "containment": 0,
+        "obstructed": 0,
+        "crossings": 0,
+        "estimatedLabelOverlaps": 0
+      },
+      "edit": [
+        19.8,
+        28.3
+      ]
+    },
+    "280": {
+      "edges": 252,
+      "wireBytes": 73724,
+      "revision": 1,
+      "quality": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 280,
+        "edges": 252,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "geometry": "skipped: limit 1500 nodes, 400 cards or 250 edges",
+        "details": {}
+      },
+      "read": [
+        2.6,
+        4.4
+      ],
+      "renderPlan": [
+        12.9,
+        13.1
+      ],
+      "validate": [
+        4.7,
+        4.9
+      ],
+      "sync": [
+        4,
+        4.1
+      ],
+      "context": [
+        3.9,
+        4.4
+      ],
+      "editDry": [
+        8,
+        9.8
+      ],
+      "fixed": 0,
+      "after": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 280,
+        "edges": 252,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "geometry": "skipped: limit 1500 nodes, 400 cards or 250 edges",
+        "details": {}
+      },
+      "edit": [
+        26.4,
+        35.6
+      ]
+    },
+    "500": {
+      "edges": 450,
+      "wireBytes": 131980,
+      "revision": 1,
+      "quality": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 500,
+        "edges": 450,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "geometry": "skipped: limit 1500 nodes, 400 cards or 250 edges",
+        "details": {}
+      },
+      "read": [
+        8.6,
+        9.5
+      ],
+      "renderPlan": [
+        17.3,
+        21.1
+      ],
+      "validate": [
+        7.1,
+        14.2
+      ],
+      "sync": [
+        5.8,
+        13
+      ],
+      "context": [
+        6.3,
+        6.8
+      ],
+      "editDry": [
+        13.4,
+        13.8
+      ],
+      "fixed": 0,
+      "after": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 500,
+        "edges": 450,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "geometry": "skipped: limit 1500 nodes, 400 cards or 250 edges",
+        "details": {}
+      },
+      "edit": [
+        29.8,
+        42.6
+      ]
+    },
+    "1000": {
+      "edges": 900,
+      "wireBytes": 264850,
+      "revision": 1,
+      "quality": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 1000,
+        "edges": 900,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "geometry": "skipped: limit 1500 nodes, 400 cards or 250 edges",
+        "details": {}
+      },
+      "read": [
+        11.8,
+        13.7
+      ],
+      "renderPlan": [
+        30.6,
+        34.1
+      ],
+      "validate": [
+        13.1,
+        16
+      ],
+      "sync": [
+        13.4,
+        29.6
+      ],
+      "context": [
+        10.7,
+        11.8
+      ],
+      "editDry": [
+        25.9,
+        26
+      ],
+      "fixed": 0,
+      "after": {
+        "textFitRisks": 0,
+        "revision": 1,
+        "nodes": 1000,
+        "edges": 900,
+        "frames": 0,
+        "broken": 0,
+        "isolated": 0,
+        "geometry": "skipped: limit 1500 nodes, 400 cards or 250 edges",
+        "details": {}
+      },
+      "edit": [
+        43.5,
+        63.4
+      ]
+    }
+  },
+  "connectAndListMs": 1021.5,
+  "creation": {
+    "autoFixed": 0,
+    "checks": {
+      "overlaps": 0,
+      "containment": 0,
+      "textRisks": 0,
+      "obstructed": 0,
+      "crossings": 0,
+      "labels": 0
+    },
+    "revision": 2,
+    "nodes": 61,
+    "edges": 53,
+    "namespace": "order",
+    "serverMs": 59,
+    "ms": 61.7
+  },
+  "restored": true,
+  "history": [
+    {
+      "accepted": 0,
+      "bytes": 26060,
+      "sync": [
+        3.8,
+        4.8
+      ]
+    },
+    {
+      "accepted": 10,
+      "bytes": 35969,
+      "sync": [
+        3.6,
+        4.9
+      ]
+    },
+    {
+      "accepted": 50,
+      "bytes": 75692,
+      "sync": [
+        3.8,
+        4.5
+      ]
+    }
+  ],
+  "library21": [
+    127.9,
+    170.1
+  ],
+  "tokens": {
+    "lean schema": [
+      0,
+      2236
+    ],
+    "1000 slate_sync": [
+      13,
+      5
+    ],
+    "1000 board_context": [
+      10,
+      217
+    ],
+    "1000 find_ideas": [
+      11,
+      277
+    ],
+    "1000 validate_board": [
+      12,
+      78
+    ],
+    "1000 get_region": [
+      13,
+      104
+    ],
+    "246 slate_sync": [
+      13,
+      5
+    ],
+    "246 board_context": [
+      10,
+      197
+    ],
+    "246 find_ideas": [
+      11,
+      257
+    ],
+    "246 validate_board": [
+      12,
+      82
+    ],
+    "246 get_region": [
+      14,
+      1131
+    ],
+    "create": [
+      613,
+      73
+    ],
+    "verify": [
+      12,
+      82
+    ],
+    "edit": [
+      38,
+      93
+    ]
+  },
+  "recovery": {
+    "sameRevision": [
+      "revision_mismatch",
+      "ok",
+      "revision_mismatch",
+      "revision_mismatch",
+      "revision_mismatch",
+      "revision_mismatch",
+      "revision_mismatch",
+      "revision_mismatch",
+      "revision_mismatch",
+      "revision_mismatch"
+    ],
+    "moveSync": {
+      "revision": 3
+    },
+    "undoRedo": true,
+    "undoConflict": "blocked",
+    "rejectConflict": "blocked",
+    "keptHuman": "Human change",
+    "dirtyRestore": "blocked",
+    "cascadeAfterNewChild": [
+      "n1",
+      "new",
+      "later"
+    ],
+    "lease": {
+      "start": 15,
+      "results": [
+        16,
+        16
+      ],
+      "final": 16,
+      "persisted": [
+        "slow"
+      ]
+    }
+  },
+  "browser": {
+    "viewport": [
+      1215,
+      686
+    ],
+    "columns": [
+      "fitNodes",
+      "overviewEndNodes",
+      "detailNodes",
+      "overviewUpdatesPerSecond",
+      "detailUpdatesPerSecond",
+      "overviewP95ms",
+      "detailP95ms",
+      "firstNodeMs"
+    ],
+    "production": {
+      "100": [
+        100,
+        100,
+        100,
+        29.1,
+        51.1,
+        48.2,
+        26.2,
+        510
+      ],
+      "246": [
+        246,
+        216,
+        4,
+        14.6,
+        75.1,
+        85,
+        30.2,
+        619
+      ],
+      "500": [
+        500,
+        380,
+        20,
+        8.7,
+        57.3,
+        165.8,
+        25.4,
+        864
+      ],
+      "1000": [
+        900,
+        680,
+        20,
+        6.1,
+        53.8,
+        220.3,
+        23.8,
+        425
+      ]
+    },
+    "development": {
+      "100": [
+        100,
+        100,
+        100,
+        13.3,
+        31.8,
+        170.3,
+        41.8,
+        1668
+      ],
+      "246": [
+        246,
+        216,
+        4,
+        5.5,
+        51.7,
+        222.8,
+        30.2,
+        3138
+      ],
+      "500": [
+        500,
+        380,
+        20,
+        3.7,
+        30.7,
+        337.3,
+        44.5,
+        2613
+      ],
+      "1000": [
+        900,
+        680,
+        20,
+        2.3,
+        31,
+        536.8,
+        37.9,
+        1961
+      ]
+    }
+  },
+  "rendered": {
+    "original": {
+      "cardPairs": 7,
+      "labelsOnCards": 13
+    },
+    "repaired": {
+      "cardPairs": 0,
+      "labelsOnCards": 12
+    },
+    "undo": {
+      "cardPairs": 7,
+      "labelsOnCards": 13
+    }
+  }
+}

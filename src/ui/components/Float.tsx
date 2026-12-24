@@ -12,15 +12,15 @@ export function Float({
   review?: boolean;
 }) {
   const ref = useRef<HTMLDivElement>(null);
-  const view = useStore((s) => s.transform);
-  const nodes = useStore((s) => s.nodes);
+  const view = useStore((s) => review?null:s.transform);
+  const nodes = useStore((s) => review?null:s.nodes);
   useLayoutEffect(() => {
     const el = ref.current;
     if (!el) return;
     const place = () => {
       const w = el.offsetWidth,
         h = el.offsetHeight;
-      const rects = Array.from(
+      const rects = review?[]:Array.from(
         document.querySelectorAll('.react-flow__node.selected, .react-flow__edge.selected'),
       ).map((n) => n.getBoundingClientRect());
       let x = innerWidth - w - 18,

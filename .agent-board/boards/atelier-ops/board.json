@@ -1,0 +1,2812 @@
+{
+  "schemaVersion": 1,
+  "boardId": "atelier-ops",
+  "name": "atelier-ops",
+  "revision": 5,
+  "mode": "review",
+  "graph": {
+    "nodes": [
+      {
+        "id": "ao-frame-root",
+        "title": "Maison Calder — Atelier Operations, QC & Launch  ·  \"Measured in centuries.\"  ·  CH / JP",
+        "type": "frame",
+        "linkedBoard": "default",
+        "status": "todo",
+        "position": {
+          "x": 0,
+          "y": 0
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "maison-calder",
+          "atelier-ops"
+        ],
+        "width": 2200,
+        "height": 1720,
+        "color": "#d8b98a",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-frame-mfg",
+        "title": "1. Physical Manufacture & QC Flow — 10-Station End-to-End Atelier Line (CH / JP)",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 36,
+          "y": 50
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2128,
+        "height": 470,
+        "color": "#b8c7d4",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-01",
+        "title": "01 · Raw Titanium / Gold\nBillet Intake\nXRF alloy cert & lot ID",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 116
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "intake"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#a9c2d6",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-02",
+        "title": "02 · CNC Mainplate\n& Bridges\n5-axis Swiss mill (±2 µm)",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 522,
+          "y": 116
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "cnc"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#a9c2d6",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-03",
+        "title": "03 · Hand Anglage\n& Perlage Bench\nBoxwood & gentian polish",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 944,
+          "y": 116
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "finishing"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#a9c2d6",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-04",
+        "title": "04 · Rose-Engine\nGuilloché Dial\nHand-turned motif & lacquer",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1366,
+          "y": 116
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "dial"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#e6c896",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-05",
+        "title": "05 · Movement Assembly\n(Master Watchmaker)\nSigned calibre & poise check",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1788,
+          "y": 116
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "assembly"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#e6c896",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-06",
+        "title": "06 · 15-Day 5-Position\nCOSC Lab\n3-temp chronometry cert",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1788,
+          "y": 334
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxji66g-q3pr",
+            "author": "horo-ops",
+            "createdAt": "2026-12-21T17:19:31.528Z",
+            "kind": "finding",
+            "text": "COSC 15-day / 5-position / 3-temp soak (8°C, 23°C, 38°C). Maison internal gate is −1/+2 s/day (tighter than COSC −4/+6). Signed PDF cert is ingested directly into the Collector Vault and linked to serial ID; failures return to station 05 with a 1-week schedule buffer.",
+            "revision": 2
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "qc",
+          "cosc"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#a8dec2",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-07",
+        "title": "07 · Casing & 5-ATM\nPressure Test\nDry/wet seal & dustroom fit",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1366,
+          "y": 334
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "qc",
+          "casing"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#a8dec2",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-08",
+        "title": "08 · Macro Exhibition\nPhoto QC\n4K plates archived to Vault",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 944,
+          "y": 334
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "qc",
+          "photo"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#a8dec2",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-09",
+        "title": "09 · Lacquered Box &\nNFC Passport Seal\nECDSA chip & serial lock",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 522,
+          "y": 334
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "passport",
+          "nfc"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#c9bcf0",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-ws-10",
+        "title": "10 · Insured Armored\nCourier Handover\nBrink’s / Ferrari dual-sign",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 100,
+          "y": 334
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mfg",
+          "logistics"
+        ],
+        "width": 312,
+        "height": 140,
+        "color": "#c9bcf0",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-frame-kpis",
+        "title": "2. SLAs, KPIs & Monitoring Targets — Storefront, Chronometry, Collector Vault & Logistics",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 36,
+          "y": 548
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 2128,
+        "height": 406,
+        "color": "#9ed1df",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-lcp",
+        "title": "Storefront LCP\nTarget: < 1.6 s\nISR / Edge CDN · P95 global",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 105,
+          "y": 616
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "web"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#9ed4f5",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-fps",
+        "title": "3D Viewer Frame Rate\nTarget: ≥ 60 fps\nWebGL / USDZ · Mobile & Salon",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 625,
+          "y": 616
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "3d"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#9ed4f5",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-lead",
+        "title": "Allocation Lead Time\nTarget: 14–18 mo\nDossier approval → handover",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1145,
+          "y": 616
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "allocation"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-cosc",
+        "title": "COSC First-Pass Yield\nTarget: ≥ 94%\n15-day 5-position lab pass",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1665,
+          "y": 616
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "cosc"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-rate",
+        "title": "Daily Rate Target\nTarget: −1 / +2 s/day\nTighter than COSC (−4/+6)",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1665,
+          "y": 802
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "chronometry"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-overhaul",
+        "title": "Overhaul Turnaround\nTarget: ≤ 6 wk\nFull atelier service & re-test",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1145,
+          "y": 802
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "service"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#f2d59b",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-delivery",
+        "title": "Insured On-Time Delivery\nTarget: ≥ 99%\nArmored split-custody SLA",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 625,
+          "y": 802
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "logistics"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#f2d59b",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-kpi-vault",
+        "title": "Collector Vault Uptime\nTarget: 99.99%\nMulti-region CH / JP HA",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 105,
+          "y": 802
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "kpi",
+          "vault"
+        ],
+        "width": 430,
+        "height": 124,
+        "color": "#c7bdff",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-frame-roadmap",
+        "title": "3. 24-Week Digital Launch Roadmap — Phases & Exit Gates",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 36,
+          "y": 982
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1030,
+        "height": 696,
+        "color": "#a9dec0",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-p1",
+        "title": "Phase 1 · Wk 1–5\nEditorial House & Salon Site",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 74,
+          "y": 1050
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "phase-1"
+        ],
+        "width": 540,
+        "height": 86,
+        "color": "#a9cfe0",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-g1",
+        "title": "Gate 1 · Wk 5\nLCP < 1.6s · Brand sign-off",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 724,
+          "y": 1050
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "gate"
+        ],
+        "width": 304,
+        "height": 86,
+        "color": "#9de0bd",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-p2",
+        "title": "Phase 2 · Wk 6–10\nConfigurator & 3D Watch Viewer",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 74,
+          "y": 1176
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "phase-2"
+        ],
+        "width": 540,
+        "height": 86,
+        "color": "#b8d7e8",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-g2",
+        "title": "Gate 2 · Wk 10\n≥ 60 fps · USDZ / WebGL QA",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 724,
+          "y": 1176
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "gate"
+        ],
+        "width": 304,
+        "height": 86,
+        "color": "#9de0bd",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-p3",
+        "title": "Phase 3 · Wk 11–15\nAllocation Dossier, KYC & Escrow",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 74,
+          "y": 1302
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "phase-3"
+        ],
+        "width": 540,
+        "height": 86,
+        "color": "#d6c8f2",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-g3",
+        "title": "Gate 3 · Wk 15\nSCA escrow & AML audit",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 724,
+          "y": 1302
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "gate"
+        ],
+        "width": 304,
+        "height": 86,
+        "color": "#9de0bd",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-p4",
+        "title": "Phase 4 · Wk 16–20\nCollector Vault, NFC Passport & COSC Feed",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 74,
+          "y": 1428
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "phase-4"
+        ],
+        "width": 540,
+        "height": 86,
+        "color": "#b8e3cc",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-g4",
+        "title": "Gate 4 · Wk 20\n99.99% Vault · Signed NFC",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 724,
+          "y": 1428
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "gate"
+        ],
+        "width": 304,
+        "height": 86,
+        "color": "#9de0bd",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-p5",
+        "title": "Phase 5 · Wk 21–24\nManufacture MES & Global Salons",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 74,
+          "y": 1554
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "phase-5"
+        ],
+        "width": 540,
+        "height": 86,
+        "color": "#e8cfa0",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rm-g5",
+        "title": "Gate 5 · Wk 24\nCH/JP DR drill · Go-Live",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 724,
+          "y": 1554
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "roadmap",
+          "gate"
+        ],
+        "width": 304,
+        "height": 86,
+        "color": "#9de0bd",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-frame-risks",
+        "title": "4. Risk Register & Mitigations — Priority Controls",
+        "type": "frame",
+        "status": "todo",
+        "position": {
+          "x": 1100,
+          "y": 982
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "width": 1064,
+        "height": 696,
+        "color": "#f0b8a8",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rk-flip",
+        "title": "HIGH · Secondary-Market Flipping\nSpeculators erode collector trust",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 1138,
+          "y": 1050
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxji670-bsyj",
+            "author": "horo-ops",
+            "createdAt": "2026-12-21T17:19:31.548Z",
+            "kind": "warning",
+            "text": "Flipping control: Allocation committee scores collector history, salon interview, and single-piece intent before escrow invite. Signed 24-month Right of First Refusal (ROFR) covenant gives Maison Calder buy-back priority at original invoice price; repeat breaches block future allocations.",
+            "revision": 3
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "risk",
+          "high"
+        ],
+        "width": 410,
+        "height": 86,
+        "color": "#ffb9a8",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-mit-flip",
+        "title": "Allocation Vetting + ROFR Covenant\n24-mo right of first refusal & dossier review",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1660,
+          "y": 1050
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mitigation"
+        ],
+        "width": 466,
+        "height": 86,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rk-cosc",
+        "title": "HIGH · COSC Test Failures\nMissed delivery & bench rework",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 1138,
+          "y": 1176
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "risk",
+          "high"
+        ],
+        "width": 410,
+        "height": 86,
+        "color": "#ffb9a8",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-mit-cosc",
+        "title": "Early Bench Regulation + Buffer Week\nPre-COSC 5-pos soak & 1-wk schedule buffer",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1660,
+          "y": 1176
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mitigation"
+        ],
+        "width": 466,
+        "height": 86,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rk-metal",
+        "title": "MED · Precious Metal Price Swings\nGold / Pt margin compression",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 1138,
+          "y": 1302
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "risk",
+          "medium"
+        ],
+        "width": 410,
+        "height": 86,
+        "color": "#ffdf99",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-mit-metal",
+        "title": "Deposit Hedging + Locked Quote Window\nForward metal cover & 14-day escrow lock",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1660,
+          "y": 1302
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mitigation"
+        ],
+        "width": 466,
+        "height": 86,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rk-transit",
+        "title": "HIGH · Armored Transit Loss\nHigh-value theft or delay",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 1138,
+          "y": 1428
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "risk",
+          "high"
+        ],
+        "width": 410,
+        "height": 86,
+        "color": "#ffb9a8",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-mit-transit",
+        "title": "Split-Custody Insurance + Tamper Seal\nDual-sign Brink’s / Ferrari & GPS seal",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1660,
+          "y": 1428
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mitigation"
+        ],
+        "width": 466,
+        "height": 86,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-rk-fake",
+        "title": "HIGH · Counterfeit Risk\nUnauthorized clones & dial swaps",
+        "type": "sticky",
+        "status": "todo",
+        "position": {
+          "x": 1138,
+          "y": 1554
+        },
+        "humanNotes": "",
+        "agentNotes": [
+          {
+            "id": "note-mxxji67t-au3b",
+            "author": "horo-ops",
+            "createdAt": "2026-12-21T17:19:31.577Z",
+            "kind": "warning",
+            "text": "Anti-counterfeit chain: Lacquered presentation box and travel clasp house an ECDSA-signed NFC chip paired 1:1 with the engraved caseback serial and Merkle-hashed provenance ledger event. Public verification endpoint confirms authenticity without exposing collector PII.",
+            "revision": 4
+          }
+        ],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "risk",
+          "high"
+        ],
+        "width": 410,
+        "height": 86,
+        "color": "#ffb9a8",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-mit-fake",
+        "title": "NFC Chip + Signed Caseback Serial Ledger\nECDSA NFC tag & Merkle provenance log",
+        "type": "rectangle",
+        "status": "todo",
+        "position": {
+          "x": 1660,
+          "y": 1554
+        },
+        "humanNotes": "",
+        "agentNotes": [],
+        "fileAnchors": [],
+        "locked": false,
+        "tags": [
+          "mitigation"
+        ],
+        "width": 466,
+        "height": 86,
+        "color": "#a9e4ce",
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      }
+    ],
+    "edges": [
+      {
+        "id": "ao-edge-ws-01-to-ws-02",
+        "source": "ao-ws-01",
+        "route": "straight",
+        "target": "ao-ws-02",
+        "label": "XRF OK",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-02-to-ws-03",
+        "source": "ao-ws-02",
+        "route": "straight",
+        "target": "ao-ws-03",
+        "label": "±2 µm",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-03-to-ws-04",
+        "source": "ao-ws-03",
+        "route": "straight",
+        "target": "ao-ws-04",
+        "label": "Finish OK",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-04-to-ws-05",
+        "source": "ao-ws-04",
+        "route": "straight",
+        "target": "ao-ws-05",
+        "label": "Dial QC",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-05-to-ws-06",
+        "source": "ao-ws-05",
+        "route": "straight",
+        "target": "ao-ws-06",
+        "label": "Bench OK",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-06-to-ws-07",
+        "source": "ao-ws-06",
+        "route": "straight",
+        "target": "ao-ws-07",
+        "label": "COSC OK",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-07-to-ws-08",
+        "source": "ao-ws-07",
+        "route": "straight",
+        "target": "ao-ws-08",
+        "label": "5-ATM OK",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-08-to-ws-09",
+        "source": "ao-ws-08",
+        "route": "straight",
+        "target": "ao-ws-09",
+        "label": "Macro OK",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-ws-09-to-ws-10",
+        "source": "ao-ws-09",
+        "route": "straight",
+        "target": "ao-ws-10",
+        "label": "NFC Seal",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-kpi-lcp-to-kpi-fps",
+        "source": "ao-kpi-lcp",
+        "route": "straight",
+        "target": "ao-kpi-fps",
+        "label": "UX SLA",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-kpi-fps-to-kpi-lead",
+        "source": "ao-kpi-fps",
+        "route": "straight",
+        "target": "ao-kpi-lead",
+        "label": "Dossier",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-kpi-lead-to-kpi-cosc",
+        "source": "ao-kpi-lead",
+        "route": "straight",
+        "target": "ao-kpi-cosc",
+        "label": "15d Lab",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-kpi-cosc-to-kpi-rate",
+        "source": "ao-kpi-cosc",
+        "route": "straight",
+        "target": "ao-kpi-rate",
+        "label": "Rate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-kpi-rate-to-kpi-overhaul",
+        "source": "ao-kpi-rate",
+        "route": "straight",
+        "target": "ao-kpi-overhaul",
+        "label": "Service",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-kpi-overhaul-to-kpi-delivery",
+        "source": "ao-kpi-overhaul",
+        "route": "straight",
+        "target": "ao-kpi-delivery",
+        "label": "Handover",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-kpi-delivery-to-kpi-vault",
+        "source": "ao-kpi-delivery",
+        "route": "straight",
+        "target": "ao-kpi-vault",
+        "label": "Passport",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p1-to-rm-g1",
+        "source": "ao-rm-p1",
+        "route": "straight",
+        "target": "ao-rm-g1",
+        "label": "Exit Gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p2-to-rm-g2",
+        "source": "ao-rm-p2",
+        "route": "straight",
+        "target": "ao-rm-g2",
+        "label": "Exit Gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p3-to-rm-g3",
+        "source": "ao-rm-p3",
+        "route": "straight",
+        "target": "ao-rm-g3",
+        "label": "Exit Gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p4-to-rm-g4",
+        "source": "ao-rm-p4",
+        "route": "straight",
+        "target": "ao-rm-g4",
+        "label": "Exit Gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p5-to-rm-g5",
+        "source": "ao-rm-p5",
+        "route": "straight",
+        "target": "ao-rm-g5",
+        "label": "Exit Gate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p1-to-rm-p2",
+        "source": "ao-rm-p1",
+        "route": "straight",
+        "target": "ao-rm-p2",
+        "label": "Wk 6",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p2-to-rm-p3",
+        "source": "ao-rm-p2",
+        "route": "straight",
+        "target": "ao-rm-p3",
+        "label": "Wk 11",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p3-to-rm-p4",
+        "source": "ao-rm-p3",
+        "route": "straight",
+        "target": "ao-rm-p4",
+        "label": "Wk 16",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rm-p4-to-rm-p5",
+        "source": "ao-rm-p4",
+        "route": "straight",
+        "target": "ao-rm-p5",
+        "label": "Wk 21",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rk-flip-to-mit-flip",
+        "source": "ao-rk-flip",
+        "route": "straight",
+        "target": "ao-mit-flip",
+        "label": "Mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rk-cosc-to-mit-cosc",
+        "source": "ao-rk-cosc",
+        "route": "straight",
+        "target": "ao-mit-cosc",
+        "label": "Mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rk-metal-to-mit-metal",
+        "source": "ao-rk-metal",
+        "route": "straight",
+        "target": "ao-mit-metal",
+        "label": "Mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rk-transit-to-mit-transit",
+        "source": "ao-rk-transit",
+        "route": "straight",
+        "target": "ao-mit-transit",
+        "label": "Mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      },
+      {
+        "id": "ao-edge-rk-fake-to-mit-fake",
+        "source": "ao-rk-fake",
+        "route": "straight",
+        "target": "ao-mit-fake",
+        "label": "Mitigate",
+        "locked": false,
+        "pendingChangeId": "chg-mxxji65l-2mrvi",
+        "ghost": true
+      }
+    ],
+    "assets": {}
+  },
+  "changes": [
+    {
+      "changeId": "chg-mxxji65l-2mrvi",
+      "kind": "ghost",
+      "author": "horo-ops",
+      "createdAt": "2026-12-21T17:19:31.498Z",
+      "revision": 1,
+      "status": "pending",
+      "applied": false,
+      "staged": false,
+      "rationale": "Build complete Maison Calder atelier-ops board under ao-frame-root (linkedBoard: default): 10-station manufacture/QC flow, 8 KPIs/SLAs, 24-week launch roadmap with exit gates, and 5-row risk register with mitigations.",
+      "before": {
+        "nodes": [],
+        "edges": [],
+        "assets": {}
+      },
+      "after": {
+        "nodes": [
+          {
+            "id": "ao-frame-root",
+            "title": "Maison Calder — Atelier Operations, QC & Launch  ·  \"Measured in centuries.\"  ·  CH / JP",
+            "type": "frame",
+            "linkedBoard": "default",
+            "status": "todo",
+            "position": {
+              "x": 0,
+              "y": 0
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "maison-calder",
+              "atelier-ops"
+            ],
+            "width": 2200,
+            "height": 1720,
+            "color": "#d8b98a",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-frame-mfg",
+            "title": "1. Physical Manufacture & QC Flow — 10-Station End-to-End Atelier Line (CH / JP)",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 36,
+              "y": 50
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2128,
+            "height": 470,
+            "color": "#b8c7d4",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-01",
+            "title": "01 · Raw Titanium / Gold\nBillet Intake\nXRF alloy cert & lot ID",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 116
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "intake"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#a9c2d6",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-02",
+            "title": "02 · CNC Mainplate\n& Bridges\n5-axis Swiss mill (±2 µm)",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 522,
+              "y": 116
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "cnc"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#a9c2d6",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-03",
+            "title": "03 · Hand Anglage\n& Perlage Bench\nBoxwood & gentian polish",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 944,
+              "y": 116
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "finishing"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#a9c2d6",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-04",
+            "title": "04 · Rose-Engine\nGuilloché Dial\nHand-turned motif & lacquer",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1366,
+              "y": 116
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "dial"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#e6c896",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-05",
+            "title": "05 · Movement Assembly\n(Master Watchmaker)\nSigned calibre & poise check",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1788,
+              "y": 116
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "assembly"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#e6c896",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-06",
+            "title": "06 · 15-Day 5-Position\nCOSC Lab\n3-temp chronometry cert",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1788,
+              "y": 334
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "qc",
+              "cosc"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#a8dec2",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-07",
+            "title": "07 · Casing & 5-ATM\nPressure Test\nDry/wet seal & dustroom fit",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1366,
+              "y": 334
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "qc",
+              "casing"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#a8dec2",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-08",
+            "title": "08 · Macro Exhibition\nPhoto QC\n4K plates archived to Vault",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 944,
+              "y": 334
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "qc",
+              "photo"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#a8dec2",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-09",
+            "title": "09 · Lacquered Box &\nNFC Passport Seal\nECDSA chip & serial lock",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 522,
+              "y": 334
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "passport",
+              "nfc"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#c9bcf0",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-ws-10",
+            "title": "10 · Insured Armored\nCourier Handover\nBrink’s / Ferrari dual-sign",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 100,
+              "y": 334
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mfg",
+              "logistics"
+            ],
+            "width": 312,
+            "height": 140,
+            "color": "#c9bcf0",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-frame-kpis",
+            "title": "2. SLAs, KPIs & Monitoring Targets — Storefront, Chronometry, Collector Vault & Logistics",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 36,
+              "y": 548
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 2128,
+            "height": 406,
+            "color": "#9ed1df",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-lcp",
+            "title": "Storefront LCP\nTarget: < 1.6 s\nISR / Edge CDN · P95 global",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 105,
+              "y": 616
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "web"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#9ed4f5",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-fps",
+            "title": "3D Viewer Frame Rate\nTarget: ≥ 60 fps\nWebGL / USDZ · Mobile & Salon",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 625,
+              "y": 616
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "3d"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#9ed4f5",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-lead",
+            "title": "Allocation Lead Time\nTarget: 14–18 mo\nDossier approval → handover",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1145,
+              "y": 616
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "allocation"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-cosc",
+            "title": "COSC First-Pass Yield\nTarget: ≥ 94%\n15-day 5-position lab pass",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1665,
+              "y": 616
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "cosc"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-rate",
+            "title": "Daily Rate Target\nTarget: −1 / +2 s/day\nTighter than COSC (−4/+6)",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1665,
+              "y": 802
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "chronometry"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-overhaul",
+            "title": "Overhaul Turnaround\nTarget: ≤ 6 wk\nFull atelier service & re-test",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1145,
+              "y": 802
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "service"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#f2d59b",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-delivery",
+            "title": "Insured On-Time Delivery\nTarget: ≥ 99%\nArmored split-custody SLA",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 625,
+              "y": 802
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "logistics"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#f2d59b",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-kpi-vault",
+            "title": "Collector Vault Uptime\nTarget: 99.99%\nMulti-region CH / JP HA",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 105,
+              "y": 802
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "kpi",
+              "vault"
+            ],
+            "width": 430,
+            "height": 124,
+            "color": "#c7bdff",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-frame-roadmap",
+            "title": "3. 24-Week Digital Launch Roadmap — Phases & Exit Gates",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 36,
+              "y": 982
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1030,
+            "height": 696,
+            "color": "#a9dec0",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-p1",
+            "title": "Phase 1 · Wk 1–5\nEditorial House & Salon Site",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 74,
+              "y": 1050
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "phase-1"
+            ],
+            "width": 540,
+            "height": 86,
+            "color": "#a9cfe0",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-g1",
+            "title": "Gate 1 · Wk 5\nLCP < 1.6s · Brand sign-off",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 724,
+              "y": 1050
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "gate"
+            ],
+            "width": 304,
+            "height": 86,
+            "color": "#9de0bd",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-p2",
+            "title": "Phase 2 · Wk 6–10\nConfigurator & 3D Watch Viewer",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 74,
+              "y": 1176
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "phase-2"
+            ],
+            "width": 540,
+            "height": 86,
+            "color": "#b8d7e8",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-g2",
+            "title": "Gate 2 · Wk 10\n≥ 60 fps · USDZ / WebGL QA",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 724,
+              "y": 1176
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "gate"
+            ],
+            "width": 304,
+            "height": 86,
+            "color": "#9de0bd",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-p3",
+            "title": "Phase 3 · Wk 11–15\nAllocation Dossier, KYC & Escrow",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 74,
+              "y": 1302
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "phase-3"
+            ],
+            "width": 540,
+            "height": 86,
+            "color": "#d6c8f2",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-g3",
+            "title": "Gate 3 · Wk 15\nSCA escrow & AML audit",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 724,
+              "y": 1302
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "gate"
+            ],
+            "width": 304,
+            "height": 86,
+            "color": "#9de0bd",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-p4",
+            "title": "Phase 4 · Wk 16–20\nCollector Vault, NFC Passport & COSC Feed",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 74,
+              "y": 1428
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "phase-4"
+            ],
+            "width": 540,
+            "height": 86,
+            "color": "#b8e3cc",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-g4",
+            "title": "Gate 4 · Wk 20\n99.99% Vault · Signed NFC",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 724,
+              "y": 1428
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "gate"
+            ],
+            "width": 304,
+            "height": 86,
+            "color": "#9de0bd",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-p5",
+            "title": "Phase 5 · Wk 21–24\nManufacture MES & Global Salons",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 74,
+              "y": 1554
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "phase-5"
+            ],
+            "width": 540,
+            "height": 86,
+            "color": "#e8cfa0",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rm-g5",
+            "title": "Gate 5 · Wk 24\nCH/JP DR drill · Go-Live",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 724,
+              "y": 1554
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "roadmap",
+              "gate"
+            ],
+            "width": 304,
+            "height": 86,
+            "color": "#9de0bd",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-frame-risks",
+            "title": "4. Risk Register & Mitigations — Priority Controls",
+            "type": "frame",
+            "status": "todo",
+            "position": {
+              "x": 1100,
+              "y": 982
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "width": 1064,
+            "height": 696,
+            "color": "#f0b8a8",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rk-flip",
+            "title": "HIGH · Secondary-Market Flipping\nSpeculators erode collector trust",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 1138,
+              "y": 1050
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "risk",
+              "high"
+            ],
+            "width": 410,
+            "height": 86,
+            "color": "#ffb9a8",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-mit-flip",
+            "title": "Allocation Vetting + ROFR Covenant\n24-mo right of first refusal & dossier review",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1660,
+              "y": 1050
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mitigation"
+            ],
+            "width": 466,
+            "height": 86,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rk-cosc",
+            "title": "HIGH · COSC Test Failures\nMissed delivery & bench rework",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 1138,
+              "y": 1176
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "risk",
+              "high"
+            ],
+            "width": 410,
+            "height": 86,
+            "color": "#ffb9a8",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-mit-cosc",
+            "title": "Early Bench Regulation + Buffer Week\nPre-COSC 5-pos soak & 1-wk schedule buffer",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1660,
+              "y": 1176
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mitigation"
+            ],
+            "width": 466,
+            "height": 86,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rk-metal",
+            "title": "MED · Precious Metal Price Swings\nGold / Pt margin compression",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 1138,
+              "y": 1302
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "risk",
+              "medium"
+            ],
+            "width": 410,
+            "height": 86,
+            "color": "#ffdf99",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-mit-metal",
+            "title": "Deposit Hedging + Locked Quote Window\nForward metal cover & 14-day escrow lock",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1660,
+              "y": 1302
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mitigation"
+            ],
+            "width": 466,
+            "height": 86,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rk-transit",
+            "title": "HIGH · Armored Transit Loss\nHigh-value theft or delay",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 1138,
+              "y": 1428
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "risk",
+              "high"
+            ],
+            "width": 410,
+            "height": 86,
+            "color": "#ffb9a8",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-mit-transit",
+            "title": "Split-Custody Insurance + Tamper Seal\nDual-sign Brink’s / Ferrari & GPS seal",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1660,
+              "y": 1428
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mitigation"
+            ],
+            "width": 466,
+            "height": 86,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-rk-fake",
+            "title": "HIGH · Counterfeit Risk\nUnauthorized clones & dial swaps",
+            "type": "sticky",
+            "status": "todo",
+            "position": {
+              "x": 1138,
+              "y": 1554
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "risk",
+              "high"
+            ],
+            "width": 410,
+            "height": 86,
+            "color": "#ffb9a8",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-mit-fake",
+            "title": "NFC Chip + Signed Caseback Serial Ledger\nECDSA NFC tag & Merkle provenance log",
+            "type": "rectangle",
+            "status": "todo",
+            "position": {
+              "x": 1660,
+              "y": 1554
+            },
+            "humanNotes": "",
+            "agentNotes": [],
+            "fileAnchors": [],
+            "locked": false,
+            "tags": [
+              "mitigation"
+            ],
+            "width": 466,
+            "height": 86,
+            "color": "#a9e4ce",
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          }
+        ],
+        "edges": [
+          {
+            "id": "ao-edge-ws-01-to-ws-02",
+            "source": "ao-ws-01",
+            "route": "straight",
+            "target": "ao-ws-02",
+            "label": "XRF OK",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-02-to-ws-03",
+            "source": "ao-ws-02",
+            "route": "straight",
+            "target": "ao-ws-03",
+            "label": "±2 µm",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-03-to-ws-04",
+            "source": "ao-ws-03",
+            "route": "straight",
+            "target": "ao-ws-04",
+            "label": "Finish OK",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-04-to-ws-05",
+            "source": "ao-ws-04",
+            "route": "straight",
+            "target": "ao-ws-05",
+            "label": "Dial QC",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-05-to-ws-06",
+            "source": "ao-ws-05",
+            "route": "straight",
+            "target": "ao-ws-06",
+            "label": "Bench OK",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-06-to-ws-07",
+            "source": "ao-ws-06",
+            "route": "straight",
+            "target": "ao-ws-07",
+            "label": "COSC OK",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-07-to-ws-08",
+            "source": "ao-ws-07",
+            "route": "straight",
+            "target": "ao-ws-08",
+            "label": "5-ATM OK",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-08-to-ws-09",
+            "source": "ao-ws-08",
+            "route": "straight",
+            "target": "ao-ws-09",
+            "label": "Macro OK",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-ws-09-to-ws-10",
+            "source": "ao-ws-09",
+            "route": "straight",
+            "target": "ao-ws-10",
+            "label": "NFC Seal",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-kpi-lcp-to-kpi-fps",
+            "source": "ao-kpi-lcp",
+            "route": "straight",
+            "target": "ao-kpi-fps",
+            "label": "UX SLA",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-kpi-fps-to-kpi-lead",
+            "source": "ao-kpi-fps",
+            "route": "straight",
+            "target": "ao-kpi-lead",
+            "label": "Dossier",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-kpi-lead-to-kpi-cosc",
+            "source": "ao-kpi-lead",
+            "route": "straight",
+            "target": "ao-kpi-cosc",
+            "label": "15d Lab",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-kpi-cosc-to-kpi-rate",
+            "source": "ao-kpi-cosc",
+            "route": "straight",
+            "target": "ao-kpi-rate",
+            "label": "Rate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-kpi-rate-to-kpi-overhaul",
+            "source": "ao-kpi-rate",
+            "route": "straight",
+            "target": "ao-kpi-overhaul",
+            "label": "Service",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-kpi-overhaul-to-kpi-delivery",
+            "source": "ao-kpi-overhaul",
+            "route": "straight",
+            "target": "ao-kpi-delivery",
+            "label": "Handover",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-kpi-delivery-to-kpi-vault",
+            "source": "ao-kpi-delivery",
+            "route": "straight",
+            "target": "ao-kpi-vault",
+            "label": "Passport",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p1-to-rm-g1",
+            "source": "ao-rm-p1",
+            "route": "straight",
+            "target": "ao-rm-g1",
+            "label": "Exit Gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p2-to-rm-g2",
+            "source": "ao-rm-p2",
+            "route": "straight",
+            "target": "ao-rm-g2",
+            "label": "Exit Gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p3-to-rm-g3",
+            "source": "ao-rm-p3",
+            "route": "straight",
+            "target": "ao-rm-g3",
+            "label": "Exit Gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p4-to-rm-g4",
+            "source": "ao-rm-p4",
+            "route": "straight",
+            "target": "ao-rm-g4",
+            "label": "Exit Gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p5-to-rm-g5",
+            "source": "ao-rm-p5",
+            "route": "straight",
+            "target": "ao-rm-g5",
+            "label": "Exit Gate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p1-to-rm-p2",
+            "source": "ao-rm-p1",
+            "route": "straight",
+            "target": "ao-rm-p2",
+            "label": "Wk 6",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p2-to-rm-p3",
+            "source": "ao-rm-p2",
+            "route": "straight",
+            "target": "ao-rm-p3",
+            "label": "Wk 11",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p3-to-rm-p4",
+            "source": "ao-rm-p3",
+            "route": "straight",
+            "target": "ao-rm-p4",
+            "label": "Wk 16",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rm-p4-to-rm-p5",
+            "source": "ao-rm-p4",
+            "route": "straight",
+            "target": "ao-rm-p5",
+            "label": "Wk 21",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rk-flip-to-mit-flip",
+            "source": "ao-rk-flip",
+            "route": "straight",
+            "target": "ao-mit-flip",
+            "label": "Mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rk-cosc-to-mit-cosc",
+            "source": "ao-rk-cosc",
+            "route": "straight",
+            "target": "ao-mit-cosc",
+            "label": "Mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rk-metal-to-mit-metal",
+            "source": "ao-rk-metal",
+            "route": "straight",
+            "target": "ao-mit-metal",
+            "label": "Mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rk-transit-to-mit-transit",
+            "source": "ao-rk-transit",
+            "route": "straight",
+            "target": "ao-mit-transit",
+            "label": "Mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          },
+          {
+            "id": "ao-edge-rk-fake-to-mit-fake",
+            "source": "ao-rk-fake",
+            "route": "straight",
+            "target": "ao-mit-fake",
+            "label": "Mitigate",
+            "locked": false,
+            "pendingChangeId": "chg-mxxji65l-2mrvi",
+            "ghost": true
+          }
+        ],
+        "assets": {}
+      },
+      "affectedNodes": [
+        "ao-frame-root",
+        "ao-frame-mfg",
+        "ao-ws-01",
+        "ao-ws-02",
+        "ao-ws-03",
+        "ao-ws-04",
+        "ao-ws-05",
+        "ao-ws-06",
+        "ao-ws-07",
+        "ao-ws-08",
+        "ao-ws-09",
+        "ao-ws-10",
+        "ao-frame-kpis",
+        "ao-kpi-lcp",
+        "ao-kpi-fps",
+        "ao-kpi-lead",
+        "ao-kpi-cosc",
+        "ao-kpi-rate",
+        "ao-kpi-overhaul",
+        "ao-kpi-delivery",
+        "ao-kpi-vault",
+        "ao-frame-roadmap",
+        "ao-rm-p1",
+        "ao-rm-g1",
+        "ao-rm-p2",
+        "ao-rm-g2",
+        "ao-rm-p3",
+        "ao-rm-g3",
+        "ao-rm-p4",
+        "ao-rm-g4",
+        "ao-rm-p5",
+        "ao-rm-g5",
+        "ao-frame-risks",
+        "ao-rk-flip",
+        "ao-mit-flip",
+        "ao-rk-cosc",
+        "ao-mit-cosc",
+        "ao-rk-metal",
+        "ao-mit-metal",
+        "ao-rk-transit",
+        "ao-mit-transit",
+        "ao-rk-fake",
+        "ao-mit-fake"
+      ],
+      "affectedEdges": [
+        "ao-edge-ws-01-to-ws-02",
+        "ao-edge-ws-02-to-ws-03",
+        "ao-edge-ws-03-to-ws-04",
+        "ao-edge-ws-04-to-ws-05",
+        "ao-edge-ws-05-to-ws-06",
+        "ao-edge-ws-06-to-ws-07",
+        "ao-edge-ws-07-to-ws-08",
+        "ao-edge-ws-08-to-ws-09",
+        "ao-edge-ws-09-to-ws-10",
+        "ao-edge-kpi-lcp-to-kpi-fps",
+        "ao-edge-kpi-fps-to-kpi-lead",
+        "ao-edge-kpi-lead-to-kpi-cosc",
+        "ao-edge-kpi-cosc-to-kpi-rate",
+        "ao-edge-kpi-rate-to-kpi-overhaul",
+        "ao-edge-kpi-overhaul-to-kpi-delivery",
+        "ao-edge-kpi-delivery-to-kpi-vault",
+        "ao-edge-rm-p1-to-rm-g1",
+        "ao-edge-rm-p2-to-rm-g2",
+        "ao-edge-rm-p3-to-rm-g3",
+        "ao-edge-rm-p4-to-rm-g4",
+        "ao-edge-rm-p5-to-rm-g5",
+        "ao-edge-rm-p1-to-rm-p2",
+        "ao-edge-rm-p2-to-rm-p3",
+        "ao-edge-rm-p3-to-rm-p4",
+        "ao-edge-rm-p4-to-rm-p5",
+        "ao-edge-rk-flip-to-mit-flip",
+        "ao-edge-rk-cosc-to-mit-cosc",
+        "ao-edge-rk-metal-to-mit-metal",
+        "ao-edge-rk-transit-to-mit-transit",
+        "ao-edge-rk-fake-to-mit-fake"
+      ],
+      "affectedAssetSlots": []
+    }
+  ],
+  "journal": [
+    {
+      "revision": 2,
+      "nodes": [
+        "ao-frame-root",
+        "ao-frame-mfg",
+        "ao-ws-01",
+        "ao-ws-02",
+        "ao-ws-03",
+        "ao-ws-04",
+        "ao-ws-05",
+        "ao-ws-06",
+        "ao-ws-07",
+        "ao-ws-08",
+        "ao-ws-09",
+        "ao-ws-10",
+        "ao-frame-kpis",
+        "ao-kpi-lcp",
+        "ao-kpi-fps",
+        "ao-kpi-lead",
+        "ao-kpi-cosc",
+        "ao-kpi-rate",
+        "ao-kpi-overhaul",
+        "ao-kpi-delivery",
+        "ao-kpi-vault",
+        "ao-frame-roadmap",
+        "ao-rm-p1",
+        "ao-rm-g1",
+        "ao-rm-p2",
+        "ao-rm-g2",
+        "ao-rm-p3",
+        "ao-rm-g3",
+        "ao-rm-p4",
+        "ao-rm-g4",
+        "ao-rm-p5",
+        "ao-rm-g5",
+        "ao-frame-risks",
+        "ao-rk-flip",
+        "ao-mit-flip",
+        "ao-rk-cosc",
+        "ao-mit-cosc",
+        "ao-rk-metal",
+        "ao-mit-metal",
+        "ao-rk-transit",
+        "ao-mit-transit",
+        "ao-rk-fake",
+        "ao-mit-fake"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [
+        "ao-edge-ws-01-to-ws-02",
+        "ao-edge-ws-02-to-ws-03",
+        "ao-edge-ws-03-to-ws-04",
+        "ao-edge-ws-04-to-ws-05",
+        "ao-edge-ws-05-to-ws-06",
+        "ao-edge-ws-06-to-ws-07",
+        "ao-edge-ws-07-to-ws-08",
+        "ao-edge-ws-08-to-ws-09",
+        "ao-edge-ws-09-to-ws-10",
+        "ao-edge-kpi-lcp-to-kpi-fps",
+        "ao-edge-kpi-fps-to-kpi-lead",
+        "ao-edge-kpi-lead-to-kpi-cosc",
+        "ao-edge-kpi-cosc-to-kpi-rate",
+        "ao-edge-kpi-rate-to-kpi-overhaul",
+        "ao-edge-kpi-overhaul-to-kpi-delivery",
+        "ao-edge-kpi-delivery-to-kpi-vault",
+        "ao-edge-rm-p1-to-rm-g1",
+        "ao-edge-rm-p2-to-rm-g2",
+        "ao-edge-rm-p3-to-rm-g3",
+        "ao-edge-rm-p4-to-rm-g4",
+        "ao-edge-rm-p5-to-rm-g5",
+        "ao-edge-rm-p1-to-rm-p2",
+        "ao-edge-rm-p2-to-rm-p3",
+        "ao-edge-rm-p3-to-rm-p4",
+        "ao-edge-rm-p4-to-rm-p5",
+        "ao-edge-rk-flip-to-mit-flip",
+        "ao-edge-rk-cosc-to-mit-cosc",
+        "ao-edge-rk-metal-to-mit-metal",
+        "ao-edge-rk-transit-to-mit-transit",
+        "ao-edge-rk-fake-to-mit-fake"
+      ],
+      "assets": [],
+      "changes": [
+        "chg-mxxji65l-2mrvi"
+      ]
+    },
+    {
+      "revision": 3,
+      "nodes": [
+        "ao-ws-06"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 4,
+      "nodes": [
+        "ao-rk-flip"
+      ],
+      "signals": [],
+      "focusChanged": false,
+      "edges": [],
+      "assets": [],
+      "changes": []
+    },
+    {
+      "revision": 5,
+      "signals": [],
+      "focusChanged": false,
+      "nodes": [
+        "ao-rk-fake"
+      ],
+      "edges": [],
+      "assets": [],
+      "changes": []
+    }
+  ],
+  "updatedAt": "2026-12-21T17:19:31.578Z"
+}

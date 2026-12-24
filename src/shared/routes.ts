@@ -1,3 +1,4 @@
+import {labelSize} from './fit';
 import {getBezierPath,getSmoothStepPath,Position} from '@xyflow/react';
 import type {BoardNode,BoardEdge,Graph,Point} from './types';
 import {size} from './spatial';
@@ -42,8 +43,21 @@ function ports(r:Box) {
 }
 export type Drawing = {segments:Segment[]; label:Point; svg?:string; fallback?:boolean};
 const point=(a:Point,b:Point,t=.5)=>({x:a.x+(b.x-a.x)*t,y:a.y+(b.y-a.y)*t});
+// Store offset from midpoint so the bend travels with both endpoints.
+export function bent(start:Point,end:Point,offset:Point,a?:Box,b?:Box):Drawing{
+  const mid=point(start,end),via={x:mid.x+offset.x,y:mid.y+offset.y};
+  const facing=(r:Box,original:Point)=>{
+    const sides=Object.values(ports(r)).map(p=>p[0]);
+    return sides.filter(p=>!hits([p,via],r)).sort((u,v)=>length(u,via)-length(v,via))[0]??original;
+  };
+  if(a)start=facing(a,start);
+  if(b)end=facing(b,end);
+  return {segments:[[start,via],[via,end]],label:point(via,end,.38),
+    svg:'M'+start.x+' '+start.y+' L'+via.x+' '+via.y+' L'+end.x+' '+end.y};
+}
 function fixed(e:BoardEdge,a:Box,b:Box):Drawing {
   const start=ports(a)[e.sourcePort??'right'][0],end=ports(b)[e.targetPort??'left'][0];
+  if(e.bend)return bent(start,end,e.bend,a,b);
   if(e.route==='straight')return {segments:[[start,end]],label:point(start,end)};
   const fn=e.route==='elbow'?getSmoothStepPath:getBezierPath;
   const [path,x,y]=fn({sourceX:start.x,sourceY:start.y,targetX:end.x,targetY:end.y,
@@ -90,7 +104,7 @@ function choose(e:BoardEdge,a:Box,b:Box,boxes:Box[],used:Segment[],labels:Box[])
   for(const r of nearby){xs.add(r.x-22);xs.add(r.r+22);ys.add(r.y-22);ys.add(r.b+22);}
   const lanes=(set:Set<number>,mid:number)=>[...set].sort((u,v)=>Math.abs(u-mid)-Math.abs(v-mid)).slice(0,28);
   const xx=lanes(xs,(a.x+b.r)/2),yy=lanes(ys,(a.y+b.b)/2);
-  const half=Math.min(110,e.label.length*3.6+12);
+  const {half,h}=labelSize(e);
   function consider(raw:Point[]) {
     const pts=clean(raw);
     if(pts.length<2)return;
@@ -104,7 +118,7 @@ function choose(e:BoardEdge,a:Box,b:Box,boxes:Box[],used:Segment[],labels:Box[])
         if(cost>=best)return;
       }
       for(const old of used){
-        cost+=crosses(line,old)?480:overlap(line,old)*3;
+        cost+=crosses(line,old)?760:overlap(line,old)*4;
         if(cost>=best)return;
       }
       for(const r of labels)if(hits(line,r))cost+=150;
@@ -113,9 +127,9 @@ function choose(e:BoardEdge,a:Box,b:Box,boxes:Box[],used:Segment[],labels:Box[])
     let penalty=Infinity,label=pts[0];
     for(const [u,v] of lines){
       const span=length(u,v);
-      for(const t of [.5,.35,.65]){
+      for(const t of [.5,.35,.65,.2,.8]){
         const p=point(u,v,t);
-        const rect={id:e.id,x:p.x-half,r:p.x+half,y:p.y-13,b:p.y+13};
+        const rect={id:e.id,x:p.x-half,r:p.x+half,y:p.y-h,b:p.y+h};
         let n=(span<(u.x===v.x?42:half*2+8)?75:0)+Math.abs(.5-t)*15-Math.min(span,500)*.01;
         for(const r of nearby)if(rect.x<r.r&&rect.r>r.x&&rect.y<r.b&&rect.b>r.y)n+=750;
         for(const r of labels)if(rect.x<r.r&&rect.r>r.x&&rect.y<r.b&&rect.b>r.y)n+=600;
@@ -141,7 +155,7 @@ export function routeGraph(graph:Graph,legacy=false) {
   const nodes=new Map(graph.nodes.map(n=>[n.id,box(n)]));
   const boxes=graph.nodes.filter(n=>n.type!=='frame'&&n.type!=='ink').map(n=>nodes.get(n.id)!);
   const result=new Map<string,Drawing>(),used:Segment[]=[],labels:Box[]=[];
-  const auto=(e:BoardEdge)=>!legacy&&(!e.route||e.route==='auto');
+  const auto=(e:BoardEdge)=>!legacy&&!e.bend&&(!e.route||e.route==='auto');
   const distances=new Map(graph.edges.map(e=>{
     const a=nodes.get(e.source),b=nodes.get(e.target);
     return [e.id,a&&b?length(a,b):0];
@@ -154,8 +168,37 @@ export function routeGraph(graph:Graph,legacy=false) {
       choose(e,a,b,boxes,used,labels):fixed(e,a,b);
     result.set(e.id,d);
     used.push(...d.segments);
-    const {x,y}=d.label,half=Math.min(110,e.label.length*3.6+12);
-    labels.push({id:e.id,x:x-half,r:x+half,y:y-13,b:y+13});
+    const {half,h}=labelSize(e);
+    const clear=(p:Point)=>![...boxes,...labels].some(r=>p.x-half<r.r+3&&p.x+half>r.x-3&&p.y-h<r.b+3&&p.y+h>r.y-3);
+    if(!legacy&&d.segments.length&&!clear(d.label)){
+      const candidates=d.segments.flatMap(([a,b])=>[.5,.25,.75,.12,.88].map(t=>point(a,b,t)))
+        .sort((a,b)=>length(a,d.label)-length(b,d.label));
+      const better=candidates.find(clear);
+      if(better)d.label=better;
+    }
+    const {x,y}=d.label;
+    labels.push({id:e.id,x:x-half,r:x+half,y:y-h,b:y+h});
+  }
+  // Revisit conflicted routes after later links have claimed their lanes.
+  if(!legacy&&order.length<=90&&boxes.length<=180){
+    let budget=10;
+    for(const e of order){
+      const current=result.get(e.id);
+      if(!budget||!auto(e)||!current?.svg)continue;
+      const rest=[...result].filter(([id])=>id!==e.id).map(([,d])=>d);
+      const other=rest.flatMap(d=>d.segments);
+      const count=(d:Drawing)=>d.segments.reduce((n,line)=>n+other.filter(l=>crosses(line,l)).length,0);
+      const conflicts=count(current);
+      if(!conflicts)continue;
+      budget--;
+      const obstacles=labels.filter(r=>r.id!==e.id);
+      const replacement=choose(e,nodes.get(e.source)!,nodes.get(e.target)!,boxes,other,obstacles);
+      if(!replacement.svg||count(replacement)>=conflicts||replacement.segments.some(l=>boxes.some(r=>hits(l,r))))continue;
+      result.set(e.id,replacement);
+      const {half,h}=labelSize(e),{x,y}=replacement.label;
+      const label=labels.find(r=>r.id===e.id);
+      if(label)Object.assign(label,{x:x-half,r:x+half,y:y-h,b:y+h});
+    }
   }
   return result;
 }

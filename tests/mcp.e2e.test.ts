@@ -567,3 +567,16 @@ it('previews, stages and approves one lean edit in Apply mode',async()=>{
   expect(approved.state.graph.nodes.find(n=>n.id==='free')).toMatchObject({title:'Revised',position:{x:100,y:30}});
   expect(approved.state.graph.edges[0].route).toBe('auto');
 },15000);
+
+it('keeps lean board targets independent across agents',async()=>{
+  const root=await seedRoot(), a=await connect(root,true), b=await connect(root,true);
+  expect((await call(a,'create_board',{id:'flow'})).data.board).toBe('flow');
+  expect((await call(a,'create_board',{id:'flow'})).isError).toBe(true);
+  expect((await call(a,'board_context')).data.total).toBe(0);
+  expect((await call(b,'board_context')).data.total).toBe(2);
+  expect((await call(a,'board_context',{id:'default'})).data.active).toBe('flow');
+  expect((await a.callTool({name:'open_board',arguments:{id:'../escape'}})).isError).toBe(true);
+  expect((await call(a,'open_board',{id:'missing'})).isError).toBe(true);
+  expect((await call(b,'list_boards')).data.boards).toHaveLength(2);
+  expect((await call(a,'open_board',{id:'default'})).data.board).toBe('default');
+},30000);

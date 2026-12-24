@@ -1,0 +1,103 @@
+{
+  "agent": "idea-visuals",
+  "project": "idea",
+  "board": "default",
+  "runs": [
+    {
+      "at": "2026-12-22T17:01:18.194Z",
+      "mode": "full",
+      "handshakeMs": 1103.2,
+      "callCount": 4,
+      "totalWallMs": 210,
+      "reqBytes": 4988,
+      "resBytes": 8829,
+      "reqEstTok": 1247,
+      "resEstTok": 2208,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "import_asset",
+          "wallMs": 64,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 1128,
+          "resBytes": 2063,
+          "reqEstTok": 282,
+          "resEstTok": 516
+        },
+        {
+          "tool": "import_asset",
+          "wallMs": 45.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 1340,
+          "resBytes": 2310,
+          "reqEstTok": 335,
+          "resEstTok": 578
+        },
+        {
+          "tool": "import_asset",
+          "wallMs": 50.5,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 1232,
+          "resBytes": 2200,
+          "reqEstTok": 308,
+          "resEstTok": 550
+        },
+        {
+          "tool": "import_asset",
+          "wallMs": 48.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 1288,
+          "resBytes": 2256,
+          "reqEstTok": 322,
+          "resEstTok": 564
+        }
+      ]
+    },
+    {
+      "at": "2026-12-22T17:01:53.512Z",
+      "mode": "full",
+      "handshakeMs": 1089.9,
+      "callCount": 2,
+      "totalWallMs": 87.6,
+      "reqBytes": 500,
+      "resBytes": 668,
+      "reqEstTok": 126,
+      "resEstTok": 168,
+      "autoFixed": 0,
+      "errorCount": 0,
+      "calls": [
+        {
+          "tool": "add_agent_note",
+          "wallMs": 50.3,
+          "serverMs": null,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 450,
+          "resBytes": 15,
+          "reqEstTok": 113,
+          "resEstTok": 4
+        },
+        {
+          "tool": "validate_board",
+          "wallMs": 35.7,
+          "serverMs": 31,
+          "isError": false,
+          "autoFixed": 0,
+          "reqBytes": 50,
+          "resBytes": 653,
+          "reqEstTok": 13,
+          "resEstTok": 164
+        }
+      ]
+    }
+  ]
+}
